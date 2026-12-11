@@ -5,7 +5,7 @@ tags:
   - ser-nexus
 rank: 1
 aparicoes:
-  - "[[Ato 1 - A Transferência da Roxxon]]"
+  - "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
   - "[[Ato 2 - O Impasse no Contêiner]]"
   - "[[Ato 3 - Colapso Dimensional]]"
   - "[[Epílogo - A Incursão do Doutor Destino]]"
@@ -27,7 +27,7 @@ aparicoes:
 * **Habilidade de Suporte:** Após libertada do contêiner, pode canalizar um pulso de energia Nexus a cada 2 rodadas para um herói adjacente (concedendo *Edge* em um ataque de energia/mágico ou recuperando **5 pontos de Focus**).
 
 ## Cenas em que Aparece
-* [[Ato 1 - A Transferência da Roxxon]] (presa no contêiner dentro do comboio)
+* [[Ato 1 - Infiltração no Galpão da Roxxon]] (oculta no contêiner dentro da Câmara de Contenção C-04 do galpão, descoberta no fim do ato)
 * [[Ato 2 - O Impasse no Contêiner]] (alvo do resgate e da disputa em três frentes)
 * [[Ato 3 - Colapso Dimensional]] (libertada, provocando surtos na fenda)
 * [[Epílogo - A Incursão do Doutor Destino]] (escapa pela última fissura com os heróis)

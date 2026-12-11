@@ -70,12 +70,31 @@ aparicoes:
 ### Traits & Tags
 * **Tags da Origem (Mutant):** `X-Gene`, `Hounded` *(opcional: `Krakoan`)*
 * **Traits/Tags da Ocupação:** *(preencher conforme ocupação civil confirmada na Fase 1)*
-* **4 Traits Bônus (Rank 4):**
-  1. **Combat Reflexes** — Concede **1 reação extra por turno** (permite combinar `Blink`, `Blink Defense`, `Slow-Motion Dodge`, `Return Fire` e `Combat Trickery`).
-  2. **Battle Ready** — Soma **+30** ao Focus máximo (120 → 150) para sustentar teleportes e tiros especiais.
-  3. **Situational Awareness** — Percepção tática elevada contra emboscadas e leitura de campo.
-  4. **Connections** — Contatos úteis do passado civil (definidos em conjunto com a ocupação na Fase 1).
+* **4 Traits Bônus (Rank 4):** `Combat Reflexes`, `Battle Ready`, `Situational Awareness`, `Connections`
 * **Tags Narrativas:** `Heroic` *(definir `Secret Identity` ou `Public Identity`)*
+
+#### Detalhamento Oficial dos Traits
+1. **`Combat Reflexes`**
+   * **Tipo / Ação:** Passivo (em combate) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Concede **1 reação extra por rodada** (total de 2 reações por rodada em vez de 1). Permite combinar no mesmo turno reações defensivas e de contra-ataque como `Blink`, `Blink Defense`, `Slow-Motion Dodge`, `Return Fire` e `Combat Trickery`.
+2. **`Battle Ready`**
+   * **Tipo / Ação:** Passivo (estatística derivada) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Soma **+30 pontos ao Focus máximo** (elevando de 120 para **150**), ampliando a reserva para sustentar teleportes e disparos táticos.
+3. **`Situational Awareness`**
+   * **Tipo / Ação:** Passivo (iniciativa e percepção) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Concede **Edge em testes de Iniciativa** e **Edge em testes de `Vigilance`** para detectar emboscadas, flancos, atiradores ocultos ou ameaças no ambiente antes que o combate comece.
+4. **`Connections`**
+   * **Tipo / Ação:** Passivo / Narrativo *(definir ramo junto à ocupação na Fase 1, ex.: Police, Military, Criminal, Street)* | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** O personagem possui uma rede de contatos confiáveis em um setor específico. Concede **Edge em testes de `Ego` ou `Logic`** para obter informações privilegiadas, favores, equipamentos ou acesso restrito por meio desses contatos.
+
+#### Detalhamento Oficial das Tags
+* **`Heroic` (Alinhamento / Karma):** O personagem atua sob código heroico (prioriza tiros não letais e proteção de civis). Habilita o uso de **Karma** (4 pontos no Rank 4): gastar 1 Karma concede **Edge** em qualquer teste (antes ou depois da rolagem) ou ativa efeitos/recuperações heroicas previstos nas regras.
+* **`X-Gene` (Origem Mutante):** Identifica o personagem biologicamente como *Homo sapiens superior*. Detectável por scanners genéticos e tecnologia antimutante (como sensores da Roxxon/Oscorp) e ativa efeitos direcionados a mutantes.
+* **`Hounded` (Complicação Social):** O personagem enfrenta preconceito e hostilidade antimutante. Sofre **Trouble em testes sociais (`Ego`)** ao tentar persuadir ou pedir cooperação de autoridades, forças policiais ou civis desconfiados.
+* **`Krakoan` *(Opcional)*:** Concede cidadania mutante e acesso a portais/protocolos de Krakoa, podendo gerar atrito diplomático com autoridades humanas.
+* **`Secret Identity` ou `Public Identity` *(Definir na Fase 1)*:**
+  * *`Secret Identity`:* Protege vida pessoal e contatos civis contra retaliações, exigindo cuidado para não expor o rosto/nome em ação.
+  * *`Public Identity`:* Facilita reconhecimento público e acesso institucional, mas expõe rotina civil e pessoas próximas a ameaças.
 
 ---
 

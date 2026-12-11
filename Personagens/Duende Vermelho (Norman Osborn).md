@@ -47,5 +47,5 @@ aparicoes:
 * **Tática:** No Ato 2 e Ato 3, divide as ações entre pressionar os heróis e tentar içar o contêiner pela fenda.
 
 ## Cenas em que Aparece
-* [[Ato 2 - O Impasse no Contêiner]] (rompe o teto pela fenda na Rodada 2)
+* [[Ato 2 - O Impasse no Contêiner]] (abre a fenda vermelha acima do contêiner na Rodada 2)
 * [[Ato 3 - Colapso Dimensional]] (confronto final antes da fuga)

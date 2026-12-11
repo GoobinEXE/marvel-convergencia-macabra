@@ -70,14 +70,34 @@ aparicoes:
 * **Defesa Efetiva em Corpo a Corpo:** **14+** *(via `Evasion`, usa `Agility Defense` contra ataques `Melee`, e atacantes sofrem **Trouble** em ataques contra sua `Agility` devido ao `Sentido de Perigo Bio-Sensorial`)*.
 
 ### Traits & Tags
-* **Trait Automático da Origem (Weird Science):** `Weird` *(sistema nervoso hiper-reativo perceptível em situações tensas)*
+* **Trait Automático da Origem (Weird Science):** `Weird`
 * **Traits/Tags da Ocupação:** *(preencher conforme ocupação civil confirmada na Fase 1)*
-* **4 Traits Bônus (Rank 4):**
-  1. **Combat Reflexes** — Concede **1 reação extra por turno** (permite encadear *Slow-Motion Dodge* e *Esquiva Reflexiva*).
-  2. **Situational Awareness** — Percepção tática constante do ambiente contra emboscadas e flancos.
-  3. **Battle Ready** — Soma **+30** ao Focus máximo (210 → 240).
-  4. **Determination** — Não sofre *trouble* em testes quando desmoralizado (`Focus < 1`).
+* **4 Traits Bônus (Rank 4):** `Combat Reflexes`, `Situational Awareness`, `Battle Ready`, `Determination`
 * **Tags Narrativas:** `Heroic`, `Bio-Enhanced` *(definir `Secret Identity` ou `Public Identity`)*
+
+#### Detalhamento Oficial dos Traits
+1. **`Weird` *(Trait Automático de Origem — Weird Science)***
+   * **Tipo / Ação:** Passivo (interação social / peculiaridade biológica) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** O sistema nervoso hiper-reativo e os reflexos antinaturais geram estranheza em interações cotidianas. Impõe **Trouble em testes sociais (`Ego`)** com pessoas comuns que percebam sua reação atípica, embora funcione como traço marcante ou intimidador em cenários tensos.
+2. **`Combat Reflexes`**
+   * **Tipo / Ação:** Passivo (em combate) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Concede **1 reação extra por rodada** (total de 2 reações por rodada em vez de 1). Permite encadear múltiplas reações defensivas no mesmo turno, como *Slow-Motion Dodge* e *Esquiva Reflexiva*.
+3. **`Situational Awareness`**
+   * **Tipo / Ação:** Passivo (iniciativa e percepção tática) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Concede **Edge em testes de Iniciativa** e **Edge em testes de `Vigilance`** para perceber emboscadas, armadilhas, flancos e movimentos ocultos antes do início do combate.
+4. **`Battle Ready`**
+   * **Tipo / Ação:** Passivo (estatística derivada) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Soma **+30 pontos ao Focus máximo** (elevando de 210 para **240**), garantindo a maior reserva de energia do grupo para sustentar esquivas e descargas bio-neurais.
+5. **`Determination`**
+   * **Tipo / Ação:** Passivo (resistência à exaustão) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Impede a penalidade de exaustão mental: mesmo que o Focus chegue a **`0` ou menos** (*Demoralized*), o personagem **não sofre *Trouble*** em seus testes de ação ou defesa.
+
+#### Detalhamento Oficial das Tags
+* **`Heroic` (Alinhamento / Karma):** O personagem segue um código heroico (protege inocentes e evita violência letal gratuita). Habilita o uso de **Karma** (4 pontos no Rank 4): gastar 1 Karma concede **Edge** em qualquer teste (antes ou depois da rolagem) ou ativa efeitos/recuperações heroicas previstos nas regras.
+* **`Bio-Enhanced` (Tag de Origem / Experimento):** Marca que a fisiologia do personagem foi modificada por engenharia genética ou soro experimental. Pode ser detectada em exames médicos e leitores biométricos avançados (como os da Roxxon/Oscorp) e serve como gancho narrativo para compatibilidade biológica, imunidades parciais ou interesse de laboratórios pelo seu DNA.
+* **`Secret Identity` ou `Public Identity` *(Definir na Fase 1)*:**
+  * *`Secret Identity`:* Mantém sua identidade civil protegida contra retaliações e rastreamento corporativo.
+  * *`Public Identity`:* Permite atuar publicamente com reconhecimento aberto, mas expõe rotina civil e pessoas próximas a ameaças.
 
 ---
 

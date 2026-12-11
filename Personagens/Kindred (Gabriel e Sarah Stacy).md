@@ -55,7 +55,7 @@ Embora compartilhem exatamente os mesmos poderes infernais (derivados do pacto c
 * **Enxame de Centopeias Demoníacas (Área / Controle — 10 Focus):** Preenche uma área de 2 espaços ao redor do contêiner; heróis que entrarem ou começarem o turno ali fazem teste de *Agility* TN **15** ou ficam imobilizados até gastar 1 ação padrão para se libertar.
 * **Bandagens Espectrais (Telekinetic Grab):** Alcance de 8 espaços; ataca *Ego* contra *Melee Defense* para agarrar e afastar um herói que esteja destravando os selos do contêiner.
 * **Visões de Culpa (Illusion / Fear — 5 Focus):** Alvo único a até 10 espaços; ataque de *Ego* contra *Ego Defense* que aplica *Trouble* nas ações do alvo até o fim do próximo turno.
-* **Dualidade dos Gêmeos (Ação de Chefe):** Pode usar sua reação para trocar de posição com o outro gêmeo no galpão, evitando ficar cercado.
+* **Dualidade dos Gêmeos (Ação de Chefe):** Pode usar sua reação para trocar de posição com o outro gêmeo no campo de batalha, evitando ficar cercado.
 * **Infecção por Centopeia (Controle Mental — 15 Focus):** Pode tentar implantar uma centopeia demoníaca em um aliado/NPC ou capanga próximo (ataque *Ego* vs *Ego Defense*; em caso de sucesso, o alvo age sob controle de Kindred por 1 rodada).
 
 ### As 3 Fases de Atuação na Campanha

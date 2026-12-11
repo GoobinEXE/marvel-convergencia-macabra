@@ -70,14 +70,34 @@ aparicoes:
 * **Defesa Efetiva em Corpo a Corpo:** **13** *(via `Evasion`, usa `Agility Defense` contra ataques `Melee`)*.
 
 ### Traits & Tags
-* **Trait Automático da Origem (Weird Science):** `Weird` *(a mente hiper-acelerada gera percepções ou hábitos incomuns que causam reações marcantes em terceiros)*
+* **Trait Automático da Origem (Weird Science):** `Weird`
 * **Traits/Tags da Ocupação:** *(preencher conforme ocupação civil confirmada na Fase 1)*
-* **4 Traits Bônus (Rank 4):**
-  1. **Eidetic Memory** — Memória fotográfica perfeita para dados, códigos, rostos e padrões.
-  2. **Inventor** — Capacidade de analisar, improvisar e operar tecnologia complexa (sistemas da Roxxon e Oscorp).
-  3. **Scientific Expertise** — Concede **Edge** em testes científicos e tecnológicos.
-  4. **Battle Ready** — Soma **+30** ao Focus máximo (120 → 150) para sustentar táticas e poderes telecinéticos.
+* **4 Traits Bônus (Rank 4):** `Eidetic Memory`, `Inventor`, `Scientific Expertise`, `Battle Ready`
 * **Tags Narrativas:** `Heroic`, `Mysterious-Dream` *(definir `Secret Identity` ou `Public Identity`)*
+
+#### Detalhamento Oficial dos Traits
+1. **`Weird` *(Trait Automático de Origem — Weird Science)***
+   * **Tipo / Ação:** Passivo (interação social / peculiaridade biológica) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** A alteração genética e mental deixa comportamentos, aura ou percepções visivelmente fora do padrão humano. Impõe **Trouble em testes sociais (`Ego`)** com pessoas comuns que se sintam desconfortáveis ou assustadas com sua excentricidade, embora possa intimidar ou intrigar quem valorize o insólito.
+2. **`Eidetic Memory`**
+   * **Tipo / Ação:** Passivo (memória e cognição) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** O personagem registra e recorda com precisão fotográfica tudo o que observou, leu ou ouviu. Concede **Edge em testes de `Logic`** para lembrar códigos, plantas arquitetônicas, rostos, sequências de segurança e pistas investigativas.
+3. **`Inventor`**
+   * **Tipo / Ação:** Passivo / Downtime (engenharia aplicada) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Habilita o personagem a projetar, construir, modificar e reparar tecnologia complexa ou improvisar dispositivos em campo (como equipamentos da Roxxon e Oscorp), concedendo **Edge** em testes práticos de montagem, sabotagem e engenharia.
+4. **`Scientific Expertise`**
+   * **Tipo / Ação:** Passivo (análise científica) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Concede **Edge em todos os testes de `Logic`** relacionados a ciências exatas e naturais (física, química, biologia, computação e análise de tecnologia avançada), acumulando diretamente com o bônus de `Brilliance 3` (+10 em `Logic`).
+5. **`Battle Ready`**
+   * **Tipo / Ação:** Passivo (estatística derivada) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Soma **+30 pontos ao Focus máximo** (elevando de 120 para **150**), ampliando a reserva para manter poderes táticos e telecinéticos em combate prolongado.
+
+#### Detalhamento Oficial das Tags
+* **`Heroic` (Alinhamento / Karma):** O personagem age segundo um código heroico (prioriza salvar civis e evitar baixas). Habilita o uso de **Karma** (4 pontos no Rank 4): gastar 1 Karma concede **Edge** em qualquer teste (antes ou depois da rolagem) ou ativa efeitos/recuperações heroicas previstos nas regras.
+* **`Mysterious-Dream` (Tag Narrativa de Campanha):** Representa sonhos recorrentes, flashes cognitivos e presságios ligados à anomalia dimensional e a [[Brie (Ser Nexus)]]. Em jogo, o Narrador pode usar essa tag como gancho para conceder **Edge** em testes de `Logic` sobre a fenda e os selos do contêiner, ou impor interferências/visões em momentos de alta tensão psíquica.
+* **`Secret Identity` ou `Public Identity` *(Definir na Fase 1)*:**
+  * *`Secret Identity`:* Protege a identidade civil e evita rastreamento direto por parte da Roxxon ou Oscorp.
+  * *`Public Identity`:* Permite atuar abertamente como cientista/herói reconhecido, mas expõe rotina civil e vínculos pessoais a retaliações.
 
 ---
 

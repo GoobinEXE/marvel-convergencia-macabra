@@ -43,6 +43,7 @@ relacionado:
 * **Double Tap:** Disparo duplo com arma de fogo/projetil (dano aumentado em troca de 5 de Focus).
 * **Suppressive Fire:** Cria zona de fogo de cobertura forçando alvos a buscar abrigo.
 * **Evasion:** Usa *Agility Defense* contra ataques de área.
+* **Slow-Motion Dodge:** Reaction (5 Focus); impõe *Trouble* no ataque de um inimigo contra ela.
 * **Acrobatics / Keep Moving:** Desengaja e se reposiciona após atacar sem provocar reação.
 * **Jump 1:** Saltos acrobáticos ampliados.
 * **Wallcrawling:** Deslocamento em superfícies verticais.

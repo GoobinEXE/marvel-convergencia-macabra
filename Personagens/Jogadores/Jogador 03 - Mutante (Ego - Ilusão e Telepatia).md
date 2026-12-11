@@ -68,12 +68,31 @@ aparicoes:
 ### Traits & Tags
 * **Tags da Origem (Mutant):** `X-Gene`, `Hounded` *(opcional: `Krakoan`)*
 * **Traits/Tags da Ocupação:** *(preencher conforme ocupação civil confirmada na Fase 1)*
-* **4 Traits Bônus (Rank 4):**
-  1. **Battle Ready** — Soma **+30** ao Focus máximo (120 → 150) para sustentar clones, ilusões e ataques mentais.
-  2. **Presence** — Presença magnética que fortalece testes sociais e de intimidação baseados em `Ego`.
-  3. **Beguiling** — Concede vantagem em persuasão, charme e engodo.
-  4. **Determination** — Não sofre *trouble* em testes quando desmoralizado (`Focus < 1`).
+* **4 Traits Bônus (Rank 4):** `Battle Ready`, `Presence`, `Beguiling`, `Determination`
 * **Tags Narrativas:** `Heroic` *(definir `Secret Identity` ou `Public Identity`)*
+
+#### Detalhamento Oficial dos Traits
+1. **`Battle Ready`**
+   * **Tipo / Ação:** Passivo (estatística derivada) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Soma **+30 pontos ao Focus máximo** (elevando de 120 para **150**), garantindo fôlego para sustentar múltiplos poderes de concentração (`Illusion`, `Clone`, `Invisibility`) e ataques mentais.
+2. **`Presence`**
+   * **Tipo / Ação:** Passivo (interação social e comando) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** O personagem projeta autoridade e magnetismo natural. Concede **Edge em testes de `Ego`** envolvendo liderança, intimidação ou imposição de presença em cenas sociais e tensas.
+3. **`Beguiling`**
+   * **Tipo / Ação:** Passivo (persuasão e engodo) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Concede **Edge em testes de `Ego`** para persuadir, encantar, distrair ou enganar alvos suscetíveis ao charme e à retórica do personagem (sinergia direta com ilusões e infiltração).
+4. **`Determination`**
+   * **Tipo / Ação:** Passivo (resistência à exaustão) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Evita a condição de penalidade por exaustão mental: quando o Focus cai para **`0` ou menos** (*Demoralized*), o personagem **não sofre *Trouble*** em seus testes de ação ou defesa.
+
+#### Detalhamento Oficial das Tags
+* **`Heroic` (Alinhamento / Karma):** O personagem age sob código heroico (protege inocentes e evita danos gratuitos). Habilita o uso de **Karma** (4 pontos no Rank 4): gastar 1 Karma concede **Edge** em qualquer teste (antes ou depois da rolagem) ou ativa recuperações/efeitos heroicos previstos nas regras.
+* **`X-Gene` (Origem Mutante):** Identifica o personagem biologicamente como *Homo sapiens superior*. Detectável por scanners genéticos e tecnologia antimutante (Roxxon/Oscorp) e ativa efeitos direcionados a mutantes.
+* **`Hounded` (Complicação Social):** O personagem pertence a uma minoria perseguida. Impõe **Trouble em testes sociais (`Ego`)** ao tentar convencer autoridades, forças de segurança ou civis com preconceito antimutante *(Nota: quando `Presence` ou `Beguiling` concedem `Edge` na mesma cena, o `Edge` e o `Trouble` se cancelam conforme a regra padrão do d616)*.
+* **`Krakoan` *(Opcional)*:** Concede cidadania e acesso diplomático/logístico à nação mutante de Krakoa, podendo gerar atrito político com governos humanos.
+* **`Secret Identity` ou `Public Identity` *(Definir na Fase 1)*:**
+  * *`Secret Identity`:* Protege vida pessoal e círculo civil contra retaliações, exigindo discrição fora de combate.
+  * *`Public Identity`:* Permite usar reputação pública abertamente, mas expõe vida pessoal e aliados a ataques de vilões e escrutínio da mídia.
 
 ---
 

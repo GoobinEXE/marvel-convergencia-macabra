@@ -68,12 +68,34 @@ aparicoes:
 ### Traits & Tags
 * **Tags da Origem (Mutant):** `X-Gene`, `Hounded` *(opcional: `Krakoan`)*
 * **Traits/Tags da Ocupação:** *(preencher conforme ocupação civil confirmada na Fase 1)*
-* **4 Traits Bônus (Rank 4):**
-  1. **Combat Reflexes** — Concede **1 reação extra por turno** (sinergia direta com *Counterstrike Technique*, *Crushing Grip* e *Immovable*).
-  2. **Battle Ready** — Soma **+30** ao Focus máximo (90 → 120).
-  3. **Determination** — Não sofre *trouble* em testes quando está desmoralizado (`Focus < 1`).
-  4. **Fearless** — Concede resistência contra efeitos de medo e intimidação.
+* **4 Traits Bônus (Rank 4):** `Combat Reflexes`, `Battle Ready`, `Determination`, `Fearless`
 * **Tags Narrativas:** `Heroic` *(definir na Fase 1: `Secret Identity` ou `Public Identity`, e se possui `Extreme Appearance` ou `Alternate Form`)*
+
+#### Detalhamento Oficial dos Traits
+1. **`Combat Reflexes`**
+   * **Tipo / Ação:** Passivo (em combate) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Concede **1 reação extra por rodada** (total de 2 reações por rodada em vez de 1). Permite combinar no mesmo turno reações defensivas e ofensivas como *Counterstrike Technique*, *Crushing Grip*, *Quick Toss* e *Immovable*.
+2. **`Battle Ready`**
+   * **Tipo / Ação:** Passivo (estatística derivada) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Soma **+30 pontos ao Focus máximo** do personagem (elevando de 90 para **120**). Esse bônus é permanente e funciona em conjunto com o cálculo base de `Vigilance × 30`.
+3. **`Determination`**
+   * **Tipo / Ação:** Passivo (resistência à exaustão) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** Pela regra padrão, ficar com `Focus ≤ 0` deixa o personagem *Demoralized*, impondo *Trouble* em todos os testes. Com `Determination`, o personagem **ignora o *Trouble* de estar desmoralizado**, realizando seus ataques e testes normalmente mesmo sem Focus.
+4. **`Fearless`**
+   * **Tipo / Ação:** Passivo (resistência psicológica) | **Custo:** 0 Focus
+   * **Efeito (Regra Oficial):** O personagem recebe **Edge** em todos os testes para resistir a efeitos de medo, intimidação ou terror sobrenatural (como habilidades psicológicas de vilões) e não sofre penalidades morais por pânico em cena.
+
+#### Detalhamento Oficial das Tags
+* **`Heroic` (Alinhamento / Karma):** O personagem segue um código heroico, priorizando salvar civis e evitando execuções. Habilita o uso de **Karma** (4 pontos no Rank 4): gastar 1 Karma concede **Edge** em qualquer teste (antes ou depois da rolagem) ou permite ativar recuperações/efeitos heroicos previstos pelo Narrador.
+* **`X-Gene` (Origem Mutante):** Identifica o personagem geneticamente como *Homo sapiens superior*. Detectável por sensores biométricos e tecnologia antimutante (como equipamentos da Roxxon/Oscorp) e serve de gatilho para poderes ou efeitos específicos contra mutantes.
+* **`Hounded` (Complicação Social):** O personagem sofre preconceito e perseguição antimutante. Impõe **Trouble em testes sociais (`Ego`)** ao lidar com autoridades, policiais ou civis hostis e desconfiados, além de servir como gancho narrativo para hostilidade pública.
+* **`Krakoan` *(Opcional)*:** Concede reconhecimento diplomático e acesso a portais/protocolos da nação mutante de Krakoa, mas pode gerar desconfiança política em governos humanos.
+* **`Secret Identity` ou `Public Identity` *(Definir na Fase 1)*:**
+  * *`Secret Identity`:* Protege familiares e rotina civil contra retaliações, mas exige cautela para não ser desmascarado e impede usar fama de herói na vida comum.
+  * *`Public Identity`:* Permite usar reputação pública abertamente, mas expõe sua vida pessoal e aliados a ataques diretos de vilões e imprensa.
+* **`Extreme Appearance` ou `Alternate Form` *(Opcional na Fase 1)*:**
+  * *`Extreme Appearance`:* A mutação é visível de forma permanente e impossível de ocultar, gerando **Trouble** ao tentar passar despercebido em multidões comuns.
+  * *`Alternate Form`:* Permite alternar entre aparência humana normal e forma mutante, mantendo discrição fora de combate.
 
 ---
 

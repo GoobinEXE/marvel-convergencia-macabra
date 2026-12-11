@@ -68,3 +68,43 @@ Cada jogador recebe um foco principal distinto no teto de Rank 4 (**7**) com **R
   * **Basic + 2 Power Sets:** `16 + 2` = **18 poderes**.
   * **Basic + 3 Power Sets:** `16 + 1` = **17 poderes**.
   * **Basic + 4 ou mais Power Sets:** **16 poderes**.
+
+---
+
+## Como Funcionam os Dados e o Combate (d616 vs. D&D)
+
+Se você já joga **D&D 5e**, a lógica geral é parecida (rolar dados + atributo contra um número-alvo), mas o motor do **Marvel Multiverse RPG (d616)** muda pontos centrais na mesa:
+
+| Conceito | No D&D 5e | No Marvel d616 |
+| :--- | :--- | :--- |
+| **Dados do Teste** | `1d20 + bônus` | **`3d6 + Atributo`** (2 dados comuns + **1 Dado Marvel**) |
+| **Crítico** | `20` natural no d20 | **`1` no Dado Marvel** (*Sucesso Fantástico*) |
+| **Vantagem / Desvantagem** | Rola `2d20` e pega o maior/menor | **Edge / Trouble** (rerrola `1` dos 3 dados) |
+| **Defesa do Alvo** | Uma única **CA** (AC) | **6 Defesas** (`10 + cada Atributo` M.A.R.V.E.L.) |
+| **Rolagem de Dano** | Rola dados da arma/magia depois | **Não rola dado extra:** usa o próprio **Dado Marvel** do ataque |
+| **Pontos de Vida** | Apenas **HP** | **Health** (físico) + **Focus** (mental / combustível de poderes) |
+
+### 1. Como Funcionam os Dados (`3d6` e o Dado Marvel)
+* **A Rolagem Padrão:** Todo teste (ataque, iniciativa, perícia ou resistência) usa **`3d6 + Atributo`** contra uma **Defesa** ou **TN** (*Target Number*: *Routine* **12**, *Challenging* **14**, *Difficult* **16**, *Ridiculous* **18**). Passa se o total for **igual ou maior (`≥`)**.
+* **O Dado Marvel (`dM`):** Um dos 3 dados deve ser de cor diferente (o Dado Marvel). Sempre que cair **`1`** nele (o símbolo **M**), **esse `1` passa a valer `6` na soma**! Além disso, se você atingir o TN/Defesa do teste, o resultado vira um **Sucesso Fantástico** (equivalente ao crítico do D&D).
+* **Edge e Trouble (Vantagem e Desvantagem):**
+  * **Edge (Vantagem):** Após rolar os `3d6`, escolha **1 dos dados** para rerrolar e fique com o **melhor** resultado. *(Ter mais de 1 Edge permite rerrolar 1 dado diferente por Edge).*
+  * **Trouble (Desvantagem):** Você é obrigado a rerrolar o **maior** dos 3 dados (inclusive um `1` no Dado Marvel, que vale `6`) e ficar com o **menor** resultado.
+  * *Edge e Trouble se cancelam 1 para 1.*
+* **Karma (4 pontos no Rank 4):** Heróis com a tag `Heroic` podem gastar **1 ponto de Karma** (antes ou depois de rolar) para ganhar **Edge** em qualquer teste.
+
+### 2. Como Funciona o Combate
+* **Iniciativa:** Rola **`3d6 + Vigilance`** (não usa Agilidade).
+* **Turno do Jogador (Economia de Ações):** Em cada turno você tem **1 Movimento** (até sua velocidade em espaços de `1,5 m`), **1 Ação Padrão** (atacar, usar um poder, ajudar ou manobra) e **1 Reação por rodada** (usada fora do seu turno quando um poder ou situação der gatilho).
+* **Atacando as 6 Defesas:** Não existe uma CA única. Cada poder indica qual atributo você rola e qual **Defesa** do alvo ele ataca (`10 + Atributo`):
+  * Soco/arma branca: `Melee` vs. **Melee Defense**
+  * Tiro/rajada à distância: `Agility` vs. **Agility Defense**
+  * Ilusão/ataque psíquico: `Ego` ou `Logic` vs. **Ego** ou **Logic Defense**
+  * Veneno/esmagamento/resistência corporal: ataque vs. **Resilience Defense**
+* **Cálculo de Dano (Sem Dados Extras):** Acertou o ataque? Olhe para o número que caiu no **Dado Marvel (`dM`)** daquela mesma rolagem e aplique: `(dM × Multiplicador de Dano) + Atributo do Ataque`.
+  * *Exemplo:* Com Multiplicador `×4`, `Melee +7` e `dM = 5`, o dano é `(5 × 4) + 7 = 27`.
+  * *Se deu Sucesso Fantástico (`dM = 1`, que vale `6`):* o `dM` entra como **`6`** na fórmula, o **dano final é dobrado** (`[(6 × 4) + 7] × 2 = 62`) e o poder ainda ativa seu **efeito especial** (derrubar, atordoar, imobilizar etc.).
+  * *Redução de Dano (`DR`):* Habilidades defensivas como *Sturdy* reduzem o **Multiplicador** do atacante antes da conta (ex.: `DR 3` contra Multiplicador `×4` faz o atacante multiplicar por apenas `×1`). Se a `DR` zerar o multiplicador, o golpe não causa dano.
+* **Health e Focus (As Duas Barras):**
+  * **Health (`Resilience × 30`):** Sua barra física. Chegou a `0` = inconsciente; chegou ao negativo igual ao máximo = morte.
+  * **Focus (`Vigilance × 30`):** É tanto sua "mana" (paga o custo dos poderes mais fortes) quanto sua barra mental contra ataques psíquicos ou não letais. Se o Focus cair para **`0` ou menos**, o personagem fica **Demoralized** (*Trouble* em todas as ações, a menos que possua o Trait `Determination`).
