@@ -75,7 +75,7 @@ proximo: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 ---
 
 ## Cena 0.3 — O Briefing de Abigail Brand e Matriz de Perguntas
-![[mapa_roxxon_ny.jpg]]
+
 
 > [!quote] Para Ler aos Jogadores
 > *"A porta lateral abre sem escolta ostensiva. Entra uma mulher de porte firme, cabelos verdes compridos e óculos escuros da mesma cor que não revelam para onde seus olhos olham. Ela passa um comando curto no pulso, apaga o arquivo pessoal de vocês no projetor e substitui a imagem por um mapa tático noturno de Nova York com uma linha tracejada saindo de Manhattan até um perímetro vermelho escuro em Astoria, no Queens.*
