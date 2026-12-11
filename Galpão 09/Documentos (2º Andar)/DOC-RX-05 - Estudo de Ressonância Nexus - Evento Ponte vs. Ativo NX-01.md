@@ -1,11 +1,18 @@
 ---
 tags: [handout, documento-roxxon, galpao-09, andar-2, sala-e03, ponto-nexus, gwen-stacy]
 campanha: "[[Convergência Macabra]]"
+ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
+atos_impactados:
+  - "[[Ato 2 - O Impasse no Contêiner]]"
+  - "[[Ato 3 - Colapso Dimensional]]"
+  - "[[Epílogo - A Incursão do Doutor Destino]]"
 localizacao: "[[2º Andar - Área Corporativa e Burocracia#Sala E-03 — Sala de reuniões executiva e arquivo estratégico Nexus]]"
 classificacao: RESTRITO — CONSELHO EXECUTIVO (NÍVEL ÔMEGA-4)
 ---
 
 # DOC-RX-05 — Estudo comparativo de ressonância Nexus: Evento Ponte vs. Ativo NX-01
+
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia#Sala E-03 — Sala de reuniões executiva e arquivo estratégico Nexus|Sala E-03 (2º Andar)]] → **DOC-RX-05** → [[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — Invasão da Câmara Oculta (Ala C-04) e Combate contra a Roxxon|Câmara C-04 (Ato 1)]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]] / [[Ato 3 - Colapso Dimensional|Ato 3]]
 
 **Documento Interno:** `RX-EXEC-NY-0904-NX`  
 **Unidade Emissora:** Roxxon Energy Corporation — Diretoria de Projetos Estratégicos e Análise de Anomalias (Unidade Astoria-09, Sala E-03)  

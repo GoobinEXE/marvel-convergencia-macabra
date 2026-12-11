@@ -7,7 +7,7 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 # 2º Andar — Área corporativa, burocracia e controle
 
-**Navegação:** [[Galpão Logístico 09 - Mapa dos 3 Andares]] → [[1º Andar (Térreo) - Ala de Laboratórios|1º Andar]] → **2º Andar (Corporativo)**
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Voltar ao Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios|1º Andar]] → **2º Andar (Corporativo)** → [[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — Invasão da Câmara Oculta (Ala C-04) e Combate contra a Roxxon|Câmara C-04 (Ato 1)]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]]
 
 > [!info] Resumo para o Mestre
 > O segundo andar do Galpão Logístico 09 rompe completamente com o visual industrial e laboratorial do térreo. Atrás das paredes blindadas de Astoria, a Roxxon instalou uma **ala corporativa administrativa completa**, responsável por sustentar a fachada jurídica de "Energia Limpa", ocultar desvios orçamentários de armamento militar, monitorar o prédio por CFTV e arquivar o estudo estratégico que justificou toda a operação do complexo.

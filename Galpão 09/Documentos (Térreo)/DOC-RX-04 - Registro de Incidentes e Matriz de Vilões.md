@@ -1,11 +1,14 @@
 ---
 tags: [handout, documento-roxxon, galpao-09, terreo, sala-t03, viloes, arquivo-forense]
 campanha: "[[Convergência Macabra]]"
+ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 localizacao: "[[1º Andar (Térreo) - Ala de Laboratórios#Estação 3B — Painel de correlação e situações de vilões]]"
 classificacao: RESTRITO — NÍVEL ÔMEGA-2
 ---
 
 # DOC-RX-04 — Registro de incidentes metahumanos e matriz de vilões (Nova York)
+
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios#Estação 3B — Painel de correlação e situações de vilões|Sala T-03, Estação 3B]] → **DOC-RX-04** → [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|Próximo: DOC-RX-03]]
 
 **Documento Interno:** `RX-BIO-NY-0608-M`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Inteligência Técnica e Pesquisa Bioenergética (Unidade Astoria-09, Sala T-03, Estação 3B)  

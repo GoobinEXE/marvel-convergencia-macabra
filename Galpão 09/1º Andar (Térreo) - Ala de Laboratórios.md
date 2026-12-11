@@ -7,7 +7,7 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 # 1º Andar (Térreo) — Ala de laboratórios
 
-**Navegação:** [[Galpão Logístico 09 - Mapa dos 3 Andares]] → **1º Andar (Térreo)**
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Voltar ao Ato 1]] → [[Galpão Logístico 09 - Mapa dos 3 Andares|Mapa dos 3 Andares]] → **1º Andar (Térreo)** → [[2º Andar - Área Corporativa e Burocracia|2º Andar]]
 
 > [!info] Resumo para o Mestre
 > O térreo do Galpão Logístico 09 concentra a **Ala de Pesquisa Bioenergética e Anomalias Aplicadas** da Roxxon Energy. Sob a fachada de depósito portuário, seis salas interligadas investigam fontes biológicas e metahumanas de geração de energia em Nova York.
@@ -17,6 +17,8 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 ---
 
 ## Planta tática do 1º andar (Térreo)
+
+![[tabuleiro_galpao09_andar1.jpg]]
 
 ```text
                [ Portão de Carga / Acesso Externo — Astoria ]

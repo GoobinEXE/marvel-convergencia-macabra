@@ -15,6 +15,14 @@ anterior: "[[Ato 3 - Colapso Dimensional]]"
 
 ---
 
+## Documentos, Fichas e Referências do Epílogo
+Materiais de encerramento na ordem das duas cenas finais:
+1. **Cena 4.1 (A Incursão sobre o Galpão 09):** [[Doutor Destino (Victor Von Doom)]] ([[doutor_destino.webp|Referência visual]]), [[Brie (Ser Nexus)]] e fechamento do gancho sobre os Vingadores anunciado no [[Ato 0 - Prólogo da S.W.O.R.D.#Cena 0.3 — O Briefing de Abigail Brand e Matriz de Perguntas|Briefing de Abigail Brand (Ato 0)]].
+2. **Inventário Sobrevivente do Galpão 09:** Nenhum arquivo deixado nas salas resiste à antimatéria; atravessam a fenda apenas os documentos, amostras ou provas que os jogadores carregam consigo desde o [[Ato 1 - Infiltração no Galpão da Roxxon|Ato 1]] (como cópias de [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]], [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]] ou lotes recolhidos na [[1º Andar (Térreo) - Ala de Laboratórios#Sala T-04 — Câmara criogênica de amostras forenses|Sala T-04]]).
+3. **Cena 4.2 (À Deriva no Multiverso):** [[Brie (Ser Nexus)]] ([[Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg|Referência visual]]), vínculos civis deixados para trás em [[Histórias Individuais dos Jogadores]], [[Trilha Sonora - Convergência Macabra]] e retorno ao Hub [[Convergência Macabra]].
+
+---
+
 ## Trilha Sonora do Epílogo
 * **Playlist do Epílogo (YouTube — 7 faixas, ~19 min):** [Abrir playlist completa do Epílogo](https://www.youtube.com/watch_videos?video_ids=IjncaGRVUog,a10dXUS3ch0,X-yYTtBPyOE,TXESYfjMGqc,rBkMsmUbLLs,QMe8e5GcY0c,4B3gCHbDu94)
 * **Abertura do Portal Verde (Aparição de Victor Von Doom):** [Battling Doom, Pt. 1 — *Quarteto Fantástico* (2005, John Ottman, 1:25)](https://www.youtube.com/watch?v=IjncaGRVUog)
@@ -58,3 +66,7 @@ anterior: "[[Ato 3 - Colapso Dimensional]]"
 > *Quando recuperam o fôlego, o chão sob seus pés é sólido de novo, mas o céu acima tem uma cor que nenhum de vocês reconhece. O ar é diferente. Nenhum celular tem sinal; nenhum registro da S.W.O.R.D., da Roxxon ou das vidas civis que deixaram para trás responde daqui. Ao lado de vocês, Brie aperta forte o dinossauro de pelúcia, limpa o rosto sujo de poeira e olha para o horizonte desconhecido antes de perguntar baixinho:*
 > *'A gente... chegou em casa?'*
 > *A one-shot se encerra com vocês reunidos, vivos e à deriva no Multiverso."*
+
+---
+
+**Retornar ao Hub:** [[Convergência Macabra]] | **Reler desde o início:** [[Ato 0 - Prólogo da S.W.O.R.D.]]

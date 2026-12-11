@@ -18,6 +18,16 @@ proximo: "[[Ato 3 - Colapso Dimensional]]"
 
 ---
 
+## Documentos, Fichas e Recursos Cronológicos do Ato 2
+Ordem exata de consulta na mesa conforme a cena avança dentro da Câmara C-04:
+1. **Abertura diante do Contêiner:** [[Brie (Ser Nexus)]] ([[Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg|Referência visual]]) e planta do complexo em [[Galpão Logístico 09 - Mapa dos 3 Andares]].
+2. **Rodada 1 (Apagão e Alternância):** [[Kindred (Gabriel e Sarah Stacy)]] *(perfis individuais: [[Sarah Stacy (Forma Base)]] → [[Gabriel Stacy (Forma Base)]])* e [[Agentes da Roxxon]] caídos na câmara (alvos de *Infecção por Centopeia*).
+3. **Rodada 2+ (Fenda Vermelha):** [[Duende Vermelho (Norman Osborn)]] ([[duende_vermelho.webp|Referência visual]]).
+4. **Dossiês do Ato 1 Aplicáveis Aqui:** [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] e [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] *(Sala T-02)*, [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|DOC-RX-02]] *(Sala T-03)*, [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]] *(Sala E-02)* e [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] *(Sala E-03)*.
+5. **Trilha Sonora da Sessão:** [[Trilha Sonora - Convergência Macabra]] *(faixas do Ato 2 abaixo)*.
+
+---
+
 ## Trilha Sonora do Ato
 * **Playlist do Ato 2 (YouTube — 11 faixas, ~41 min):** [Abrir playlist completa do Ato 2](https://www.youtube.com/watch_videos?video_ids=lA3di1crScU,tawB5RWii5Y,LibVUEbc3M0,djcq4eej27w,YbyyG_mH3_o,6tmdcKURChg,4hIf7XvXyyc,yTXmDrwccIM,PggCp9SJMrM,blGsC1T2adU,CMJh02HMBq8)
 * **Tensão Silenciosa diante do Contêiner na Ala C-04:** [Mordo Theme — *Doutor Estranho: O Mago Supremo* (Animação 2007, Guy Michelmore, 6:54)](https://www.youtube.com/watch?v=tawB5RWii5Y)
@@ -35,10 +45,12 @@ proximo: "[[Ato 3 - Colapso Dimensional]]"
 ---
 
 ## Check-in Rápido: Vantagens Herdadas da Investigação do Ato 1
-Antes de iniciar a Rodada 1, confira o que o grupo conquistou ao mapear os setores do galpão no [[Ato 1 - Infiltração no Galpão da Roxxon|Ato 1]]:
-* **Investigaram o Setor B (Sala de Controle & Servidores)?** O grupo possui o **manual de protocolo dos 3 selos**: todos os testes para destravar o contêiner neste ato recebem **Edge** (ou o contêiner já começa com **`1/3` selos desativados** se fizeram o comando remoto lá em cima).
-* **Sabotaram o Setor C (Laboratório Químico & Bombeamento)?** O fluxo de variante do Soro do Duende já foi cortado: [[Brie (Ser Nexus)]] está menos debilitada e concederá **+1 pulso extra de Focus (+5)** no início do [[Ato 3 - Colapso Dimensional|Ato 3]].
-* **Mapearam o Setor D (Subestação & Dutos) ou leram as câmeras do Setor B?** O grupo já viu o vulto enfaixado nas câmeras ou conhece as passarelas superiores da Ala C-04, portanto **não pode ser pego de surpresa** na entrada de Kindred e já sabe a posição dos **tambores voláteis** (`2` espaços de raio explosivo) nas bordas da sala.
+Antes de iniciar a Rodada 1, confira o que o grupo conquistou ao mapear os setores do galpão no [[Ato 1 - Infiltração no Galpão da Roxxon|Ato 1]] (com o link direto de onde cada recurso saiu):
+* **Manual dos 3 selos / desativação remota (`Setor B` — [[2º Andar - Área Corporativa e Burocracia#Sala E-05 — Central de CFTV, servidores corporativos e controle|Sala E-05]]):** Todos os testes para destravar o contêiner neste ato recebem **Edge** (ou o contêiner já começa com **`1/3` selos desativados** se o comando remoto foi acionado na cabine do 2º andar).
+* **Sabotagem do `Composto G-IX` (`Setor C` — [[1º Andar (Térreo) - Ala de Laboratórios#Sala T-02 — Laboratório de farmacodinâmica (Estudo da Fórmula Goblin)|Sala T-02]], [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]):** O fluxo de modulador adrenal já foi cortado; [[Brie (Ser Nexus)]] está menos debilitada e concederá **+1 pulso extra de Focus (+5)** no início do [[Ato 3 - Colapso Dimensional|Ato 3]].
+* **Capacitor Sônico-Elétrico Portátil (`Setor C` — [[1º Andar (Térreo) - Ala de Laboratórios#Sala T-05 — Banco de provas balísticas, descarga e telemetria|Sala T-05]], [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|DOC-RX-02]]):** Se o grupo recuperou o módulo portátil no banco de provas do térreo, pode arremessá-lo contra o [[Duende Vermelho (Norman Osborn)]] (`15` de dano energético e anulação do `Healing Factor` na rodada seguinte).
+* **Clipe das câmeras externas ou mapeamento de dutos ([[2º Andar - Área Corporativa e Burocracia#Sala E-05 — Central de CFTV, servidores corporativos e controle|Sala E-05]] / [[1º Andar (Térreo) - Ala de Laboratórios#Sala T-06 — Núcleo de acesso vertical, sub-servidores e manutenção|Sala T-06]] e Setor D):** O grupo já viu a silhueta no telhado ou conhece as passarelas superiores da Ala C-04; não pode ser pego de surpresa na entrada de Kindred e já sabe a posição dos **tambores voláteis** (`2` espaços de raio explosivo) nas bordas da sala.
+* **Dossiês Stacy e Ponto Nexus ([[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]], [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]], [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]]):** Se os heróis recolheram esses arquivos nos 1º e 2º andares, já têm contexto para perceber a dualidade de Kindred e explorar o conflito sobre Gwen Stacy contra Norman Osborn.
 
 ---
 
@@ -55,8 +67,8 @@ Antes de iniciar a Rodada 1, confira o que o grupo conquistou ao mapear os setor
 ### A Semente da Dúvida — Alternância Entre Sarah e Gabriel ([[Kindred (Gabriel e Sarah Stacy)]])
 Para plantar nos jogadores a suspeita de **duas naturezas sob o mesmo manto** sem revelar ainda os gêmeos:
 
-1. **Primeiro Momento — Sarah Stacy (Fria, Calculista e Melancólica):** Observa o painel dos selos lá do alto com calma quase protetora. Se algum herói avançar contra as travas ou tentar ler sua mente, lança uma **`Visão de Culpa`** (`Ego +6` vs `Ego Defense`, impõe *Trouble* por 1 turno com o lampejo de uma criança atrás de vidro frio).
-2. **Segundo Momento — A Troca Invisível com Gabriel Stacy (Explosivo e Violento):** No instante em que os heróis atacam a passarela, mexem no painel dos selos ou recusam se afastar do contêiner, um enxame repentino de centopeias e fumaça rompe o ar. Kindred some da passarela superior e reaparece **no mesmo piscar de olhos diretamente ao lado do contêiner**, com postura agressiva e voz rasgada:
+1. **Primeiro Momento — [[Sarah Stacy (Forma Base)|Sarah Stacy]] (Fria, Calculista e Melancólica):** Observa o painel dos selos lá do alto com calma quase protetora. Se algum herói avançar contra as travas ou tentar ler sua mente, lança uma **`Visão de Culpa`** (`Ego +6` vs `Ego Defense`, impõe *Trouble* por 1 turno com o lampejo de uma criança atrás de vidro frio).
+2. **Segundo Momento — A Troca Invisível com [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] (Explosivo e Violento):** No instante em que os heróis atacam a passarela, mexem no painel dos selos ou recusam se afastar do contêiner, um enxame repentino de centopeias e fumaça rompe o ar. Kindred some da passarela superior e reaparece **no mesmo piscar de olhos diretamente ao lado do contêiner**, com postura agressiva e voz rasgada:
 
 > [!quote] Para Ler aos Jogadores (A Virada Brusca)
 > *"Em uma fração de segundo, o vulto que observava em silêncio some atrás de uma cortina súbita de fumaça e insetos e reaparece agachado junto à porta do contêiner. Toda a calma sumiu. Os ombros estão tensos e a voz sai áspera, carregada de rancor:*
@@ -89,9 +101,9 @@ Para plantar nos jogadores a suspeita de **duas naturezas sob o mesmo manto** se
 2. **Tática de [[Kindred (Gabriel e Sarah Stacy)]] *(Rank 5 — `Health 120` | `Focus 120`)*:**
    * Usa **Enxame de Centopeias Demoníacas** (`Agility TN 15` ou imobilizado) ao redor do painel da plataforma para isolar quem tenta desarmar os selos.
    * Usa **Bandagens Espectrais** (`Ego` vs `Melee Defense`) para puxar quem acumular `2/3` selos ou **Infecção por Centopeia** nos guardas/operadores da Roxxon caídos na Ala C-04 para criar distrações.
-   * **Fissura Entre Vilões:** Kindred despreza Norman por colocar em risco a vida da criança que eles querem usar para salvar Gwen Stacy. Se os heróis expuserem o risco letal das bombas do Duende contra Brie (`Ego TN 14`), Kindred passa a atacar os tentáculos do Duende por 1 rodada, concedendo **Edge** ao grupo nos selos.
+   * **Fissura Entre Vilões:** Kindred despreza Norman por colocar em risco a vida da criança que eles querem usar para salvar Gwen Stacy. Se os heróis expuserem o risco letal das bombas do Duende contra Brie (`Ego TN 14`, com **Edge** caso citem os dados de [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] ou [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]]), Kindred passa a atacar os tentáculos do Duende por 1 rodada, concedendo **Edge** ao grupo nos selos.
 
-3. **Tática do [[Duende Vermelho (Norman Osborn)]] *(Rank 5 — `Health 150` | `Focus 90`)*:**
+3. **Tática do [[Duende Vermelho (Norman Osborn)]] *(Rank 5 — `Health 150` | `Focus 90` | [[duende_vermelho.webp|Referência visual]])*:**
    * Divide o turno entre pressionar os combatentes com **Bombas de Abóbora Simbiontes** (área de `2` espaços; podem detonar tambores químicos próximos na câmara) e usar **Symbiote Tendrils** para prender cabos no contêiner e puxá-lo para dentro da fenda vermelha no teto.
    * **Contador de Içamento (`0/3 → 3/3`):** Cada ação dedicada do Duende sem interrupção puxa o contêiner 1 etapa mais perto da fenda (`1/3` erguido da plataforma → `2/3` suspenso à altura das passarelas → `3/3` na borda da fenda). Um herói pode cortar/queimar/soltar os cabos com **1 ataque que cause `15+` de dano** nos tentáculos ou vencendo um teste resistido de **`Melee`, `Agility` ou `Logic` `TN 16`**, derrubando `1` etapa do içamento.
 
@@ -113,7 +125,7 @@ Independentemente do caminho tomado na mesa, o Ato 2 termina quando o contêiner
 
 ### Se os Jogadores Fizerem Isso... *(Contingências de Fechamento do Ato 2)*
 * **Tentarem fugir do galpão empurrando/carregando o contêiner fechado ou abandonarem a sala:** Kindred sela as portas corta-fogo da Ala C-04 com enxames e bandagens enquanto o Duende Vermelho bombardeia as vigas; o impacto conjunto detona as travas e dispara a convergência da fenda no mesmo instante, puxando todos para o [[Ato 3 - Colapso Dimensional|Ato 3]].
-* **Tentarem cortar as tubulações verdes diretamente no contêiner** *(caso não tenham sabotado o Setor C no Ato 1)*: Teste de `Logic` ou `Agility` `TN 14`; se bem-sucedidos, interrompem a dor de Brie na hora e ganham **+1 selo destravado de bônus** e **1 pulso extra de Focus (+5)** da garota no início do Ato 3.
+* **Tentarem cortar as tubulações verdes diretamente no contêiner** *(caso não tenham sabotado a [[1º Andar (Térreo) - Ala de Laboratórios#Sala T-02 — Laboratório de farmacodinâmica (Estudo da Fórmula Goblin)|Sala T-02]] no Ato 1)*: Teste de `Logic` ou `Agility` `TN 14`; se bem-sucedidos, interrompem a dor de Brie na hora e ganham **+1 selo destravado de bônus** e **1 pulso extra de Focus (+5)** da garota no início do Ato 3.
 
 ---
 

@@ -1,11 +1,17 @@
 ---
 tags: [handout, documento-roxxon, galpao-09, terreo, sala-t02, duende-verde]
 campanha: "[[Convergência Macabra]]"
+ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
+atos_impactados:
+  - "[[Ato 2 - O Impasse no Contêiner]]"
+  - "[[Ato 3 - Colapso Dimensional]]"
 localizacao: "[[1º Andar (Térreo) - Ala de Laboratórios#Sala T-02 — Laboratório de farmacodinâmica (Estudo da Fórmula Goblin)]]"
 classificacao: RESTRITO — NÍVEL ÔMEGA-2
 ---
 
 # DOC-RX-01 — Estudo farmacodinâmico comparativo da Fórmula Goblin
+
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios#Sala T-02 — Laboratório de farmacodinâmica (Estudo da Fórmula Goblin)|Sala T-02 (1º Andar)]] → **DOC-RX-01** → [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|Próximo: DOC-RX-01B]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
 
 **Documento Interno:** `RX-BIO-NY-0419-G`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-02)  

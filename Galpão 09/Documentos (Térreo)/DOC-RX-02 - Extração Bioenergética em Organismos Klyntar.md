@@ -1,11 +1,17 @@
 ---
 tags: [handout, documento-roxxon, galpao-09, terreo, sala-t03, simbiontes, klyntar]
 campanha: "[[Convergência Macabra]]"
+ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
+atos_impactados:
+  - "[[Ato 2 - O Impasse no Contêiner]]"
+  - "[[Ato 3 - Colapso Dimensional]]"
 localizacao: "[[1º Andar (Térreo) - Ala de Laboratórios#Estação 3A — Módulo de extração bioenergética Klyntar (Simbiontes)]]"
 classificacao: RESTRITO — NÍVEL ÔMEGA-3
 ---
 
 # DOC-RX-02 — Relatório de extração bioenergética em organismos Klyntar (Simbiontes)
+
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios#Estação 3A — Módulo de extração bioenergética Klyntar (Simbiontes)|Sala T-03, Estação 3A]] → **DOC-RX-02** → [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões|Próximo: DOC-RX-04]] *(impacto contra o Duende Vermelho em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
 
 **Documento Interno:** `RX-BIO-NY-0512-K`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-03, Estação 3A)  

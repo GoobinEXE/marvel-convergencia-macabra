@@ -2,13 +2,18 @@
 tags: [local, galpao-09, roxxon, ato-1, mapa]
 campanha: "[[Convergência Macabra]]"
 ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
+atos_no_local:
+  - "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
+  - "[[Ato 2 - O Impasse no Contêiner]]"
+  - "[[Ato 3 - Colapso Dimensional]]"
+  - "[[Epílogo - A Incursão do Doutor Destino]]"
 andares_acessiveis: 3
 status: andares-1-e-2-concluidos
 ---
 
 # Galpão Logístico 09 — Estrutura dos 3 andares
 
-**Navegação:** [[Convergência Macabra]] → [[Ato 1 - Infiltração no Galpão da Roxxon]] → **Mapa dos 3 andares**
+**Navegação:** [[Convergência Macabra]] → [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1 (Roteiro Cronológico)]] → **Mapa dos 3 andares** *(cenário dos Atos [[Ato 1 - Infiltração no Galpão da Roxxon|1]], [[Ato 2 - O Impasse no Contêiner|2]], [[Ato 3 - Colapso Dimensional|3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])*
 
 > [!info] Visão arquitetônica para o Mestre
 > Por fora, o Galpão Logístico 09 da Roxxon Energy (Astoria, Queens) simula um depósito retangular comum de carga portuária. Por dentro, a edificação foi reformada clandestinamente com lajes de concreto armado, malha de chumbo e blindagem de Faraday distribuídos em **3 andares acessíveis aos jogadores** (1º Andar / Térreo, 2º Andar e 3º Andar).

@@ -16,6 +16,15 @@ proximo: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 ---
 
+## Documentos e Referências Cronológicas do Ato 0
+Consulte ou exiba os materiais abaixo na ordem exata das cenas deste prólogo:
+1. **Cena 0.1 (A Carta na Porta):** Handout visual [[convite_sword.jpg|Carta oficial lacrada da S.W.O.R.D.]] e origens civis dos personagens em [[Histórias Individuais dos Jogadores]].
+2. **Cena 0.2 (Sala Escura e Slideshow):** Dados de perfil em [[Histórias Individuais dos Jogadores]], fichas alternativas em [[Oraculo_LimboOS_Novos_Herois|Oráculo do LimboOS (Novos Heróis)]] e consulta rápida de regras em [[Guia de Criação de Personagens (Rank 4 - d616)|Guia d616]].
+3. **Cena 0.3 (Briefing de Abigail Brand):** Ficha e defesas mentais de [[Abigail Brand]], mapa holográfico [[mapa_roxxon_ny.jpg|Mapa Tático NY (Sede Roxxon → Astoria)]], foto externa [[Industrial_warehouse_at_night_d6dc3c50_2K.jpg|Fachada do Galpão 09]] e visão reservada ao Mestre em [[Galpão Logístico 09 - Mapa dos 3 Andares|Planta dos 3 Andares do Galpão 09]].
+4. **Trilha Sonora da Sessão:** [[Trilha Sonora - Convergência Macabra]] *(faixas específicas do Ato 0 listadas logo abaixo)*.
+
+---
+
 ## Trilha Sonora do Ato
 * **Playlist do Ato 0 (YouTube — 11 faixas, ~32 min):** [Abrir playlist completa do Ato 0](https://www.youtube.com/watch_videos?video_ids=SF4npn71Y2E,Bjufp3SpILQ,42oQ0QfT46g,j06j0EJ2XoE,YEw38tVfZ5A,MH4uuWITmgY,Vur0XZP1yh0,5TGI4_WqhmM,ENzNJiQNSCc,BUUN0Wv4MiY,TD8UNrlN-s0)
 * **Cena 0.1 (A Carta na Porta e o Sedã da S.W.O.R.D.):** [Arrival — *Os Vingadores* (Alan Silvestri, 3:05)](https://www.youtube.com/watch?v=SF4npn71Y2E)
@@ -81,7 +90,7 @@ proximo: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 > *"A porta lateral abre sem escolta ostensiva. Entra uma mulher de porte firme, cabelos verdes compridos e óculos escuros da mesma cor que não revelam para onde seus olhos olham. Ela passa um comando curto no pulso, apaga o arquivo pessoal de vocês no projetor e substitui a imagem por um mapa tático noturno de Nova York com uma linha tracejada saindo de Manhattan até um perímetro vermelho escuro em Astoria, no Queens.*
 > *'Sou Abigail Brand, diretora da S.W.O.R.D. Há quarenta minutos a Roxxon escondeu uma carga bioenergética crítica dentro de um complexo blindado em Astoria e cortou a leitura dos nossos satélites. Vocês têm quinze minutos para decidir se querem limpar a própria ficha e descobrir o que eles levaram para aquele galpão antes que ativem o subsolo.'"*
 
-*(Referência de ficha completa para controle de cena e defesas mentais: [[Abigail Brand]]).*
+*(Referência de ficha completa para controle de cena e defesas mentais: [[Abigail Brand]]. Materiais visuais do briefing: [[mapa_roxxon_ny.jpg|Mapa Tático NY — Rota Sede Roxxon até Astoria]] e fachada noturna abaixo.)*
 
 
 
@@ -134,4 +143,4 @@ Se os jogadores questionarem **"Por que devemos arriscar a pele nessa missão?"*
 
 ---
 
-**Avançar para:** [[Ato 1 - Infiltração no Galpão da Roxxon]]
+**Avançar para:** [[Ato 1 - Infiltração no Galpão da Roxxon]] *(com planta vertical em [[Galpão Logístico 09 - Mapa dos 3 Andares]])*

@@ -1,11 +1,14 @@
 ---
 tags: [handout, documento-roxxon, galpao-09, terreo, sala-t03, bioeletricidade, prioridade-alfa]
 campanha: "[[Convergência Macabra]]"
+ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 localizacao: "[[1º Andar (Térreo) - Ala de Laboratórios#Estação 3C — Bancada de prioridade alfa (Foco do laboratório: Vigilante Aracnídeo Secundário)]]"
 classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 ---
 
 # DOC-RX-03 — Dossiê de anomalia bioelétrica: Vigilante Aracnídeo Secundário (Nova York)
+
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios#Estação 3C — Bancada de prioridade alfa (Foco do laboratório: Vigilante Aracnídeo Secundário)|Sala T-03, Estação 3C]] → **DOC-RX-03** → [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|Próximo (2º Andar): DOC-RX-06]]
 
 **Documento Interno:** `RX-BIO-NY-0701-ARAC02`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-03, Estação 3C)  
