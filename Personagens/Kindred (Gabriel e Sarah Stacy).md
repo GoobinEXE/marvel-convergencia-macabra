@@ -8,7 +8,7 @@ aparicoes:
   - "[[Ato 2 - O Impasse no Contêiner]]"
   - "[[Ato 3 - Colapso Dimensional]]"
 ---
-[![Gabriel Stacy (Earth-616) | Marvel Database | Fandom](https://static.wikia.nocookie.net/marveldatabase/images/0/07/Gabriel_Stacy_%28Earth-616%29_from_Giant-Size_Amazing_Spider-Man_Chameleon_Conspiracy_Vol_1_1_001.jpg/revision/latest/scale-to-width-down/1200?cb=20210712021548)![Gabriel Stacy (Earth-616) | Marvel Database | Fandom](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5B2b-jYk_9ZXBjNSDNAUInAVmODyrs7RjFB0-NbPBNA&s=10)](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fmarvel.fandom.com%2Fwiki%2FGabriel_Stacy_\(Earth-616\)&ved=0CBcQjRxqFwoTCMCHgeeAmpgDFQAAAAAdAAAAABB1&opi=89978449)
+[![Gabriel Stacy (Earth-616) | Marvel Database | Fandom](https://static.wikia.nocookie.net/marveldatabase/images/0/07/Gabriel_Stacy_%28Earth-616%29_from_Giant-Size_Amazing_Spider-Man_Chameleon_Conspiracy_Vol_1_1_001.jpg/revision/latest/scale-to-width-down/1200?cb=20210712021548)](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fmarvel.fandom.com%2Fwiki%2FGabriel_Stacy_\(Earth-616\)&ved=0CBcQjRxqFwoTCMCHgeeAmpgDFQAAAAAdAAAAABB1&opi=89978449)
 # Kindred (Gabriel e Sarah Stacy)
 
 ## Referência Visual
