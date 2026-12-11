@@ -42,39 +42,74 @@ proximo: "[[Ato 2 - O Impasse no Contêiner]]"
 ### Como Funciona a Blindagem e a Escolha de Entrada
 * **Por Que Precisam Mapear por Dentro:** As paredes externas e divisórias internas têm malha de chumbo e interferência eletromagnética. Do lado de fora, poderes como `Detect Supers`, telepatia à distância ou scanners não atravessam o casco do prédio (funcionam apenas a curto alcance, cômodo a cômodo, conforme o grupo avança e mapeia).
 * **3 Vias de Infiltração Inicial (`TN 12` *Routine* ou `TN 14` *Challenging*):**
-  1. **Portão de Carga & Doca Frontal (leva ao Setor A):** Portão metálico pesado com leitor de crachá (`Logic` ou `Agility TN 14` para destravar sem ruído; `Phase Self` atravessa direto; forçar no braço com `Melee TN 12` abre na hora, mas dispara **Alarme Ativo** se a ronda do Setor A ouvir).
-  2. **Telhado & Claraboias das Passarelas (leva ao Mezanino / Setor B):** Escalar tubulações externas, voar (`Flight`), saltar (`Jump` / `Free Running`) ou teleportar (`Agility TN 12`) coloca a equipe nas passarelas metálicas suspensas com visão parcial de cima, embora divisórias internas de concreto e telhados falsos escondam as salas fechadas do térreo.
-  3. **Subestação Traseira & Dutos de Ventilação/Manutenção (leva ao Setor D):** Grades laterais junto aos geradores (`Agility`, `Melee` ou `Vigilance TN 12`; **Vênus** ou personagens com `Streetwise` / `Sneaky` recebem **Edge**).
+  1. **Portão de Carga & Doca Frontal (leva ao 1º Andar / Sala T-01):** Portão metálico pesado com leitor de crachá (`Logic` ou `Agility TN 14` para destravar sem ruído; `Phase Self` atravessa direto; forçar no braço com `Melee TN 12` abre na hora, mas dispara **Alarme Ativo** se a ronda do térreo ouvir).
+  2. **Telhado & Claraboias Superiores (leva ao 3º Andar):** Escalar tubulações externas, voar (`Flight`), saltar (`Jump` / `Free Running`) ou teleportar (`Agility TN 12`) coloca a equipe nos acessos superiores do 3º andar, onde divisórias internas de concreto e blindagem entre lajes bloqueiam a visão direta dos pavimentos abaixo.
+  3. **Subestação Traseira & Dutos de Ventilação/Manutenção (acesso ao Shaft Vertical / Sala T-06 e Setor D):** Grades laterais junto aos geradores (`Agility`, `Melee` ou `Vigilance TN 12`; **Vênus** ou personagens com `Streetwise` / `Sneaky` recebem **Edge**), conectando diretamente aos dutos verticais que sobem do 1º ao 3º andar.
 
-### Planta Tática do Galpão Logístico 09 *(Referência Rápida do Mestre)*
+### Planta Tática do Galpão Logístico 09 — 3 Andares *(Referência Rápida do Mestre)*
+*(Detalhamento completo da arquitetura vertical em [[Galpão Logístico 09 - Mapa dos 3 Andares]], térreo em [[1º Andar (Térreo) - Ala de Laboratórios]] e segundo andar em [[2º Andar - Área Corporativa e Burocracia]].)*
+
 ```text
-           [ Telhado / Claraboias — Acesso ao Mezanino ]
-                                │
-    ┌───────────────────────────┴───────────────────────────┐
-    │      SETOR B — MEZANINO (Sala de Controle & CFTV)     │
-    │         (Escadas laterais descem para A e C)          │
-    └──────────────┬─────────────────────────┬──────────────┘
-                   │                         │
-┌──────────────────┴─────────┐   ┌───────────┴──────────────┐
-│ SETOR A — DOCA & CAMINHÃO  │   │  SETOR C — LABORATÓRIO   │
-│ (Entrada Frontal / Ronda)  │   │ (Bomba Soro do Duende)   │
-└──────────────┬─────────────┘   └───────────┬──────────────┘
-               │   [Parede Corta-Fogo Falsa] │ (Tubos verdes)
-               │      ┌──────────────────┐   │
-               └─────►│  ALA C-04 OCULTA │◄──┘
-                      │ Câmara/Contêiner │
-                      │  (Elevador Sub.) │
-                      └────────▲─────────┘
-                               │ (Barramento elétrico + duto no teto)
-              ┌────────────────┴─────────────────┐
-              │ SETOR D — SUBESTAÇÃO & DUTOS     │
-              │ (Entrada Traseira / Geradores)   │
-              └──────────────────────────────────┘
+               [ Telhado / Claraboias — Entrada Superior ]
+                                    │
+┌───────────────────────────────────┴────────────────────────────────────┐
+│  3º ANDAR (PAVIMENTO SUPERIOR) — Salas em definição                    │
+│  Acesso vertical: Escada A │ Elevador de Carga Sul │ Dutos do Teto     │
+└───────────────────────────┬───────────────────────────┬────────────────┘
+                            │ (Escada A / Elevador Sul) │ (Shaft de Dutos + 82% carga)
+┌───────────────────────────┴───────────────────────────┴────────────────┐
+│  2º ANDAR — ÁREA CORPORATIVA, BUROCRACIA E CONTROLE (CONCLUÍDO)        │
+│                                                                        │
+│      ┌────────────────────────────┴────────────────────────────┐       │
+│      │  E-01: RECEPÇÃO EXECUTIVA E HALL "ENERGIA LIMPA"        │       │
+│      └───────────────┬──────────────────────────┬──────────────┘       │
+│                      │                          │                      │
+│  ┌───────────────────┴────────┐    ┌────────────┴───────────────────┐  │
+│  │ E-02: JURÍDICO, COMPLIANCE │◄──►│ E-03: REUNIÕES E ARQUIVO NEXUS │  │
+│  │ • Burocracia / Fachada     │    │ • Estudo: Morte de Gwen Stacy  │  │
+│  │ • Passivos Oscorp / Stacy  │    │   (Ponto Nexus) vs. Ativo NX-01│  │
+│  └──────────────┬─────────────┘    └────────┬──────────────┬────────┘  │
+│                 │                           │              │           │
+│  ┌──────────────┴─────────────┐    ┌────────┴───────┐  ┌───┴────────┐  │
+│  │ E-04: ARQUIVO MORTO FÍSICO │◄──►│ E-05: CENTRAL  │  │ E-06:      │  │
+│  │ • Plantas reais dos 3 and. │    │ CFTV, SERVID.  │  │ DIRETORIA  │  │
+│  │ • Pasta selada: Stacy      │    │ (1× Operador)  │  │ (Nível 3)  │  │
+│  └────────────────────────────┘    └────────────────┘  └────────────┘  │
+└───────────────────────────┬───────────────────────────┬────────────────┘
+                            │ (Escada A / Elevador Sul) │ (Tubos G-IX + Barramentos)
+┌───────────────────────────┴───────────────────────────┴────────────────┐
+│  1º ANDAR (TÉRREO) — ALA DE LABORATÓRIOS (CONCLUÍDO)                   │
+│                                                                        │
+│              [ Portão de Carga / Doca Frontal — Astoria ]              │
+│                                   │                                    │
+│      ┌────────────────────────────┴────────────────────────────┐       │
+│      │  T-01: RECEPÇÃO BLINDADA, DOCA & ECLUSA (Ronda / Carga) │       │
+│      └───────────────┬──────────────────────────┬──────────────┘       │
+│                      │                          │                      │
+│  ┌───────────────────┴────────┐    ┌────────────┴───────────────────┐  │
+│  │ T-02: LAB. FARMACODINÂMICA │◄──►│ T-03: LAB. PRINCIPAL (FOCO)    │  │
+│  │ • Estudo da Fórmula Goblin │    │ • 3A: Energia de Simbiontes    │  │
+│  │   (Sem replicação / G-IX)  │    │   (Venom, Carnificina, etc.)   │  │
+│  │ • Bomba dosadora p/ cima   │    │ • 3B: Matriz de Vilões         │  │
+│  └──────────────┬─────────────┘    │ • 3C: Dossiê Bioelétrico       │  │
+│                 │                  │   (Vigilante Aracnídeo 02)     │  │
+│                 │                  └────────┬──────────────┬────────┘  │
+│  ┌──────────────┴─────────────┐    ┌────────┴───────┐  ┌───┴────────┐  │
+│  │ T-04: CÂMARA CRIOGÊNICA    │◄──►│ T-05: BANCO DE │  │ T-06:      │  │
+│  │ (Amostras forenses -18 °C) │    │ PROVAS E EMP   │  │ NÚCLEO     │  │
+│  └────────────────────────────┘    └────────────────┘  │ VERTICAL   │  │
+│                                                        │ (2º / 3º)  │  │
+│                                                        └─────▲──────┘  │
+└──────────────────────────────────────────────────────────────┼─────────┘
+                         [ Entrada Traseira / Dutos de Serviço ┘ ]
+
+* Nota de transição: a posição definitiva da Câmara Oculta (Ala C-04) e das
+  salas do 3º andar será fixada na etapa final do pavimento superior.
 ```
 
-* **Conexões Rápidas:** O **Setor A** conecta-se ao corredor do **Setor C**, às escadas do **Mezanino (Setor B)** e à parede corta-fogo central (sem placa). O **Setor D** fica nos fundos, ligado ao Setor A/C por porta de serviço (`TN 12`) e ao teto da **Ala C-04** pelo duto superior.
+* **Conexões Rápidas:** O **1º Andar (Térreo)** recebe a entrada frontal pela **Sala T-01**, conecta diretamente os laboratórios **T-02** e **T-03** e liga-se aos fundos por **T-04**, **T-05** e **T-06** (Núcleo Vertical). Subindo para o **2º Andar (Área Corporativa)**, o grupo encontra a recepção **E-01**, a burocracia jurídica em **E-02**, o arquivo do Ponto Nexus em **E-03**, o arquivo morto em **E-04**, a Central de CFTV/Servidores em **E-05** e a Diretoria Regional em **E-06** (onde fica o **Cartão Nível 3** para subir ao **3º Andar** via **Escada A** ou **Elevador Sul**, além do acesso alternativo pelos dutos no teto com `Agility TN 12`).
 * **Como Abrir a Porta Camuflada da Ala C-04 (após descobrir sua posição):**
-  * **Sem Alarme:** Crachá de qualquer agente/operador da Roxxon, destravamento remoto no console do **Setor B**, hacker de proximidade (`Logic TN 14`), passagem pelo duto superior do **Setor D** ou travessia intangível (`Phase Self` para abrir por dentro).
+  * **Sem Alarme:** Crachá de qualquer agente/operador da Roxxon, destravamento remoto no console de controle, invasão de proximidade (`Logic TN 14`), passagem pelo duto superior ou travessia intangível (`Phase Self` para abrir por dentro).
   * **Na Força Bruta:** Arrombar o ferrolho blindado (`Melee TN 14` ou `20` de dano em `Defesa 12`) abre a passagem em 1 ação, mas alerta imediatamente os guardas dentro da câmara.
 
 ---
@@ -99,8 +134,8 @@ O interior do Galpão 09 é um labirinto industrial reformado clandestinamente e
 | Setor do Galpão | O Que Há no Ambiente & Presença Inimiga | Testes Sugeridos (`d616`) | O Que Descobrem (Trama + Pista da Sala Oculta) | Recompensa Tática Conquistada |
 | :--- | :--- | :--- | :--- | :--- |
 | **Setor A — Doca de Recebimento & Caminhão Vazio** | Hangar de entrada com contêineres comuns empilhados e um **caminhão blindado preto da Roxxon estacionado, já vazio**, com o motor ainda estalando quente. **2× Guardas Táticos** fazem ronda entre as pilhas. | `Vigilance` ou `Logic TN 14` *(ou `Postcognition` / `Sneaky` para observar e neutralizar a ronda).* | **Trama:** A cabine do caminhão traz manifesto confirmando saída da Sede da Roxxon (Manhattan) há 40 minutos com carga biológica/energética selada; na caçamba vazia há condensação criogênica e faíscas azuladas.<br>**Pista (`+1`):** Os trilhos magnéticos no chão saem da rampa para três portas falsas de estoque, mas apenas o trilho central tem marcas frescas de peso extremo sumindo atrás de uma divisória metálica sem maçaneta. | Neutralizar os **2 Guardas da ronda** em silêncio aqui reduz pela metade os inimigos que estarão na luta final da Câmara C-04! |
-| **Setor B — Mezanino: Sala de Controle & Servidores** | Cabine envidraçada no 2º nível com monitores de CFTV, servidores criptografados e vista superior dos corredores. **1× Operador Técnico** vigia as telas (`Vigilance Defense 12`). | `Logic` ou `Ego TN 14` *(ou `Disrupt Electronics` / `Phase Self`; **Advogada** e investigadores ganham **Edge**).* | **Trama:** O projeto *"Energia Limpa"* é fachada para um **Reator de Drenagem Bioenergética** no subsolo destinado a alimentar **armamento militar massivo** drenando um *"Ativo Nexus"*. As câmeras externas mostram um **vulto enfaixado cercado de centopeias** nos dutos horas antes + nota citando *"rastro compatível com antigo caso Stacy/Osborn"*.<br>**Pista (`+1`):** A planta real nos servidores revela uma sala fora do registro oficial no miolo do prédio: **`ALA C-04 — CÂMARA DE CONTENÇÃO E ELEVADOR SUBTERRÂNEO`**. | **1)** Obtêm o **manual dos 3 selos** do contêiner (**Edge** para destravar os selos no Ato 2, ou já desativam `1/3` remotamente).<br>**2)** Controlam as câmeras e trancas do prédio (impede o Alarme Geral). |
-| **Setor C — Laboratório Químico & Bombeamento** | Sala branca lateral com centrífugas, ampolas esverdeadas refrigeradas e uma bomba pressurizada enviando fluido por tubos revestidos que entram na parede interna. Sem guardas fixos (porta eletrônica `TN 12`). | `Logic` ou `Vigilance TN 14` *(personagens com `Scientific Expertise`, `First Aid` ou `Mysterious-Dream` ganham **Edge**).* | **Trama:** As ampolas contêm microdoses de variante experimental do **Soro do Duende (Oscorp)** misturadas a sedativos neurais — usadas para manter um **organismo vivo pequeno** sob estresse controlado e forçar picos de energia!<br>**Pista (`+1`):** A tubulação pressurizada atravessa a parede leste diretamente para dentro da **Ala C-04**, entregando a posição exata da câmara pelo trajeto dos canos. | Sabotar ou desligar a bomba química (`Logic TN 12`) interrompe a injeção de Soro do Duende no alvo, garantindo **+1 pulso extra de Focus (+5)** de Brie agradecida no Ato 3! |
+| **Setor B / 2º Andar — Área Corporativa, Burocracia & Controle (`Salas E-01 a E-06`)** | Escritórios corporativos sob a fachada *"Energia Limpa"* (ver [[2º Andar - Área Corporativa e Burocracia]]): jurídico e compliance (**E-02**), sala de reuniões com o estudo do Ponto Nexus (**E-03**), arquivo morto físico (**E-04**), cabine envidraçada de CFTV/servidores vigiada por **1× Operador Técnico** (`Vigilance Defense 12`, **E-05**) e Diretoria Regional (**E-06**). | `Logic` ou `Ego TN 12–14` *(ou `Disrupt Electronics` / `Phase Self`; **Advogada** e **Liam Blake** ganham **Edge**).* | **Trama:** Os documentos [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01\|DOC-RX-05]] e [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)\|DOC-RX-06]] expõem a fachada militar, comparam o pico de energia do **Ponto Nexus da morte de Gwen Stacy** com a mesma energia gerada pelo **`Ativo NX-01`** (sem revelar o nome ou identidade do ativo) e inserem de forma sutil os nomes **Gabriel Stacy** e **Sarah Stacy** em papéis burocráticos de passivos da Oscorp. Nas câmeras externas (**E-05**), um clipe corrompido mostra uma silhueta escura não identificada perto dos dutos do telhado.<br>**Pista (`+1`):** Plantas reais no arquivo físico (**E-04**) e servidores (**E-05**) revelam os reforços estruturais ocultos e a operação concentrada acima. | **1)** Obtêm o **manual dos 3 selos** (**Edge** no Ato 2 ou desativam `1/3` remotamente na **E-05**) e controle das câmeras/travas.<br>**2)** Recuperam o **Cartão de Acesso Nível 3** no cofre da **E-06** para subir ao 3º andar sem alarme. |
+| **Setor C / 1º Andar (Térreo) — Ala de Laboratórios (`Salas T-01 a T-06`)** | Pavimento inteiro dedicado a laboratórios blindados (ver mapa e handouts em [[1º Andar (Térreo) - Ala de Laboratórios]]): **T-02** estuda a farmacodinâmica do **Soro do Duende Verde** sem replicá-lo (`Composto G-IX`); **T-03** reúne a pesquisa de geração de energia com **simbiontes** (Venom, Carnificina, Toxina, Antivenom, Fundação Vida, Sleeper), a matriz de incidentes de **vilões** (sem Kindred) e o dossiê focal sobre o **Vigilante Aracnídeo Secundário**; **T-04** guarda amostras criogênicas e **T-05** abriga o banco de provas de descarga. | `Logic` ou `Vigilance TN 12–14` *(personagens com `Scientific Expertise`, `First Aid` ou perfil investigativo ganham **Edge**).* | **Trama:** Os dossiês [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin\|DOC-RX-01]] a [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões\|DOC-RX-04]] mostram que a Roxxon falhou em extrair energia estável de simbiontes e não entende como o segundo Homem-Aranha gera bioeletricidade; por isso deslocou `82%` da carga elétrica e a linha do modulador `G-IX` para uma operação secreta nos andares superiores.<br>**Pista (`+1`):** As tubulações pressurizadas da **Sala T-02** e os barramentos pesados da **Sala T-06** sobem direto pelo núcleo vertical indicando onde fica o projeto principal acima do térreo. | **1)** Sabotar a bomba do `Composto G-IX` na **Sala T-02** (`Logic TN 12`) reduz o estresse químico no alvo e garante **+1 pulso extra de Focus (+5)** de Brie no Ato 3.<br>**2)** Recuperar o **Capacitor Sônico-Elétrico Portátil** ou derrubar as câmeras do térreo na **Sala T-05** (`Logic TN 14`). |
 | **Setor D — Subestação Elétrica & Dutos Subterrâneos** | Sala quente nos fundos com geradores blindados operando a 90% de carga, grades de ventilação largas e escotilhas de esgoto/drenagem. | `Vigilance`, `Agility` ou `Logic TN 14` *(**Vênus**, **Liam Blake** e `Free Running` / `Streetwise` ganham **Edge**).* | **Trama:** Para **Vênus**, os dutos de descarga térmica do reator passam diretamente sobre os ramais de metrô onde seus amigos de rua dormem; para **Liam**, etiquetas de frete ligam remessas clandestinas da Roxxon a docas e empresas de fachada da Costa Leste.<br>**Pista (`+1`):** `85%` de toda a energia da subestação corre por um único barramento blindado azul que termina sob o piso da **Ala C-04**, além de revelar uma **grade de ventilação superior** que dá acesso furtivo direto ao teto da câmara! | **1)** Descobrem a entrada furtiva pelo duto superior da Ala C-04 (**Surpresa** garantida no combate!).<br>**2)** Podem cortar a alimentação do **elevador hidráulico subterrâneo** antes mesmo da luta começar! |
 
 ### Outras Formas Criativas de Mapear (`Sempre Recompense Ideias do Grupo`)
@@ -114,7 +149,7 @@ O interior do Galpão 09 é um labirinto industrial reformado clandestinamente e
 Assim que o grupo triangula a localização da **Ala C-04** (ou segue o fluxo da contingência caso o alarme tenha disparado), eles alcançam a parede corta-fogo central e acessam a sala secreta.
 
 > [!quote] Para Ler aos Jogadores (Encontrando a Sala Oculta — Ala C-04)
-> *"Atrás da divisória blindada no coração do galpão, o corredor estreito se abre em uma câmara octogonal alta, iluminada por refletores frios e cercada por passarelas metálicas suspensas. No centro do piso de concreto, sobre a plataforma amarela de um elevador hidráulico subterrâneo, está o que a Roxxon escondeu aqui: um **contêiner metálico pesado de supressão bioenergética**, conectado a cabos grossos e tubulações verdes que pulsam com arcos de luz azulada.*
+> *"Atrás da divisória blindada no núcleo central do galpão, o corredor estreito se abre em uma câmara octogonal alta, iluminada por refletores frios e cercada por passarelas metálicas suspensas. No centro do piso de concreto, sobre a plataforma amarela de um elevador hidráulico subterrâneo, está o que a Roxxon escondeu aqui: um **contêiner metálico pesado de supressão bioenergética**, conectado a cabos grossos e tubulações verdes que pulsam com arcos de luz azulada.*
 > *No painel lateral da câmara blindada, três travas luminosas brilham em vermelho — enquanto os agentes táticos da Roxxon erguem rifles de pulso para defender a plataforma."*
 
 ### Inimigos na Câmara C-04 ([[Agentes da Roxxon]] Restantes)

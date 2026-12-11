@@ -3,7 +3,7 @@ tags: [local, galpao-09, roxxon, ato-1, mapa]
 campanha: "[[Convergência Macabra]]"
 ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 andares_acessiveis: 3
-status: andar-1-concluido
+status: andares-1-e-2-concluidos
 ---
 
 # Galpão Logístico 09 — Estrutura dos 3 andares
@@ -17,24 +17,61 @@ status: andar-1-concluido
 
 ---
 
-## Distribuição vertical do complexo
+## Planta tática integrada do complexo (3 andares)
 
 ```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│  3º ANDAR (PAVIMENTO SUPERIOR)                                          │
-│  Status: Em definição (próxima etapa de criação das salas)              │
-│  Acesso vertical: Escada A, Elevador de Carga Sul, Dutos do Teto        │
-├─────────────────────────────────────────────────────────────────────────┤
-│  2º ANDAR (PAVIMENTO INTERMEDIÁRIO)                                     │
-│  Status: Em definição (próxima etapa de criação das salas)              │
-│  Acesso vertical: Escada A, Elevador de Carga Sul, Dutos de Manutenção  │
-├─────────────────────────────────────────────────────────────────────────┤
-│  1º ANDAR (TÉRREO) — ALA DE LABORATÓRIOS DE BIOENERGIA E ANOMALIAS      │
-│  Status: Concluído e pronto para mesa                                   │
-│  Salas: T-01 (Recepção/Eclusa), T-02 (Farmacodinâmica / Fórmula Goblin),│
-│         T-03 (Lab. Principal: Klyntar, Vilões e Vigilante Aracnídeo 2), │
-│         T-04 (Câmara Criogênica), T-05 (Banco de Provas), T-06 (Acesso) │
-└─────────────────────────────────────────────────────────────────────────┘
+               [ Telhado / Claraboias — Entrada Superior ]
+                                    │
+┌───────────────────────────────────┴────────────────────────────────────┐
+│  3º ANDAR (PAVIMENTO SUPERIOR) — Salas em definição                    │
+│  Acesso vertical: Escada A │ Elevador de Carga Sul │ Dutos do Teto     │
+└───────────────────────────┬───────────────────────────┬────────────────┘
+                            │ (Escada A / Elevador Sul) │ (Shaft de Dutos + 82% carga)
+┌───────────────────────────┴───────────────────────────┴────────────────┐
+│  2º ANDAR — ÁREA CORPORATIVA, BUROCRACIA E CONTROLE (CONCLUÍDO)        │
+│                                                                        │
+│      ┌────────────────────────────┴────────────────────────────┐       │
+│      │  E-01: RECEPÇÃO EXECUTIVA E HALL "ENERGIA LIMPA"        │       │
+│      └───────────────┬──────────────────────────┬──────────────┘       │
+│                      │                          │                      │
+│  ┌───────────────────┴────────┐    ┌────────────┴───────────────────┐  │
+│  │ E-02: JURÍDICO, COMPLIANCE │◄──►│ E-03: REUNIÕES E ARQUIVO NEXUS │  │
+│  │ • Burocracia / Fachada     │    │ • Estudo: Morte de Gwen Stacy  │  │
+│  │ • Passivos Oscorp / Stacy  │    │   (Ponto Nexus) vs. Ativo NX-01│  │
+│  └──────────────┬─────────────┘    └────────┬──────────────┬────────┘  │
+│                 │                           │              │           │
+│  ┌──────────────┴─────────────┐    ┌────────┴───────┐  ┌───┴────────┐  │
+│  │ E-04: ARQUIVO MORTO FÍSICO │◄──►│ E-05: CENTRAL  │  │ E-06:      │  │
+│  │ • Plantas reais dos 3 and. │    │ CFTV, SERVID.  │  │ DIRETORIA  │  │
+│  │ • Pasta selada: Stacy      │    │ (1× Operador)  │  │ (Nível 3)  │  │
+│  └────────────────────────────┘    └────────────────┘  └────────────┘  │
+└───────────────────────────┬───────────────────────────┬────────────────┘
+                            │ (Escada A / Elevador Sul) │ (Tubos G-IX + Barramentos)
+┌───────────────────────────┴───────────────────────────┴────────────────┐
+│  1º ANDAR (TÉRREO) — ALA DE LABORATÓRIOS (CONCLUÍDO)                   │
+│                                                                        │
+│              [ Portão de Carga / Doca Frontal — Astoria ]              │
+│                                   │                                    │
+│      ┌────────────────────────────┴────────────────────────────┐       │
+│      │  T-01: RECEPÇÃO BLINDADA, DOCA & ECLUSA (Ronda / Carga) │       │
+│      └───────────────┬──────────────────────────┬──────────────┘       │
+│                      │                          │                      │
+│  ┌───────────────────┴────────┐    ┌────────────┴───────────────────┐  │
+│  │ T-02: LAB. FARMACODINÂMICA │◄──►│ T-03: LAB. PRINCIPAL (FOCO)    │  │
+│  │ • Estudo da Fórmula Goblin │    │ • 3A: Energia de Simbiontes    │  │
+│  │   (Sem replicação / G-IX)  │    │   (Venom, Carnificina, etc.)   │  │
+│  │ • Bomba dosadora p/ cima   │    │ • 3B: Matriz de Vilões         │  │
+│  └──────────────┬─────────────┘    │ • 3C: Dossiê Bioelétrico       │  │
+│                 │                  │   (Vigilante Aracnídeo 02)     │  │
+│                 │                  └────────┬──────────────┬────────┘  │
+│  ┌──────────────┴─────────────┐    ┌────────┴───────┐  ┌───┴────────┐  │
+│  │ T-04: CÂMARA CRIOGÊNICA    │◄──►│ T-05: BANCO DE │  │ T-06:      │  │
+│  │ (Amostras forenses -18 °C) │    │ PROVAS E EMP   │  │ NÚCLEO     │  │
+│  └────────────────────────────┘    └────────────────┘  │ VERTICAL   │  │
+│                                                        │ (2º / 3º)  │  │
+│                                                        └─────▲──────┘  │
+└──────────────────────────────────────────────────────────────┼─────────┘
+                         [ Entrada Traseira / Dutos de Serviço ┘ ]
 ```
 
 ---
@@ -44,7 +81,7 @@ status: andar-1-concluido
 | Pavimento | Função principal no complexo | Status | Nota detalhada |
 | :--- | :--- | :--- | :--- |
 | **1º Andar (Térreo)** | Ala de laboratórios de farmacodinâmica, bioenergia Klyntar, matriz de incidentes de vilões e pesquisa bioelétrica aracnídea. | Concluído | [[1º Andar (Térreo) - Ala de Laboratórios]] |
-| **2º Andar** | Pavimento intermediário do galpão (definição pendente conforme direção do Mestre). | Em aberto | *(A criar na próxima etapa)* |
+| **2º Andar** | Área corporativa, burocracia, compliance jurídico (menções sutis a Gabriel e Sarah Stacy), pesquisa do Ponto Nexus da morte de Gwen Stacy vs. `Ativo NX-01` e central de CFTV/servidores. | Concluído | [[2º Andar - Área Corporativa e Burocracia]] |
 | **3º Andar** | Pavimento superior do galpão (definição pendente conforme direção do Mestre). | Em aberto | *(A criar na próxima etapa)* |
 
 ---
@@ -57,6 +94,15 @@ Os arquivos abaixo representam documentos internos da Divisão de Pesquisa Bioen
 2. [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar]] (encontrado na **Sala T-03, Estação 3A**): relatório experimental sobre tentativas de gerar eletricidade a partir de biomassa simbionte, com levantamento comparativo de Venom, Carnificina, Toxina, Antivenom, grupo da Fundação Vida e Sleeper.
 3. [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]] (encontrado na **Sala T-03, Estação 3C**, foco central do andar): relatório técnico formal da Roxxon investigando como o segundo Homem-Aranha de Nova York gera suas descargas bioelétricas, estruturado em torno de hipóteses refutadas, paradoxos termodinâmicos e lacunas não resolvidas.
 4. [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões]] (encontrado na **Sala T-03, Estação 3B**): base comparativa de incidentes metahumanos e tecnológicos catalogados pela Roxxon em Nova York para orientar a pesquisa energética do complexo.
+
+---
+
+## Documentos técnicos e handouts do 2º andar
+
+Os arquivos abaixo compõem o acervo corporativo, jurídico e executivo encontrado nas salas administrativas do segundo pavimento:
+
+1. [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]] (encontrado na **Sala E-03**): relatório executivo demonstrando `98,4%` de equivalência espectral entre o pico anômalo registrado na morte de **Gwen Stacy** (classificada como Ponto Nexus transitório) e a energia contínua do **`Ativo NX-01`**, com nota administrativa sutil sobre registros encerrados de **Gabriel Stacy** e **Sarah Stacy**.
+2. [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)]] (encontrado na **Sala E-02**): parecer jurídico e de compliance detalhando a fachada regulatória de *"Energia Limpa"*, desvios de contratos militares e a diligência arquivada envolvendo antigos registros da Oscorp ligados a **Gabriel Stacy** e **Sarah Stacy**.
 
 ---
 
