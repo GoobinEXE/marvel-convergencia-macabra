@@ -29,7 +29,7 @@ O objetivo da Sala T-02 restringe-se à **análise retrospectiva e ao fracioname
 A Roxxon não dispõe da patente integral nem de amostras intactas da fórmula original da Oscorp. Toda a análise da Sala T-02 apoia-se em três fontes indiretas catalogadas na Câmara Criogênica (Sala T-04):
 
 1. **Amostra Forense `LOTE-GBL-08`:** Resíduo cristalizado verde-esmeralda degradado, recuperado clandestinamente de um componente estilhaçado após antigo confronto envolvendo o **Duende Verde** em Manhattan. A degradação oxidativa inviabiliza uso direto, porém preservou picos espectrais identificáveis em espectrometria de massa.
-2. **Dossiês toxicológicos vazados de incidentes urbanos:** Registros hospitalares e laudos periciais obtidos após exposições acidentais atribuídas ao **Duende Verde** e ao **Duende Macabro**, contendo taxas séricas de catecolaminas, cortisol e lactato medidas em vítimas e testemunhas próximas a nuvens de aerossol.
+2. **Dossiês toxicológicos vazados de incidentes urbanos:** Registros hospitalares e laudos periciais obtidos após exposições acidentais atribuídas ao **Duende Verde** e ao **Duende Macabro**, somados ao estudo clínico censurado de administração secundária em receptor jovem com degeneração celular prévia (ver anexo restrito [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]]), contendo taxas séricas de catecolaminas, cortisol e lactato.
 3. **Modelos sintéticos parciais (`Série G-I` a `G-IX`):** Compostos experimentais inertes do ponto de vista mutagênico, sintetizados em pequena escala na Sala T-02 para mimetizar apenas a ligação aos receptores adrenérgicos observada nos espectros do composto original do Duende.
 
 ---

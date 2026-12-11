@@ -58,8 +58,8 @@ status: andares-1-e-2-concluidos
 │                      │                          │                      │
 │  ┌───────────────────┴────────┐    ┌────────────┴───────────────────┐  │
 │  │ T-02: LAB. FARMACODINÂMICA │◄──►│ T-03: LAB. PRINCIPAL (FOCO)    │  │
-│  │ • Estudo da Fórmula Goblin │    │ • 3A: Energia de Simbiontes    │  │
-│  │   (Sem replicação / G-IX)  │    │   (Venom, Carnificina, etc.)   │  │
+│  │ • Fórmula Goblin (G-IX)    │    │ • 3A: Energia de Simbiontes    │  │
+│  │ • Caso [CENSURADO] Stacy   │    │   (Venom, Carnificina, etc.)   │  │
 │  │ • Bomba dosadora p/ cima   │    │ • 3B: Matriz de Vilões         │  │
 │  └──────────────┬─────────────┘    │ • 3C: Dossiê Bioelétrico       │  │
 │                 │                  │   (Vigilante Aracnídeo 02)     │  │
@@ -91,9 +91,10 @@ status: andares-1-e-2-concluidos
 Os arquivos abaixo representam documentos internos da Divisão de Pesquisa Bioenergética Avançada da Roxxon. O Mestre pode entregar o conteúdo diretamente aos jogadores quando eles invadirem terminais, abrirem pastas físicas ou analisarem bancadas no térreo:
 
 1. [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin]] (encontrado na **Sala T-02**): análise farmacológica e forense sobre o soro associado ao Duende Verde e tentativas de modulação adrenal controlada sem replicação da fórmula original.
-2. [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar]] (encontrado na **Sala T-03, Estação 3A**): relatório experimental sobre tentativas de gerar eletricidade a partir de biomassa simbionte, com levantamento comparativo de Venom, Carnificina, Toxina, Antivenom, grupo da Fundação Vida e Sleeper.
-3. [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]] (encontrado na **Sala T-03, Estação 3C**, foco central do andar): relatório técnico formal da Roxxon investigando como o segundo Homem-Aranha de Nova York gera suas descargas bioelétricas, estruturado em torno de hipóteses refutadas, paradoxos termodinâmicos e lacunas não resolvidas.
-4. [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões]] (encontrado na **Sala T-03, Estação 3B**): base comparativa de incidentes metahumanos e tecnológicos catalogados pela Roxxon em Nova York para orientar a pesquisa energética do complexo.
+2. [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy]] (encontrado na **Sala T-02**): estudo clínico forense com prenome tarjado (`████████ Stacy`, tratado apenas como `Stacy`), detalhando o uso do Soro do Duende por motivação de degeneração celular acelerada e manipulação de Norman Osborn.
+3. [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar]] (encontrado na **Sala T-03, Estação 3A**): relatório experimental sobre tentativas de gerar eletricidade a partir de biomassa simbionte, com levantamento comparativo de Venom, Carnificina, Toxina, Antivenom, grupo da Fundação Vida e Sleeper.
+4. [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]] (encontrado na **Sala T-03, Estação 3C**, foco central do andar): relatório técnico formal da Roxxon investigando como o segundo Homem-Aranha de Nova York gera suas descargas bioelétricas, estruturado em torno de hipóteses refutadas, paradoxos termodinâmicos e lacunas não resolvidas.
+5. [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões]] (encontrado na **Sala T-03, Estação 3B**): base comparativa de incidentes metahumanos e tecnológicos catalogados pela Roxxon em Nova York para orientar a pesquisa energética do complexo.
 
 ---
 

@@ -79,7 +79,8 @@ O trabalho real da Roxxon nesta sala consiste em dissecar *por que* a fórmula o
 * **Inspeção das bancadas e ampolas (`Logic` ou `Vigilance TN 14`, com Edge para `Scientific Expertise` ou `First Aid`):** Confirma que as ampolas verdes não possuem os agentes mutagênicos completos da fórmula do Duende Verde, mas mantêm o núcleo estimulante adrenérgico que provoca taquicardia intensa, hipervigilância e descarga metabólica em cobaias vivas.
 * **Tubulação pressurizada na parede leste (`Vigilance TN 12`):** Três linhas finas de aço revestido saem de uma bomba dosadora acoplada às ampolas de **Composto G-IX** e sobem pelo duto blindado na direção dos andares superiores (gancho direto para o que o Mestre posicionar no 2º ou 3º andar).
 * **Interação tática (Sabotagem da bomba dosadora — `Logic TN 12`):** Os jogadores podem drenar o reservatório ou injetar solução salina neutra no circuito dosador, reduzindo o estresse químico enviado aos sistemas acima sem disparar o alarme geral do prédio.
-* **Handout completo disponível na sala:** [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin]].
+* **Gaveta clínica trancada / arquivo anexo (`Logic` ou `Vigilance TN 12`):** Ao lado do dossiê principal da fórmula, há um relatório clínico com o prenome tarjado em preto (`████████ Stacy`), tratando o paciente apenas como **`Stacy`**. O texto relata por que ele recorreu ao Soro do Duende (tentativa desesperada de conter uma degeneração celular acelerada somada à manipulação de Norman Osborn contra o Homem-Aranha) e como o soro desencadeou psicose grave e a breve atuação como Duende Cinza, conectando discretamente o térreo à documentação jurídica do 2º andar sem revelar o prenome aqui.
+* **Handouts completos disponíveis na sala:** [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin]] e [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy]].
 
 ---
 
@@ -186,8 +187,8 @@ Nesta câmara de testes fechada, engenheiros da Roxxon tentaram reproduzir artif
 | Sala | Foco investigativo | Teste principal (`d616`) | Recompensa narrativa / tática |
 | :--- | :--- | :--- | :--- |
 | **T-01** | Triagem, manifestos e eclusa | `Logic` ou `Vigilance TN 12–14` | Acesso furtivo ao térreo e prova da coleta ilegal de destroços em NY. |
-| **T-02** | Estudo da Fórmula do Duende Verde (`G-IX`) | `Logic TN 12–14` | Handout [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]; sabotagem da bomba química ligada aos andares superiores. |
-| **T-03** | Energia Klyntar, Vilões e Vigilante Aracnídeo 02 | `Logic` ou `Vigilance TN 12–14` | Handouts [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|DOC-RX-02]], [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]] e [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões|DOC-RX-04]]; confirmação de que o projeto principal subiu para os andares 2/3. |
+| **T-02** | Estudo da Fórmula do Duende Verde (`G-IX`) e Caso `Stacy` | `Logic TN 12–14` | Handouts [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin\|DOC-RX-01]] e [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy\|DOC-RX-01B]] (prenome censurado); sabotagem da bomba química ligada aos andares superiores. |
+| **T-03** | Energia Klyntar, Vilões e Vigilante Aracnídeo 02 | `Logic` ou `Vigilance TN 12–14` | Handouts [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar\|DOC-RX-02]], [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário\|DOC-RX-03]] e [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões\|DOC-RX-04]]; confirmação de que o projeto principal subiu para os andares 2/3. |
 | **T-04** | Câmara criogênica forense | `Vigilance TN 12` | Provas materiais de cadeia de custódia contra a Roxxon; válvula de nitrogênio líquido como recurso ambiental. |
 | **T-05** | Banco de provas de descarga | `Logic TN 14` | **Capacitor Sônico-Elétrico Portátil** (uso único) ou blecaute silencioso das câmeras do térreo. |
 | **T-06** | Acesso vertical ao 2º e 3º andares | `Agility` ou `Logic TN 12–16` | Três rotas de subida (Escada A, Elevador Sul ou Shaft técnico) + leitura de 82% de carga elétrica nos andares superiores. |
