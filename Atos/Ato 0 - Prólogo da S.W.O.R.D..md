@@ -83,6 +83,9 @@ proximo: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 *(Referência de ficha completa para controle de cena e defesas mentais: [[Abigail Brand]]).*
 
+
+
+![[Industrial_warehouse_at_night_d6dc3c50_2K.jpg]]
 ### 1. Informações que PODEMOS Passar (Fatos Liberados)
 Use estes tópicos para responder diretamente às perguntas dos jogadores durante as Cenas 0.2 e 0.3:
 * **Objetivo da Missão (Infiltração, Mapeamento e Descoberta):** Brand deixa claro o que espera do grupo: **(1) Infiltrar o Galpão Logístico 09 da Roxxon** em Astoria, **(2) Mapear e investigar os setores internos** para descobrir o que a Roxxon realmente está construindo ali e **(3) Localizar a sala exata onde esconderam a carga** antes que ela seja descida para o reator subterrâneo profundo.
