@@ -19,7 +19,7 @@ documentos_relacionados:
 # Cheese — Pesquisador da Roxxon Energy
 
 > [!info] Sigilo Narrativo para o Mestre
-> **Cheese** é o **pai biológico de [[Brie (Ser Nexus)]]**. Nenhum documento do 1º ou do 2º andar do [[Galpão Logístico 09 - Mapa dos 3 Andares|Galpão Logístico 09]] menciona esse parentesco nem o nome de Brie. O único vestígio documental deixado na mesa é a ponte sutil entre [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] (rodapé `[1]`), [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]] (autoria e Questão 13) e [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] (ameaça indireta de recolhimento, censura e suspensão de benefícios vinculados ao signatário).
+> **Cheese** é o **pai biológico de [[Brie (Ser Nexus)]]**. Nenhum documento oficial do 1º ou do 2º andar do [[Galpão Logístico 09 - Mapa dos 3 Andares|Galpão Logístico 09]] menciona esse parentesco nem o nome de Brie. Os vestígios deixados na mesa ficam na ponte sutil entre [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] (rodapé `[1]`), [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]] (autoria e Questão 13), [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] (ameaça indireta de suspensão de benefícios vinculados ao signatário) e os [[Pertences Pessoais do Pesquisador Cheese (T-03)|pertences pessoais na gaveta da Estação 3C]] (fotos com a esposa e com a criança + cartinha manuscrita, sem rótulos corporativos).
 
 ---
 

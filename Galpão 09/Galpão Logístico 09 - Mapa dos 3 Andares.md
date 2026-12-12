@@ -117,7 +117,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 #### [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]] ([[tabuleiro_galpao09_t03.jpg|Tabuleiro]])
 - [ ] **Inimigos e Riscos Ambientais:** Sem guarda fixo; anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano) liberam espasmo Klyntar por 1 rodada (`Agility TN 12` ou `5` de dano) se destruídos.
 - [ ] **Personagens e Referências:** Simbiontes (Venom, Carnificina, Toxina, Antivenom, Fundação Vida, Sleeper), 17 vilões de NY (sem Kindred) e **Vigilante Aracnídeo Secundário** (identidade desconhecida).
-- [ ] **Módulos de Itens:** [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]] | [[Evidências Bioelétricas (Sujeito ARAC-02)]].
+- [ ] **Módulos de Itens:** [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]] | [[Evidências Bioelétricas (Sujeito ARAC-02)]] | [[Pertences Pessoais do Pesquisador Cheese (T-03)]].
 - [ ] **Handouts (`+1 Pista de Localização`):**
   - [ ] [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3A — Módulo de extração bioenergética Klyntar (Simbiontes)|Estação 3A]]: [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|DOC-RX-02]].
   - [ ] [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3B — Painel de correlação e situações de vilões|Estação 3B]]: [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões|DOC-RX-04]].

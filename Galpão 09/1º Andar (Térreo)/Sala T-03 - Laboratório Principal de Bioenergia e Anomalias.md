@@ -20,6 +20,7 @@ proxima_sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses]]"
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]]
   - [ ] [[Evidências Bioelétricas (Sujeito ARAC-02)]]
+  - [ ] [[Pertences Pessoais do Pesquisador Cheese (T-03)]] *(fotos com a esposa e com a criança + cartinha manuscrita)*
 - [ ] **Handouts por Estação:**
   - [ ] Estação 3A: [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|DOC-RX-02]]
   - [ ] Estação 3B: [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões|DOC-RX-04]]
@@ -40,7 +41,7 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
   * **Cilindro 02 (`Amostra KLY-C04`):** Microcultura avermelhada hematogênica associada a incidente do **Carnificina**; apresenta pulsos elétricos erráticos e corrosão visível nas garras internas de tungstênio.
   * **Cilindros 03 e 04:** Vazios e trincados por dentro, com marcas de plasma térmico de contenção emergencial após colapso de experimentos anteriores.
 * **Simbiontes analisados nos registros:** O relatório técnico compara dados de campo, biópsias e arquivos vazados de múltiplos simbiontes: **Venom** (hospedeiros Eddie Brock, Mac Gargan e Flash Thompson), **Carnificina** (Cletus Kasady), **Toxina**, **Antivenom**, os cinco derivados da Fundação Vida (**Grito**, **Motim**, **Fago**, **Açoite** e **Agonia**, incluindo o estágio **Híbrido**) e **Sleeper**.
-* **Risco ambiental na estação:** Se o combate destruir os anéis ultrassônicos (`Defesa 11`, `10` de dano), as microamostras despertam em espasmo agressivo por 1 rodada (não são simbiontes completos capazes de assumir hospedeiro, mas lançam filamentos reativos em raio de 1 espaço causando `Agility TN 12` ou `5` de dano ácido/cortante antes de serem incineradas automaticamente pelo arco térmico reserva do cilindro).
+* **Risco ambiental na estação:** Se o combate destruir os anéis ultrassônicos (`Defesa 11`, `10` de dano), as microamostras despertam em espasmo agressivo por 1 rodada (não são simbiontes completos capazes de assumir hospedeiro, mas lançam filamentos reativos em raio de 1 espaço causando `Agility TN 14` ou `5` de dano ácido/cortante antes de serem incineradas automaticamente pelo arco térmico reserva do cilindro).
 * **Handout completo disponível na estação:** [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar]].
 
 ## Estação 3B — Painel de correlação e situações de vilões
@@ -69,6 +70,7 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
   * Uma chapa de blindagem de um exoesqueleto/gerador da Roxxon perfurada por descarga localizada com baixo dano térmico periférico (padrão incompatível com arco voltaico comum).
   * Imagens de câmeras térmicas de rua (Harlem, Brooklyn e pontes de Manhattan) mostrando o vigilante descarregando energia amarelada/azulada enquanto sua temperatura corporal superficial sobe menos de `1,8 °C`.
   * Cadernos de anotações rasurados por três pesquisadores diferentes cheios de interrogações em vermelho, fórmulas termodinâmicas riscadas e um carimbo oficial: `CLASSIFICAÇÃO: ALTA LACUNA TEÓRICA — DADOS INSUFICIENTES PARA MODELAGEM`.
+* **Mesa e gaveta pessoal de Cheese ([[Pertences Pessoais do Pesquisador Cheese (T-03)]], `Vigilance` ou `Logic TN 14`):** Escondidos entre recibos hospitalares, há **fotos de Cheese com a esposa**, **fotos dele com uma criança abraçada a um dinossauro de pelúcia** ([[Brie (Ser Nexus)|Brie]], sem nome ou vínculo corporativo declarado) e uma **pequena cartinha manuscrita** dizendo que ele faria tudo pela esposa, que dói muito estar fazendo isso, mas promete que vai acabar.
 * **Testes e descobertas adicionais (`Logic TN 14`):** O terminal confirma que a Roxxon **não faz ideia de quem está sob a máscara** e que a frustração com o impasse desta pesquisa (e o fracasso do rendimento energético com simbiontes na Estação 3A) pressionou a diretoria a transferir a prioridade máxima para um "Ativo Alternativo de Alta Saída" confinado no **3º Andar (Subterrâneo)** abaixo do prédio (`+1 Pista de Localização`).
 * **Handout completo disponível na estação:** [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]].
 
