@@ -132,8 +132,8 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 #### [[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria]] ([[tabuleiro_galpao09_t05.jpg|Tabuleiro]])
 - [ ] **Inimigos e Fichas:** Sem inimigos fixos; câmara isolada com cobre e placas acústicas.
 - [ ] **Personagens e Referências:** Ensaios de alta tensão contra gel Klyntar úteis para anular a regeneração do [[Duende Vermelho (Norman Osborn)|Duende Vermelho (Ficha Rank 5)]].
-- [ ] **Módulos de Itens:** [[Capacitor Sônico-Elétrico Portátil]] | [[Banco de Capacitores 400 kV (Blecaute Térreo)]].
-- [ ] **O que encontram:** Telemetria de testes frustrados tentando emular a onda bioelétrica do Vigilante Secundário.
+- [ ] **Módulos de Itens e Handouts:** [[Capacitor Sônico-Elétrico Portátil]] | [[Banco de Capacitores 400 kV (Blecaute Térreo)]] | [[DOC-RX-09 - Logs de Ensaios de Replicação de Poderes|DOC-RX-09]] | [[DOC-RX-10 - Projeto Martelo (Tentativa Fracassada de Replicação do Mjolnir)|DOC-RX-10]].
+- [ ] **O que encontram:** Logs de **Rick Mason** sobre testes de replicação de poderes (heróis e vilões) e o relatório patético da tentativa fracassada de copiar o **Mjolnir do Thor**.
 
 #### [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]] ([[tabuleiro_galpao09_t06.jpg|Tabuleiro]])
 - [ ] **Inimigos e Fichas:** Ponto final da ronda dos 2× Guardas Táticos do térreo ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
