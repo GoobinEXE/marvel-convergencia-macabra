@@ -17,7 +17,18 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 
 ---
 
-## 1. Critério de catalogação da Estação 3B
+## Versão resumida para mesa (Leitura rápida)
+
+> [!summary] Handout rápido — O que importa para a história
+> * **Coleta clandestina em Nova York:** Equipes terceirizadas da Roxxon disfarçadas de manutenção elétrica recolhem destroços e amostras orgânicas em até `22 minutos` após batalhas urbanas, antes da polícia ou da Controle de Danos.
+> * **Triagem negativa de 17 vetores vilanescos:** Todos os alvos catalogados falharam para uso energético industrial: **Electro** depende da rede externa; **Duende Verde**, **Duende Macabro**, **Carnificina** e **Lagarto** colapsam mentalmente; **Escorpião** provou que combinar mutagênese química com simbionte acelera a degeneração psiquiátrica; **Shocker**, **Abutre** e **Consertador** dependem de baterias comuns; **Mysterio** é fraude óptica; e **Senhor Negativo** (que gerou o **Antivenom**) não pôde ser replicado.
+> * **Rivalidade e destino real do projeto:** A **A.I.M.** também disputa os mesmos destroços de **Electro**, **Venom** e do **Vigilante Aracnídeo Secundário**. No memorando final, a gerência encerra novas verbas para compostos de terceiros no térreo e confirma que **a solução energética definitiva já opera nos andares superiores**.
+
+---
+
+## Documento integral (Consulta técnica completa)
+
+### 1. Critério de catalogação da Estação 3B
 
 A Estação 3B mantém o arquivo estruturado de incidentes envolvendo criminosos aprimorados, cientistas dissidentes e ameaças biológicas na região de Nova York. O acervo não tem finalidade policial; ele existe para responder a três perguntas práticas da engenharia energética da Roxxon:
 
@@ -27,7 +38,7 @@ A Estação 3B mantém o arquivo estruturado de incidentes envolvendo criminosos
 
 ---
 
-## 2. Matriz consolidada de vilões e incidentes analisados
+### 2. Matriz consolidada de vilões e incidentes analisados
 
 | Indivíduo / Organização | Situação / Incidente de referência em NY | Classificação do mecanismo | Parecer técnico da Divisão de Bioenergia (Roxxon) |
 | :--- | :--- | :--- | :--- |
@@ -52,7 +63,7 @@ A Estação 3B mantém o arquivo estruturado de incidentes envolvendo criminosos
 
 ---
 
-## 3. Notas de campo da equipe de coleta clandestina (Anexo logístico)
+### 3. Notas de campo da equipe de coleta clandestina (Anexo logístico)
 
 As anotações abaixo acompanham as etiquetas da Câmara Criogênica (Sala T-04) e resumem o protocolo de recolhimento da Roxxon após batalhas em Nova York:
 

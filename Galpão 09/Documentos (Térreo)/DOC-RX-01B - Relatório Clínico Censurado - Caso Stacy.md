@@ -22,7 +22,19 @@ classificacao: RESTRITO — ANEXO CLÍNICO CENSURADO (NÍVEL ÔMEGA-2)
 
 ---
 
-## 1. Finalidade do relatório na Sala T-02
+## Versão resumida para mesa (Leitura rápida)
+
+> [!summary] Handout rápido — O que importa para a história
+> * **Paciente censurado (`████████ Stacy`):** Jovem com envelhecimento celular acelerado cujo prenome foi tarjado em todas as cópias por ordem do Departamento Jurídico no 2º andar (**Sala E-02**).
+> * **Por que usou o Soro do Duende:** A rede de **Norman Osborn** o convenceu de dois pontos ao mesmo tempo: que só uma dose integral do soro frearia sua degeneração letal e que o **Homem-Aranha original** causou a morte de **Gwendolyne Stacy**, alimentando rancor e busca por força para caçá-lo.
+> * **Resultado clínico:** Após acessar um depósito secreto da Oscorp e injetar o soro, o colapso celular parou, mas surgiram psicose severa e delírios; ele atuou brevemente sob a alcunha de **Duende Cinza**, sofreu trauma craniano com amnésia dissociativa e desapareceu dos registros.
+> * **Relevância para a investigação:** Sustenta a proibição `CR-088` contra replicar a fórmula integral, prova que trauma emocional intenso somado à adrenalina multiplica a descarga energética (base do `Composto G-IX` em [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]) e aponta para a censura ativa da **Sala E-02** ([[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]]) sobre o sobrenome **Stacy**.
+
+---
+
+## Documento integral (Consulta técnica completa)
+
+### 1. Finalidade do relatório na Sala T-02
 
 O presente estudo de caso documenta a administração voluntária do **Soro do Duende** por um receptor secundário jovem (`Stacy`), fora da linhagem direta de executivos da Oscorp. O prontuário foi reconstituído pela equipe da Sala T-02 a partir de registros hospitalares vazados, fragmentos periciais de polícia e documentação clínica antiga obtida de ex-fornecedores da Oscorp.
 
@@ -30,29 +42,29 @@ Diferente dos registros clássicos de **Norman Osborn** (Duende Verde) e **Roder
 
 ---
 
-## 2. Motivos documentados para o uso do Soro do Duende por Stacy
+### 2. Motivos documentados para o uso do Soro do Duende por Stacy
 
 A reconstrução forense e os relatórios psiquiátricos pós-incidente apontam **três fatores convergentes** que levaram `Stacy` a ingerir ou injetar uma dose integral da Fórmula do Duende, apesar dos riscos amplamente conhecidos do agente:
 
-### 2.1 Motivo biológico primário: interrupção de degeneração celular acelerada
+#### 2.1 Motivo biológico primário: interrupção de degeneração celular acelerada
 
 Os exames hematológicos prévios ao incidente revelam que `Stacy` sofria de uma anomalia genética grave caracterizada por **envelhecimento somático acelerado** e **instabilidade telomérica severa**. O metabolismo do sujeito operava em taxa anormalmente elevada desde a adolescência precoce, produzindo crises recorrentes de cefaleia intensa, falência muscular progressiva e degradação celular com prognóstico letal em curto prazo.
 
 De acordo com notas clínicas recuperadas de um laboratório oculto associado à antiga rede de **Norman Osborn**, `Stacy` recebeu instruções técnicas indicando que sua biologia já carregava marcadores compatíveis com o composto original da Oscorp e que **apenas uma dose integral do Soro do Duende conseguiria estabilizar a cascata degenerativa e impedir a falência orgânica iminente**. O uso do soro teve, portanto, caráter inicial de intervenção de sobrevivência desesperada.
 
-### 2.2 Motivo psicológico: condicionamento por Norman Osborn e rancor contra o Vigilante Primário
+#### 2.2 Motivo psicológico: condicionamento por Norman Osborn e rancor contra o Vigilante Primário
 
 A investigação apurou que a decisão clínica de `Stacy` esteve indissociavelmente ligada a uma campanha de manipulação conduzida por **Norman Osborn**. Registros de comunicações interceptadas e anotações recuperadas no esconderijo utilizado pelo sujeito indicam que `Stacy` foi criado sob forte ressentimento ligado ao falecimento de **Gwendolyne Stacy**, sendo convencido de que o **Vigilante Aracnídeo Primário** (Homem-Aranha) era o culpado direto pela morte dela e pela ruína de sua família.
 
 Ao constatar que sua força natural, embora acima da média humana comum devido à herança genética anômala, era insuficiente para enfrentar um alvo super-humano em combate direto, `Stacy` aceitou o Soro do Duende com duplo propósito: **travar o colapso acelerado do próprio corpo** e **elevar sua potência física, reflexos e resistência ao patamar necessário para caçar e matar o Homem-Aranha**.
 
-### 2.3 Fator de acesso: disponibilidade de reserva oculta da Oscorp
+#### 2.3 Fator de acesso: disponibilidade de reserva oculta da Oscorp
 
 `Stacy` não sintetizou o composto por conta própria. O relatório pericial confirma que o sujeito localizou e ativou um depósito clandestino mantido por **Norman Osborn** em Nova York, contendo ampolas preservadas da Fórmula do Duende, armamento incendiário e equipamento aéreo derivado do arsenal do **Duende Verde**.
 
 ---
 
-## 3. Evolução clínica observada após a administração
+### 3. Evolução clínica observada após a administração
 
 A comparação entre o quadro pré-exposição e os relatórios de campo posteriores à injeção da fórmula em `Stacy` confirmou o padrão bifásico descrito em [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]:
 
@@ -65,7 +77,7 @@ A comparação entre o quadro pré-exposição e os relatórios de campo posteri
 
 ---
 
-## 4. Conclusões farmacológicas para a Sala T-02
+### 4. Conclusões farmacológicas para a Sala T-02
 
 O caso `████████ Stacy` consolidou três premissas técnicas aplicadas atualmente na Unidade Astoria-09:
 

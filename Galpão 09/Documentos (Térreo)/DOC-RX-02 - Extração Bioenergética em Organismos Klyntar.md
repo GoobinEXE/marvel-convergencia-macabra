@@ -20,7 +20,19 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-3
 
 ---
 
-## 1. Premissa energética da pesquisa
+## Versão resumida para mesa (Leitura rápida)
+
+> [!summary] Handout rápido — O que importa para a história
+> * **Objetivo da pesquisa:** A Roxxon tentou transformar microculturas de simbiontes **Klyntar** (**Venom** no Cilindro 01 e **Carnificina** no Cilindro 02, comparados a Toxina, Antivenom, Fundação Vida e Sleeper) em células geradoras de energia contínua.
+> * **Por que o projeto fracassou (`-31%`):** Sem hospedeiro humano vivo, o rendimento cai e os anéis de contenção gastam mais energia do que a biomassa entrega. Injetar traços de **Composto G-IX** nos Cilindros 03 e 04 gerou expansão violenta de `420%` e forçou incineração de emergência.
+> * **Vulnerabilidades táticas úteis:** Tecido Klyntar sofre retração severa sob **ultrassom de `4–8 kHz`** (travado em `6,5 kHz` na sala) e **calor intenso acima de `450 °C`**. A linhagem **Carnificina** entrega picos `2,4x` a `3,1x` maiores e tolera um pouco mais de calor, mas entra em frenesi predatório contra qualquer falha de contenção.
+> * **Ganchos com `DOC-RX-03` e andares acima:** Choques industriais de `400 kV` quase não afetaram as amostras, enquanto a bioeletricidade do **Vigilante Aracnídeo Secundário** ([[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]]) desestabiliza simbiontes `4x` a `7x` mais rápido. Com o projeto Klyntar suspenso, a diretoria concentrou recursos na fonte alternativa nos pavimentos superiores.
+
+---
+
+## Documento integral (Consulta técnica completa)
+
+### 1. Premissa energética da pesquisa
 
 A motivação original do Programa Klyntar dentro da Roxxon Energy parte de uma anomalia termodinâmica observada repetidamente em confrontos urbanos em Nova York. Organismos simbiontes classificados pela literatura exobiológica como **Klyntar** geram centenas de quilogramas de biomassa elástica, sustentam trabalho mecânico capaz de dobrar aço estrutural e regeneram lacerações severas em segundos sem consumo calórico proporcional.
 
@@ -28,7 +40,7 @@ Os cálculos de balanço de massa realizados pela equipe da Sala T-03 indicam qu
 
 ---
 
-## 2. Catálogo comparativo de simbiontes analisados
+### 2. Catálogo comparativo de simbiontes analisados
 
 Antes de aprovar os ensaios de drenagem elétrica nos cilindros da Sala T-03, a divisão compilou dados forenses, relatórios de contenção vazados e amostras residuais de onze espécimes ou linhagens Klyntar documentadas:
 
@@ -47,7 +59,7 @@ Antes de aprovar os ensaios de drenagem elétrica nos cilindros da Sala T-03, a 
 
 ---
 
-## 3. Resultados experimentais na Estação 3A (Cilindros 01 a 04)
+### 3. Resultados experimentais na Estação 3A (Cilindros 01 a 04)
 
 Os ensaios na Sala T-03 utilizaram apenas **microculturas celulares isoladas** (inferiores a `12 gramas` de massa úmida), mantidas sob anéis emissores de ultrassom travados em `6,5 kHz` e bobinas de arco térmico de emergência capazes de incinerar a câmara em `0,4 segundo`.
 
@@ -57,7 +69,7 @@ Os ensaios na Sala T-03 utilizaram apenas **microculturas celulares isoladas** (
 
 ---
 
-## 4. Limitações técnicas e conexão com o Dossiê Bioelétrico
+### 4. Limitações técnicas e conexão com o Dossiê Bioelétrico
 
 O programa de geração elétrica a partir de simbiontes alcançou um teto físico claro na Sala T-03 por três motivos documentados:
 
@@ -67,6 +79,6 @@ O programa de geração elétrica a partir de simbiontes alcançou um teto físi
 
 ---
 
-## 5. Conclusão técnica da Estação 3A
+### 5. Conclusão técnica da Estação 3A
 
 A conversão direta de organismos Klyntar em usina bioelétrica portátil permanece inviável com a tecnologia atual de contenção. Recomenda-se manter os Cilindros 01 e 02 apenas em regime de observação passiva enquanto os recursos principais de pesquisa da Sala T-03 concentram-se na investigação do mecanismo de geração autônoma descrito em [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]] e enquanto a diretoria avança com a fonte alternativa alocada nos pavimentos superiores.

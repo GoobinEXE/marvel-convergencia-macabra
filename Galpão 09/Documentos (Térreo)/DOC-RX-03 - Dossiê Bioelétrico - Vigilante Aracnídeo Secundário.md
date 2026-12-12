@@ -19,7 +19,20 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 
 ---
 
-## 1. Síntese executiva do impasse
+## Versão resumida para mesa (Leitura rápida)
+
+> [!summary] Handout rápido — O que importa para a história
+> * **O alvo (`Sujeito ARAC-02`):** O foco central do térreo é o **Vigilante Aracnídeo Secundário** (traje preto com malha vermelha), cuja identidade civil a Roxxon **desconhece totalmente**.
+> * **O que ele faz:** Gera, absorve e redireciona descargas bioelétricas intensas sem depender da rede urbana (ao contrário de **Electro**), mantendo aumento térmico abaixo de `1,8 °C`. Ele também usa camuflagem óptica e desestabiliza biomassa **Klyntar** `4x` a `7x` mais rápido que armas da Roxxon.
+> * **Impasse científico (`0%` resolvido):** Todas as hipóteses biológicas, químicas e mecânicas falharam. Os cientistas não sabem como ele alterna entre toque paralisante, pulso destrutivo e envelope luminoso sem ferir a si mesmo.
+> * **Ligação com o estudo do soro (`DOC-RX-01`):** A equipe da Sala T-02 propôs usar o **Composto G-IX** para **impulsionar** e **controlar** essas descargas bioelétricas caso obtenham amostra biológica ou captura do alvo, investigando também se há ligação entre a origem genética de `ARAC-02` e o resíduo antigo da Oscorp (`412,6 Da`, [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]).
+> * **Decisão corporativa:** Proibido tentar capturá-lo com patrulhas comuns (risco de absorver tiros de pulso). Sem amostra biológica, a diretoria redirecionou **`82%` da energia do galpão** para a operação principal nos andares acima.
+
+---
+
+## Documento integral (Consulta técnica completa)
+
+### 1. Síntese executiva do impasse
 
 Entre todos os alvos monitorados pela Divisão de Pesquisa Bioenergética da Roxxon na região metropolitana de Nova York, o **Sujeito ARAC-02** constitui o único caso documentado de geração bioelétrica aparentemente autônoma, modulável e de alta densidade energética operando em um organismo humanoide de baixa massa corporal sem suporte de equipamento externo detectável.
 
@@ -27,7 +40,7 @@ Este dossiê compila dezesseis meses de telemetria passiva, coleta forense pós-
 
 ---
 
-## 2. Dados empíricos minimamente confirmados (Linha de base)
+### 2. Dados empíricos minimamente confirmados (Linha de base)
 
 Apenas quatro observações diretas sobre o fenômeno bioelétrico do `Sujeito ARAC-02` superaram o limiar de verificação instrumental da Roxxon:
 
@@ -38,7 +51,7 @@ Apenas quatro observações diretas sobre o fenômeno bioelétrico do `Sujeito A
 
 ---
 
-## 3. Hipóteses mecanicistas testadas e refutadas
+### 3. Hipóteses mecanicistas testadas e refutadas
 
 Para tentar modelar a origem da energia do `Sujeito ARAC-02`, a equipe da Sala T-03 confrontou os dados de campo com quatro modelos físicos e biológicos consolidados. Todos os quatro falharam em explicar o fenômeno completo:
 
@@ -47,11 +60,11 @@ Para tentar modelar a origem da energia do `Sujeito ARAC-02`, a equipe da Sala T
 | **H1. Órgão eletrócito modificado** | Peixe-elétrico (*Electrophorus electricus*). | Exige empilhamento de milhares de células eletrócitas ocupando ~70–80% da massa corporal para gerar ~800 V a 1 A por milissegundos. | Fotogrametria estima massa corporal entre `65 kg` e `72 kg`, com alta elasticidade muscular e nenhuma hipertrofia volumétrica compatível com órgão eletrócito capaz de arcos de dezenas de quilovolts. | **REFUTADA** |
 | **H2. Capacitor biológico de carga externa** | **Electro** (Max Dillon — ver [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões\|DOC-RX-04]]). | O alvo esgota a reserva após rajadas intensas e precisa drenar linhas de transmissão, geradores ou baterias próximas para operar. | `ARAC-02` dispara rajadas em ambientes isolados sem queda detectada na rede elétrica local; porém também absorveu carga externa em dois incidentes da Roxxon. O comportamento híbrido não corresponde ao modelo Dillon. | **INCOMPATÍVEL** |
 | **H3. Transdutor ou bateria oculta no traje** | **Shocker** (Herman Schultz) e **Abutre** (Adrian Toomes). | Presença de assinatura térmica localizada de baterias, vazamento de radiofrequência (RF), blindagem dielétrica espessa ou fragmentos piezoelétricos pós-combate. | Varreduras infravermelhas não detectam bolsões de calor de acumuladores no traje fino; espectroscopia de fios de teia carbonizados não encontra resíduo metálico condutor obrigatório; a descarga atravessa contato direto sem arco de retorno no usuário. | **REFUTADA** |
-| **H4. Hidrólise acelerada de ATP / glicogênio** | Metabolismo aeróbico e anaeróbico humano extremo (comparado à **Fórmula Goblin**, Sala T-02). | Gerar pulsos repetidos na faixa de `15 kJ` a `80 kJ` por via metabólica química exigiria consumo calórico de dezenas de milhares de quilocalorias por minuto e elevaria a temperatura central acima de `43 °C` (morte por desnaturação proteica). | Imagens térmicas de campo captaram aumento superficial médio inferior a `1,8 °C` durante descargas contínuas, sem sinais de hiperventilação extrema ou colapso hipoglicêmico imediato. | **PARADOXO ABERTO** |
+| **H4. Hidrólise acelerada de ATP / glicogênio** | Metabolismo aeróbico e anaeróbico humano extremo (comparado à **Fórmula Goblin**, Sala T-02 — [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin\|DOC-RX-01]]). | Gerar pulsos repetidos na faixa de `15 kJ` a `80 kJ` por via metabólica química exigiria consumo calórico de dezenas de milhares de quilocalorias por minuto e elevaria a temperatura central acima de `43 °C` (morte por desnaturação proteica). | Imagens térmicas de campo captaram aumento superficial médio inferior a `1,8 °C` durante descargas contínuas, sem sinais de hiperventilação extrema ou colapso hipoglicêmico imediato. | **PARADOXO ABERTO** |
 
 ---
 
-## 4. O paradoxo da modulação seletiva de forma de onda
+### 4. O paradoxo da modulação seletiva de forma de onda
 
 Na Câmara de Banco de Provas (Sala T-05), o obstáculo técnico central reside na **seletividade física da descarga**, acima da própria potência bruta. Em engenharia elétrica convencional, uma corrente com tensão suficiente para romper blindagem de polímero tático e sobrecarregar transformadores produz efeito Joule severo (calor extremo, queimaduras de terceiro grau e carbonização tecidual em alvos orgânicos).
 
@@ -65,39 +78,39 @@ Nenhum circuito montado na Sala T-05 conseguiu alternar entre neuromodulação n
 
 ---
 
-## 5. Catálogo de questões técnicas em aberto (Lacunas críticas)
+### 5. Catálogo de questões técnicas em aberto (Lacunas críticas)
 
 A diretoria científica determinou que nenhuma nova tentativa de modelagem mecânica seja financiada até que a equipe obtenha dados capazes de responder às quatorze lacunas prioritárias listadas abaixo.
 
-### Eixo A — Origem e mecanismo de geração energética
+#### Eixo A — Origem e mecanismo de geração energética
 
 1. **Qual é a fonte primária de energia?** Se a hidrólise de ATP não explica o balanço energético sem hipertermia fatal (Hipótese H4), a energia provém de uma via bioquímica não catalogada, de conversão direta de massa celular, ou o organismo do `Sujeito ARAC-02` opera como transdutor de um campo ambiental ou extradimensional ainda invisível aos sensores da Roxxon?
 2. **Existe limite de carga ou fadiga fisiológica mensurável?** Os registros de campo mostram variação ampla no número de descargas por confronto. Qual é o teto real de descarga contínua antes de exaustão metabólica, síncope ou falha celular?
 3. **Como ocorre a conversão bidirecional (geração versus absorção)?** Quando o sujeito absorve energia de um reator ou rede externa da Roxxon, onde essa carga fica armazenada durante os segundos que antecedem a liberação? Existe um reservatório intracelular ou um campo eletrostático confinado na epiderme?
 4. **Por que não há interferência eletromagnética constante em repouso?** Equipamentos capazes de armazenar dezenas de quilojoules geram campos residuais detectáveis à distância. Passagens do `Sujeito ARAC-02` por sensores passivos em pontes e metrôs não exibem nenhum ruído elétrico fora do instante exato da descarga.
 
-### Eixo B — Termodinâmica e proteção biológica interna
+#### Eixo B — Termodinâmica e proteção biológica interna
 
 5. **Onde ocorre a dissipação de entropia e calor residual?** A segunda lei da termodinâmica exige perda térmica durante qualquer conversão energética real. Por que a câmera térmica registra variação inferior a `1,8 °C` na superfície do traje durante picos estimados em dezenas de quilowatts?
 6. **O que protege o miocárdio e o sistema nervoso central do próprio sujeito?** Correntes alternadas ou pulsadas acima de `100 mA` através do tórax induzem fibrilação ventricular em humanos comuns. As membranas celulares do `Sujeito ARAC-02` possuem rigidez dielétrica alterada, bainhas de mielina anômalas ou isolamento seletivo de condução?
 7. **Por que a corrente não escapa imediatamente para estruturas metálicas aterradas?** Em diversos registros, o sujeito permanece agarrado a vigas de aço aterradas enquanto acumula carga visível nas mãos sem descarregar prematuramente no metal sob seus pés.
 
-### Eixo C — Seletividade, espectro e interação com Klyntar
+#### Eixo C — Seletividade, espectro e interação com Klyntar
 
 8. **A emissão é puramente eletromagnética?** A persistência espacial do envelope luminoso e o padrão de dano estrelado encontrado na chapa de blindagem da Sala T-05 sugerem possibilidade de plasma de baixa temperatura ou componente bioenergético não-eletromagnético (semelhante em natureza anômala, embora distinto em espectro, às emissões foto-escuras documentadas em **Senhor Negativo**, Martin Li). Os espectrômetros ópticos da Roxxon ainda não captaram uma linha de emissão limpa devido à saturação dos sensores.
 9. **Qual frequência ou assinatura bioelétrica explica o colapso acelerado de organismos Klyntar?** Na Estação 3A ([[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar]]), pulsos de `400 kV` mal retraíram a amostra `KLY-V01`. Em campo, descargas de aparente menor dissipação térmica do `Sujeito ARAC-02` rompem rapidamente a coesão celular de simbiontes e induzem separação forçada de hospedeiros. Trata-se de ressonância específica na frequência neural Klyntar ou de interferência direta na ligação química hospedeiro-simbionte?
 10. **Como os fios de teia sintética conduzem o pulso sem fusão instantânea?** A análise dos fragmentos vitrificados (`LOTE-ARA-02`) mostra polímero orgânico isolante em estado normal. O sujeito induz ionização superficial ao longo do fio ou altera a composição do polímero no momento do disparo?
 
-### Eixo D — Taxonomia biológica e camuflagem óptica
+#### Eixo D — Taxonomia biológica, camuflagem e protocolo `G-IX`
 
-11. **Qual é a relação etiológica entre o Vigilante Primário e o `Sujeito ARAC-02`?** O `Vigilante Aracnídeo Primário` (traje vermelho e azul), monitorado há anos em Nova York, jamais exibiu emissão bioelétrica endógena nem camuflagem óptica. O `Sujeito ARAC-02` deriva de uma cepa mutagênica distinta (possivelmente oriunda de pesquisa genética paralela não documentada da Oscorp), de portabilidade simultânea do Gene-X mutante ou de uma anomalia bioenergética autônoma?
+11. **Qual é a relação etiológica entre o Vigilante Primário e o `Sujeito ARAC-02`?** O `Vigilante Aracnídeo Primário` (traje vermelho e azul), monitorado há anos em Nova York, jamais exibiu emissão bioelétrica endógena nem camuflagem óptica. O `Sujeito ARAC-02` deriva de uma cepa mutagênica distinta (possivelmente oriunda de pesquisa genética paralela não documentada da Oscorp, com eventual sobreposição molecular frente ao pico anômalo de `412,6 Da` de `LOTE-GBL-08` em [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]), de portabilidade simultânea do Gene-X mutante ou de uma anomalia bioenergética autônoma?
 12. **A camuflagem óptica utiliza o mesmo substrato energético das descargas?** A ocultação no espectro visível exige manipulação coordenada da reflexão luminosa na epiderme e no tecido do traje, ou curvatura localizada de luz. Ainda não sabemos se o consumo energético da camuflagem compete com a reserva das descargas bioelétricas ou opera por via fisiológica independente.
 13. **O fenômeno bioelétrico guarda algum parentesco espectral com assinaturas de Classe Nexus?** Nota confidencial da chefia da Unidade Astoria-09 solicitou comparação de harmônicos entre os sensores EMI do `Sujeito ARAC-02` e os picos detectados no projeto dos andares superiores. Os resultados preliminares foram inconclusivos por falta de amostra biológica direta do `Sujeito ARAC-02`.
-14. **Existe alguma vulnerabilidade reprodutível para contenção não-letal em campo?** Gaiolas de Faraday móveis, malhas de aterramento rápido, munição de polímero não-condutor e sedativos derivados da Sala T-02 (`Composto G-IX`) permanecem sem validação prática contra o alvo.
+14. **O `Composto G-IX` (Sala T-02) consegue modular, impulsionar ou conter o alvo?** Gaiolas de Faraday móveis, malhas de aterramento rápido e munição de polímero não-condutor permanecem sem validação prática contra o alvo. Em paralelo, a proposta final da Sala T-02 ([[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]], Nota de Rodapé `[1]`) permanece em aberto: microdoses do derivado adrenérgico **Composto G-IX** conseguiriam impulsionar a saída energética de `ARAC-02` e controlar externamente a troca entre seus três regimes de descarga, ou provocariam sobrecarga térmica e perda do isolamento dielétrico do sujeito?
 
 ---
 
-## 6. Diretriz operacional provisória da Estação 3C
+### 6. Diretriz operacional provisória da Estação 3C
 
 Diante do índice nulo de resolução mecanística (`0%`), o protocolo da Unidade Astoria-09 estabelece as seguintes determinações imediatas:
 

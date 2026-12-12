@@ -21,7 +21,19 @@ classificacao: RESTRITO — CONSELHO EXECUTIVO (NÍVEL ÔMEGA-4)
 
 ---
 
-## 1. Resumo executivo da descoberta
+## Versão resumida para mesa (Leitura rápida)
+
+> [!summary] Handout rápido — O que importa para a história
+> * **Descoberta do Evento Ponte (morte de Gwen Stacy):** Registros antigos da Roxxon detectaram um pulso não-eletromagnético de `0,42 s` (`4,8` a `6,2 GJ`, desvio de relógio atômico de `11 ns` na `Banda R-616`) no instante exato da morte de **Gwendolyne "Gwen" Stacy** na ponte, classificando o evento como um **Ponto Nexus transitório**.
+> * **O `Ativo NX-01` (`98,4%` de equivalência):** Um organismo vivo de baixa massa corporal mantido sob custódia no complexo emite continuamente a **mesma energia (`Banda R-616`)** com superávit líquido acima de **`+640%`**, superando os impasses do térreo (`DOC-RX-02` e `DOC-RX-03`). Acima de `70%` de drenagem, o campo gera oscilações espaciais locais.
+> * **Uso do `Composto G-IX` e prioridade do prédio:** Microdoses do modulador da Sala T-02 ([[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]) elevam em **`+210%`** a emissão do `Ativo NX-01` sob estresse controlado, justificando a tubulação enviada aos andares acima e a realocação de **`82%` da energia do galpão**.
+> * **Nota administrativa (família Stacy) e urgência:** A auditoria sobre Gwen Stacy encontrou dois registros civis inativos ligados a antigas cláusulas de sigilo da Oscorp em nome de **Gabriel Stacy** e **Sarah Stacy**, removidos da pesquisa por orientação jurídica ([[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]]). O Conselho ordenou concluir os **três selos de contenção** ainda nesta madrugada para baixar o ativo ao subsolo.
+
+---
+
+## Documento integral (Consulta técnica completa)
+
+### 1. Resumo executivo da descoberta
 
 Durante os últimos três anos, a Divisão de Pesquisa Bioenergética no térreo da Unidade Astoria-09 (Salas T-02 e T-03) avaliou vetores químicos, simbiontes Klyntar (`DOC-RX-02`) e fenômenos bioelétricos urbanos (`DOC-RX-03`) em busca de uma fonte de alta densidade capaz de sustentar a nova geração de armamento estratégico financiada sob a rubrica pública *"Energia Limpa"*. Todas as linhas experimentais do térreo atingiram limites severos de rendimento, contenção ou modelagem.
 
@@ -31,7 +43,7 @@ A análise espectral comprovou uma **correspondência de 98,4%** entre a energia
 
 ---
 
-## 2. Revisão forense do Evento Ponte (Óbito de Gwendolyne Stacy)
+### 2. Revisão forense do Evento Ponte (Óbito de Gwendolyne Stacy)
 
 Na noite do antigo confronto envolvendo o **Duende Verde** e o **Vigilante Aracnídeo Primário** em uma ponte de Nova York, três estações de monitoramento eletromagnético e sísmico operadas por subsidiárias da Roxxon no East River e em Manhattan captaram um fenômeno que na época foi descartado como erro de calibração instrumental.
 
@@ -44,7 +56,7 @@ A reanálise dos dados brutos arquivados revelou quatro parâmetros anômalos si
 
 ---
 
-## 3. Comparação técnica: Evento Ponte (Gwen Stacy) vs. Ativo NX-01
+### 3. Comparação técnica: Evento Ponte (Gwen Stacy) vs. Ativo NX-01
 
 Quando a Divisão de Operações Especiais transferiu o **`Ativo NX-01`** para contenção isolada e iniciou os primeiros ciclos de medição sob estresse controlado, os espectrômetros da Roxxon dispararam um alerta automático de correspondência histórica contra o arquivo do Evento Ponte.
 
@@ -58,7 +70,7 @@ Quando a Divisão de Operações Especiais transferiu o **`Ativo NX-01`** para c
 
 ---
 
-## 4. Motivo da superioridade estratégica sobre os projetos do térreo
+### 4. Motivo da superioridade estratégica sobre os projetos do térreo
 
 A diretoria comparou o rendimento projetado da energia Nexus com os relatórios recebidos das Salas T-02 e T-03:
 
@@ -68,7 +80,7 @@ A diretoria comparou o rendimento projetado da energia Nexus com os relatórios 
 
 ---
 
-## 5. Nota administrativa sobre o levantamento documental colateral (Anexo de conformidade)
+### 5. Nota administrativa sobre o levantamento documental colateral (Anexo de conformidade)
 
 Durante a auditoria retrospectiva do Evento Ponte, a consultoria jurídica da Sala E-02 solicitou verificação padrão de prontuários civis e médicos associados ao núcleo familiar de **Gwendolyne Stacy**, para descartar eventuais ocorrências secundárias de ressonância biológica ou passivos litigiosos herdados de registros da Oscorp.
 
@@ -76,7 +88,7 @@ O levantamento identificou referências arquivadas a dois indivíduos vinculados
 
 ---
 
-## 6. Decisão do Conselho Executivo
+### 6. Decisão do Conselho Executivo
 
 1. **Aprovação de transferência total de prioridade:** Confirmar a alocação de `82%` da potência elétrica do Galpão Logístico 09 e da linha pressurizada de `Composto G-IX` para a estabilização e drenagem do **`Ativo NX-01`**.
 2. **Blindagem informacional máxima:** Nenhum relatório contábil, parecer municipal ou comunicado interno fora da Sala E-03 e da Diretoria Regional (Sala E-06) pode correlacionar o orçamento da fachada *"Energia Limpa"* com a `Banda R-616` ou com o `Ativo NX-01`.

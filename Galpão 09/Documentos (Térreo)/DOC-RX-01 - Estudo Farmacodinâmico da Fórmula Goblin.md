@@ -20,17 +20,29 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 
 ---
 
-## 1. Objeto da pesquisa e diretriz expressa de não replicação
+## Versão resumida para mesa (Leitura rápida)
+
+> [!summary] Handout rápido — O que importa para a história
+> * **Soro proibido (`CR-088`):** A Roxxon estuda o **Soro do Duende Verde** usando apenas resíduo forense (`LOTE-GBL-08`). A diretoria proíbe recriar a fórmula original por causa da psicose irreversível de **Norman Osborn** e da instabilidade do **Duende Macabro** (ver anexo clínico censurado em [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]]).
+> * **O que criaram (`Composto G-IX`):** A Sala T-02 isolou um estimulante adrenal sub-limiar sem o vetor psicótico. O `G-IX` mantém o organismo em alerta extremo, eleva a taxa metabólica em até `340%` e força descargas energéticas repetidas.
+> * **Destino nos andares superiores:** O lote purificado `G-IX-04` foi conectado à bomba pressurizada da parede leste e enviado a um organismo receptor mantido acima do térreo, sem acesso ao prontuário pela equipe desta sala.
+> * **Nota de rodapé (objetivo final + gancho com `DOC-RX-03`):** O estudo do soro está entrelaçado à pesquisa do **Vigilante Aracnídeo Secundário** (`Sujeito ARAC-02`, [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]]). O objetivo final do `G-IX` é testar se o composto consegue **impulsionar** os poderes bioelétricos dele e **controlar melhor** o ritmo e a intensidade das descargas. Também há um pico químico não identificado (`412,6 Da`) no resíduo da Oscorp que levanta dúvida sobre possível origem genética ou molecular comum com `ARAC-02`.
+
+---
+
+## Documento integral (Consulta técnica completa)
+
+### 1. Objeto da pesquisa e diretriz expressa de não replicação
 
 Este relatório consolida os achados laboratoriais sobre a arquitetura molecular e o perfil farmacodinâmico do composto conhecido na literatura forense como **Soro do Duende Verde** (designação original de laboratório: *Fórmula de Aprimoramento Oscorp / Variante Goblin*).
 
 Por determinação vinculante do Comitê de Risco Técnico e Jurídico da Roxxon Energy (Resolução `CR-088`), **fica terminantemente proibida qualquer tentativa de sintetizar, reconstruir ou administrar uma réplica funcional do Soro do Duende Verde**. Os registros históricos associados ao **Duende Verde** (Norman Osborn) comprovam que a fórmula integral induz degeneração límbica irreversível, surtos paranoicos graves, megalomania violenta e colapso total da obediência operacional. Mesmo a tentativa subsequente atribuída ao **Duende Macabro** (Roderick Kingsley), que removeu parte dos subprodutos voláteis do processo original da Oscorp, preservou alterações comportamentais severas e toxicidade sistêmica incompatível com qualquer programa corporativo.
 
-O objetivo da Sala T-02 restringe-se à **análise retrospectiva e ao fracionamento conceitual** do composto. A equipe busca responder a uma única questão de interesse energético: qual cadeia específica da Fórmula do Duende Verde dispara a hiperativação imediata do sistema nervoso simpático e o salto extremo na taxa de liberação energética celular, e se essa via isolada pode ser reproduzida em dosagem sub-limiar sem os vetores mutagênicos e psiquiátricos do agente original.
+O objetivo formal da Sala T-02 restringe-se à **análise retrospectiva e ao fracionamento conceitual** do composto. A equipe busca responder a uma questão central de interesse energético: qual cadeia específica da Fórmula do Duende Verde dispara a hiperativação imediata do sistema nervoso simpático e o salto extremo na taxa de liberação energética celular, e se essa via isolada pode ser reproduzida em dosagem sub-limiar sem os vetores mutagênicos e psiquiátricos do agente original para amplificação e controle de descargas bioenergéticas.<sup>[1]</sup>
 
 ---
 
-## 2. Materiais de referência e espectroscopia residual
+### 2. Materiais de referência e espectroscopia residual
 
 A Roxxon não dispõe da patente integral nem de amostras intactas da fórmula original da Oscorp. Toda a análise da Sala T-02 apoia-se em três fontes indiretas catalogadas na Câmara Criogênica (Sala T-04):
 
@@ -40,18 +52,18 @@ A Roxxon não dispõe da patente integral nem de amostras intactas da fórmula o
 
 ---
 
-## 3. Achados farmacodinâmicos sobre o Soro do Duende Verde
+### 3. Achados farmacodinâmicos sobre o Soro do Duende Verde
 
 A comparação entre os espectros residuais de `LOTE-GBL-08` e ensaios *in vitro* em culturas neurais humanas revelou quatro propriedades distintivas do mecanismo original:
 
 * **Gatilho adrenérgico em cascata sem autorregulação:** Em fisiologia humana padrão, o eixo hipotálamo-hipófise-adrenal aciona freios inibitórios após picos prolongados de adrenalina e noradrenalina. A fração primária da Fórmula do Duende Verde bloqueia os receptores de retroalimentação negativa, mantendo a célula em estado permanente de resposta de luta ou fuga.
-* **Sobrecarga mitocondrial de curta latência:** Tecidos expostos à fração análoga `G-IX` elevam o consumo de glicose e a taxa de fosforilação oxidativa em até 340% em menos de noventa segundos, gerando calor residual mensurável e atividade bioelétrica sináptica muito acima da linha de base.
+* **Sobrecarga mitocondrial de curta latência:** Tecidos expostos à fração análoga `G-IX` elevam o consumo de glicose e a taxa de fosforilação oxidativa em até 340% em menos de noventa segundos, gerando calor residual mensurável e atividade bioelétrica sináptica muito acima da linha de base. Esse excedente térmico levantou um cruzamento direto com a Estação 3C ([[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]]): permanece sem resposta como um organismo bioelétrico de alta saída tolera picos equivalentes sem hipertermia fatal.
 * **Ruptura da barreira hematoencefálica na fórmula original:** O estudo concluiu que a psicose característica do **Duende Verde** decorre diretamente do vetor lipossolúvel que carrega o núcleo ativo até o córtex pré-frontal e a amígdala. A remoção desse vetor elimina a mutação muscular permanente e reduz o risco psicótico, porém reduz a duração do pico metabólico de horas para poucos minutos.
 * **Assinatura cromática recorrente:** Mesmo nas frações purificadas de uso estritamente analítico (`G-VII` a `G-IX`), a presença do radical quelato organometálico responsável pela estabilidade térmica confere às soluções refrigeradas a tonalidade verde-esmeralda translúcida historicamente associada aos frascos do **Duende Verde**.
 
 ---
 
-## 4. Comparação com outros agentes químicos e biológicos de vilões
+### 4. Comparação com outros agentes químicos e biológicos de vilões
 
 Para isolar por que a farmacodinâmica da Fórmula do Duende Verde produz saída metabólica mais previsível do que outras anomalias biológicas registradas em Nova York, a equipe consolidou a matriz comparativa abaixo:
 
@@ -66,12 +78,24 @@ Para isolar por que a farmacodinâmica da Fórmula do Duende Verde produz saída
 
 ---
 
-## 5. Aplicação atual do Composto G-IX e pendências
+### 5. Aplicação atual do Composto G-IX e pendências
 
-Embora a replicação do Soro do Duende Verde permaneça vetada, o derivado sub-limiar **Composto G-IX** atingiu estabilidade suficiente para uso em circuito fechado como **indutor de estresse autonômico reversível**. Quando administrado em microdoses combinadas a sedativos corticais leves, o `G-IX` mantém um organismo biológico em alerta fisiológico elevado, forçando liberações repetidas de carga energética sem induzir a transformação estrutural observada nos incidentes do Duende.
+Embora a replicação do Soro do Duende Verde permaneça vetada, o derivado sub-limiar **Composto G-IX** atingiu estabilidade suficiente para uso em circuito fechado como **indutor de estresse autonômico reversível**. Quando administrado em microdoses combinadas a sedativos corticais leves, o `G-IX` mantém um organismo biológico em alerta fisiológico elevado, forçando liberações repetidas de carga energética sem induzir a transformação estrutural observada nos incidentes do Duende.<sup>[1]</sup>
 
-### Limitações em aberto no laboratório
+#### Limitações em aberto no laboratório
 
-1. **Tolerância receptorial acelerada:** Após quatro horas de infusão contínua de `G-IX`, culturas celulares exibem dessensibilização progressiva dos receptores beta-adrenérgicos, exigindo alternância com pulsos elétricos externos para sustentar a saída energética.
-2. **Origem do catalisador original da Oscorp:** Os espectros de `LOTE-GBL-08` ainda apresentam um pico de massa anômalo em `412,6 Da` sem correspondência nos bancos de química orgânica da Roxxon. A equipe desconhece se esse pico pertence a um aditivo proprietário de Norman Osborn ou a um contaminante resultante do combate em que o fragmento foi recolhido.
+1. **Tolerância receptorial acelerada:** Após quatro horas de infusão contínua de `G-IX`, culturas celulares exibem dessensibilização progressiva dos receptores beta-adrenérgicos, exigindo alternância com pulsos elétricos externos para sustentar a saída energética. Isso deixa em aberto se o composto conseguiria manter controle contínuo sobre um emissor bioelétrico autônomo ([[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]]) sem oscilações de intensidade.
+2. **Origem do catalisador original da Oscorp:** Os espectros de `LOTE-GBL-08` ainda apresentam um pico de massa anômalo em `412,6 Da` sem correspondência nos bancos de química orgânica da Roxxon. A equipe desconhece se esse pico pertence a um aditivo proprietário de Norman Osborn, a um contaminante de combate ou a um marcador bioquímico compatível com linhagens genéticas paralelas da Oscorp investigadas na Estação 3C (ver Questão 11 em [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]]).
 3. **Encaminhamento de linha pressurizada:** Por ordem da gerência da Unidade Astoria-09, o lote purificado `G-IX-04` foi conectado diretamente à bomba dosadora da parede leste com destino aos pavimentos superiores. A equipe da Sala T-02 não recebeu acesso ao prontuário do organismo receptor alocado acima deste andar.
+
+---
+
+#### Nota de rodapé técnica `[1]` — Objetivo final do estudo (Protocolo de Acoplamento `ARAC-02`)
+
+Embora a fase atual do **Composto G-IX** atenda à demanda imediata da gerência nos pavimentos superiores, o **objetivo final aprovado para a pesquisa do soro na Sala T-02** vincula-se diretamente ao dossiê do **Vigilante Aracnídeo Secundário** (`Sujeito ARAC-02`, [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]]). Caso a Roxxon obtenha amostra biológica viável ou contenção do alvo, a diretriz da Fase II prevê aplicar frações calibradas do `G-IX` para cumprir duas metas operacionais: **impulsionar a potência das descargas bioelétricas de `ARAC-02` acima de sua linha de base natural** e **estabelecer controle fisiológico externo sobre o disparo, a cadência e a modulação dos regimes de energia**, substituindo o controle voluntário do vigilante por regulação adrenérgica previsível.
+
+O cruzamento entre a Sala T-02 e a Estação 3C (`DOC-RX-03`) mantém três perguntas experimentais prioritárias em aberto antes de qualquer ensaio:
+
+* **Gatilho simpático versus autonomia bioelétrica:** O mecanismo de geração do `Sujeito ARAC-02` responde diretamente à hiperativação adrenérgica induzida pelo `G-IX`, ou opera por uma via energética independente que ignora bloqueadores e estimulantes do sistema nervoso simpático? *(Cruzar com `DOC-RX-03`, Seção 5, Eixo A.)*
+* **Estabilidade de controle e limite térmico:** O `G-IX` gera calor metabólico mensurável em culturas comuns, enquanto `ARAC-02` descarrega dezenas de quilowatts com elevação superficial inferior a `1,8 °C`. Impulsionar os poderes dele com `G-IX` preserva esse isolamento térmico sob controle, ou rompe a proteção interna e desestabiliza os três regimes de forma de onda descritos na Estação 3C? *(Cruzar com `DOC-RX-03`, Hipótese H4 e Questão 5.)*
+* **Afinidade molecular de origem Oscorp:** O pico não identificado de `412,6 Da` presente no resíduo da Fórmula Goblin (`LOTE-GBL-08`) possui afinidade com receptores de uma cepa genética paralela da Oscorp associada ao `Sujeito ARAC-02`, o que explicaria por que o derivado do Soro do Duende foi selecionado como vetor primário de controle e amplificação? *(Cruzar com `DOC-RX-03`, Questão 11.)*

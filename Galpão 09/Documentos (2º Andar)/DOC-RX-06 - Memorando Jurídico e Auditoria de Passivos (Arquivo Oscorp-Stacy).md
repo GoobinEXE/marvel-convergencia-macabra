@@ -21,7 +21,19 @@ classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 
 ---
 
-## 1. Situação regulatória da Unidade Astoria-09 (Fachada "Energia Limpa")
+## Versão resumida para mesa (Leitura rápida)
+
+> [!summary] Handout rápido — O que importa para a história
+> * **Fachada *"Energia Limpa"* e fraude:** A licença municipal (`DOB-QNS-44910`) declara o Galpão 09 como depósito térreo vazio de painéis solares, mas esconde três lajes blindadas e desvios milionários para **armamento militar** faturados via empresas de fachada e dezessete centros de custo. Um laudo interno sobre risco de descarga térmica/elétrica nos túneis de metrô sob Astoria foi ocultado da prefeitura.
+> * **Auditoria Oscorp-Stacy:** Como o relatório Nexus ([[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]]) utiliza dados da morte de **Gwendolyne Stacy**, o Jurídico revisou passivos ligados à **Oscorp** e a **Norman Osborn**, reforçando a Resolução `CR-088` sobre compostos adrenérgicos ([[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]).
+> * **Menção burocrática aos irmãos:** A varredura localizou um fundo fiduciário encerrado e um pedido antigo bloqueado de acesso a prontuários médicos da Oscorp em nome de **Gabriel Stacy** e **Sarah Stacy**, vinculados ao espólio de **Gwen Stacy** e hoje civilmente inativos.
+> * **Ordem de sigilo:** O Jurídico proíbe reabrir consultas sobre o sobrenome **Stacy** ou cruzá-lo com litígios de **Norman Osborn** para blindar os contratos militares do **`Ativo NX-01`**, mandando trancar os anexos físicos no Arquivo Morto (**Sala E-04**) até a transferência ao bunker subterrâneo.
+
+---
+
+## Documento integral (Consulta jurídica completa)
+
+### 1. Situação regulatória da Unidade Astoria-09 (Fachada "Energia Limpa")
 
 Em cumprimento às diretrizes de proteção societária para o trimestre atual, o Departamento Jurídico consolidou os três expedientes administrativos exigidos para manter o Galpão Logístico 09 fora de inspeções municipais e federais:
 
@@ -31,11 +43,11 @@ Em cumprimento às diretrizes de proteção societária para o trimestre atual, 
 
 ---
 
-## 2. Diligência de risco corporativo: Arquivo histórico Oscorp e Espólio Stacy
+### 2. Diligência de risco corporativo: Arquivo histórico Oscorp e Espólio Stacy
 
 Por solicitação da Diretoria de Projetos Estratégicos (Sala E-03), que utilizou registros históricos do **Evento Ponte** na modelagem energética do relatório `RX-EXEC-NY-0904-NX` ([[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]]), esta gerência executou uma varredura legal de rotina sobre documentos antigos ligados à **Oscorp Industries** e ao espólio de **Gwendolyne Stacy**, visando medir eventual exposição judicial caso os arquivos da Roxxon sejam auditados externamente.
 
-### Resumo dos itens localizados em cartórios e bases privadas
+#### Resumo dos itens localizados em cartórios e bases privadas
 
 | Código de anexo | Origem do registro | Síntese administrativa verificada | Ação recomendada pelo Compliance |
 | :--- | :--- | :--- | :--- |
@@ -46,7 +58,7 @@ Por solicitação da Diretoria de Projetos Estratégicos (Sala E-03), que utiliz
 
 ---
 
-## 3. Parecer conclusivo da Gerência Jurídica
+### 3. Parecer conclusivo da Gerência Jurídica
 
 Do ponto de vista estritamente legal e patrimonial, os registros referentes a **Gabriel Stacy** e **Sarah Stacy** não configuram ameaça societária nem reivindicação ativa contra a Roxxon Energy, pois pertencem exclusivamente a passivos encerrados da esfera Oscorp/Osborn.
 
