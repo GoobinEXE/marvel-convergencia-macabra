@@ -21,7 +21,7 @@ proxima_sala: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
   - [ ] [[Bomba Dosadora e Ampolas (Composto G-IX)]]
   - [ ] [[Granada Química de Composto G-IX (T-02)]] *(1× unidade única — dispositivo de teste pressurizado pronto para arremesso)*
 - [ ] **Handouts na Sala:**
-  - [ ] [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] (sobre a bancada)
+  - [x] [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] (sobre a bancada)
   - [ ] [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] (gaveta clínica trancada, `Logic`/`Vigilance TN 14`)
 
 > [!quote] Para ler aos jogadores (entrando na Sala T-02)
