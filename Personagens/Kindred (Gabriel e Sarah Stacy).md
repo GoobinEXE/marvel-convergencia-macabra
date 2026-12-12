@@ -34,14 +34,14 @@ Embora compartilhem exatamente os mesmos poderes infernais (derivados do pacto c
 ## Ficha Homebrew Pronta para Combate (d616 — Rank 5)
 *(Baseada no perfil oficial do Spider-Verse Expansion, calibrada para Rank 5 com 25 pontos de atributo e multiplicador base ×5. Formas humanas em [[Gabriel Stacy (Forma Base)]] e [[Sarah Stacy (Forma Base)]].)*
 
-| Atributo | Valor | Defesa |
-| :--- | :---: | :---: |
-| **Melee** | **4** | 14 |
-| **Agility** | **4** | 14 |
-| **Resilience** | **4** | 14 |
-| **Vigilance** | **4** | 14 |
-| **Ego** | **6** | 16 |
-| **Logic** | **3** | 13 |
+| Atributo       | Valor | Defesa |
+| :------------- | :---: | :----: |
+| **Melee**      | **4** |   14   |
+| **Agility**    | **4** |   14   |
+| **Resilience** | **4** |   14   |
+| **Vigilance**  | **4** |   14   |
+| **Ego**        | **6** |   16   |
+| **Logic**      | **3** |   13   |
 
 * **Health:** 120 | **Focus:** 120 | **Iniciativa:** +4
 * **Velocidade:** Run 6 espaços | **Shadow-Step / Teleport 1** (entre os corpos dos gêmeos ou sombras)
