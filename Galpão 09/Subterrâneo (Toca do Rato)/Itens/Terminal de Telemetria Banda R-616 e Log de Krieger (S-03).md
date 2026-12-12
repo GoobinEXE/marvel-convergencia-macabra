@@ -32,9 +32,9 @@ estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Contr
 >   `REMETENTE: S. KRIEGER | DESTINATÁRIO: NORMAN OSBORN`
 >   *Anexo:* Coordenadas exatas da Ala C-04 (Astoria) e os três picos harmônicos da `Banda R-616` em operação nesta madrugada (sinal atravessa a blindagem de chumbo).
 > * **Protocolo de Emergência — 3 Selos da Sala-Contêiner:**
->   1. **Selo 1 (Energia):** Corte da malha de supressão elétrica (`Logic`).
->   2. **Selo 2 (Biometria):** Burlar leitor (`Logic`) ou acalmar a criança pelo interfone (`Ego`, abaixo de `105 bpm`).
->   3. **Selo 3 (Contenção Física):** Alívio dos pinos pneumáticos (`Logic`, telecinese ou manobra controlada).
+>   1. **Selo 1 (Energia):** Corte da malha de supressão elétrica.
+>   2. **Selo 2 (Biometria):** Burlar leitor ou acalmar a criança pelo interfone (abaixo de `105 bpm`).
+>   3. **Selo 3 (Contenção Física):** Alívio dos pinos pneumáticos por comando no painel ou manobra controlada.
 
 ---
 

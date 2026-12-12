@@ -8,7 +8,7 @@ formato: mensagens de celular (imagem) e bilhete manuscrito
 # S02-D — Celular de Cheese e Bilhete da Mãe
 
 > [!info] Para o Mestre
-> **Onde está:** no bolso do jaleco, no silencioso, com o bilhete dobrado dentro da capinha. Cheese mostra se confiar. Depois da morte dele, a tela acende no chão e qualquer herói pega sem teste. Senha: `BRIE`.
+> **Onde está:** no bolso do jaleco que ficou na cadeira, com a tela destravada e o bilhete dobrado dentro da capinha. Sem teste.
 > **Fecha:** quem é a visita de todas as noites na UTI, o que a filha tem a ver com os monitores, e dá à mãe uma voz na mesa.
 > **Sinal:** as mensagens chegaram **antes** de ele descer. No subsolo nada entra nem sai.
 
@@ -49,7 +49,7 @@ Papel de bloco com um ímã em forma de queijo ainda grudado, gasto de tanto ser
 > *E fala pra Brie que, se o barulho da rua incomodar, é só fechar o olho e contar queijo que a mamãe já chega.*
 > *Já tô chegando. — Nǎi"*
 
-**Na mesa:** se um herói **ler o bilhete pelo interfone** (ou se abaixar e disser a ela o que a mãe escreveu), Brie vai para baixo de `105 bpm` **sem teste**, uma única vez. Vale como carta na manga para o **Selo 2** no [[Ato 2 - O Impasse no Contêiner|Ato 2]].
+**Na mesa:** se um herói **ler o bilhete para Brie pelo alto-falante do contêiner** (ou se abaixar e disser a ela o que a mãe escreveu), ela vai para baixo de `105 bpm` **sem teste**, uma única vez. Vale como carta na manga para o **Selo 2** no [[Ato 2 - O Impasse no Contêiner|Ato 2]].
 
 ---
 

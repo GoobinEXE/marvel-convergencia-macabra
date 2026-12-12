@@ -53,16 +53,16 @@ Embora compartilhem exatamente os mesmos poderes infernais (derivados do pacto c
 ### Poderes de Combate Principais
 * **Discipline 2 (+2 dano Ego):** Rajadas infernais e golpes espectrais causam `(dM × 7) + 6` de dano.
 * **Enxame de Centopeias Demoníacas (Área / Controle — 10 Focus):** Preenche uma área de 2 espaços ao redor do contêiner; heróis que entrarem ou começarem o turno ali fazem teste de *Agility* TN **15** ou ficam imobilizados até gastar 1 ação padrão para se libertar.
-* **Bandagens Espectrais (Telekinetic Grab):** Alcance de 8 espaços; ataca *Ego* contra *Melee Defense* para agarrar e afastar um herói que esteja destravando os selos do contêiner.
+* **Bandagens Espectrais (Telekinetic Grab):** Alcance de 8 espaços; ataca *Ego* contra *Melee Defense* para agarrar e afastar um herói que esteja protegendo Brie.
 * **Visões de Culpa (Illusion / Fear — 5 Focus):** Alvo único a até 10 espaços; ataque de *Ego* contra *Ego Defense* que aplica *Trouble* nas ações do alvo até o fim do próximo turno.
 * **Dualidade dos Gêmeos (Ação de Chefe):** Pode usar sua reação para trocar de posição com o outro gêmeo no campo de batalha, evitando ficar cercado.
 * **Infecção por Centopeia (Controle Mental — 15 Focus):** Pode tentar implantar uma centopeia demoníaca em um aliado/NPC ou capanga próximo (ataque *Ego* vs *Ego Defense*; em caso de sucesso, o alvo age sob controle de Kindred por 1 rodada).
 
 ### As 3 Fases de Atuação na Campanha
-1. **Fase 1 — Kindred Furtivo (Início do Ato 2):** Apenas um dos gêmeos se manifesta por vez, atacando com terror psicológico e projeções sombrias para parecer uma entidade onipresente.
-2. **Fase 2 — Kindred "Chefe de Fase" (Meio do Ato 2):** Usa enxames de centopeias para controlar capangas caídos da Roxxon ou tentar possuir alvos próximos ao contêiner.
+1. **Fase 1 — Presságios (Ato 2, nos selos):** ninguém aparece; só centopeias e duas vozes de lados opostos.
+2. **Fase 2 — Abertura do Cofre (fim do Ato 2, cena fixa):** os dois surgem. Sarah ajuda o Duende a prender o grupo; Gabriel abre o cofre. Se o grupo abriu, eles aparecem no mesmo instante.
 3. **Fase 3 — Kindred Duplo (Ato 3):** Ambos aparecem juntos no mesmo campo de batalha, revelando a duplicidade para sobrecarregar os heróis com ataques coordenados. *(Se o vínculo infernal for quebrado no desfecho, ambos se desintegram definitivamente).*
 
 ## Cenas em que Aparece
-* [[Ato 2 - O Impasse no Contêiner]] (entra na Rodada 1 bloqueando o acesso ao contêiner)
+* [[Ato 2 - O Impasse no Contêiner]] (aparece na abertura do cofre)
 * [[Ato 3 - Colapso Dimensional]] (luta final enquanto o mapa colapsa)

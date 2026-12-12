@@ -8,7 +8,9 @@ Uso, na raiz do cofre:
 Cada imagem sai em Imagens/Handouts/h_<chave>.png. O texto é o bloco de citação
 da seção indicada na tabela HANDOUTS: edite a nota e rode de novo.
 Precisa de um Chrome ou Chromium instalado (o do Flatpak serve).
+A letra de mão é a Caveat (SIL Open Font License), em ferramentas/handouts/fontes/.
 """
+import base64
 import html
 import re
 import shutil
@@ -20,6 +22,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2]
 SAIDA = RAIZ / "Imagens" / "Handouts"
 BUILD = Path(__file__).resolve().parent / ".build"
+FONTE_MAO = Path(__file__).resolve().parent / "fontes" / "Caveat[wght].ttf"
 ESCALA = 1.5
 
 T = "Galpão 09/Documentos (Térreo)/"
@@ -83,6 +86,7 @@ HANDOUTS = {
     "monitor-s02": (IS + "Console de Biotelemetria e Interfone de Brie (S-02).md", r"O que aparece", "terminal", "ESTAÇÃO S-02 — biotelemetria"),
     "telemetria-s03": (IS + "Terminal de Telemetria Banda R-616 e Log de Krieger (S-03).md", r"O que aparece", "terminal", "ESTAÇÃO S-03 — banda R-616"),
 
+    "post-it": ("Galpão 09/Subterrâneo (Toca do Rato)/Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md", r"Peças da mesa", "postit", ""),
     "s02a": (M + "S02-A - Ordem de Convocação Noturna.md", MESA, "roxxon", "ENTREGA EM MÃOS"),
     "s02b": (M + "S02-B - Folha de Plantão do Interfone.md", MESA, "folha", ""),
     "s02c": (M + "S02-C - Laudo Neurológico da Mãe.md", MESA, "clinica", "RESTRITO"),
@@ -215,7 +219,9 @@ ul,ol{margin:0 0 12px;padding-left:24px} li{margin-bottom:6px} li.sub{margin-lef
 code{font-family:'DejaVu Sans Mono','Liberation Mono',monospace;font-size:.86em;background:rgba(128,128,128,.14);padding:0 4px;border-radius:3px;overflow-wrap:anywhere}
 blockquote{margin:8px 0 14px;padding:4px 16px;border-left:4px solid rgba(128,128,128,.5)}
 .carimbo{position:absolute;right:26px;top:14px;transform:rotate(7deg);border:3px solid #b3261e;color:#b3261e;font:bold 15px 'Liberation Sans',sans-serif;letter-spacing:2px;padding:3px 11px;opacity:.85;background:rgba(255,255,255,.75)}
-.mao{font-family:'Caladea','Liberation Serif',serif;font-style:italic;font-size:21px;line-height:1.65;color:#1b2a5c}
+.mao{font-family:'Caveat','Caladea',serif;font-size:29px;line-height:1.4;color:#1b2a5c}
+.mao,.pola div,td:nth-child(4){font-feature-settings:'calt' 0}
+.mao em{font-style:normal} .mao strong{font-weight:700}
 """
 
 CSS = {
@@ -243,16 +249,17 @@ CSS = {
     "arquivo": "body{background:#4d3a26} #pag{padding-top:66px} .folha{background:#e6cf9a;color:#2a2114;font-family:'Nimbus Mono PS','Liberation Mono',monospace;font-size:17px}"
                ".aba{position:absolute;left:0;top:-34px;background:#e6cf9a;padding:8px 26px;border-radius:10px 10px 0 0;font-weight:bold;letter-spacing:2px;font-size:15px}",
     "folha": "body{background:#4a4845} .folha{background:#fdfdf9;color:#222;font-family:'Liberation Sans',sans-serif}"
-             "td:nth-child(4){font-family:'Caladea',serif;font-style:italic;color:#1b2a5c;font-size:17px;width:34%} thead th{background:#e9e9e2}",
+             "td:nth-child(4){font-family:'Caveat','Caladea',serif;color:#1b2a5c;font-size:23px;line-height:1.15;width:34%} td:nth-child(4) em{font-style:normal} thead th{background:#e9e9e2}",
     "caderno": "body{background:#3b3029} .folha{background:#fbf8ee;background-image:repeating-linear-gradient(transparent 0 33px,#b9cbe0 33px 34px);padding-left:92px;padding-top:34px}"
                ".folha:before{content:'';position:absolute;left:68px;top:0;bottom:0;width:2px;background:#d98a8a}",
     "carta": "body{background:#43362c} .folha{background:#f6efdd;padding:54px 66px}",
-    "carta-verde": "body{background:#2e3a31} .folha{background:#f3eeda;padding:0 66px 50px} .folha .mao{color:#1d6b3a;font-size:22px}"
+    "carta-verde": "body{background:#2e3a31} .folha{background:#f3eeda;padding:0 66px 50px} .folha .mao{color:#1d6b3a;font-size:30px}"
                    ".marca{margin:0 -66px 30px;padding:16px 66px;border-bottom:6px double #1f5c3a;color:#1f5c3a;font-family:'Liberation Serif',serif}.marca b{font-size:30px;letter-spacing:12px}",
-    "bilhete": "body{background:#cfd6da} #pag{width:640px;padding-top:60px} .folha{background:#ffee9e;padding:56px 44px 40px;transform:rotate(-1.4deg)} .folha .mao{font-size:25px}"
+    "bilhete": "body{background:#cfd6da} #pag{width:640px;padding-top:60px} .folha{background:#ffee9e;padding:56px 44px 40px;transform:rotate(-1.4deg)} .folha .mao{font-size:34px}"
                ".ima{position:absolute;left:240px;top:-30px;width:84px;height:62px}",
+    "postit": "body{background:#2b3138} #pag{width:640px} .folha{background:#fff27a;padding:56px 48px;transform:rotate(1.2deg);min-height:340px} .folha .mao{font-size:38px;line-height:1.45}",
     "fotos": "body{background:#6a513a} .folha{background:transparent;box-shadow:none;padding:0}"
-             ".polas{display:flex;gap:28px;justify-content:center;margin-bottom:26px}.pola{background:#fff;padding:14px 14px 18px;box-shadow:0 8px 18px rgba(0,0,0,.4);width:380px}.pola svg{width:100%;display:block}.pola div{font:italic 17px 'Caladea',serif;color:#333;margin-top:10px;text-align:center}"
+             ".polas{display:flex;gap:28px;justify-content:center;margin-bottom:26px}.pola{background:#fff;padding:14px 14px 18px;box-shadow:0 8px 18px rgba(0,0,0,.4);width:380px}.pola svg{width:100%;display:block}.pola div{font:24px 'Caveat','Caladea',serif;color:#333;margin-top:10px;text-align:center}"
              ".pola:first-child{transform:rotate(-2.5deg)}.pola:last-child{transform:rotate(2deg)}.papel{background:#f6efdd;padding:36px 46px;box-shadow:0 8px 18px rgba(0,0,0,.4)}",
     "cartao": "body{background:#2b2d30} .folha{background:transparent;box-shadow:none;padding:0}.cartao{margin:0 auto 24px;width:620px;display:block}"
               ".verso{width:620px;margin:0 auto;background:#f4f4f1;color:#222;border-radius:14px;padding:22px 30px;font:16px 'Liberation Sans',sans-serif}",
@@ -277,7 +284,8 @@ const andar=no=>[...no.childNodes].forEach(c=>{
     c.replaceWith(f)}
   else if(c.nodeType===1)andar(c)});
 document.querySelectorAll('.mao').forEach(andar);
-document.body.setAttribute('data-h',Math.ceil(document.getElementById('pag').getBoundingClientRect().height));
+const medir=()=>document.body.setAttribute('data-h',Math.ceil(document.getElementById('pag').getBoundingClientRect().height));
+medir();document.fonts.ready.then(medir);
 </script>
 """
 
@@ -324,6 +332,13 @@ def svg_cartao():
 <text x="214" y="244" font-size="20" fill="#222">DIRETORIA — ASTORIA-09</text><g fill="#111">{barras}</g><text x="34" y="350" font-size="13" fill="#777">RX-ACC-E06 · uso pessoal e intransferível</text></svg>"""
 
 
+def fonte_mao():
+    if not FONTE_MAO.exists():
+        return ""
+    dados = base64.b64encode(FONTE_MAO.read_bytes()).decode()
+    return f"@font-face{{font-family:'Caveat';src:url(data:font/ttf;base64,{dados}) format('truetype');font-weight:400 700}}"
+
+
 def pagina(estilo, linhas, rotulo):
     corpo = markdown(linhas)
     antes = ""
@@ -345,13 +360,15 @@ def pagina(estilo, linhas, rotulo):
         corpo = f"<div class='mao'>{corpo}</div>"
     if estilo == "bilhete":
         antes, corpo = SVG_IMA, f"<div class='mao'>{corpo}</div>"
+    if estilo == "postit":
+        corpo = f"<div class='mao'>{markdown([l for l in linhas if not l.startswith('*Post-it')])}</div>"
     if estilo == "fotos":
         antes = (f"<div class='polas'><div class='pola'>{SVG_FOTO_CASAL}<div>no verso: quarto 404</div></div>"
                  f"<div class='pola'>{SVG_FOTO_FILHA}<div>sem legenda</div></div></div>")
         corpo = f"<div class='papel mao'>{corpo}</div>"
     if estilo == "cartao":
         antes, corpo = svg_cartao(), f"<div class='verso'>{corpo}</div>"
-    return (f"<!doctype html><html lang='pt-BR'><meta charset='utf-8'><style>{BASE}{CSS[estilo]}</style>"
+    return (f"<!doctype html><html lang='pt-BR'><meta charset='utf-8'><style>{fonte_mao()}{BASE}{CSS[estilo]}</style>"
             f"<body><div id='pag'><div class='folha'>{antes}{corpo}</div></div>{JITTER}</body></html>")
 
 
@@ -370,18 +387,18 @@ def gerar(chave):
     fonte = pagina(estilo, bloco_da_secao(RAIZ / nota, secao), rotulo)
     arquivo = BUILD / f"{chave}.html"
     arquivo.write_text(fonte, encoding="utf-8")
-    largura = 640 if estilo == "bilhete" else 900
+    largura = 640 if estilo in ("bilhete", "postit") else 900
     base = navegador() + ["--headless=new", "--disable-gpu", "--no-first-run", "--disable-extensions",
                           "--hide-scrollbars", f"--user-data-dir={BUILD / ('perfil-' + chave)}",
                           f"--force-device-scale-factor={ESCALA}"]
-    dom = subprocess.run(base + [f"--window-size={largura},900", "--dump-dom", arquivo.as_uri()],
+    dom = subprocess.run(base + [f"--window-size={largura},900", "--virtual-time-budget=3000", "--dump-dom", arquivo.as_uri()],
                          capture_output=True, text=True, timeout=120).stdout
     altura = re.search(r'data-h="(\d+)"', dom)
     if not altura:
         raise RuntimeError("não consegui medir a página")
     png = SAIDA / f"h_{chave}.png"
     png.unlink(missing_ok=True)
-    subprocess.run(base + [f"--window-size={largura},{altura.group(1)}", f"--screenshot={png}", arquivo.as_uri()],
+    subprocess.run(base + [f"--window-size={largura},{altura.group(1)}", "--virtual-time-budget=3000", f"--screenshot={png}", arquivo.as_uri()],
                    capture_output=True, timeout=120)
     if not png.exists():
         raise RuntimeError("o navegador não gravou a imagem")

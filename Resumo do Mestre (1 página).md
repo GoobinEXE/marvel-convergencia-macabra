@@ -17,8 +17,8 @@ campanha: "[[Convergência Macabra]]"
 ## 1. Ordem dos arquivos na mesa
 1. **[[Ato 0 - Prólogo da S.W.O.R.D.]]** → [[convite_sword.jpg]] · [[Histórias Individuais dos Jogadores]] · [[Abigail Brand]] · [[mapa_roxxon_ny.jpg]] · [[Industrial_warehouse_at_night_d6dc3c50_2K.jpg]]
 2. **[[Ato 1 - Infiltração no Galpão da Roxxon]]** → [[Galpão Logístico 09 - Mapa dos 3 Andares]] · [[1º Andar (Térreo) - Ala de Laboratórios]] (T-01 → T-06) · [[2º Andar - Área Corporativa e Burocracia]] (E-01 → E-06) · [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|Subterrâneo — "Toca do Rato"]] · [[Agentes da Roxxon]]
-3. **[[Ato 2 - O Impasse no Contêiner]]** → [[Brie (Ser Nexus)]] · [[Kindred (Gabriel e Sarah Stacy)|Kindred (Gabriel e Sarah ████████)]] (Rodada 1) · [[Duende Vermelho (Norman Osborn)]] (Rodada 2+)
-4. **[[Ato 3 - Colapso Dimensional]]** → [[Gabriel Stacy (Forma Base)|Gabriel ████████ (Forma Base)]] · [[Sarah Stacy (Forma Base)|Sarah ████████ (Forma Base)]] · 4 rodadas com instabilidade `1d6`
+3. **[[Ato 2 - O Impasse no Contêiner]]** → 3 selos (sem combate) → o cofre abre de qualquer jeito, com [[Duende Vermelho (Norman Osborn)]] e [[Kindred (Gabriel e Sarah Stacy)|Kindred (Gabriel e Sarah ████████)]]
+4. **[[Ato 3 - Colapso Dimensional]]** → [[Gabriel Stacy (Forma Base)|Gabriel ████████ (Forma Base)]] · [[Sarah Stacy (Forma Base)|Sarah ████████ (Forma Base)]] · começa no primeiro golpe contra eles; 4 rodadas com instabilidade `1d6`
 5. **[[Epílogo - A Incursão do Doutor Destino]]** → [[Doutor Destino (Victor Von Doom)]] · fuga de 2 rodadas
 - Sempre aberto: [[Trilha Sonora - Convergência Macabra]] · [[Guia de Criação de Personagens (Rank 4 - d616)|Regras d616]] (TN 12/14/16/18)
 
@@ -31,10 +31,10 @@ campanha: "[[Convergência Macabra]]"
 | Ato 1 — 2º andar (E-01 a E-06) | 40 ⚠️ | `3/3 Pistas` ou alçapão da T-04 aberto |
 | **Intervalo** | 10 ⚠️ | — |
 | Ato 1 — Descida e Cenas 1.3/1.4 | 20 ⚠️ | Brie vista no visor |
-| Ato 2 — Impasse no Contêiner | 50 ⚠️ | Contêiner aberto (uma das 5 vertentes) |
-| Ato 3 — Colapso Dimensional | 50 ⚠️ | Fim da 4ª rodada ou Norman exposto |
+| Ato 2 — Os selos e a abertura do cofre | 30 ⚠️ | Cofre aberto (pelo grupo ou pelos vilões) |
+| Ato 3 — Colapso Dimensional | 60 ⚠️ | Fim da 4ª rodada ou Norman exposto |
 | Epílogo | 15 | Fenda atravessada |
-| Folga | 15 ⚠️ | Se o Ato 1 atrasar, corte salas do 2º andar e use a Matriz Fail-Forward (Cena 1.4) |
+| Folga | 25 ⚠️ | Se o Ato 1 atrasar, corte salas do 2º andar e use a Matriz Fail-Forward (Cena 1.4) |
 | **Total** | **300** | |
 
 Se o Ato 1 passar de **2h15**, empurre a descida: um guarda rendido entrega o alçapão (`+2 Pistas`).
@@ -60,8 +60,8 @@ Se o Ato 1 passar de **2h15**, empurre a descida: um guarda rendido entrega o al
 | 13 | DOC-RX-14 Planilhas Fonte-Zero | Sala E-02 | Provas para a Advogada e Liam |
 | 14 | DOC-RX-13 Protocolo dos 3 selos | Sala E-05 | Ato 2 (**Edge** nos selos) |
 | 15 | DOC-RX-12 Memorando dos túneis | Sala E-06 | `+1 Pista` (alçapão da T-04); gancho de Vênus |
-| 16 | [[DOC-RX-16 - Prontuário Oscorp Completo - Gabriel e Sarah Stacy\|DOC-RX-16]] Prontuário Oscorp completo (sem tarja) | Subterrâneo, [[Estação S1 - Arquivo Oscorp e Stacy\|Estação S1]], gavetas G1 a G4 | Ato 2 (Semente da Dúvida) e Ato 3 (ruptura) |
-| 17 | [[DOC-RX-15 - Dossiê de Filiação - Gabriel e Sarah Stacy\|DOC-RX-15]] Dossiê de filiação: **Norman é o pai** (sem tarja) | Subterrâneo, [[Estação S1 - Arquivo Oscorp e Stacy\|Estação S1]], cofre (código GWEN = `4936`) | Ato 2 (Fissura sem teste) e Ato 3 (ruptura com Edge contra Norman ⚠️) |
+| 16 | [[DOC-RX-16 - Prontuário Oscorp Completo - Gabriel e Sarah Stacy\|DOC-RX-16]] Prontuário Oscorp completo (sem tarja) | Subterrâneo, [[Estação S1 - Arquivo Oscorp e Stacy\|Estação S1]], gavetas G1 a G4 | Ato 3 (ruptura) |
+| 17 | [[DOC-RX-15 - Dossiê de Filiação - Gabriel e Sarah Stacy\|DOC-RX-15]] Dossiê de filiação: **Norman é o pai** (sem tarja) | Subterrâneo, [[Estação S1 - Arquivo Oscorp e Stacy\|Estação S1]], cofre (código GWEN = `4936`) | Ato 3 (ruptura sem teste, com Edge contra Norman ⚠️) |
 
 **Subsolo sem tarja:** tudo da [[Estação S1 - Arquivo Oscorp e Stacy|Estação S1]] (bancada à esquerda do contêiner) usa "Stacy" por extenso e se acha em 3 camadas: painel e caixas à vista → gavetas G1 a G6 e terminal → cofre e gavetas G7/G8.
 

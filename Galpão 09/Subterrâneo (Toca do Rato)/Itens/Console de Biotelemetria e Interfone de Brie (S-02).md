@@ -16,9 +16,9 @@ estacao: "[[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-0
 
 ## Estado na sessão
 - [ ] Prontuário de **Brie Fromage** (`Ativo NX-01`) lido e filiação confirmada
-- [ ] Conversa com [[Cheese (Pesquisador da Roxxon)|Cheese]], que opera este console (matriz na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]])
+- [ ] Peças `S02-A` a `S02-I` e post-it recolhidos da mesa vazia (lista na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]])
 - [ ] Limiar do **Selo 2 (`≤ 105 bpm`)** descoberto nos parâmetros biométricos
-- [ ] Interfone interno usado para falar com [[Brie (Ser Nexus)|Brie]] em tom calmo (**Edge** no Selo 2 no [[Ato 2 - O Impasse no Contêiner|Ato 2]])
+- [ ] [[Brie (Ser Nexus)|Brie]] acalmada pelo alto-falante do contêiner (**Edge** no Selo 2 no [[Ato 2 - O Impasse no Contêiner|Ato 2]])
 
 ---
 
@@ -38,7 +38,7 @@ estacao: "[[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-0
 ---
 
 ## Recursos do console e do interfone (`d616`)
-* **Interfone interno:** Permite conversar com **Brie** antes ou durante o [[Ato 2 - O Impasse no Contêiner|Ato 2]]. Falar em tom calmo, citar o dinossauro **Gorgonzola** ou pedir que ela conte queijos reduz os batimentos abaixo de `105 bpm` e garante **Edge** no teste de `Ego` do **Selo 2**. Contar a ela que o pai está ali dispara o evento fixo da estação. A tabela completa de respostas está na nota da estação.
+* **Interfone desta mesa:** o microfone está cortado. A conversa com **Brie** acontece no alto-falante externo do contêiner, no [[Ato 2 - O Impasse no Contêiner|Ato 2]]. Falar em tom calmo, citar o dinossauro **Gorgonzola** ou pedir que ela conte queijos reduz os batimentos abaixo de `105 bpm` e garante **Edge** no teste de `Ego` do **Selo 2**.
 * **Alerta clínico (`Logic TN 12`):** Arrancar os eletrodos ou a linha `G-IX-04` sem antes desligar a malha de supressão (**Selo 1**) causa retorno de carga sobre a criança.
 
 ## Documento completo vinculado

@@ -64,6 +64,8 @@ proxima_estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616
 > [!quote] Post-it no monitor (letra de Cheese)
 > *"Energia primeiro. Depois o coração. Depois os pinos. Fora de ordem, a carga volta nela. Se ela assustar: Gorgonzola. Contar queijo."*
 
+![[h_post-it.png]]
+
 ---
 
 ## O console

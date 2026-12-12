@@ -42,9 +42,9 @@ classificacao: ULTRASSECRETO — ENGENHARIA E TELEMETRIA DIMENSIONAL (ESTAÇÃO 
 > *Nota técnica:* Com esta assinatura de frequência em mãos, qualquer vetor externo compatível consegue localizar e rasgar a laje superior exatamente acima da sala-contêiner.
 >
 > **4. Protocolo de Emergência da Sala-Contêiner (3 Selos):**  
-> * **Selo 1 (Energia):** Corte da malha de supressão elétrica (`Logic`).  
-> * **Selo 2 (Biometria):** Burlar leitor (`Logic`) ou **acalmar a criança pelo alto-falante** (`Ego`) para baixar os batimentos.  
-> * **Selo 3 (Contenção Física):** Alívio dos pinos pneumáticos da porta (`Logic`, telecinese ou manobra controlada).
+> * **Selo 1 (Energia):** Corte da malha de supressão elétrica.  
+> * **Selo 2 (Biometria):** Burlar leitor ou **acalmar a criança pelo alto-falante** para baixar os batimentos.  
+> * **Selo 3 (Contenção Física):** Alívio dos pinos pneumáticos da porta por comando no painel ou manobra controlada.
 >
 > `ESTAÇÃO S-03 | TELEMETRIA INTEGRAL | SEM CENSURA | PROTOCOLO RX-SEC-24`
 

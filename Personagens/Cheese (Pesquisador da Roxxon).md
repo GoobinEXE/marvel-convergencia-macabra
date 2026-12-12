@@ -10,6 +10,7 @@ rank: 1
 campanha: "[[Convergência Macabra]]"
 relacoes:
   - "[[Brie (Ser Nexus)]]"
+  - "[[Nǎilào Fromage (Mãe da Brie)]]"
 documentos_relacionados:
   - "[[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]]"
   - "[[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin]]"
@@ -25,7 +26,7 @@ documentos_relacionados:
 
 ## Perfil Narrativo e Segredo Central
 
-* **Nome:** Pesquisador **Cheese** *(sobrenome civil: **Fromage**; piada/tradição da família em que cada integrante tem o prenome ligado a queijo em um idioma e o sobrenome é **Fromage**, queijo em francês — sua esposa chama-se **Nǎilào Fromage**, "queijo" em chinês, e sua filha chama-se [[Brie (Ser Nexus)|Brie Fromage]])*.
+* **Nome:** Pesquisador **Cheese** *(sobrenome civil: **Fromage**; piada/tradição da família em que cada integrante tem o prenome ligado a queijo em um idioma e o sobrenome é **Fromage**, queijo em francês — sua esposa chama-se **[[Nǎilào Fromage (Mãe da Brie)|Nǎilào Fromage]]**, "queijo" em chinês, e sua filha chama-se [[Brie (Ser Nexus)|Brie Fromage]])*.
 * **Cargo Oficial:** Pesquisador Sênior da Divisão de Pesquisa Bioenergética Avançada da Roxxon Energy — Unidade Astoria-09 (Sala T-03, Estação 3C — 1º Andar).
 * **Especialidade:** Bioeletromagnetismo aplicado, telemetria de alta energia e fisiologia de anomalias metahumanas.
 * **Aparência e Postura:** Homem na casa dos trinta e poucos anos, olhar cansado de quem passa as noites em sala de UTI, jaleco gasto da Roxxon e cadernos preenchidos com caligrafia nervosa e rasuras em vermelho. Fala pouco com colegas, evita contato visual com seguranças e carrega sempre o celular no modo silencioso para acompanhar alertas médicos da clínica.
@@ -46,7 +47,7 @@ documentos_relacionados:
 1. **O Impasse de `0%` em [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]] (Estação 3C):** Oficialmente, a diretoria manteve Cheese isolado no térreo investigando o **Vigilante Aracnídeo Secundário (`Sujeito ARAC-02`)** para afastá-lo do 3º andar subterrâneo e buscar uma fonte energética paralela. Na prática, Cheese conduz a pesquisa sob um conflito silencioso: ele espera desesperadamente encontrar qualquer mecanismo alternativo que torne a drenagem de Brie desnecessária, mas evita recomendar captura agressiva contra um jovem vigilante enquanto ganha tempo sem provocar a fúria da diretoria.
 2. **A Ironia do Rodapé em [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] (Sala T-02):** A equipe de farmacodinâmica ao lado vê Cheese apenas como o pesquisador focado em bioeletricidade, vinculando o objetivo final do **Composto G-IX** (impulsionar e controlar descargas energéticas) à frente conduzida por ele. A ironia cruel é que o mesmo `G-IX` já desce pela tubulação sob o piso rumo à ala da Sala T-04 e ao 3º andar subterrâneo para forçar picos de estresse em Brie — e Cheese não pode tocar na bomba dosadora sem assinar a sentença de morte da esposa.
 3. **A Última Ligação com o Projeto Subterrâneo (`DOC-RX-03`, Questão 13 ↔ `DOC-RX-05`, Seção 6):** Quando a chefia enviou uma nota confidencial solicitando a comparação de harmônicos entre `ARAC-02` e os picos de **Classe Nexus** do 3º andar subterrâneo, Cheese registrou essa solicitação na **Questão 13** da Revisão `9.4` de `DOC-RX-03` — o único rastro sutil que deixou no papel antes de recuar. O Conselho Executivo tomou ciência do trecho e inseriu em [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] a ordem indireta exigindo a entrega ou censura da documentação em até `24 horas`, sob ameaça de penalidades e **suspensão compulsória de convênios e benefícios corporativos vinculados ao signatário**. O recado atingiu Cheese diretamente: aquela foi a última menção entre sua bancada e o projeto subterrâneo.
-4. **Onde Cheese Está Nesta Noite:** O crachá dele é do **1º Andar** e do **turno diurno**, e ele passa as noites na UTI. Às `22h05` desta noite [[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)|Krieger]] o convocou fora do sistema, com credencial provisória, para operar a mesa da [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] e manter a própria filha na faixa produtiva até a selagem das `23h59`.
+4. **Onde Cheese Está Nesta Noite:** O crachá dele é do **1º Andar** e do **turno diurno**, e ele passa as noites na UTI. Às `22h05` desta noite [[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)|Krieger]] o convocou fora do sistema, com credencial provisória, para operar a mesa da [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] e manter a própria filha na faixa produtiva até a selagem das `23h59`. Quando o grupo chega, ele já largou a mesa e está escondido entre as bancadas.
 
 ---
 
@@ -90,7 +91,7 @@ documentos_relacionados:
 
 ## Destino na One-Shot
 
-* **Na mesa:** o grupo o encontra na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]], onde ficam a matriz de perguntas, os tons de resposta e as peças pessoais (`S02-A` a `S02-I`).
+* **Na mesa:** não está. A [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] fica vazia, com o jaleco, o celular e as peças `S02-A` a `S02-I`.
 * **Investigação prévia:** o rodapé da [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]], a Questão 13 da [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]] e a ameaça da [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] preparam o reconhecimento.
-* **Morte (cena fixa):** o **Duende Vermelho** o mata na S-02 quando ele quebra a proibição e fala com a filha. Não há rolagem nem resposta possível. Se o grupo nunca passar pela S-02, ele morre diante da [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]] (**Rota B**).
+* **Morte (cena fixa):** o **Duende Vermelho** o mata na abertura do cofre, quando ele sai correndo e gritando o nome da filha ([[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre|Cena 2.2]]). Não há rolagem nem resposta possível.
 * **Depois:** o que ele deixa (a carta para Brie, o bilhete de Nǎilào, a declaração e o celular) segue com o grupo até o [[Epílogo - A Incursão do Doutor Destino|Epílogo]].

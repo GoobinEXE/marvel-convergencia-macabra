@@ -8,7 +8,7 @@ formato: caderno manuscrito
 # S02-F — Caderno de Cheese
 
 > [!info] Para o Mestre
-> **Onde está:** aberto ao lado do teclado, virado para baixo. Cheese não impede a leitura se o grupo pedir com calma; hostil, ele põe a mão em cima (`Melee TN 10` para tirar).
+> **Onde está:** aberto ao lado do teclado. Sem teste.
 > **Fecha:** os poderes antes da captura, o trabalho sobre o [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário\|Vigilante Aracnídeo]] e o `0%`, a **Questão 13**, o rodapé sobre o `G-IX` na [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin\|DOC-RX-01]], a ameaça de 24 horas da [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01\|DOC-RX-05]] e o *"prometo que isso vai acabar"* da carta achada na `T-03`.
 
 ---

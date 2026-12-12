@@ -59,7 +59,7 @@ atos_no_local:
 ## Estética, Grande Sala-Contêiner e as 3 Estações Abertas
 
 * **Visual moderno em contraste com a superfície:** Salão subterrâneo vasto com piso de concreto claro polido, painéis metálicos limpos, iluminação LED branca intensa, **passarelas elevadas a `6 m`** e acabamento científico de última geração.
-* **Grande Sala-Contêiner Central (Apenas visível nesta etapa):** Estrutura blindada colossal no centro do salão, conectada a cabos azulados (`82%`) e tubulações verdes (`Composto G-IX`). O grupo **ainda não entra no contêiner** durante a investigação das estações — apenas vê os **3 selos luminosos** na trava frontal e **[[Brie (Ser Nexus)|Brie Fromage]]** atrás do visor blindado abraçada ao dinossauro de pelúcia.
+* **Grande Sala-Contêiner Central (Apenas visível nesta etapa):** Estrutura blindada colossal no centro do salão, conectada a cabos azulados (`82%`) e tubulações verdes (`Composto G-IX`). O grupo **ainda não entra no contêiner** durante a investigação das estações — apenas vê os **3 selos luminosos** na trava frontal e **[[Brie (Ser Nexus)|Brie Fromage]]** por uma fresta embaçada do visor (o **quarto infantil** lá dentro só aparece quando o cofre abre).
 * **Tambores Voláteis e Cobertura:** Carrinhos de reagentes, divisórias móveis de aço e tambores químicos nas bordas (`Defesa 10`, `20` de dano em raio `2` quando detonados; `Agility TN 14` reduz à metade).
 
 ### Estações e Módulos do 3º Andar (Abas Individuais)
@@ -75,7 +75,7 @@ Cada estação e cada item deste pavimento abre em sua própria nota/aba para co
 - [ ] **Itens:** [[Console de Biotelemetria e Interfone de Brie (S-02)]] e as peças `S02-A` a `S02-I` (lista na nota da estação).
 - [ ] **Handout:** [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]].
 - [ ] **Foco da estação:** Identifica sem censura o `Ativo NX-01` como **[[Brie (Ser Nexus)|Brie Fromage]]**, filha biológica de **[[Cheese (Pesquisador da Roxxon)|Cheese Fromage]]** (`Sala T-03`) e **Nǎilào Fromage** (`Leito UTI-404`, fatura da `Sala E-06`), detalhando a captura, a chantagem hospitalar, a infusão de `Composto G-IX` e o limiar do **Selo 2 (`≤ 105 bpm`)**.
-- [ ] **Cena:** [[Cheese (Pesquisador da Roxxon)|Cheese]] opera a mesa e responde ao grupo. O **Duende Vermelho** o mata em cena fixa e o Operador da S-03 lacra o C-04.
+- [ ] **Cena:** mesa **vazia**. Todas as peças se pegam sem teste, inclusive os pertences de Cheese.
 
 #### [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]
 - [ ] **Itens:** [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] | [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)]] | [[Controle do Trilho Subterrâneo de Evacuação (S-03)]].
@@ -85,7 +85,7 @@ Cada estação e cada item deste pavimento abre em sua própria nota/aba para co
 #### [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo]]
 - [ ] **Inimigos:** **2× Guardas Táticos** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) + **1× Operador Técnico** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]) + revelação dupla dos dois [[Kindred (Gabriel e Sarah Stacy)|Kindred]].
 - [ ] **Itens:** [[Grande Sala-Contêiner e os 3 Selos Luminosos (C-04)]] | [[Passarelas Elevadas e Tambores Voláteis (C-04)]].
-- [ ] **Foco da câmara:** Revelação de **[[Brie (Ser Nexus)|Brie]]** atrás do visor blindado ([[Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg|Visual]]), Protocolo de Selagem (`2 rodadas`) e ponte direta para o [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]].
+- [ ] **Foco da câmara:** os **3 selos** e a abertura do cofre ([[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre|Cena 2.2]]), que revela um **quarto infantil** com [[Brie (Ser Nexus)|Brie]] ([[Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg|Visual]]).
 
 ---
 
@@ -94,9 +94,9 @@ Cada estação e cada item deste pavimento abre em sua própria nota/aba para co
 | Estação / Área (Módulo) | Itens e Handouts | Teste principal (`d616`) | Recompensa narrativa / tática |
 | :--- | :--- | :--- | :--- |
 | **[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)\|S-01]]** | [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)\|Terminal Oscorp-Stacy]], [[Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01)\|Cofre, Carta e Frascos GF-01]], [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)\|DOC-RX-17]] | `Logic`/`Vigilance TN 12–18` (3 camadas) | Fecha todos os parentescos (**Norman Osborn é o pai**, `99,98%`, Gwen é a mãe), prova que Norman sabe que Brie não reverte óbitos e libera **Fissura sem teste** (Ato 2) e **ruptura automática** (Ato 3). |
-| **[[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)\|S-02]]** | [[Console de Biotelemetria e Interfone de Brie (S-02)\|Biotelemetria e Interfone]], [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)\|DOC-RX-18]] | Automático / `Logic TN 12` | Revela identidade de **Brie**, chantagem sobre **Cheese/Nǎilào** e libera o interfone (**Edge** em `Ego` para acalmar Brie e abrir o **Selo 2**). |
+| **[[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)\|S-02]]** | [[Console de Biotelemetria e Interfone de Brie (S-02)\|Biotelemetria e Interfone]], [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)\|DOC-RX-18]] | Automático / `Logic TN 12` | Revela identidade de **Brie**, chantagem sobre **Cheese/Nǎilào** e as pistas para acalmar Brie no **Selo 2**. Peças **sem teste**. |
 | **[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04\|S-03]]** | [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)\|Painel B-00 / G-IX]], [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)\|Telemetria R-616]], [[Controle do Trilho Subterrâneo de Evacuação (S-03)\|Trilho Evacuação]], [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04\|DOC-RX-19]] | `Logic TN 14` | Corte de `G-IX` (`+1` pulso `+5 Focus` no Ato 3), trava do trilho de selagem, log `Krieger → Osborn` e protocolo dos **3 selos** (fallback da `E-05`). |
-| **[[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo\|C-04]]** | [[Grande Sala-Contêiner e os 3 Selos Luminosos (C-04)\|Sala-Contêiner e 3 Selos]], [[Passarelas Elevadas e Tambores Voláteis (C-04)\|Passarelas e Tambores]] | Combate / `Agility TN 14` | Neutralização da guarnição, tambores (`20` dano, raio `2`), revelação de **Brie** e aparição dupla dos **dois Kindred** (abertura do Ato 2). |
+| **[[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo\|C-04]]** | [[Grande Sala-Contêiner e os 3 Selos Luminosos (C-04)\|Sala-Contêiner e 3 Selos]], [[Passarelas Elevadas e Tambores Voláteis (C-04)\|Passarelas e Tambores]] | Selos: `TN 14`–`16`, `3 rodadas` | O cofre abre de qualquer jeito, revela um **quarto infantil**, o **Duende Vermelho** e os **Kindred** surgem e o combate é o **Ato 3**. |
 
 ---
 
@@ -104,20 +104,16 @@ Cada estação e cada item deste pavimento abre em sua própria nota/aba para co
 
 * **Guarnição fixa no salão:** **2× Guardas Táticos da Roxxon** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) e **1× Operador Técnico** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]). Se o grupo abriu o alçapão sem alarme, age com **Surpresa / Edge na Rodada 1**.
 * **Reforços em Alarme Ativo:** Eventuais duplas de guardas que **não** tenham sido neutralizadas na [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]] ou na [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] (além do Operador da `E-05`, se ativo) descem apenas caso o **Alarme Ativo** tenha sido disparado.
-* **Lacre do C-04:** o Operador fica no console da `Estação S-03`. O contêiner sela (`2 rodadas`) se ele for assustado ou morto, ou depois da morte de Cheese na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]]. Abordado com calma antes disso, não sela. Cancelável no console (`Logic TN 14`) ou nas travas hidráulicas (`20` de dano, `Defesa 12`).
+* **Lacre do C-04:** o Operador fica no console da `Estação S-03`. O contêiner sela (`2 rodadas`) se ele for assustado ou morto. Abordado com calma, não sela. Cancelável no console (`Logic TN 14`) ou nas travas hidráulicas (`20` de dano, `Defesa 12`).
 
 ---
 
-## Novo Contato com Kindred — A Primeira Visão dos Dois Juntos (Ponte para Ato 2 e Ato 3)
+## Presságios de Kindred (sem aparição)
 
-Após a queda da guarnição da Roxxon e enquanto o grupo fecha as descobertas sem censura nas 3 estações (ou ao se aproximarem do visor da sala-contêiner), acontece a revelação visual do subsolo — **não necessariamente como combate imediato**, mas como o instante em que a ilusão de um único inimigo quebra de vez:
+Depois que a guarnição cai, o subsolo dá sinais, mas **ninguém aparece nem pode ser atacado** antes de o cofre abrir:
 
-* **Dois Kindred visíveis ao mesmo tempo (Em cima e embaixo):** Depois dos encontros individuais na `Sala T-03` (Sarah) e na `Sala E-03` (Gabriel), as luzes LED do grande galpão piscam e caem em penumbra azulada.
-  * **Lá em cima:** Uma silhueta enfaixada sob manto escuro (**Sarah Stacy**) observa o grupo em silêncio absoluto, agachada sobre a **passarela elevada a `6 m`** exatamente acima da sala-contêiner.
-  * **Lá embaixo:** No mesmo instante, no piso do salão — parado junto à lateral da sala-contêiner / próximo à **Estação S-01** ou olhando o visor da criança — surge **um segundo vulto exatamente idêntico** (**Gabriel Stacy**), com as mesmas bandagens e o mesmo manto.
-* **Como a cena desenrola:**
-  * **Se os jogadores não atacarem de imediato:** Os dois não investem na mesma hora; mantêm o cerco visual e falam em alternância (revelando duas vozes e posturas distintas — o luto frio de Sarah no alto e o rancor impaciente de Gabriel no piso) enquanto observam a reação do grupo diante dos arquivos sem censura e da sala-contêiner.
-  * **Se os jogadores avançarem sobre os selos ou atacarem:** Inicia-se diretamente o **[[Ato 2 - O Impasse no Contêiner|Ato 2]]** contra os dois Kindred.
+* **Sinais:** centopeias nas frestas, luzes piscando, duas vozes vindas de lados opostos (uma calma e triste, outra áspera).
+* **Aparição dos dois juntos:** acontece na abertura do cofre ([[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre|Cena 2.2]]), com o Duende Vermelho.
 * **Estrutura dos Atos Finais:**
-  * **[[Ato 2 - O Impasse no Contêiner|Ato 2]]:** Impasse e confronto contra **os dois Kindred (Gabriel e Sarah Stacy)** enquanto o grupo tenta abrir os **3 selos** da grande sala-contêiner e libertar **Brie Fromage** (usando os dados sem censura de `DOC-RX-17` e `DOC-RX-18`).
-  * **[[Ato 3 - Colapso Dimensional|Ato 3 (Desfecho Final)]]:** A abertura do contêiner sobrecarrega as microfissuras da `Banda R-616` (`Estação S-03`) e rasga o teto do subsolo — trazendo o **[[Duende Vermelho (Norman Osborn)|Duende Vermelho]]** para o grande confronto final no colapso dimensional.
+  * **[[Ato 2 - O Impasse no Contêiner|Ato 2]]:** os **3 selos** e a abertura do cofre, sem combate.
+  * **[[Ato 3 - Colapso Dimensional|Ato 3]]:** começa no primeiro golpe contra o **[[Duende Vermelho (Norman Osborn)|Duende Vermelho]]** ou os Kindred.

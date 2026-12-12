@@ -20,10 +20,11 @@ estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Contr
 ---
 
 ## Mecânica do Protocolo de Selagem e Gatilho de Homem-Morto (`d616`)
-O **Protocolo de Selagem** desliza a `Câmara C-04` para fora do salão por um túnel subterrâneo blindado em **`2 rodadas`**. Ele é acionado em três casos (salvo se já foi bloqueado remotamente na [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]]):
+O **Protocolo de Selagem** desliza a `Câmara C-04` para fora do salão por um túnel subterrâneo blindado em **`2 rodadas`**. Ele é acionado em dois casos (salvo se já foi bloqueado remotamente na [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]]):
 1. **Pânico ou abordagem hostil:** se o Operador Técnico se assustar, for ameaçado com armas ou ver combate irromper no salão, ele aciona a chave acrílica na console.
 2. **Gatilho de Homem-Morto (morte do operador):** o operador usa uma **pulseira biométrica** conectada ao sistema. **Matar o operador dispara automaticamente a selagem da `Câmara C-04`** — eliminar o técnico não impede a evacuação.
-3. **Morte de [[Cheese (Pesquisador da Roxxon)|Cheese]] na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] antes da visita:** o operador vê o Duende Vermelho, entra em pânico e vira a chave. Não há teste para impedir.
+
+Se ninguém parar o trilho em `2 rodadas`, bandagens saem do escuro do túnel e prendem o contêiner no portão: **o cofre nunca sai do salão**.
 
 | Parâmetro | Regra em jogo (`d616`) |
 | :--- | :--- |

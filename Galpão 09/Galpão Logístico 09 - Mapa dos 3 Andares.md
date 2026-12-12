@@ -189,8 +189,8 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 #### [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]]
 - [ ] **Módulo de Item:** [[Console de Biotelemetria e Interfone de Brie (S-02)]].
 - [ ] **Handout:** [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]].
-- [ ] **O que encontram:** Identificação completa de **[[Brie (Ser Nexus)|Brie Fromage]]**, filiação com **[[Cheese (Pesquisador da Roxxon)|Cheese]]** (`T-03`) e **Nǎilào** (`UTI-404`), limiar do **Selo 2 (`≤ 105 bpm`)** e interfone para acalmar Brie (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]]).
-- [ ] **Cena:** [[Cheese (Pesquisador da Roxxon)|Cheese]] na mesa, peças `S02-A` a `S02-I`, morte pelo **Duende Vermelho** e lacre do C-04 pelo Operador da S-03.
+- [ ] **O que encontram:** Identificação completa de **[[Brie (Ser Nexus)|Brie Fromage]]**, filiação com **[[Cheese (Pesquisador da Roxxon)|Cheese]]** (`T-03`) e **Nǎilào** (`UTI-404`), limiar do **Selo 2 (`≤ 105 bpm`)** e pistas para acalmar Brie nos selos (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]]).
+- [ ] **Cena:** mesa **vazia**, peças `S02-A` a `S02-I` e post-it, tudo sem teste.
 
 #### [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]
 - [ ] **Módulos de Itens:** [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] | [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)]] | [[Controle do Trilho Subterrâneo de Evacuação (S-03)]].
@@ -205,7 +205,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
   - [ ] [[Duende Vermelho (Norman Osborn)]] ([[Duende Vermelho (Norman Osborn)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]] | [[duende_vermelho.webp|Visual]]).
   - [ ] [[Doutor Destino (Victor Von Doom)]] no Epílogo ([[Doutor Destino (Victor Von Doom)#Ficha / Referência Operacional (d616)|Ficha Rank 6]] | [[doutor_destino.webp|Visual]]).
 - [ ] **Módulos de Itens:** [[Grande Sala-Contêiner e os 3 Selos Luminosos (C-04)]] | [[Passarelas Elevadas e Tambores Voláteis (C-04)]].
-- [ ] **O que encontram:** Revelação de [[Brie (Ser Nexus)]] dentro do grande contêiner central e aparição dupla dos dois Kindred, disparando imediatamente o [[Ato 2 - O Impasse no Contêiner|Ato 2]].
+- [ ] **O que encontram:** os 3 selos; o cofre abre de qualquer jeito, revela o **quarto infantil** de [[Brie (Ser Nexus)]] e traz o Duende Vermelho e os Kindred ([[Ato 2 - O Impasse no Contêiner|Ato 2]] → [[Ato 3 - Colapso Dimensional|Ato 3]]).
 
 ---
 

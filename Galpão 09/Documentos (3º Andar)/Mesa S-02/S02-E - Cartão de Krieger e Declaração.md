@@ -8,7 +8,7 @@ formato: cartão manuscrito (imagem) e declaração assinada
 # S02-E — Cartão de Krieger e Declaração de Cheese
 
 > [!info] Para o Mestre
-> **Onde está:** num envelope pardo colado com fita sob o tampo do console (Cheese aponta se confiar; ou `Vigilance TN 14`; ou automático depois da morte dele).
+> **Onde está:** num envelope no chão, sob a mesa. Sem teste.
 > **Fecha:** a prova que o Compliance temia. O parecer mandava dizer a condição **só de viva voz** ([[DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI)|DOC-RX-16]]). Krieger escreveu, e Cheese guardou.
 > **Gancho:** a personagem Advogada reconhece na hora uma prova de coação.
 

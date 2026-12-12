@@ -8,7 +8,7 @@ formato: laudo médico
 # S02-C — Laudo Neurológico de Nǎilào Fromage
 
 > [!info] Para o Mestre
-> **Onde está:** na gaveta do console (Cheese entrega se confiar; ou `Vigilance TN 12`; ou automático depois da morte dele).
+> **Onde está:** na gaveta aberta da mesa S-02. Sem teste.
 > **Fecha:** quem é a paciente `N. Fromage` da [[DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI)\|fatura]], como ela entrou em coma, se Brie teve culpa, e o que acontece se o pagamento parar.
 
 ---

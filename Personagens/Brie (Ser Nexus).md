@@ -14,16 +14,16 @@ aparicoes:
 # Brie (Ser Nexus)
 
 ## Perfil
-* **Nome completo:** **Brie Fromage** *(filha de [[Cheese (Pesquisador da Roxxon)|Cheese Fromage]] e **Nǎilào Fromage**; tradição da família em que o prenome remete a queijo em algum idioma — `Nǎilào` é queijo em chinês — e o sobrenome **Fromage** é "queijo" em francês)*.
+* **Nome completo:** **Brie Fromage** *(filha de [[Cheese (Pesquisador da Roxxon)|Cheese Fromage]] e **[[Nǎilào Fromage (Mãe da Brie)|Nǎilào Fromage]]**; tradição da família em que o prenome remete a queijo em algum idioma — `Nǎilào` é queijo em chinês — e o sobrenome **Fromage** é "queijo" em francês)*.
 * **Idade:** 6 anos (a Roxxon a registra como 5 a 7).
 * **Personalidade:** Extremamente ingênua, não vê maldade no mundo e age de forma puramente infantil. Gosta muito de queijo (daí o trocadilho do nome).
 * **Poderes / Natureza:** Mutante **Ser Nexus**. Não abre portais por conta própria, mas atua como âncora energética e ponto focal da realidade local.
 * **Antes da captura:** relógios atrasavam e lâmpadas oscilavam quando chorava, desde os três anos e meio. O pai anotava e escondia.
 * **O que a acalma:** o dinossauro verde **Gorgonzola** e contar queijos de olhos fechados, brincadeira inventada pela mãe.
-* **Família:** Nǎilào está em coma por um aneurisma que começou em casa (Brie não causou). Cheese morre na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] depois de falar com ela pela última vez.
+* **Família:** Nǎilào está em coma por um aneurisma que começou em casa (Brie não causou). Cheese morre na abertura do cofre, correndo até ela.
 
 ## Como os Vilões a Exploram
-* **Roxxon Energy:** Mantém Brie em um contêiner de supressão bioenergética para drenar sua energia até o limite e construir um arsenal militar secreto (sob fachada pública de "energia limpa").
+* **Roxxon Energy:** Mantém Brie em um contêiner de supressão bioenergética, montado por dentro como um quarto de criança, para drenar sua energia até o limite e construir um arsenal militar secreto (sob fachada pública de "energia limpa").
 * **Manipulação no Contêiner:** Microdoses de variante do Soro do Duende e pulsos elétricos mantêm Brie em alerta e estresse contínuo para forçar picos de energia Nexus.
 
 ## Ficha / Mecânica em Jogo (d616)
@@ -32,6 +32,6 @@ aparicoes:
 
 ## Cenas em que Aparece
 * [[Ato 1 - Infiltração no Galpão da Roxxon]] (oculta no contêiner dentro da Câmara de Contenção C-04 do galpão, descoberta no fim do ato)
-* [[Ato 2 - O Impasse no Contêiner]] (alvo do resgate e da disputa em três frentes)
+* [[Ato 2 - O Impasse no Contêiner]] (os 3 selos e a abertura do cofre)
 * [[Ato 3 - Colapso Dimensional]] (libertada, provocando surtos na fenda)
 * [[Epílogo - A Incursão do Doutor Destino]] (escapa pela última fissura com os heróis)

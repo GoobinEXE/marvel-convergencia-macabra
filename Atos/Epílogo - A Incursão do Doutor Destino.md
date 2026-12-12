@@ -42,14 +42,46 @@ Materiais de encerramento na ordem das duas cenas finais:
 * **Itens da Cena:** Nenhum item recuperável (o cenário inteiro desintegra em 2 rodadas; apenas o que os personagens já carregam no corpo atravessa o portal).
 
 > [!quote] Para Ler aos Jogadores (Aparição de Victor Von Doom)
-> *"Com Kindred e o Duende Vermelho fora de combate, a energia do Ser Nexus se estabiliza ao redor de Brie, mas a fenda aberta no teto do galpão em colapso não fecha. O som metálico de um trovão grave corta o ar e a luz esverdeada de um portal perfeito rasga a tempestade vermelha acima de vocês.*
-> *Atravessando o rasgo no céu, flutuando em silêncio absoluto dentro de sua armadura e manto verde, surge Victor Von Doom. Ele não olha para os corpos caídos dos vilões, nem para a tecnologia destruída da Roxxon. Os olhos por trás da máscara de ferro fixam apenas o rasgo na realidade e a criança junto a vocês.*
-> *'Uma realidade cuja âncora já cedeu não merece sobreviver à convergência', a voz de Destino ressoa em todas as mentes ao mesmo tempo, sem esforço.*
-> *Ele ergue a manopla direita. Runas arcanas giram ao redor de um núcleo de energia pura em sua palma e se conectam diretamente à fissura aberta. O céu inteiro sobre Nova York racha como vidro. Os prédios ao longe começam a se desfazer em poeira branca e uma onda de antimatéria avança pelo horizonte, apagando ruas, pontes e o próprio som do vento. Não existe contra-ataque possível contra o colapso de um universo inteiro: resta apenas uma última fenda instável aberta atrás de vocês, pulsando em azul sob o impulso instintivo de Brie, prestes a se fechar para sempre."*
+> "A batalha acaba, e o silêncio cai de uma vez.
+>
+> As pedras que flutuavam pousam sem pressa. A cama volta torta para o tapete. O abajur de lua rola de lado e continua aceso. Os desenhos descem um por um, como folhas. Brie se agarra a quem está mais perto, com o Gorgonzola esmagado contra o peito, e por um momento só se escuta a respiração de vocês e o tique do relógio atrasado.
+>
+> Então a tempestade vermelha fica verde.
+>
+> Um círculo perfeito se abre no alto, sem trovão, como uma porta que sempre esteve ali. Dele desce Victor Von Doom, o Doutor Destino: armadura de ferro, capuz e manto verde. Não parece voar: apenas decide onde vai ficar, e o ar obedece. Os olhos atrás da máscara passam pelos escombros, pelas máquinas da Roxxon, por vocês, e não param em nada. Param na fenda. Depois, na menina.
+>
+> Os rádios continuam mudos. Mesmo assim, a voz chega nítida, dentro da cabeça de vocês:
+>
+> 'Vocês lutaram bem por um mundo que já tinha acabado. Quem poderia impedir isto já tentou. Esta criança era o que segurava tudo no lugar, e vocês viram o que fizeram com ela. Uma realidade cuja âncora já cedeu não merece sobreviver à convergência. Não é ódio. É aritmética.'"
+
+> [!quote] Para Ler aos Jogadores (A Destruição)
+> "Destino ergue a manopla direita. Runas giram em volta da palma e se encaixam na fissura como uma chave. Brie fecha os olhos. 'Um queijo...'
+>
+> O quarto vai primeiro. As estrelas do edredom apagam uma a uma. Os desenhos perdem a cor, depois o traço, depois o papel. Os bichos de pano e as xicarazinhas de plástico viram farelo branco. O relógio atrasado dá um tique e não dá o outro. O céu azul pintado na janela descasca, e por trás dele não há aço: há branco. 'Dois queijos...'
+>
+> Depois, o galpão. Os andares de cima, as passarelas, cada sala e cada arquivo viram pó, e de repente vocês enxergam a noite lá fora. Sobram vigas soltas e um resto de chão. 'Três queijos...'
+>
+> Astoria se apaga quarteirão por quarteirão. As janelas acesas somem antes dos prédios. 'Quatro queijos...'
+>
+> Do outro lado do rio, Manhattan inteira fica parada por um segundo, cada luz no lugar, e se desmancha como tinta na chuva. 'Cinco queijos...'
+>
+> O céu racha como vidro, de ponta a ponta. Os pedaços não caem. Não há mais para onde.
+>
+> Então o branco começa a comer o som. Somem as sirenes, depois o vento, depois o estrondo do próprio desabamento. Só sobra o que está bem perto de Brie: a voz dela, ainda contando, e uma fenda azul que se abre atrás de vocês, tremendo no mesmo ritmo.
+>
+> Não há o que vencer aqui. Há uma menina, uma saída e muito pouco tempo."
 
 ### Mecânica da Fuga Final (2 Rodadas Cinematográficas)
 * **Rodada 1 — Cruzando o Chão em Desintegração (`TN 14`):** Cada jogador descreve como usa seus poderes ou físico (`Agility`, `Melee`, `Vigilance` ou atributo principal de mobilidade/poder) para atravessar as vigas e o chão virando pó branco em direção à última fenda aberta por Brie.
 * **O celular de Cheese (se o grupo o carrega):** o teto aberto devolve o sinal por um instante na Rodada 1. Leia a mensagem em [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)#Como o arco da família fecha|Como o arco da família fecha]]; a cena depois da fenda está no mesmo trecho.
+
+> [!quote] Para Ler aos Jogadores (entre a Rodada 1 e a Rodada 2)
+> "O chão que vocês acabaram de pisar já não existe. Atrás, não há escombros, nem buraco, nem escuro: só um branco liso, do tamanho do mundo, mais perto a cada piscar. Lá no alto, o manto verde nem se mexe. Destino não se dá ao trabalho de olhar quem corre.
+>
+> As vigas à frente começam a descascar pelas pontas. Os passos de vocês já não fazem barulho. A voz de Brie ficou miúda, mas não parou: 'Seis queijos...'
+>
+> A fenda azul encolhe. Agora tem o tamanho de uma porta. Daqui a pouco, o de uma porta de criança."
+
 * **Rodada 2 — Salto Pela Última Fenda (`TN 16`):** A onda de antimatéria engole o restante do galpão. Quem carrega [[Brie (Ser Nexus)]] faz o teste final com **Edge** concedido pelo campo instintivo dela; aliados que já tenham chegado à borda podem usar a ação para dar **Edge** a quem ainda estiver atrás.
 * **Regra *Fail-Forward* na Fuga (Sem Morte Injusta no Epílogo):** Se algum personagem falhar na rolagem da Rodada 1 ou 2, ele **não morre instantaneamente**. Em vez disso, escolhe (ou narra) um custo dramático: gastar **`1` Karma** para reverter a queda, sofrer **`15` de dano** pelos estilhaços dimensionais enquanto um colega (ou um puxão elástico/telecinético/de fase) o arrasta no último segundo pela borda do portal, ou perder um equipamento secundário no colapso.
 
@@ -63,10 +95,22 @@ Materiais de encerramento na ordem das duas cenas finais:
 ## Cena 4.2 — Encerramento: À Deriva no Multiverso
 
 > [!quote] Para Ler aos Jogadores (Fechamento da One-Shot)
-> *"Vocês atravessam a fenda no último piscar de olhos. Atrás dos seus ombros, a luz branca da antimatéria engole o que restava do Galpão 09, do Queens e de toda a realidade de onde vocês vieram — até que o portal se fecha com um estalo seco e o silêncio volta.*
-> *Quando recuperam o fôlego, o chão sob seus pés é sólido de novo, mas o céu acima tem uma cor que nenhum de vocês reconhece. O ar é diferente. Nenhum celular tem sinal; nenhum registro da S.W.O.R.D., da Roxxon ou das vidas civis que deixaram para trás responde daqui. Ao lado de vocês, Brie aperta forte o dinossauro de pelúcia, limpa o rosto sujo de poeira e olha para o horizonte desconhecido antes de perguntar baixinho:*
-> *'A gente... chegou em casa?'*
-> *A one-shot se encerra com vocês reunidos, vivos e à deriva no Multiverso."*
+> "Vocês atravessam. Por um instante não há em cima nem embaixo, só o azul e o peso de quem vem junto. O branco alcança a borda da fenda. A última imagem do mundo de vocês não é uma cidade, nem uma máscara de ferro: é nada, perfeitamente liso. A fenda se fecha com um estalo seco.
+>
+> E o estalo, vocês escutam.
+>
+> Há chão. Há ar, com um cheiro que não lembra lugar nenhum. Há um céu de uma cor que vocês não sabem nomear. Nenhum rádio responde, nenhum celular acha sinal. A S.W.O.R.D., a Roxxon, Astoria, o endereço de casa, quem esperava uma mensagem de vocês esta noite: nada disso existe mais, e não há caminho de volta.
+>
+> Uma voz pequena, rouca de poeira, termina a conta:
+>
+> '...sete queijos.'"
+
+*Se o grupo guardou o bilhete, o desenho ou a carta, leia aqui o trecho do outro lado, em [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)#Como o arco da família fecha|Como o arco da família fecha]].*
+
+> [!quote] Para Ler aos Jogadores (a pergunta de Brie)
+> "Brie olha o céu estranho, o chão, o rosto de vocês, um por um. Sopra o pó branco do focinho do Gorgonzola, com muito cuidado, e só então pergunta, baixinho:
+>
+> 'A gente... chegou em casa?'"
 
 ---
 

@@ -44,8 +44,8 @@ aparicoes:
 * **Symbiote Tendrils (Webcasting / Webgrabbing):** Alcance de 10 espaços; pode prender um herói ou engatar no contêiner de [[Brie (Ser Nexus)]] para puxá-lo 5 espaços em direção à fenda (teste resistido de *Melee* TN 16).
 * **Elemental Burst (Explosão de Abóbora Simbionte — 10 Focus):** Área de 2 espaços de raio; ataque de *Agility* contra *Agility Defense* de todos no raio.
 * **Healing Factor:** Recupera **5 pontos de Health** no início de cada turno (desde que não tenha sofrido dano sônico ou de fogo intenso na rodada anterior).
-* **Tática:** No Ato 2 e Ato 3, divide as ações entre pressionar os heróis e tentar içar o contêiner pela fenda.
+* **Tática:** no Ato 2 não luta (abre o cofre ou chega quando ele abre, em cena fixa). No Ato 3, segura Brie e separa os heróis.
 
 ## Cenas em que Aparece
-* [[Ato 2 - O Impasse no Contêiner]] (abre a fenda vermelha acima do contêiner na Rodada 2)
+* [[Ato 2 - O Impasse no Contêiner]] (surge na abertura do cofre, isola o grupo e sequestra Brie)
 * [[Ato 3 - Colapso Dimensional]] (confronto final antes da fuga)

@@ -8,7 +8,7 @@ formato: envelope lacrado
 # S02-H — Carta para Brie
 
 > [!info] Para o Mestre
-> **Onde está:** envelope no bolso de dentro do jaleco, escrito na frente *"Para quando você souber ler letra pequena"*. Cheese o entrega a um herói se confiar (*"Guarda. Não lê pra ela hoje."*). Depois da morte, está com o corpo, sem teste.
+> **Onde está:** no bolso interno do jaleco, escrito na frente *"Para quando você souber ler letra pequena"*. Sem teste.
 > **Fecha:** o nome da família, o dinossauro, a culpa da mãe doente e o que são as luzes. É o que o grupo leva para o outro universo no [[Epílogo - A Incursão do Doutor Destino\|Epílogo]].
 
 ---
