@@ -124,10 +124,10 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
   - [ ] [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3C — Bancada de prioridade alfa (Foco do laboratório: Vigilante Aracnídeo Secundário)|Estação 3C]]: [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]].
 
 #### [[Sala T-04 - Câmara Criogênica de Amostras Forenses]] ([[tabuleiro_galpao09_t04.jpg|Tabuleiro]])
-- [ ] **Inimigos e Riscos Ambientais:** Sem inimigos; [[Válvula de Nitrogênio Líquido (T-04)]] (`Defesa 10`, `10` de dano ou `Logic TN 12`) gera névoa congelante por 2 rodadas (**Trouble** à distância e `Agility TN 14`).
+- [ ] **Inimigos e Riscos Ambientais:** **1º Confronto: Sarah (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — escaramuça com gatilho ativo/passivo)**; [[Válvula de Nitrogênio Líquido (T-04)]] (`Defesa 10`, `10` de dano ou `Logic TN 12`) gera névoa congelante por 2 rodadas (**Trouble** à distância e `Agility TN 14`).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas de furto forense) e moeda de barganha diante de [[Abigail Brand]].
-- [ ] **Módulos de Itens:** [[Lotes Forenses Criogênicos (-18 °C)]] | [[Válvula de Nitrogênio Líquido (T-04)]] | [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]].
-- [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia pós-combate (`Vigilance TN 12`) e o **alçapão secreto no piso** levando ao 3º andar subterrâneo.
+- [ ] **Módulos de Itens:** [[Lotes Forenses Criogênicos (-18 °C)]] *(lote do Carnificina em falta)* | [[Válvula de Nitrogênio Líquido (T-04)]] | [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]].
+- [ ] **O que encontram:** Sala revirada, ausência documentada do lote Carnificina (`LOTE-KLY-02`), etiquetas de cadeia de custódia (`Vigilance TN 14`) e o **alçapão secreto no piso** levando ao 3º andar subterrâneo.
 
 #### [[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria]] ([[tabuleiro_galpao09_t05.jpg|Tabuleiro]])
 - [ ] **Inimigos e Fichas:** Sem inimigos fixos; câmara isolada com cobre e placas acústicas.
