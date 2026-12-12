@@ -41,13 +41,15 @@ classificacao: RESTRITO — DIRETRIZ EXECUTIVA NEXUS (NÍVEL ÔMEGA-4)
 
 Lista compilada a partir de vazamentos da S.H.I.E.L.D., registros de incidentes cósmicos e observação de campo *(nomes civis omitidos quando desconhecidos pela Roxxon)*:
 
-| Ser Nexus (Codinome / Nome Conhecido) | Classificação nos Arquivos Roxxon | Observação Técnica |
-| :--- | :--- | :--- |
-| **Feiticeira Escarlate (Wanda Maximoff)** | **Ser Nexus Primário (Terra-616)** | Caso mais documentado de alteração de probabilidade e realidade em escala global; totalmente fora do alcance operacional da Roxxon. |
-| **Fênix (Jean Grey)** | **Entidade / Ser Nexus Cósmico** | Âncora psíquica e cósmica recorrente em múltiplas linhas temporais; nível de ameaça impraticável para contenção. |
-| **Kang, o Conquistador** | **Anomalia Temporal / Classe Nexus** | Múltiplas variantes temporais registradas; impossível de rastrear por sensores terrestres convencionais. |
-| **Franklin Richards** | **Candidato Classe Nexus (Alteração de Realidade)** | Monitorado apenas à distância por risco de resposta imediata do Quarteto Fantástico. |
-| **Visão** | **Candidato Classe Nexus (Sintético)** | Consta em modelos divergentes de realidade como nó de probabilidade atípico. |
-| **Odin** | **Âncora Asgardiana / Classe Nexus** | Fora de jurisdição terrestre; mencionado apenas em modelos teóricos comparativos. |
-| **Homem-Coisa (*Man-Thing*)** | **Guardião Biológico do Nexus** *(identidade civil desconhecida)* | Vinculado diretamente ao *Nexus de Todas as Realidades*; descartado por inviabilidade de captura. |
-| **`Ativo NX-01` *(Classificado)*** | **Ser Nexus Jovem — Sob Custódia Roxxon** | **Único vetor Nexus acessível e contido pela corporação** — base real do Projeto Fonte-Zero no nível subterrâneo. |
+| Ser Nexus (Codinome / Nome Conhecido)     | Classificação nos Arquivos Roxxon                                 | Observação Técnica                                                                                                                  |
+| :---------------------------------------- | :---------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------- |
+| **Feiticeira Escarlate (Wanda Maximoff)** | **Ser Nexus Primário (Terra-616)**                                | Caso mais documentado de alteração de probabilidade e realidade em escala global; totalmente fora do alcance operacional da Roxxon. |
+| **Fênix (Jean Grey)**                     | **Entidade / Ser Nexus Cósmico**                                  | Âncora psíquica e cósmica recorrente em múltiplas linhas temporais; nível de ameaça impraticável para contenção.                    |
+| **Kang, o Conquistador**                  | **Anomalia Temporal / Classe Nexus**                              | Múltiplas variantes temporais registradas; impossível de rastrear por sensores terrestres convencionais.                            |
+| **Franklin Richards**                     | **Candidato Classe Nexus (Alteração de Realidade)**               | Monitorado apenas à distância por risco de resposta imediata do Quarteto Fantástico.                                                |
+| **Visão**                                 | **Candidato Classe Nexus (Sintético)**                            | Consta em modelos divergentes de realidade como nó de probabilidade atípico.                                                        |
+| **Odin**                                  | **Âncora Asgardiana / Classe Nexus**                              | Fora de jurisdição terrestre; mencionado apenas em modelos teóricos comparativos.                                                   |
+| **Homem-Coisa (*Man-Thing*)**             | **Guardião Biológico do Nexus** *(identidade civil desconhecida)* | Vinculado diretamente ao *Nexus de Todas as Realidades*; descartado por inviabilidade de captura.                                   |
+| **`Ativo NX-01` *(Classificado)***        | **Ser Nexus Jovem — Sob Custódia Roxxon**                         | **Único vetor Nexus acessível e contido pela corporação** — base real do Projeto Fonte-Zero no nível subterrâneo.                   |
+|                                           |                                                                   |                                                                                                                                     |
+|                                           |                                                                   |                                                                                                                                     |

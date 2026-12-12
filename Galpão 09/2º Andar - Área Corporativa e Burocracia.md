@@ -70,7 +70,7 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 - [ ] **Inimigos:** **Flagrante:** Gabriel (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — já com `DOC-RX-05` em mãos; [[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]]).
 - [ ] **Itens:** [[Console e Tela Panorâmica de Ressonância Nexus (E-03)]] (`+1 Pista` — indicativo direto do alçapão na `T-04`).
 - [ ] **Handout:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] *(recuperado se derrotarem Gabriel)*.
-- [ ] **Referências:** **`Gwendolyne ████████`** (Ponto Nexus) e **`Ativo NX-01`** ([[Brie (Ser Nexus)]] sob sigilo; sobrenome `Stacy` censurado).
+- [ ] **Referências:** **`Gwendolyne ████████`** (Ponto Nexus) e **`Brie (Ativo NX-01)`** *(primeira citação direta de [[Brie (Ser Nexus)|Brie]]; sobrenome `Stacy` censurado)*.
 
 ### [[Sala E-04 - Arquivo Morto Físico e Auditoria]]
 - [ ] **Itens:** [[Plantas Clandestinas do Galpão 09 (Astoria-09)]] (`+1 Pista`) | [[Caixa Selada - Espólio Stacy (E-04)]].
