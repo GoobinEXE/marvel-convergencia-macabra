@@ -19,6 +19,7 @@ sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses]]"
 - [ ] Amostras ou rótulos levados pelos heróis (atravessam o [[Epílogo - A Incursão do Doutor Destino|Epílogo]])
 
 ## Inventário dos lotes (`Vigilance` ou `Logic TN 14`)
+*(Para decifrar rapidamente cada sigla Klyntar no terminal da parede esquerda, consulte [[Legenda de Codinomes Klyntar (T-04)]].)*
 * **`LOTE-KLY-02` *(AUSENTE / RETIRADO)*:** Gaveta criogênica aberta com lacre térmico rompido e gelo quebrado no piso. Etiqueta original: *Biomassa hematogênica Klyntar — Linhagem **Carnificina** (Cletus Kasady)*. O log do terminal na parede oeste e a prancheta registram **baixa emergencial recente sem devolução** (*"Retirada por autorização executiva direta — sem assinatura de Miles Lipton"*). É a **única amostra faltando** em toda a câmara.
 * **`LOTE-ELC-19`:** Asfalto vitrificado e fusível fundido de subestação após surto de **Electro** no Queens *(Intacto)*.
 * **`LOTE-LIZ-04`:** Lâminas congeladas de tecido reptiliano desnaturado coletadas nos esgotos de Manhattan (**Lagarto**) *(Intacto)*.

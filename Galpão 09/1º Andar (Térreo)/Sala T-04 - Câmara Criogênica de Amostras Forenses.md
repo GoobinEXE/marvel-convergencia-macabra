@@ -20,6 +20,7 @@ subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas materiais de furto forense) e moeda de barganha diante de [[Abigail Brand]].
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Lotes Forenses Criogênicos (-18 °C)]]
+  - [ ] [[Legenda de Codinomes Klyntar (T-04)]] *(tabela de siglas no terminal de Miles Lipton)*
   - [ ] [[Válvula de Nitrogênio Líquido (T-04)]]
   - [ ] [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]]
 - [ ] **O que encontram:** Sala parcialmente revirada, etiquetas de cadeia de custódia com data/bairro/código (`Vigilance TN 14`), **ausência documentada exclusiva do lote do Carnificina (`LOTE-KLY-02`)** e o **alçapão secreto no piso** que desce ao [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
@@ -33,7 +34,7 @@ subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
 
 * **Gavetas forenses etiquetadas e amostra em falta ([[Lotes Forenses Criogênicos (-18 °C)]], `Vigilance` ou `Logic TN 14`):**
   * Todos os lotes de reserva (**`LOTE-ELC-19`** Electro, **`LOTE-LIZ-04`** Lagarto, **`LOTE-GBL-08`** Duende Verde, **`LOTE-KLY-11`** Venom, **`LOTE-ARA-02`** Vigilante Aracnídeo Secundário e **`LOTE-SND-03`** Homem-Areia) estão intactos e congelados.
-  * **Única ausência documentada (`LOTE-KLY-02` — Linhagem Carnificina):** A gaveta do **Carnificina** está vazia, com o lacre térmico rompido e cristais de gelo espalhados ao redor. Tanto na prancheta de conferência quanto no log do terminal criogênico há um registro recente de **retirada fora de protocolo** (*"Remoção física sem devolução — Autorização Executiva / Sem assinatura do responsável diurno Miles Lipton"*), confirmando que alguém levou exclusivamente a amostra do Carnificina pouco antes da invasão.
+  * **Única ausência documentada (`LOTE-KLY-02` — Linhagem Carnificina):** A gaveta do **Carnificina** está vazia, com o lacre térmico rompido e cristais de gelo espalhados ao redor. Tanto na prancheta de conferência quanto no log do terminal criogênico há um registro recente de **retirada fora de protocolo** (*"Remoção física sem devolução — Autorização Executiva / Sem assinatura do responsável diurno Miles Lipton"*), confirmando que alguém levou exclusivamente a amostra do Carnificina pouco antes da invasão. *(A tabela completa de siglas Klyntar está no terminal em [[Legenda de Codinomes Klyntar (T-04)]].)*
 * **Valor narrativo para a Advogada e a S.W.O.R.D.:** Fotografar ou recolher as etiquetas de cadeia de custódia da Câmara Criogênica prova que a Roxxon mantém equipes clandestinas furtando material biológico e tecnológico de cenas de combate em Nova York (trunfo investigativo para a Advogada e moeda de barganha diante de [[Abigail Brand]]). Amostras no corpo dos heróis também atravessam a fenda no [[Epílogo - A Incursão do Doutor Destino|Epílogo]].
 * **Recurso tático de combate ([[Válvula de Nitrogênio Líquido (T-04)]]):** A tubulação principal de nitrogênio líquido (`Defesa 10`, `10` de dano ou `Logic TN 12` na válvula) pode ser rompida para encher a sala e o corredor adjacente com névoa congelante por 2 rodadas (impõe **Trouble** em ataques à distância que cruzem a névoa e exige `Agility TN 14` para correr sem escorregar).
 
@@ -53,8 +54,8 @@ subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
 
 ## Cena Especial — Primeiro Confronto: Sarah (Kindred) nas Sombras
 
-**Contexto oculto:** **Sarah Stacy** — coberta integralmente pelo manto escuro e pelas bandagens de **[[Kindred (Gabriel e Sarah Stacy)|Kindred]]** *(sem revelar nome, gênero ou parentesco aos jogadores)* — infiltrou-se no Galpão 09 antes do grupo. Ela invadiu a Câmara Criogênica buscando **duas coisas** e **fracassou em ambas**:
-1. **Mais simbiontes:** Veio atrás da biomassa do **Carnificina (`LOTE-KLY-02`)**, mas encontrou o gaveteiro já violado e vazio (levado antes pela diretoria/Norman Osborn), restando apenas fragmentos inertes do Venom que não lhe servem.
+**Contexto oculto:** **Sarah Stacy** — coberta integralmente pelo manto escuro e pelas bandagens de **[[Kindred (Gabriel e Sarah Stacy)|Kindred]]** *(sem revelar nome, gênero ou parentesco aos jogadores)* — infiltrou-se no Galpão 09 antes do grupo. Ela já **sabe exatamente que o Carnificina (`LOTE-KLY-02`) não está mais ali** (tendo fugido/sido levado para se ligar a **Norman Osborn**), mas invadiu a Câmara Criogênica buscando **duas coisas** e **fracassou em ambas**:
+1. **Dados e mais simbiontes:** Veio levantar registros adicionais sobre o Carnificina e os outros simbiontes — e, se possível, roubar novas amostras Klyntar (`LOTE-KLY-11` / Venom) — mas encontrou a contenção criogênica secundária travada por código diurno e apenas biomassa inerte que não consegue extrair sem ativar a câmara.
 2. **Informações sobre Cheese:** Tentou extrair do terminal criogênico quem é o pesquisador ligado ao `Ativo NX-01`, mas o terminal da `T-04` não tem acesso aos arquivos do `1º` ou `3º` andar e bloqueou a consulta.
 
 Frustrada e escondida entre os gaveteiros congelados, ela é surpreendida pela chegada dos heróis.
