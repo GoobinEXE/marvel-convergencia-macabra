@@ -13,7 +13,7 @@ sala: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
 ## Estado na sessão
 - [ ] Evidências físicas da bancada inspecionadas (`Vigilance`/`Logic TN 12`)
 - [ ] Terminal da Estação 3C acessado (`Logic TN 14`)
-- [ ] Migração do orçamento para os andares superiores confirmada (`+1 Pista de Localização`)
+- [ ] Migração do orçamento para o 3º andar subterrâneo confirmada (`+1 Pista de Localização`)
 
 ## Descrição e testes (`d616`)
 * **Conteúdo da bancada (`Vigilance` ou `Logic TN 12`):**
@@ -21,5 +21,5 @@ sala: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
   * Uma chapa de blindagem de exoesqueleto/gerador da Roxxon perfurada por descarga localizada com baixo dano térmico periférico (padrão incompatível com arco voltaico comum).
   * Imagens de câmeras térmicas de rua (Harlem, Brooklyn e pontes de Manhattan) mostrando o vigilante descarregando energia amarelada/azulada enquanto sua temperatura corporal superficial sobe menos de `1,8 °C`.
   * Cadernos de anotações rasurados por três pesquisadores diferentes com interrogações em vermelho, fórmulas termodinâmicas riscadas e carimbo `CLASSIFICAÇÃO: ALTA LACUNA TEÓRICA — DADOS INSUFICIENTES PARA MODELAGEM`.
-* **Acesso ao terminal (`Logic TN 14`):** Confirma que a Roxxon desconhece a identidade civil do segundo Homem-Aranha (traje preto com teias vermelhas) e que o impasse desta pesquisa transferiu a prioridade máxima para o "Ativo Alternativo de Alta Saída" nos pavimentos superiores (`+1 Pista de Localização`).
+* **Acesso ao terminal (`Logic TN 14`):** Confirma que a Roxxon desconhece a identidade civil do segundo Homem-Aranha (traje preto com teias vermelhas) e que o impasse desta pesquisa transferiu a prioridade máxima para o "Ativo Alternativo de Alta Saída" isolado no **3º Andar (Subterrâneo)** abaixo do térreo (`+1 Pista de Localização`).
 * **Documento vinculado:** [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]].

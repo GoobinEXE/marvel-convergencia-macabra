@@ -40,8 +40,11 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
    ┌──────────────┴───────────────┐     ┌─────────┴─────┐  ┌──┴────────────────┐
    │ SALA T-04 — CÂMARA CRIOGÊN.  │◄───►│ SALA T-05 —   │  │ SALA T-06 —       │
    │ DE AMOSTRAS FORENSES         │     │ BANCO DE      │  │ NÚCLEO DE ACESSO  │
-   │ (Resíduos de vilões e teias) │     │ PROVAS E EMP  │  │ VERTICAL (2º/3º)  │
-   └──────────────────────────────┘     └───────────────┘  └───────────────────┘
+   │ (Resíduos de vilões / -18°C) │     │ PROVAS E EMP  │  │ VERTICAL (1º↔2º)  │
+   │ ★ ALÇAPÃO SECRETO NO PISO    │     └───────────────┘  │ 82% desce p/ sub  │
+   └──────────────┬───────────────┘                        └───────────────────┘
+                  ▼
+     [ Acesso ao 3º Andar (Subterrâneo) — Escada de Mão → Corredor → Elevador ]
 ```
 
 ### Notas de circulação e iluminação no térreo
@@ -59,7 +62,7 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 ### [[Sala T-01 - Recepção Blindada, Doca e Eclusa]] ([[tabuleiro_galpao09_t01.jpg|Tabuleiro T-01]])
 - [ ] **Inimigos:** 2× Guardas Táticos em ronda ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]).
 - [ ] **Itens:** [[Equipamentos da Doca e Eclusa Biométrica (T-01)]] | [[Manifestos de Carga e Triagem (T-01)]].
-- [ ] **Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]], [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] e trilho magnético central (`+1 Pista`).
+- [ ] **Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]], [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] e trilho magnético com marcas seguindo para a ala oeste / T-04 (`+1 Pista`).
 
 ### [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]] ([[tabuleiro_galpao09_t02.jpg|Tabuleiro T-02]])
 - [ ] **Itens:** [[Bomba Dosadora e Ampolas (Composto G-IX)]] (`Logic TN 12` → `+1` pulso extra de `+5 Focus` no [[Ato 3 - Colapso Dimensional|Ato 3]]).
@@ -74,8 +77,8 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
   - [ ] [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3C — Bancada de prioridade alfa (Foco do laboratório: Vigilante Aracnídeo Secundário)|Estação 3C]]: [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]].
 
 ### [[Sala T-04 - Câmara Criogênica de Amostras Forenses]] ([[tabuleiro_galpao09_t04.jpg|Tabuleiro T-04]])
-- [ ] **Itens:** [[Lotes Forenses Criogênicos (-18 °C)]] | [[Válvula de Nitrogênio Líquido (T-04)]].
-- [ ] **Ganchos:** Provas materiais para [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] e [[Abigail Brand]] (transportáveis no [[Epílogo - A Incursão do Doutor Destino|Epílogo]]).
+- [ ] **Itens:** [[Lotes Forenses Criogênicos (-18 °C)]] | [[Válvula de Nitrogênio Líquido (T-04)]] | [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]].
+- [ ] **Ganchos:** Provas materiais para [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] e [[Abigail Brand]] (transportáveis no [[Epílogo - A Incursão do Doutor Destino|Epílogo]]) e passagem secreta para o [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
 
 ### [[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria]] ([[tabuleiro_galpao09_t05.jpg|Tabuleiro T-05]])
 - [ ] **Itens:** [[Capacitor Sônico-Elétrico Portátil]] | [[Banco de Capacitores 400 kV (Blecaute Térreo)]].
@@ -84,7 +87,7 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 ### [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]] ([[tabuleiro_galpao09_t06.jpg|Tabuleiro T-06]])
 - [ ] **Inimigos:** Extremidade leste da ronda dos 2× Guardas Táticos ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]).
 - [ ] **Itens:** [[Painel de Telemetria de Carga (82% Superior)]] (`+1 Pista`).
-- [ ] **Ganchos e Rotas:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]], [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] e subida ao [[2º Andar - Área Corporativa e Burocracia|2º Andar]] / 3º Andar.
+- [ ] **Ganchos e Rotas:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]], [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] e subida ao [[2º Andar - Área Corporativa e Burocracia|2º Andar]].
 
 ---
 
@@ -94,7 +97,7 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 | :--- | :--- | :--- | :--- |
 | **[[Sala T-01 - Recepção Blindada, Doca e Eclusa\|T-01]]** | [[Equipamentos da Doca e Eclusa Biométrica (T-01)\|Eclusa]], [[Manifestos de Carga e Triagem (T-01)\|Manifestos]] | `Logic` ou `Vigilance TN 12–14` | Acesso furtivo ao térreo, `+1 Pista` e prova da coleta ilegal de destroços em NY. |
 | **[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)\|T-02]]** | [[Bomba Dosadora e Ampolas (Composto G-IX)\|Bomba G-IX]], [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin\|DOC-RX-01]], [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy\|DOC-RX-01B]] | `Logic TN 12–14` | Sabotagem da bomba química (`+5 Focus` no Ato 3) e dossiê censurado de `Stacy`. |
-| **[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias\|T-03]]** | [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)\|Cilindros]], [[Evidências Bioelétricas (Sujeito ARAC-02)\|Evidências ARAC-02]], [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar\|DOC-RX-02]], [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário\|DOC-RX-03]], [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões\|DOC-RX-04]] | `Logic` ou `Vigilance TN 12–14` | Fraqueza sônica Klyntar (`4–8 kHz`), matriz de vilões de NY e migração do projeto para cima (`+1 Pista`). |
-| **[[Sala T-04 - Câmara Criogênica de Amostras Forenses\|T-04]]** | [[Lotes Forenses Criogênicos (-18 °C)\|6 Lotes]], [[Válvula de Nitrogênio Líquido (T-04)\|Válvula N₂]] | `Vigilance TN 12` | Provas materiais de cadeia de custódia contra a Roxxon e névoa congelante tática. |
+| **[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias\|T-03]]** | [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)\|Cilindros]], [[Evidências Bioelétricas (Sujeito ARAC-02)\|Evidências ARAC-02]], [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar\|DOC-RX-02]], [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário\|DOC-RX-03]], [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões\|DOC-RX-04]] | `Logic` ou `Vigilance TN 12–14` | Fraqueza sônica Klyntar (`4–8 kHz`), matriz de vilões de NY e migração do projeto para o 3º andar subterrâneo (`+1 Pista`). |
+| **[[Sala T-04 - Câmara Criogênica de Amostras Forenses\|T-04]]** | [[Lotes Forenses Criogênicos (-18 °C)\|6 Lotes]], [[Válvula de Nitrogênio Líquido (T-04)\|Válvula N₂]], [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)\|Alçapão Secreto]] | `Vigilance` ou `Logic TN 12–16` | Provas materiais de cadeia de custódia, névoa congelante e **alçapão secreto para o 3º andar subterrâneo**. |
 | **[[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria\|T-05]]** | [[Capacitor Sônico-Elétrico Portátil\|Capacitor Portátil]], [[Banco de Capacitores 400 kV (Blecaute Térreo)\|Banco 400 kV]] | `Logic TN 14` | Granada sônico-elétrica (uso único) ou blecaute silencioso das câmeras do térreo. |
-| **[[Sala T-06 - Núcleo de Acesso Vertical e Manutenção\|T-06]]** | [[Painel de Telemetria de Carga (82% Superior)\|Telemetria 82%]] | `Agility` ou `Logic TN 12–16` | Três rotas de subida (Escada A, Elevador Sul ou Shaft técnico) e leitura de `82%` de carga superior. |
+| **[[Sala T-06 - Núcleo de Acesso Vertical e Manutenção\|T-06]]** | [[Painel de Telemetria de Carga (82% Superior)\|Telemetria 82%]] | `Agility` ou `Logic TN 12–16` | Três rotas de subida ao 2º andar (Escada A, Elevador Sul ou Shaft) e leitura de `82%` descendo para o subsolo. |

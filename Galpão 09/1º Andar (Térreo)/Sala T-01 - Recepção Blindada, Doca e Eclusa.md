@@ -19,10 +19,10 @@ proxima_sala: "[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]]"
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Equipamentos da Doca e Eclusa Biométrica (T-01)]]
   - [ ] [[Manifestos de Carga e Triagem (T-01)]]
-- [ ] **Pista de Localização:** Trilho magnético central com marcas frescas de peso extremo (`+1 Pista de Localização`).
+- [ ] **Pista de Localização:** Trilho magnético com marcas frescas de peso extremo seguindo para a ala oeste / T-04 (`+1 Pista de Localização`).
 
 > [!quote] Para ler aos jogadores (cruzando o portão interno)
-> "Logo atrás do portão metálico da doca de Astoria, a aparência de galpão comum desaparece em poucos metros. Um piso de epóxi cinza impecável leva até uma parede de aço fosco com leitor biométrico, uma eclusa de descontaminação com jatos de ar seco e armários metálicos cheios de trajes de proteção química com o logotipo da Roxxon Energy. Ao lado da balança industrial, carrinhos vazios de transporte térmico ainda pingam condensação fria sobre o piso."
+> "No instante em que vocês cruzam o perímetro interno do galpão, um estalo seco corta os fones da S.W.O.R.D. e apaga o sinal de qualquer celular. A blindagem pesada do prédio isola por completo todas as comunicações com o exterior. Logo atrás do portão metálico da doca de Astoria, a aparência de galpão comum desaparece em poucos metros. Um piso de epóxi cinza impecável leva até uma parede de aço fosco com leitor biométrico, uma eclusa de descontaminação com jatos de ar seco e armários metálicos cheios de trajes de proteção química com o logotipo da Roxxon Energy. Ao lado da balança industrial, carrinhos vazios de transporte térmico ainda pingam condensação fria sobre o piso."
 
 ---
 
@@ -30,7 +30,8 @@ proxima_sala: "[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]]"
 
 * **Eclusa biométrica principal ([[Equipamentos da Doca e Eclusa Biométrica (T-01)]]):** Separa a doca externa do corredor interno dos laboratórios. Pode ser aberta com crachá de um guarda, invasão eletrônica (`Logic TN 14`), travessia intangível (`Phase Self`) ou abertura forçada no motor pneumático (`Melee TN 14`, ruído alto que alerta a ronda no corredor).
 * **Prancheta de triagem e manifestos de carga ([[Manifestos de Carga e Triagem (T-01)]]):** Registra a entrada recente de caixas seladas vindas da sede da Roxxon em Manhattan e entregas periódicas de "resíduos forenses urbanos — limpeza pós-incidente" coletados por empresas terceirizadas da própria Roxxon após confrontos em Nova York (`Vigilance` ou `Logic TN 12`).
-* **Caminhão blindado vazio e trilhos:** O caminhão preto estacionado na doca ainda está com o motor estalando quente, condensação criogênica e faíscas azuladas na caçamba. Os trilhos magnéticos saem da rampa para três portas falsas, mas apenas o trilho central tem marcas frescas de peso extremo (`+1 Pista de Localização`).
+* **Corte imediato de comunicações:** Assim que entram no galpão, rádios da S.W.O.R.D. e celulares perdem todo o sinal por causa da malha de chumbo e Faraday. A comunicação externa só retorna caso alguém saia fisicamente para fora do prédio.
+* **Caminhão blindado vazio e trilhos:** O caminhão preto estacionado na doca ainda está com o motor estalando quente, condensação criogênica e faíscas azuladas na caçamba. Os trilhos magnéticos saem da rampa para três portas falsas, mas apenas um ramal mostra marcas frescas de peso extremo e rastros de condensação fria seguindo na direção oeste dos laboratórios, rumo à [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] (`+1 Pista de Localização`).
 * **Gancho para a Advogada e Liam Blake:** A Advogada identifica imediatamente inconsistências legais graves nas guias de cadeia de custódia (a Roxxon está apropriando-se de evidências de cenas de combate metahumano sem autorização policial ou da Controle de Danos). Liam Blake nota que as rotas de coleta anotadas nos lotes cruzam pontos específicos de Manhattan, Queens, Brooklyn e Harlem.
 * **Impacto tático:** Neutralizar em silêncio os **2 Guardas da ronda** aqui reduz pela metade os guardas presentes no confronto final da Câmara C-04 ([[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — Invasão da Câmara Oculta (Ala C-04) e Combate contra a Roxxon|Cena 1.3]]).
 

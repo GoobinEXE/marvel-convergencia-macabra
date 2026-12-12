@@ -69,7 +69,7 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
   * Uma chapa de blindagem de um exoesqueleto/gerador da Roxxon perfurada por descarga localizada com baixo dano térmico periférico (padrão incompatível com arco voltaico comum).
   * Imagens de câmeras térmicas de rua (Harlem, Brooklyn e pontes de Manhattan) mostrando o vigilante descarregando energia amarelada/azulada enquanto sua temperatura corporal superficial sobe menos de `1,8 °C`.
   * Cadernos de anotações rasurados por três pesquisadores diferentes cheios de interrogações em vermelho, fórmulas termodinâmicas riscadas e um carimbo oficial: `CLASSIFICAÇÃO: ALTA LACUNA TEÓRICA — DADOS INSUFICIENTES PARA MODELAGEM`.
-* **Testes e descobertas adicionais (`Logic TN 14`):** O terminal confirma que a Roxxon **não faz ideia de quem está sob a máscara** e que a frustração com o impasse desta pesquisa (e o fracasso do rendimento energético com simbiontes na Estação 3A) pressionou a diretoria a transferir a prioridade máxima para um "Ativo Alternativo de Alta Saída" abrigado nos andares superiores do complexo (`+1 Pista de Localização`).
+* **Testes e descobertas adicionais (`Logic TN 14`):** O terminal confirma que a Roxxon **não faz ideia de quem está sob a máscara** e que a frustração com o impasse desta pesquisa (e o fracasso do rendimento energético com simbiontes na Estação 3A) pressionou a diretoria a transferir a prioridade máxima para um "Ativo Alternativo de Alta Saída" confinado no **3º Andar (Subterrâneo)** abaixo do prédio (`+1 Pista de Localização`).
 * **Handout completo disponível na estação:** [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]].
 
 ---

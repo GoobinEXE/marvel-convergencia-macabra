@@ -6,6 +6,7 @@ andar_pai: "[[1º Andar (Térreo) - Ala de Laboratórios]]"
 mapa_geral: "[[Galpão Logístico 09 - Mapa dos 3 Andares]]"
 sala_anterior: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
 proxima_sala: "[[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria]]"
+subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
 ---
 
 # Sala T-04 — Câmara criogênica de amostras forenses
@@ -20,10 +21,11 @@ proxima_sala: "[[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria]
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Lotes Forenses Criogênicos (-18 °C)]]
   - [ ] [[Válvula de Nitrogênio Líquido (T-04)]]
-- [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia com data, bairro e código de coleta (`Vigilance TN 12`).
+  - [ ] [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]]
+- [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia com data, bairro e código de coleta (`Vigilance TN 12`) e o **alçapão secreto no piso** que desce ao [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
 
 > [!quote] Para ler aos jogadores (abrindo a porta térmica)
-> "Uma nuvem baixa de vapor branco escapa pelo batente assim que a trava pneumática cede. A temperatura cai para dezoito graus negativos. Duas fileiras de gaveteiros metálicos numerados se estendem sob luz azulada fria, cada etiqueta identificando a data, o bairro de Nova York e o código do incidente em que a amostra foi recolhida clandestinamente."
+> "Uma nuvem baixa de vapor branco escapa pelo batente assim que a trava pneumática cede. A temperatura cai para dezoito graus negativos. Duas fileiras de gaveteiros metálicos numerados se estendem sob luz azulada fria, cada etiqueta identificando a data, o bairro de Nova York e o código do incidente em que a amostra foi recolhida clandestinamente. No fundo da sala, perto do chão, filetes de névoa gelada não sobem: são sugados devagar para baixo, desaparecendo por frestas retangulares quase invisíveis entre as placas do piso metálico."
 
 ---
 
@@ -41,5 +43,18 @@ proxima_sala: "[[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria]
 
 ---
 
+## Passagem Secreta no Piso ([[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]])
+
+* **Localização e disfarce:** Entre as fileiras de gaveteiros ao fundo da câmara, o frio constante de `-18 °C` mascara a assinatura térmica do subsolo e esconde um **alçapão secreto** rente ao piso de aço.
+* **Como encontrar (`d616`):** `Vigilance TN 16` sem pistas prévias (notando a névoa branca sendo sugada para baixo e uma vibração grave sob os pés); **`TN 12`** caso tenham seguido o trilho/condensação da `Sala T-01`, a linha `G-IX` da `Sala T-02` ou a queda de carga da `Sala T-06`; **automático** se possuírem as [[Plantas Clandestinas do Galpão 09 (Astoria-09)|Plantas Clandestinas (E-04)]] ou o [[Memorando de Dissipação Térmica (Túneis de Astoria)|Memorando da Diretoria (E-06)]]. **Vênus** e sentidos aguçados recebem **Edge**.
+* **Como abrir:** [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)|Cartão Nível 3 (E-06)]], comando remoto na [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]], invasão direta (`Logic TN 14`), `Phase Self` ou força bruta (`Melee TN 14`, dispara **Alarme Ativo**).
+* **O trajeto exato da descida:**
+  1. Pelo alçapão desce uma **escada de mão vertical** até um patamar apertado.
+  2. Ao descer a escada, **à frente há apenas uma parede cega**. Virando para **trás** (de costas para a escada de mão), abre-se um **corredor reto de poucos passos** de profundidade, com **apenas paredes à esquerda e à direita** e cerca de **2,90 m de altura** (vigas e dutos baixos no teto fazem pessoas altas precisarem se abaixar e quase baterem a cabeça).
+  3. O corredor termina diretamente em um **elevador industrial**, que leva até o grande salão aberto do [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
+
+---
+
 ## Conexões desta sala
 * **Salas adjacentes:** [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02]] e [[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria|Sala T-05]].
+* **Acesso secreto abaixo:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]] (via [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]]).
