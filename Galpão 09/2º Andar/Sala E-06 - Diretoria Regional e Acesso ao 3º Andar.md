@@ -15,7 +15,7 @@ proxima_sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses|Alçapão 
 ## Checklist rápido da sala (E-06)
 - [ ] **Inimigos e Fichas:** Escritório vazio à noite (gabinete de **Simon Krieger**); cofre executivo atrás do quadro geométrico.
 - [ ] **Itens e Handouts Prontos para Mesa:**
-  - [ ] [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] *(Cartão Nível 3 no cofre — abre o alçapão da `Sala T-04` e a `Sala E-04` sem alarme)*
+  - [x] [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] *(Cartão Nível 3 no cofre — abre o alçapão da `Sala T-04` e a `Sala E-04` sem alarme)*
   - [ ] [[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)|DOC-RX-13]] *(Handout: contratos militares, cientista coagido sem nome e caso `████████ Osborn` sem citar Gwen)*
   - [ ] [[DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria)|DOC-RX-14]] *(Handout: descarga de calor nos túneis sob Astoria e justificativa do alçapão na `Sala T-04`)*
   - [ ] [[DOC-RX-15 - Planta e Relatório de Apropriação Tecnológica (Rick Mason)|DOC-RX-15]] *(Handout: planta e relatório do projeto roubado de Rick Mason por Simon Krieger)*
