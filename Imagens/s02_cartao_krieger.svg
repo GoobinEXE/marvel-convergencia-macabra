@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640">
+  <rect width="900" height="640" fill="#2b2d30"/>
+  <!-- frente -->
+  <g transform="translate(70 40) rotate(-2)">
+    <rect width="520" height="290" rx="8" fill="#f4f4f1"/>
+    <rect width="520" height="14" rx="6" fill="#8c1d18"/>
+    <text x="36" y="80" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="bold" letter-spacing="6" fill="#8c1d18">ROXXON</text>
+    <text x="36" y="104" font-family="Helvetica,Arial,sans-serif" font-size="13" letter-spacing="5" fill="#555">ENERGY CORPORATION</text>
+    <text x="36" y="190" font-family="Georgia,'Times New Roman',serif" font-size="30" fill="#1c1c1c">Simon Krieger</text>
+    <text x="36" y="220" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#333">Diretor Regional · Operações Especiais</text>
+    <text x="36" y="256" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#666">Unidade Astoria-09, Queens, NY</text>
+  </g>
+  <!-- verso, manuscrito -->
+  <g transform="translate(300 320) rotate(3)">
+    <rect width="520" height="290" rx="8" fill="#ecebe4"/>
+    <text x="30" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#999">verso</text>
+    <g font-family="'Caveat','Segoe Script','Bradley Hand',cursive" font-size="38" fill="#14306b">
+      <text x="44" y="90">Térreo. Turno do dia.</text>
+      <text x="40" y="140">Nenhuma pergunta.</text>
+      <text x="46" y="195">Ela fica no leito.</text>
+      <text x="350" y="252">— S.K.</text>
+    </g>
+    <path d="M46 206q110 10 265-4" stroke="#14306b" stroke-width="2.5" fill="none"/>
+    <!-- marca de fita adesiva -->
+    <rect x="410" y="-14" width="120" height="34" transform="rotate(14 470 3)" fill="#d8c98a" opacity="0.55"/>
+  </g>
+</svg>

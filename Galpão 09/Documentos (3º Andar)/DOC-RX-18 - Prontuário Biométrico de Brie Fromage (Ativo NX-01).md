@@ -7,136 +7,165 @@ atos_impactados:
   - "[[Ato 3 - Colapso Dimensional]]"
   - "[[Epílogo - A Incursão do Doutor Destino]]"
 localizacao: "[[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]]"
-classificacao: ULTRASSECRETO — PRONTUÁRIO BIOMÉTRICO SEM CENSURA (ESTAÇÃO S-02)
+classificacao: ULTRASSECRETO — PRONTUÁRIO BIOMÉDICO SEM CENSURA (ESTAÇÃO S-02)
 ---
 
 # DOC-RX-18 — Prontuário Biométrico de Brie Fromage (Ativo NX-01 — Estação S-02)
 
-**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] → **DOC-RX-18** → [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Próximo (Estação S-03): DOC-RX-19]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]], [[Ato 3 - Colapso Dimensional|Ato 3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])*
+**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] → **DOC-RX-18** → [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Próximo (Estação S-03): DOC-RX-19]]
 
 **Documento Interno:** `RX-SUB-S02-0001-NX`  
-**Unidade Emissora:** Roxxon Energy Corporation — Estação de Biotelemetria (Estação S-02, Ala C-04)  
+**Unidade Emissora:** Roxxon Energy Corporation — Estação de Biotelemetria (S-02, Ala C-04)  
 **Responsável:** Simon Krieger, *Diretor Regional*  
 **Assunto:** Identificação, custódia e regime de extração do `Ativo NX-01`  
-**Revisão:** 1.6 | **Status:** `PRONTUÁRIO INTEGRAL — SEM CENSURA`
+**Revisão:** 1.7 | **Status:** `PRONTUÁRIO INTEGRAL — SEM CENSURA`
 
 ---
 
 ## Versão resumida (Prontuário para impressão / PDF — Sem Censura)
 
-> **ROXXON ENERGY CORPORATION — PRONTUÁRIO BIOMÉTRICO DE CONTENÇÃO (ALA C-04)**  
-> **Designação Operacional:** **`Brie Fromage` (`Ativo NX-01`)** | **Idade estimada:** `5 a 7 anos`  
-> **Classificação:** **Mutante — Ser Nexus (Âncora Energética Ativa)**  
-> **Filiação Civil Confirmada:**  
-> * **Pai:** **Cheese Fromage** *(Pesquisador Sênior — Estação 3C, 1º Andar)*  
-> * **Mãe:** **Nǎilào Fromage** *(Internada em coma neurológico severo — Leito UTI-404, St. Jude Private Neurological Clinic; custeio condicional sob controle de Simon Krieger)*
+> **ROXXON ENERGY CORPORATION — PRONTUÁRIO BIOMÉDICO DE CONTENÇÃO (ALA C-04)**  
+> **Nome:** **Brie Fromage** (`Ativo NX-01`) | **Idade:** 6 anos | **Peso:** 20 kg  
+> **Classificação:** **Mutante — Ser Nexus (âncora energética viva)**  
+> **Pai:** **Cheese Fromage**, pesquisador sênior (Estação 3C, 1º andar). Opera esta mesa nesta noite.  
+> **Mãe:** **Nǎilào Fromage**, em coma por aneurisma cerebral roto (UTI-404, St. Jude), custeio sob controle da Diretoria.
 >
-> **1. Circunstâncias da captura e contenção:**  
-> Durante a emergência médica que levou **Nǎilào Fromage** ao coma, sensores portáteis de uma clínica parceira da Roxxon detectaram um pico anômalo na **`Banda R-616`** emitido pela filha do casal, **Brie Fromage**, sob choque emocional agudo — com **98,4% de equivalência** ao Evento Ponte. A Diretoria Regional assumiu o custeio hospitalar milionário da mãe (`US$ 184.500,00/mês`), retirou **Brie** sob custódia clandestina e restringiu **Cheese Fromage** ao turno diurno do 1º andar sob ameaça direta de desligamento do suporte vital da esposa.
+> **Quem é:** criança sem histórico de violência, confiante, ligada aos pais e a um dinossauro de pelúcia verde que chama de **Gorgonzola**. Acalma-se contando queijos, brincadeira ensinada pela mãe.
 >
-> **2. Regime de extração na Grande Sala-Contêiner:**  
-> * **Estressor químico:** Infusão periódica de microdoses de **`Composto G-IX`** (canalizado da `Sala T-02`) para manter alerta simpático e taquicardia controlada.  
-> * **Protocolo de calma:** Mantida com um objeto de conforto (dinossauro de pelúcia verde) e alimentação básica de preferência infantil (queijo) apenas para evitar colapso emocional fatal antes da selagem definitiva.  
-> * **Sinais vitais atuais:** Elevados por estresse contínuo; o **Selo 2 (Biometria)** da câmara permanece travado enquanto a frequência cardíaca estiver acima do limiar basal.
+> **Por que está aqui:** ela emite de forma contínua a mesma assinatura na **`Banda R-616`** que o Evento Ponte emitiu por `0,42 s` (**98,4%** de correspondência). É o único vetor Nexus ao alcance da companhia. Sob estresse controlado produz **`+640%`** de excedente, que carrega as células de três contratos de armamento (**`US$ 1,22 bi`**).
+>
+> **Prazo:** selagem definitiva às **`23h59`**, em regime permanente.
 >
 > `PRONTUÁRIO INTEGRAL | SEM CENSURA | ESTAÇÃO S-02 — ALA C-04 | PROTOCOLO RX-SEC-23`
 
 ---
 
-## Documento integral (Consulta clínica e de contenção completa)
+## Documento integral
 
 ### 1. Ficha de identificação
 
 | Campo | Registro |
 | :--- | :--- |
-| **Nome civil** | **Brie Fromage** |
+| **Nome civil** | Brie Fromage |
 | **Designação interna** | `Ativo NX-01` |
-| **Idade** | 5 a 7 anos |
-| **Classificação** | Mutante — **Ser Nexus** jovem (âncora energética ativa) |
-| **Objetos pessoais** | Um dinossauro verde de pelúcia, mantido com o sujeito |
+| **Idade / peso** | 6 anos / 20 kg |
+| **Classificação** | Mutante, Ser Nexus jovem |
+| **Objetos pessoais** | Dinossauro verde de pelúcia (Gorgonzola); um desenho ([[S02-I - Desenho da Brie\|anexo]]) |
 | **Preferência alimentar** | Queijo |
-| **Traço de comportamento** | Ingênua, confia com facilidade em quem fala com ela em tom calmo |
+| **Comportamento** | Ingênua, confia em quem fala com calma, não entende por que está presa |
 | **Contato familiar** | Proibido |
 
 ---
 
-### 2. Circunstâncias da captura
+### 2. Quem é a paciente
 
-1. **Emergência familiar:** **Nǎilào Fromage** é levada às pressas para atendimento em uma clínica parceira.
-2. **Detecção:** sob choque emocional agudo, Brie emite um pico na `Banda R-616`, registrado pelos sensores portáteis da clínica.
-3. **Confirmação:** a comparação com a telemetria do Evento Ponte resulta em `98,4%` de correspondência.
-4. **Alavanca:** a Diretoria Regional assume o custeio hospitalar da mãe (`US$ 184.500,00/mês`, ver [[DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI)|DOC-RX-16]]), e ela passa a depender do pagamento corporativo.
-5. **Custódia:** Brie é retirada sem registro em nenhum órgão público.
-6. **Silenciamento:** **Cheese Fromage** fica restrito ao 1º andar no turno diurno, com a continuidade do tratamento da esposa condicionada à obediência.
-
-**Quem sabe:** Cheese sabe que o `Ativo NX-01` é sua filha. A equipe de farmacodinâmica desconhece o receptor do composto, e o restante do turno diurno não tem acesso ao subsolo.
+Filha única de **Cheese** e **Nǎilào Fromage**. A família nomeia os seus com nomes de queijo em várias línguas e usa o sobrenome *Fromage*. Até a internação da mãe, frequentava a escola e morava com os pais. Não há registro de agressividade. A criança pergunta pela mãe e pelo pai várias vezes por turno.
 
 ---
 
-### 3. Parâmetros biométricos monitorados
+### 3. O que é um Ser Nexus
 
-| Parâmetro | Faixa de referência | Ação automática |
+Um **Ponto Nexus** é um acontecimento que libera energia exótica por frações de segundo. Um **Ser Nexus** é uma âncora viva da realidade local e emite essa mesma assinatura o tempo todo ([[DOC-RX-11 - Dossiê Conceitual - Seres Nexus, Pontos Nexus e Eventos Canônicos|DOC-RX-11]]).
+
+* A paciente **não abre portais** e não controla a emissão.
+* A emissão sobe com medo e barulho e cai quando ela dorme ou se acalma.
+* Antes da captura, os sinais eram domésticos: relógios atrasando e lâmpadas oscilando quando chorava (fonte: [[S02-F - Caderno de Cheese\|caderno apreendido na mesa]]).
+* O fenômeno **não reverte óbitos** (comunicado do representante de Norman Osborn, `G8`).
+
+---
+
+### 4. Finalidade da custódia
+
+| Etapa | O que a companhia faz |
+| :--- | :--- |
+| **1. Molde** | O pulso do Evento Ponte (morte de Gwen Stacy) serve de referência de busca ([[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01\|DOC-RX-05]]) |
+| **2. Extração** | A emissão é drenada pelo coletor para bancos de células de descarga ([[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04\|DOC-RX-19]]) |
+| **3. Estímulo** | Microdoses de `G-IX` elevam a emissão em `210%` |
+| **4. Venda** | As células equipam armamento de energia dirigida para três consórcios ([[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)\|DOC-RX-13]]) |
+| **5. Fachada** | Publicamente, o programa é a campanha *"Energia Limpa para Nova York"* |
+
+A companhia precisa da criança **viva e produzindo**. O contrato CHARLIE (recarga continuada, `US$ 290M` no primeiro ano) pressupõe produção por tempo indeterminado. O contrato ALFA cai se não houver demonstração de carga estável até o fim desta madrugada.
+
+---
+
+### 5. Histórico de captura e custódia
+
+| Quando | Ocorrência |
+| :---: | :--- |
+| **Dia 0** (há 41 dias) | A mãe sofre hemorragia cerebral em casa. A família vai à clínica parceira coberta pelo convênio do pai. Na sala de espera, a criança entra em choque e os sensores portáteis registram o pico ([[S02-C - Laudo Neurológico da Mãe\|laudo]]) |
+| **Dia 2** | A Diretoria de Projetos confirma `98,4%` de correspondência com o Evento Ponte |
+| **Dia 7** | Fim da cobertura do convênio. A Diretoria assume o custeio da mãe e comunica a condição de viva voz ([[S02-E - Cartão de Krieger e Declaração\|registro em poder do pesquisador]]) |
+| **Dia 7, noite** | A criança é retirada sem registro em órgão público e levada à Sede de Manhattan |
+| **Dia 12** | O pesquisador é afastado para o dossiê `ARAC-02`, turno diurno, 1º andar |
+| **Dia 41, `22h20`** | Transferência da Sede de Manhattan para a Ala C-04 |
+| **Dia 41, `22h44`** | O pai assume a mesa S-02 por convocação extraordinária ([[S02-A - Ordem de Convocação Noturna\|ordem]]) |
+
+---
+
+### 6. Filiação e situação da família
+
+* **Pai:** **Cheese Fromage.** Único profissional capaz de manter a criança na faixa produtiva. Está proibido de falar com ela.
+* **Mãe:** **Nǎilào Fromage.** Coma por aneurisma cerebral roto. A lesão começou em casa, antes de qualquer registro anômalo. **A criança não causou a doença da mãe.**
+* **Alavanca:** `US$ 184.500,00/mês`, renovados à mão após leitura do relatório semanal ([[DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI)\|DOC-RX-16]]).
+
+---
+
+### 7. Parâmetros biométricos
+
+| Faixa | Frequência | Ação automática |
 | :--- | :--- | :--- |
-| **Frequência cardíaca basal** | Até `105 bpm` | **Selo 2** liberável |
-| **Alerta** | `106` a `140 bpm` | **Selo 2** trancado; reforço da supressão |
-| **Crítico** | Acima de `140 bpm` | Risco de descarga não controlada; chamar o Operador Técnico |
-| **Produção energética** | `+640%` de excedente líquido | Direcionada aos bancos de baterias |
-| **Assinatura** | `Banda R-616`, três picos harmônicos | Registro contínuo na Estação S-03 |
+| **Basal** | Até `105 bpm` | **Selo 2** liberável |
+| **Produtiva / alerta** | `106` a `140 bpm` | **Selo 2** trancado. Faixa que a companhia quer manter |
+| **Crítica** | Acima de `140 bpm` | Risco de descarga não controlada |
 
-**Sinais vitais atuais:** elevados por estresse contínuo, acima do limiar basal. O **Selo 2** está travado neste momento.
-
-A produção cresce quando o sujeito está assustado e cai quando dorme. O protocolo busca o ponto intermediário, com alerta simpático e taquicardia controlada: agitação suficiente para manter a carga, sem chegar à descarga.
+**Assinatura:** `Banda R-616`, três picos harmônicos, registro contínuo na S-03.
 
 ---
 
-### 4. Regime de extração
+### 8. Regime de extração
 
-* **Composto:** **`G-IX`**, adrenérgico preparado na `Sala T-02` e conduzido pela linha `G-IX-04` até o contêiner.
-* **Aplicação:** microdoses periódicas combinadas com pulsos elétricos.
-* **Efeito medido:** elevação de `210%` na emissão.
-* **Tolerância:** dessensibilização após `4 horas` de ciclo, o que exige pausa ou aumento de dose. A equipe clínica **contraindica** o aumento de dose em criança.
-* **Contenção:** malha de supressão no interior do contêiner, que abafa manifestações de poder enquanto energizada.
+* **Composto:** `G-IX`, adrenérgico preparado na `Sala T-02`, linha `G-IX-04`.
+* **Aplicação:** microdoses periódicas com pulsos elétricos.
+* **Tolerância:** dessensibilização após 4 horas de ciclo. A equipe clínica **contraindica** aumento de dose em criança.
+* **Contenção:** malha de supressão no interior do contêiner.
 
 ---
 
-### 5. Observações de comportamento
+### 9. Observações de comportamento
 
-| Situação | Registro do Operador Técnico |
+| Situação | Registro da mesa |
 | :--- | :--- |
 | Início do ciclo | *"Abraça o dinossauro e pergunta se já pode ir."* |
 | Ruído dos capacitores | *"Tapa os ouvidos. Frequência sobe em menos de um minuto."* |
 | Voz calma pelo interfone | *"Responde. Queda de frequência em poucos instantes."* |
 | Ração de queijo | *"Aceita. Volta a perguntar pela mãe e pelo pai."* |
 | Luzes apagadas | *"Chora. Não repetir."* |
-
-> **Frase registrada no interfone interno:** *"Tira eu daqui... a caixa tá fazendo muito barulho."*
-
----
-
-### 6. Riscos e orientações de contenção
-
-* **Colapso emocional:** um susto intenso pode produzir descarga que a malha não absorve, com dano à criança e à estrutura.
-* **Interrupção brusca:** arrancar a linha do composto ou os eletrodos sem desligar a supressão pode provocar retorno de carga.
-* **Aproximação segura:** falar antes de tocar, sem gritos e sem armas à vista, e deixar o brinquedo com ela.
-* **Exaustão:** a equipe clínica registra que a criança **não suporta a drenagem em regime permanente**. A observação foi devolvida pela Diretoria com a nota *"prazo contratual mantido"*.
+| Contagem de queijos | *"Fecha os olhos sozinha. Melhor resultado da noite: 98 bpm."* |
 
 ---
 
-### 7. Registro do ciclo desta noite
+### 10. Riscos e contenção
 
-| Etapa | Registro do plantão |
+* **Colapso emocional:** um susto intenso pode produzir descarga que a malha não absorve.
+* **Interrupção brusca:** arrancar a linha do composto ou os eletrodos com a supressão ligada provoca retorno de carga sobre a criança.
+* **Aproximação segura:** falar antes de tocar, sem gritos nem armas à vista, e deixar o brinquedo com ela.
+* **Exaustão:** a criança **não suporta a drenagem permanente**. A observação voltou da Diretoria com a nota *"prazo contratual mantido"*.
+
+---
+
+### 11. Ciclo desta noite
+
+| Hora | Registro do plantão |
 | :---: | :--- |
-| **1** | Ativo recebido da Sede de Manhattan e instalado na sala-contêiner. |
-| **2** | Linha `G-IX-04` e eletrodos conectados. Sujeito acordado e agitado. |
-| **3** | Malha de supressão energizada. Primeira microdose aplicada. |
-| **4** | Frequência cardíaca acima de `105 bpm`. **Selo 2** travado. |
-| **5** | Carga dos bancos em elevação. Oscilação registrada na laje. |
-| **6** | Aguardando ordem de selagem definitiva. |
-
-> **Nota do Operador Técnico:** *"Perguntou se o pai sabe onde ela está. Não respondi."*
+| `22h20` | Ativo recebido da Sede de Manhattan e instalado na sala-contêiner |
+| `22h31` | Linha `G-IX-04` e eletrodos conectados. Sujeito acordado e agitado |
+| `22h44` | Pesquisador assume a mesa |
+| `22h52` | Malha energizada. Primeira microdose. `105 bpm` ultrapassados, **Selo 2** travado |
+| `23h03` | *"Perguntou se o pai sabe onde ela está. Não respondi."* |
+| `23h59` | Selagem definitiva programada |
 
 ---
 
-### 8. Procedimento de selagem
+### 12. O que acontece na selagem definitiva
 
-A selagem definitiva, prevista para as `23h59`, fecha o contêiner em regime permanente e encerra o contato externo com o sujeito. Depois dela, o interfone é desligado e o prontuário passa a registrar apenas a produção energética.
+Às `23h59` o contêiner é fechado em regime permanente. O interfone é desligado, o visor é coberto e o prontuário passa a registrar apenas a produção de energia. Não há data prevista para reabertura.

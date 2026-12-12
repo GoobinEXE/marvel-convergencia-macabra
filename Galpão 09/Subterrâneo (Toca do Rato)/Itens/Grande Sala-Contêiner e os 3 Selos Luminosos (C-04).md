@@ -18,6 +18,7 @@ estacao: "[[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo]]"
 - [ ] **Selo 1 — Energia (Malha de Supressão):** Desativado *(remoto na `E-05` ou `Logic` no painel lateral)*
 - [ ] **Selo 2 — Biometria (Sensor Cardíaco `≤ 105 bpm`):** Liberado *(`Logic` no leitor ou `Ego` acalmando Brie pelo interfone da `S-02`)*
 - [ ] **Selo 3 — Contenção Física (Pinos Pneumáticos):** Aberto *(`Logic`, telecinese ou manobra controlada)*
+- [ ] **Gatilho de Abertura (selada ou não):** **Rota A** (Cheese já morto na `S-02` → sequestro direto de Brie) ou **Rota B** (Duende Vermelho mata [[Cheese (Pesquisador da Roxxon)|Cheese]] antes de sequestrar Brie) → **Monólogo do Vilão** e **combate corpo a corpo simultâneo** contra [[Duende Vermelho (Norman Osborn)]] e [[Kindred (Gabriel e Sarah Stacy)]]
 
 ---
 
