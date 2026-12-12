@@ -12,9 +12,9 @@ sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 
 ## Estado na sessão
 - [ ] Tubo `ASTORIA-09 — REFORMA ESTRUTURAL` localizado (`Vigilance`/`Logic TN 12`)
-- [ ] Reforços de chumbo e trilhos de carga mapeados (`+1 Pista de Localização`)
+- [ ] Alçapão na [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] e planta do 3º andar subterrâneo mapeados (`+1 Pista de Localização`)
 - [ ] Envelopes de propina municipal recolhidos para [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]]
 
 ## Descrição e testes (`d616`)
-* **Plantas reais versus planta pública (`Vigilance` ou `Logic TN 12`, Edge para [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]]):** Tubo plástico marcado `ASTORIA-09 — REFORMA ESTRUTURAL (NÃO REGISTRAR NA PREFEITURA)` comparando o galpão vazio declarado à prefeitura de Nova York com a obra clandestina de três pavimentos, destacando reforços de aço e chumbo nos andares superiores e trilhos de carga de altíssima tonelagem (**`+1 Pista de Localização`**).
+* **Plantas reais versus planta pública (`Vigilance` ou `Logic TN 12`, Edge para [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]]):** Tubo plástico marcado `ASTORIA-09 — REFORMA ESTRUTURAL (NÃO REGISTRAR NA PREFEITURA)` comparando o galpão vazio declarado à prefeitura de Nova York com a obra clandestina de três pavimentos reais: **2º Andar (corporativo, no topo)**, **1º Andar (térreo)** e **3º Andar (subterrâneo — grande galpão aberto e moderno)**. O corte transversal mostra um **alçapão secreto sob o piso da Câmara Criogênica ([[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]])**, ligado por escada de mão e corredor reto curto (`~2,90 m` de altura) a um elevador industrial de alta tonelagem que desce direto para o subsolo (**`+1 Pista de Localização`**).
 * **Provas de propina municipal:** Envelopes de remessa e protocolos de propina guardados nas estantes de aço constituem prova material completa de fraude regulatória e ocultação de risco urbano para [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]].

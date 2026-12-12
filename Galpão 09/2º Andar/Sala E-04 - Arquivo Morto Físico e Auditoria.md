@@ -18,7 +18,7 @@ proxima_sala: "[[Sala E-05 - Central de CFTV, Servidores e Controle]]"
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Plantas Clandestinas do Galpão 09 (Astoria-09)]]
   - [ ] [[Caixa Selada - Espólio Stacy (E-04)]]
-- [ ] **Pista de Localização:** Plantas reais dos 3 andares (`+1 Pista de Localização`).
+- [ ] **Pista de Localização:** Plantas reais dos 3 andares revelando o alçapão secreto na [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] (`+1 Pista de Localização`).
 
 > [!quote] Para ler aos jogadores (abrindo o arquivo de papel)
 > "Ao contrário do restante do andar, esta sala estreita não tem telas nem vidro decorativo. Estantes deslizantes de aço cinza vão do piso ao teto, carregadas com centenas de caixas-arquivo numeradas, plantas arquitetônicas enroladas em tubos plásticos e microfilmes. Um cheiro forte de papel guardado e poeira de toner toma o ambiente."
@@ -27,8 +27,8 @@ proxima_sala: "[[Sala E-05 - Central de CFTV, Servidores e Controle]]"
 
 ## Descobertas no arquivo físico
 
-* **Plantas reais versus planta pública ([[Plantas Clandestinas do Galpão 09 (Astoria-09)]], `Vigilance` ou `Logic TN 12`, Edge para Liam Blake):** Um tubo marcado `ASTORIA-09 — REFORMA ESTRUTURAL (NÃO REGISTRAR NA PREFEITURA)` compara o galpão vazio declarado à prefeitura de Nova York com a obra clandestina de três pavimentos, destacando reforços de aço e chumbo nos andares superiores e trilhos de carga de altíssima tonelagem (**`+1 Pista de Localização`**).
-* **Caixa `DILIGÊNCIA EXTERNA — ESPÓLIO STACY (ENCERRADO)` ([[Caixa Selada - Espólio Stacy (E-04)]], `Vigilance TN 14`):** Guarda recortes de jornal da época da morte de Gwen Stacy na ponte, cópias de um laudo atmosférico arquivado daquela noite e duas fichas fotocopiadas antigas de registro escolar e médico europeu em nome de **Gabriel Stacy** e **Sarah Stacy**, acompanhadas de um bilhete manuscrito de um auditor interno: *"Deixar trancado aqui no físico e apagar do servidor principal. O departamento jurídico não quer o nome Osborn associado às faturas de armamento do 3º andar."*
+* **Plantas reais versus planta pública ([[Plantas Clandestinas do Galpão 09 (Astoria-09)]], `Vigilance` ou `Logic TN 12`, Edge para Liam Blake):** Um tubo marcado `ASTORIA-09 — REFORMA ESTRUTURAL (NÃO REGISTRAR NA PREFEITURA)` compara o galpão vazio declarado à prefeitura de Nova York com a obra clandestina de três pavimentos: **2º Andar corporativo no topo**, **1º Andar térreo de laboratórios** e o **3º Andar subterrâneo** (um grande salão aberto escavado abaixo da fundação). O corte arquitetônico assinala a lápis o **alçapão secreto no piso da Câmara Criogênica ([[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]])**, mostrando a escada de mão, o corredor reto de `2,90 m` de altura e o elevador industrial que desce até o grande salão subterrâneo (**`+1 Pista de Localização`**).
+* **Caixa `DILIGÊNCIA EXTERNA — ESPÓLIO STACY (ENCERRADO)` ([[Caixa Selada - Espólio Stacy (E-04)]], `Vigilance TN 14`):** Guarda recortes de jornal da época da morte de Gwen Stacy na ponte, cópias de um laudo atmosférico arquivado daquela noite e duas fichas fotocopiadas antigas de registro escolar e médico europeu em nome de **Gabriel Stacy** e **Sarah Stacy**, acompanhadas de um bilhete manuscrito de um auditor interno: *"Deixar trancado aqui no físico e apagar do servidor principal. O departamento jurídico não quer o nome Osborn associado às faturas de armamento do 3º andar (subterrâneo)."*
 * **Provas documentais para a Advogada:** Os envelopes de remessa e protocolos de propina municipal guardados nesta sala constituem prova material completa de fraude regulatória e ocultação de risco urbano.
 
 ---

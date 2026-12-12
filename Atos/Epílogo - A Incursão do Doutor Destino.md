@@ -42,7 +42,7 @@ Materiais de encerramento na ordem das duas cenas finais:
 * **Itens da Cena:** Nenhum item recuperável (o cenário inteiro desintegra em 2 rodadas; apenas o que os personagens já carregam no corpo atravessa o portal).
 
 > [!quote] Para Ler aos Jogadores (Aparição de Victor Von Doom)
-> *"Com Kindred e o Duende Vermelho fora de combate, a energia do Ser Nexus se estabiliza ao redor de Brie, mas a fenda no teto do galpão não fecha. O som metálico de um trovão grave corta o ar e a luz esverdeada de um portal perfeito rasga a tempestade vermelha acima de vocês.*
+> *"Com Kindred e o Duende Vermelho fora de combate, a energia do Ser Nexus se estabiliza ao redor de Brie, mas a fenda aberta no teto do galpão em colapso não fecha. O som metálico de um trovão grave corta o ar e a luz esverdeada de um portal perfeito rasga a tempestade vermelha acima de vocês.*
 > *Atravessando o rasgo no céu, flutuando em silêncio absoluto dentro de sua armadura e manto verde, surge Victor Von Doom. Ele não olha para os corpos caídos dos vilões, nem para a tecnologia destruída da Roxxon. Os olhos por trás da máscara de ferro fixam apenas o rasgo na realidade e a criança junto a vocês.*
 > *'Uma realidade cuja âncora já cedeu não merece sobreviver à convergência', a voz de Destino ressoa em todas as mentes ao mesmo tempo, sem esforço.*
 > *Ele ergue a manopla direita. Runas arcanas giram ao redor de um núcleo de energia pura em sua palma e se conectam diretamente à fissura aberta. O céu inteiro sobre Nova York racha como vidro. Os prédios ao longe começam a se desfazer em poeira branca e uma onda de antimatéria avança pelo horizonte, apagando ruas, pontes e o próprio som do vento. Não existe contra-ataque possível contra o colapso de um universo inteiro: resta apenas uma última fenda instável aberta atrás de vocês, pulsando em azul sob o impulso instintivo de Brie, prestes a se fechar para sempre."*
@@ -54,7 +54,7 @@ Materiais de encerramento na ordem das duas cenas finais:
 
 ### Se os Jogadores Fizerem Isso... *(Contingências contra Doutor Destino)*
 * **Se alguém atacar Doutor Destino ou tentar interromper a manopla:** Um campo de força rúnico esmeralda bloqueia completamente qualquer golpe, disparo ou poder mental sem nem deslocar a capa dele, devolvendo uma onda de choque que empurra o atacante `5` espaços na direção da fenda de fuga (deixando claro na ficção que o poder ali é cósmico e a única escolha é salvar Brie).
-* **Se alguém tentar acionar o rádio da S.W.O.R.D. / chamar Abigail Brand:** Pelo fone entra apenas um segundo de estática cortada pelo som da sede em Manhattan se apagando — seguido de silêncio absoluto.
+* **Se alguém tentar acionar o rádio da S.W.O.R.D. / chamar Abigail Brand:** O comunicador — mudo desde a entrada no prédio — continua em silêncio absoluto enquanto a própria fenda confirma que já não há sinal de Manhattan fora do colapso.
 * **Se alguém usar telepatia (`Mind Reading`) ou `Precognition` em Destino:** A mente blindada de Victor Von Doom bloqueia a invasão com um eco metálico frio (*"Vingadores caídos em outra frente... o tempo acabou"*), reforçando o peso de escala multiversal sem travar a fuga.
 
 ---

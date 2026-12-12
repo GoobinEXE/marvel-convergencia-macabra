@@ -37,7 +37,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-3
 > | **02 (`KLY-C04` / Carnificina)** | Picos erráticos de `6,4 kW` (`< 5 g`), potência `2,4x–3,1x` acima de Venom e corrosão de eletrodos de tungstênio. | Tolerância térmica parcialmente superior; frenesi predatório se o feixe de `6,5 kHz` oscilar `> 50 ms`. |
 > | **03–04 (Acoplamento `G-IX`)** | Infusão de adrenalina sintética e traços de `Composto G-IX` requisitados à Sala T-02 causou expansão volumétrica de `+420%` em `< 3 s` *(incidente retido na Estação 3A, sem retorno do laudo à T-02)*. | Ruptura interna do policarbonato e acionamento automático de incineração por plasma. |
 >
-> **3. Parecer de suspensão (`Balanço Líquido: -31%`):** Sem sistema nervoso de hospedeiro vivo, os anéis ultrassônicos consomem mais potência do que a biomassa fornece. Observa-se ainda que descargas industriais de `400 kV` causaram retração mínima em `KLY-V01`, enquanto a emissão bioelétrica do **Vigilante Aracnídeo Secundário** (`DOC-RX-03`) desestabiliza tecido Klyntar com eficiência `4x` a `7x` superior. Recomenda-se manter os Cilindros 01 e 02 em observação passiva enquanto a diretoria opera a fonte alternativa nos pavimentos superiores.
+> **3. Parecer de suspensão (`Balanço Líquido: -31%`):** Sem sistema nervoso de hospedeiro vivo, os anéis ultrassônicos consomem mais potência do que a biomassa fornece. Observa-se ainda que descargas industriais de `400 kV` causaram retração mínima em `KLY-V01`, enquanto a emissão bioelétrica do **Vigilante Aracnídeo Secundário** (`DOC-RX-03`) desestabiliza tecido Klyntar com eficiência `4x` a `7x` superior. Recomenda-se manter os Cilindros 01 e 02 em observação passiva enquanto a diretoria opera a fonte alternativa no 3º andar subterrâneo.
 >
 > `CIRCULAÇÃO INTERNA RESTRITA — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-09`
 
@@ -94,4 +94,4 @@ O programa de geração elétrica a partir de simbiontes alcançou um teto físi
 
 ### 5. Conclusão técnica da Estação 3A
 
-A conversão direta de organismos Klyntar em usina bioelétrica portátil permanece inviável com a tecnologia atual de contenção. Recomenda-se manter os Cilindros 01 e 02 apenas em regime de observação passiva enquanto os recursos principais de pesquisa da Sala T-03 concentram-se na investigação do mecanismo de geração autônoma descrito em [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]] e enquanto a diretoria avança com a fonte alternativa alocada nos pavimentos superiores.
+A conversão direta de organismos Klyntar em usina bioelétrica portátil permanece inviável com a tecnologia atual de contenção. Recomenda-se manter os Cilindros 01 e 02 apenas em regime de observação passiva enquanto os recursos principais de pesquisa da Sala T-03 concentram-se na investigação do mecanismo de geração autônoma descrito em [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]] e enquanto a diretoria avança com a fonte alternativa alocada no 3º andar subterrâneo.

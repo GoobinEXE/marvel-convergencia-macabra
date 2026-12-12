@@ -17,5 +17,5 @@ sala: "[[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar]]"
 
 ## Descrição e mecânica (`d616`)
 * **Local exato:** Cofre embutido na parede atrás do quadro geométrico do escritório da Diretoria Regional (`Logic` ou `Agility TN 14` para abrir).
-* **Cartão de Acesso Nível 3 (Diretoria):** Destrava silenciosamente a porta lateral blindada para o lance superior da **Escada A**, libera o comando bloqueado do **Elevador de Carga Sul** rumo ao 3º andar e abre portas de segurança avançadas sem disparar alarme.
+* **Cartão de Acesso Nível 3 (Diretoria):** Destrava silenciosamente o **[[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão secreto no piso da Sala T-04]]**, libera o elevador industrial do subsolo rumo ao [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] e abre a porta restrita da [[Sala E-04 - Arquivo Morto Físico e Auditoria|Sala E-04]] sem disparar alarme.
 * **Pasta selada dos contratos militares:** Documentação assinada pelo conselho executivo da Roxxon formalizando o desvio dos recursos da fachada *"Energia Limpa"* para armamento militar (prova máxima para [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] e [[Abigail Brand]]).

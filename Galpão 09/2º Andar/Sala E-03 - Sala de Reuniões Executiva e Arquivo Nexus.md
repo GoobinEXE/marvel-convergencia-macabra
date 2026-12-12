@@ -16,7 +16,7 @@ proxima_sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 - [ ] **Inimigos e Fichas:** Sala vazia durante a madrugada.
 - [ ] **Personagens e Referências:** **Gwendolyne Stacy** (Ponto Nexus), **`Ativo NX-01`** ([[Brie (Ser Nexus)]] sob sigilo) e nota administrativa sobre [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
 - [ ] **Módulo de Item na Sala:** [[Console e Tela Panorâmica de Ressonância Nexus (E-03)]].
-- [ ] **Handout e Pista na Sala:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] (`98,4%` de equivalência) e `+1 Pista de Localização` apontando contenção acima do 2º andar.
+- [ ] **Handout e Pista na Sala:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] (`98,4%` de equivalência) e `+1 Pista de Localização` apontando contenção no 3º andar subterrâneo abaixo do térreo.
 
 > [!quote] Para ler aos jogadores (inspecionando a sala de reuniões)
 > "Atrás de paredes de vidro fumê, uma mesa longa de reuniões para catorze executivos domina o centro da sala. Na parede principal, uma tela panorâmica permanece ligada em modo de proteção de dados exibindo dois gráficos de ondas energéticas sobrepostos quase em perfeição: um pico agudo e isolado com data antiga sobre o mapa de uma ponte de Nova York, e uma curva contínua pulsando em azul sob o código 'ATIVO NX-01'. Sobre a mesa, uma pasta preta encadernada traz o título impresso em letras secas: 'ESTUDO COMPARATIVO DE RESSONÂNCIA NEXUS — EVENTO PONTE vs. ATIVO NX-01'."
@@ -33,7 +33,7 @@ Esta sala guarda a justificativa científica e executiva de toda a operação se
 
 ## Testes e recompensas (`d616`)
 
-* **Análise do console da mesa de reuniões ([[Console e Tela Panorâmica de Ressonância Nexus (E-03)]], `Logic TN 14`):** Confirma por que o 1º andar perdeu orçamento para o projeto superior: enquanto Simbiontes (`DOC-RX-02`) e o Vigilante Aracnídeo Secundário (`DOC-RX-03`) empacaram no térreo, o `Ativo NX-01` já entrega a mesma classe de energia medida no Ponto Nexus da ponte. Concede **`+1 Pista de Localização`** apontando que a contenção real do ativo não fica no setor corporativo.
+* **Análise do console da mesa de reuniões ([[Console e Tela Panorâmica de Ressonância Nexus (E-03)]], `Logic TN 14`):** Confirma por que o 1º andar perdeu orçamento para o grande complexo subterrâneo: enquanto Simbiontes (`DOC-RX-02`) e o Vigilante Aracnídeo Secundário (`DOC-RX-03`) empacaram no térreo, o `Ativo NX-01` já entrega a mesma classe de energia medida no Ponto Nexus da ponte. Concede **`+1 Pista de Localização`** apontando que a contenção real do ativo não fica no setor corporativo nem nos laboratórios do térreo, e sim no nível subterrâneo abaixo deles.
 * **Handout completo disponível na sala:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]].
 
 ---

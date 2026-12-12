@@ -8,7 +8,7 @@ atos_no_local:
   - "[[Ato 3 - Colapso Dimensional]]"
   - "[[Epílogo - A Incursão do Doutor Destino]]"
 andares_acessiveis: 3
-status: andares-1-e-2-concluidos
+status: 3-andares-concluidos
 ---
 
 # Galpão Logístico 09 — Estrutura dos 3 andares
@@ -16,24 +16,20 @@ status: andares-1-e-2-concluidos
 **Navegação:** [[Convergência Macabra]] → [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1 (Roteiro Cronológico)]] → **Mapa dos 3 andares** *(cenário dos Atos [[Ato 1 - Infiltração no Galpão da Roxxon|1]], [[Ato 2 - O Impasse no Contêiner|2]], [[Ato 3 - Colapso Dimensional|3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])*
 
 > [!info] Visão arquitetônica para o Mestre
-> Por fora, o Galpão Logístico 09 da Roxxon Energy (Astoria, Queens) simula um depósito retangular comum de carga portuária. Por dentro, a edificação foi reformada clandestinamente com lajes de concreto armado, malha de chumbo e blindagem de Faraday distribuídos em **3 andares acessíveis aos jogadores** (1º Andar / Térreo, 2º Andar e 3º Andar).
+> Por fora, o Galpão Logístico 09 da Roxxon Energy (Astoria, Queens) simula um depósito retangular comum de carga portuária. Por dentro, a edificação foi reformada clandestinamente com lajes de concreto armado, malha de chumbo e blindagem de Faraday distribuídos em **3 andares reais**: **2º Andar (Corporativo, no topo)**, **1º Andar (Térreo — Laboratórios)** e **3º Andar (Subterrâneo — Grande Galpão Aberto Moderno / Ala C-04)**, escavado abaixo da fundação.
 >
-> A blindagem metálica entre lajes restringe sensores externos da S.W.O.R.D., varreduras telepáticas de longo alcance e poderes como `Detect Supers` ao raio imediato de cada sala ou corredor. O grupo precisa explorar pavimento por pavimento para compreender a operação da Roxxon.
+> **Corte total de comunicações:** No exato momento em que os jogadores entram no prédio, toda comunicação externa e de rádio (incluindo os comunicadores da S.W.O.R.D. e celulares) **é cortada por completo** pela blindagem de chumbo e Faraday. O contato só retorna caso alguém saia fisicamente do galpão. A mesma blindagem restringe varreduras telepáticas de longo alcance e poderes como `Detect Supers` ao raio imediato de cada sala ou corredor.
 
 ---
 
 ## Planta tática integrada do complexo (3 andares)
 
 ```text
-               [ Telhado / Claraboias — Entrada Superior ]
+               [ Telhado / Claraboias — Entrada Superior ao 2º Andar ]
                                     │
 ┌───────────────────────────────────┴────────────────────────────────────┐
-│  3º ANDAR (PAVIMENTO SUPERIOR) — Salas em definição                    │
-│  Acesso vertical: Escada A │ Elevador de Carga Sul │ Dutos do Teto     │
-└───────────────────────────┬───────────────────────────┬────────────────┘
-                            │ (Escada A / Elevador Sul) │ (Shaft de Dutos + 82% carga)
-┌───────────────────────────┴───────────────────────────┴────────────────┐
-│  2º ANDAR — ÁREA CORPORATIVA, BUROCRACIA E CONTROLE (CONCLUÍDO)        │
+│  2º ANDAR (SUPERIOR) — ÁREA CORPORATIVA, BUROCRACIA E CONTROLE         │
+│  (Acesso vertical vindo da Sala T-06: Escada A │ Elevador Sul │ Dutos) │
 │                                                                        │
 │      ┌────────────────────────────┴────────────────────────────┐       │
 │      │  E-01: RECEPÇÃO EXECUTIVA E HALL "ENERGIA LIMPA"        │       │
@@ -47,13 +43,13 @@ status: andares-1-e-2-concluidos
 │                 │                           │              │           │
 │  ┌──────────────┴─────────────┐    ┌────────┴───────┐  ┌───┴────────┐  │
 │  │ E-04: ARQUIVO MORTO FÍSICO │◄──►│ E-05: CENTRAL  │  │ E-06:      │  │
-│  │ • Plantas reais dos 3 and. │    │ CFTV, SERVID.  │  │ DIRETORIA  │  │
+│  │ • Plantas reais (alçapão)  │    │ CFTV, SERVID.  │  │ DIRETORIA  │  │
 │  │ • Pasta selada: Stacy      │    │ (1× Operador)  │  │ (Nível 3)  │  │
 │  └────────────────────────────┘    └────────────────┘  └────────────┘  │
 └───────────────────────────┬───────────────────────────┬────────────────┘
-                            │ (Escada A / Elevador Sul) │ (Tubos G-IX + Barramentos)
+                            │ (Escada A / Elevador Sul) │ (Shaft de Dutos)
 ┌───────────────────────────┴───────────────────────────┴────────────────┐
-│  1º ANDAR (TÉRREO) — ALA DE LABORATÓRIOS (CONCLUÍDO)                   │
+│  1º ANDAR (TÉRREO) — ALA DE LABORATÓRIOS                               │
 │                                                                        │
 │              [ Portão de Carga / Doca Frontal — Astoria ]              │
 │                                   │                                    │
@@ -65,18 +61,28 @@ status: andares-1-e-2-concluidos
 │  │ T-02: LAB. FARMACODINÂMICA │◄──►│ T-03: LAB. PRINCIPAL (FOCO)    │  │
 │  │ • Fórmula Goblin (G-IX)    │    │ • 3A: Energia de Simbiontes    │  │
 │  │ • Caso [CENSURADO] Stacy   │    │   (Venom, Carnificina, etc.)   │  │
-│  │ • Bomba dosadora p/ cima   │    │ • 3B: Matriz de Vilões         │  │
+│  │ • Tubos G-IX descem p/ T-04│    │ • 3B: Matriz de Vilões         │  │
 │  └──────────────┬─────────────┘    │ • 3C: Dossiê Bioelétrico       │  │
 │                 │                  │   (Vigilante Aracnídeo 02)     │  │
 │                 │                  └────────┬──────────────┬────────┘  │
 │  ┌──────────────┴─────────────┐    ┌────────┴───────┐  ┌───┴────────┐  │
 │  │ T-04: CÂMARA CRIOGÊNICA    │◄──►│ T-05: BANCO DE │  │ T-06:      │  │
-│  │ (Amostras forenses -18 °C) │    │ PROVAS E EMP   │  │ NÚCLEO     │  │
-│  └────────────────────────────┘    └────────────────┘  │ VERTICAL   │  │
-│                                                        │ (2º / 3º)  │  │
-│                                                        └─────▲──────┘  │
-└──────────────────────────────────────────────────────────────┼─────────┘
-                         [ Entrada Traseira / Dutos de Serviço ┘ ]
+│  │ • Amostras forenses -18 °C │    │ PROVAS E EMP   │  │ NÚCLEO     │  │
+│  │ ★ ALÇAPÃO SECRETO NO PISO  │    │                │  │ VERTICAL   │  │
+│  └──────────────┬─────────────┘    └────────────────┘  │ (1º ↔ 2º)  │  │
+│                 │                                      │ 82% desce  │  │
+│                 │ [ Dutos/Cabos 82% + G-IX ]           └─────▲──────┘  │
+└─────────────────┼────────────────────────────────────────────┼─────────┘
+                  │        [ Entrada Traseira / Dutos de Serviço ┘ ]
+                  ▼
+     (Escada de Mão → Parede cega à frente → Corredor reto atrás,
+      ~2,90 m de altura, paredes esq/dir → Elevador Industrial)
+                  │
+┌─────────────────▼──────────────────────────────────────────────────────┐
+│  3º ANDAR (SUBTERRÂNEO) — GRANDE GALPÃO ABERTO MODERNO (ALA C-04)      │
+│  • Grande Contêiner (Sala-Contêiner) de Brie no centro                 │
+│  • Laboratórios e pontos de pesquisa espalhados pelo salão             │
+└────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -85,9 +91,9 @@ status: andares-1-e-2-concluidos
 
 | Pavimento | Função principal no complexo | Status | Nota detalhada |
 | :--- | :--- | :--- | :--- |
-| **1º Andar (Térreo)** | Ala de laboratórios de farmacodinâmica, bioenergia Klyntar, matriz de incidentes de vilões e pesquisa bioelétrica aracnídea. | Concluído | [[1º Andar (Térreo) - Ala de Laboratórios]] ([[tabuleiro_galpao09_andar1.jpg\|Tabuleiro]]) |
-| **2º Andar** | Área corporativa, burocracia, compliance jurídico (menções sutis a Gabriel e Sarah Stacy), pesquisa do Ponto Nexus da morte de Gwen Stacy vs. `Ativo NX-01` e central de CFTV/servidores. | Concluído | [[2º Andar - Área Corporativa e Burocracia]] |
-| **3º Andar / Ala C-04** | Pavimento superior em definição, subestação/dutos (Setor D) e **Câmara de Contenção Oculta C-04** (clímax dos Atos 1 a Epílogo). | Em definição / ativo nos Atos | [[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — Invasão da Câmara Oculta (Ala C-04) e Combate contra a Roxxon\|Câmara C-04 (Ato 1)]] |
+| **1º Andar (Térreo)** | Ala de laboratórios de farmacodinâmica, bioenergia Klyntar, matriz de incidentes de vilões, pesquisa bioelétrica aracnídea e **alçapão secreto para o subterrâneo na Sala T-04**. | Concluído | [[1º Andar (Térreo) - Ala de Laboratórios]] ([[tabuleiro_galpao09_andar1.jpg\|Tabuleiro]]) |
+| **2º Andar (Superior)** | Área corporativa, burocracia, compliance jurídico (menções sutis a Gabriel e Sarah Stacy), pesquisa do Ponto Nexus da morte de Gwen Stacy vs. `Ativo NX-01`, central de CFTV/servidores e cofre com o Cartão Nível 3. | Concluído | [[2º Andar - Área Corporativa e Burocracia]] |
+| **3º Andar (Subterrâneo / Ala C-04)** | **Grande galpão subterrâneo aberto e moderno** abaixo do térreo, acessado pelo alçapão da Sala T-04 (escada de mão → corredor reto de `2,90 m` → elevador industrial), com laboratórios espalhados ao redor do contêiner gigante de Brie. | Concluído | [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]] |
 
 ---
 
@@ -101,7 +107,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Inimigos e Fichas:** 2× Guardas Táticos da Roxxon em ronda entre T-01, corredor central e T-06 ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (quebra de cadeia de custódia) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (rotas de coleta em NY).
 - [ ] **Módulos de Itens:** [[Equipamentos da Doca e Eclusa Biométrica (T-01)]] | [[Manifestos de Carga e Triagem (T-01)]].
-- [ ] **O que encontram:** Manifesto da Sede Roxxon (Manhattan), prancheta de triagem (`Vigilance`/`Logic TN 12`) e trilho magnético central (`+1 Pista de Localização`).
+- [ ] **O que encontram:** Manifesto da Sede Roxxon (Manhattan), prancheta de triagem (`Vigilance`/`Logic TN 12`) e trilho magnético com marcas seguindo para a ala oeste / T-04 (`+1 Pista de Localização`).
 
 #### [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]] ([[tabuleiro_galpao09_t02.jpg|Tabuleiro]])
 - [ ] **Inimigos e Fichas:** Sem guarda fixo interno; sujeita à ronda dos 2× Guardas Táticos no corredor ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático]]).
@@ -121,8 +127,8 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 #### [[Sala T-04 - Câmara Criogênica de Amostras Forenses]] ([[tabuleiro_galpao09_t04.jpg|Tabuleiro]])
 - [ ] **Inimigos e Riscos Ambientais:** Sem inimigos; [[Válvula de Nitrogênio Líquido (T-04)]] (`Defesa 10`, `10` de dano ou `Logic TN 12`) gera névoa congelante por 2 rodadas (**Trouble** à distância e `Agility TN 14`).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas de furto forense) e moeda de barganha diante de [[Abigail Brand]].
-- [ ] **Módulos de Itens:** [[Lotes Forenses Criogênicos (-18 °C)]] | [[Válvula de Nitrogênio Líquido (T-04)]].
-- [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia pós-combate (`Vigilance TN 12`).
+- [ ] **Módulos de Itens:** [[Lotes Forenses Criogênicos (-18 °C)]] | [[Válvula de Nitrogênio Líquido (T-04)]] | [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]].
+- [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia pós-combate (`Vigilance TN 12`) e o **alçapão secreto no piso** levando ao 3º andar subterrâneo.
 
 #### [[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria]] ([[tabuleiro_galpao09_t05.jpg|Tabuleiro]])
 - [ ] **Inimigos e Fichas:** Sem inimigos fixos; câmara isolada com cobre e placas acústicas.
@@ -133,7 +139,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 #### [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]] ([[tabuleiro_galpao09_t06.jpg|Tabuleiro]])
 - [ ] **Inimigos e Fichas:** Ponto final da ronda dos 2× Guardas Táticos do térreo ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (**Edge** na grade frouxa do shaft) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (leitura dos disjuntores).
-- [ ] **Módulo de Item e Rotas:** [[Painel de Telemetria de Carga (82% Superior)]] (`+1 Pista de Localização`), **Escada A** (`Logic TN 14`), **Elevador de Carga Sul** (`Logic TN 16`) e **Shaft de Dutos** (`Agility TN 12`).
+- [ ] **Módulo de Item e Rotas:** [[Painel de Telemetria de Carga (82% Superior)]] (`+1 Pista de Localização` — mostra `82%` descendo sob o térreo), **Escada A** (`Logic TN 14`), **Elevador de Carga Sul** (`Logic TN 16`) e **Shaft de Dutos** (`Agility TN 12`) ligando 1º e 2º andares.
 
 ### 2º Andar: Área Corporativa, Burocracia e Controle ([[2º Andar - Área Corporativa e Burocracia|Nota Completa]])
 
@@ -141,7 +147,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Inimigos e Fichas:** Sem guarda presencial; monitorada pelas câmeras da [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]] ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha: Operador Técnico, Rank 1]]).
 - [ ] **Personagens e Referências:** Visitantes diurnos (auditores e advogados) restritos ao hall.
 - [ ] **Módulo de Item:** [[Tablet de Registro e Circular Nível 3 (E-01)]].
-- [ ] **O que encontram:** Circular interna restringindo [[Sala E-04 - Arquivo Morto Físico e Auditoria|Sala E-04]] e **3º Andar** ao **Cartão Nível 3** (`Logic`/`Vigilance TN 12`).
+- [ ] **O que encontram:** Circular interna restringindo [[Sala E-04 - Arquivo Morto Físico e Auditoria|Sala E-04]] e o **3º Andar (Subterrâneo)** ao **Cartão Nível 3** (`Logic`/`Vigilance TN 12`).
 
 #### [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade]]
 - [ ] **Inimigos e Fichas:** Baias vazias na madrugada (sob CFTV da [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]]).
@@ -153,7 +159,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Inimigos e Fichas:** Sala vazia na madrugada.
 - [ ] **Personagens e Referências:** **Gwendolyne Stacy** (Ponto Nexus), **`Ativo NX-01`** ([[Brie (Ser Nexus)]] sob sigilo) e nota administrativa sobre [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
 - [ ] **Módulo de Item:** [[Console e Tela Panorâmica de Ressonância Nexus (E-03)]].
-- [ ] **Handout e Pista:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] (`98,4%` de equivalência) e confirmação de contenção acima do 2º andar (`+1 Pista de Localização`).
+- [ ] **Handout e Pista:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] (`98,4%` de equivalência) e confirmação de contenção no nível subterrâneo abaixo do térreo (`+1 Pista de Localização`).
 
 #### [[Sala E-04 - Arquivo Morto Físico e Auditoria]]
 - [ ] **Inimigos e Fichas:** Sem vigia interno; porta restrita a Nível 3, invasão ou fase.
@@ -163,30 +169,28 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 #### [[Sala E-05 - Central de CFTV, Servidores e Controle]]
 - [ ] **Inimigos e Fichas:** **1× Operador Técnico da Roxxon** de plantão na cabine (`Health 30`, `Vigilance Defense 12`; [[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha: Operador Técnico, Rank 1]]).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (**Edge** na invasão dos servidores) e clipe externo da silhueta no telhado confirmando o aviso de [[Abigail Brand]] sobre [[Kindred (Gabriel e Sarah Stacy)|Kindred]].
-- [ ] **Módulo de Item:** [[Manual dos 3 Selos e Console CFTV (E-05)]] (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]], `1/3` selo remoto e clipe do telhado `Vigilance TN 14`).
+- [ ] **Módulo de Item:** [[Manual dos 3 Selos e Console CFTV (E-05)]] (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]], `1/3` selo remoto, canal `CAM-SUB-04` / destravamento do alçapão da T-04 e clipe do telhado `Vigilance TN 14`).
 
 #### [[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar]]
-- [ ] **Inimigos e Fichas:** Escritório vazio; acesso controlado ao 3º andar por porta Nível 3.
+- [ ] **Inimigos e Fichas:** Escritório vazio; cofre executivo atrás do quadro geométrico.
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (memorando sobre os túneis de metrô sob Astoria).
-- [ ] **Módulos de Itens:** [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] | [[Memorando de Dissipação Térmica (Túneis de Astoria)]].
+- [ ] **Módulos de Itens:** [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] *(libera o alçapão da T-04 para o 3º andar subterrâneo)* | [[Memorando de Dissipação Térmica (Túneis de Astoria)]].
 
-### 3º Andar, Subestação (Setor D) e Câmara Oculta (Ala C-04)
+### 3º Andar (Subterrâneo): Grande Galpão Aberto Moderno e Ala C-04 ([[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|Nota Completa]])
 
-#### Subestação Elétrica e Dutos de Serviço / Setor D ([[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.2 — Mapeamento e Investigação dos Setores Internos|Detalhes no Ato 1]])
-- [ ] **Inimigos e Fichas:** Sem guarda fixo; passagem furtiva liga ao teto da Câmara C-04.
-- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (descarga sobre os túneis de metrô) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (etiquetas de frete da Costa Leste).
-- [ ] **Itens e Interativos:** Geradores a 90% de carga, chave de corte do **elevador hidráulico subterrâneo**, barramento azul (`85%` da energia) e grade de ventilação superior da Ala C-04 (**Surpresa** no combate).
-- [ ] **O que encontram:** Traçado direto do barramento terminando sob o piso da Ala C-04 (`+1 Pista de Localização`).
+#### Passagem Secreta (`Sala T-04` → Escada de Mão → Corredor `2,90 m` → Elevador Industrial)
+- [ ] **Inimigos e Fichas:** Sem guarda na passagem; acesso direto pelo [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão oculto no piso da Câmara Criogênica]].
+- [ ] **Geometria e Interativos:** Escada de mão vertical até patamar com parede cega à frente; atrás da escada abre-se um corredor reto de poucos passos (~`2,90 m` de altura, paredes lisas à esquerda e à direita, teto baixo onde pessoas altas precisam se abaixar) levando ao **elevador industrial** que desce ao grande galpão subterrâneo.
 
-#### Câmara de Contenção Oculta / Ala C-04 ([[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — Invasão da Câmara Oculta (Ala C-04) e Combate contra a Roxxon|Ato 1]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]], [[Ato 3 - Colapso Dimensional|Ato 3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])
-- [ ] **Inimigos e Fichas (Ato 1):** **2× Guardas Táticos** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) + **1× Operador da Plataforma** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]), ou todos os 6 em Alarme Ativo.
+#### Grande Galpão Subterrâneo / Câmara de Contenção C-04 ([[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|Nota do Pavimento]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]], [[Ato 3 - Colapso Dimensional|Ato 3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])
+- [ ] **Inimigos e Fichas (Ato 1):** **2× Guardas Táticos** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) + **1× Operador Técnico** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]), ou todos os 6 em Alarme Ativo.
 - [ ] **Personagens e Fichas (Ato 1 → Epílogo):**
   - [ ] [[Brie (Ser Nexus)]] ([[Brie (Ser Nexus)#Ficha / Mecânica em Jogo (d616)|Ficha Rank 1]] | [[Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg|Visual]]).
   - [ ] [[Kindred (Gabriel e Sarah Stacy)]] ([[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]]): formas base [[Gabriel Stacy (Forma Base)|Gabriel]] e [[Sarah Stacy (Forma Base)|Sarah]].
   - [ ] [[Duende Vermelho (Norman Osborn)]] ([[Duende Vermelho (Norman Osborn)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]] | [[duende_vermelho.webp|Visual]]).
   - [ ] [[Doutor Destino (Victor Von Doom)]] no Epílogo ([[Doutor Destino (Victor Von Doom)#Ficha / Referência Operacional (d616)|Ficha Rank 6]] | [[doutor_destino.webp|Visual]]).
-- [ ] **Itens e Interativos:** Contêiner blindado com `3` selos luminosos (`Defesa 12`, `30` de dano no casco), plataforma do elevador hidráulico (`2` rodadas para descer), tubulações verdes de `Composto G-IX`, passarelas elevadas (`6 m`), tambores voláteis (`Defesa 10`, `20` de dano em raio `2`) e estabilizador da Roxxon (Ato 3).
-- [ ] **O que encontram:** Revelação de [[Brie (Ser Nexus)]] dentro do contêiner, disparando imediatamente o [[Ato 2 - O Impasse no Contêiner|Ato 2]].
+- [ ] **Itens e Interativos:** Grande contêiner central ("sala-contêiner") blindado com `3` selos luminosos (`Defesa 12`, `30` de dano no casco), laboratórios e pontos de pesquisa espalhados pelo salão moderno, trilho subterrâneo de selagem/evacuação (`2` rodadas após o alarme), tubulações verdes de `Composto G-IX`, passarelas elevadas (`6 m`), tambores voláteis (`Defesa 10`, `20` de dano em raio `2`) e estabilizador da Roxxon (Ato 3).
+- [ ] **O que encontram:** Revelação de [[Brie (Ser Nexus)]] dentro do grande contêiner central, disparando imediatamente o [[Ato 2 - O Impasse no Contêiner|Ato 2]].
 
 ---
 
@@ -213,8 +217,8 @@ Os arquivos abaixo compõem o acervo corporativo, jurídico e executivo encontra
 
 ## Circulação vertical entre os 3 andares
 
-Todas as rotas entre o térreo e os pavimentos superiores convergem na extremidade leste do complexo ([[Sala T-06 - Núcleo de Acesso Vertical e Manutenção|Sala T-06 — Núcleo de acesso vertical]]), oferecendo três opções táticas de subida para a equipe:
-
-* **Escada pressurizada de concreto (Escada A):** Ligação direta do 1º ao 3º andar por portas corta-fogo com leitor biométrico e crachá Nível 2 (`Logic TN 14` para destravar silenciosamente, `Melee TN 14` para arrombar com ruído ou uso de credencial capturada de um agente da Roxxon).
-* **Elevador industrial de carga (Elevador Sul):** Cabine blindada capaz de suportar contêineres pesados entre os três pavimentos, controlada por painel cifrado (`Logic TN 16` para liberar sem chave física) e monitorada por sensores de peso que registram deslocamento no sistema de segurança.
-* **Poço técnico de dutos e barramentos elétricos:** Shaft vertical metálico que acompanha os cabos de alta tensão e a ventilação industrial desde a Sala T-06 até o teto do 3º andar (`Agility` ou `Vigilance TN 12` para escalar em silêncio; personagens com `Free Running`, `Sneaky`, `Wallcrawling` ou `Phase Self` ganham **Edge**).
+* **Entre o 1º Andar (Térreo) e o 2º Andar (Corporativo):** Todas as rotas convencionais convergem na extremidade leste do térreo ([[Sala T-06 - Núcleo de Acesso Vertical e Manutenção|Sala T-06 — Núcleo de acesso vertical]]), com três opções táticas:
+  * **Escada pressurizada de concreto (Escada A):** Ligação entre o 1º e o 2º andar por portas corta-fogo com leitor biométrico e crachá Nível 2 (`Logic TN 14` para destravar silenciosamente, `Melee TN 14` para arrombar com ruído ou uso de credencial capturada de um agente da Roxxon).
+  * **Elevador industrial de carga (Elevador Sul):** Cabine de serviço entre o 1º e o 2º andar, controlada por painel cifrado (`Logic TN 16` para liberar sem chave física) e monitorada por sensores de peso que registram deslocamento na `Sala E-05`.
+  * **Poço técnico de dutos e barramentos elétricos:** Shaft vertical metálico que acompanha a ventilação industrial desde a Sala T-06 até o forro acústico do 2º andar (`Agility` ou `Vigilance TN 12` para escalar em silêncio; `Free Running`, `Sneaky`, `Wallcrawling` ou `Phase Self` ganham **Edge**).
+* **Do 1º Andar (Térreo) para o 3º Andar (Subterrâneo):** O único acesso físico para o grande galpão subterrâneo é o **[[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão camuflado no piso da Sala T-04]]**, que desce por uma **escada de mão** até um patamar de parede cega, seguindo para trás por um **corredor reto de poucos passos** (`~2,90 m` de altura, paredes lisas à esquerda e à direita) até o **elevador industrial** exclusivo do subsolo.

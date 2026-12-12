@@ -20,5 +20,5 @@ sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 ## Conteúdo da caixa (`Vigilance TN 14`)
 * **Recortes de jornal e laudo atmosférico:** Matérias da época da morte de **Gwen Stacy** na ponte junto a cópias de um laudo atmosférico arquivado daquela noite (base histórica de [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]]).
 * **Duas fichas fotocopiadas antigas:** Registros escolar e médico europeu em nome de **[[Gabriel Stacy (Forma Base)|Gabriel Stacy]]** e **[[Sarah Stacy (Forma Base)|Sarah Stacy]]**.
-* **Bilhete manuscrito de um auditor interno:** *"Deixar trancado aqui no físico e apagar do servidor principal. O departamento jurídico não quer o nome Osborn associado às faturas de armamento do 3º andar."*
+* **Bilhete manuscrito de um auditor interno:** *"Deixar trancado aqui no físico e apagar do servidor principal. O departamento jurídico não quer o nome Osborn associado às faturas de armamento do 3º andar (subterrâneo)."*
 * **Payoff no [[Ato 3 - Colapso Dimensional|Ato 3]]:** Apresentar essas fichas e o vínculo Osborn no confronto final dispara automaticamente a ruptura de [[Kindred (Gabriel e Sarah Stacy)|Kindred]] contra o [[Duende Vermelho (Norman Osborn)|Duende Vermelho]].

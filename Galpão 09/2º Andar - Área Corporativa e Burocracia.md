@@ -7,7 +7,7 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 # 2º Andar — Área corporativa, burocracia e controle
 
-**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Voltar ao Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios|1º Andar]] → **2º Andar (Corporativo)** → [[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — Invasão da Câmara Oculta (Ala C-04) e Combate contra a Roxxon|Câmara C-04 (Ato 1)]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]]
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Voltar ao Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios|1º Andar]] → **2º Andar (Corporativo)** → [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Descer ao Alçapão (Sala T-04)]] → [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]]
 
 > [!info] Resumo para o Mestre
 > O segundo andar do Galpão Logístico 09 rompe completamente com o visual industrial e laboratorial do térreo. Atrás das paredes blindadas de Astoria, a Roxxon instalou uma **ala corporativa administrativa completa**, responsável por sustentar a fachada jurídica de "Energia Limpa", ocultar desvios orçamentários de armamento militar, monitorar o prédio por CFTV e arquivar o estudo estratégico que justificou toda a operação do complexo.
@@ -21,35 +21,35 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 ## Planta tática do 2º andar (Área corporativa)
 
 ```text
-          [ Acesso Vertical vindo do Térreo (T-06) / Subida ao 3º ]
-                   (Escada A │ Elevador Sul │ Dutos do Teto)
-                                      │
-         ┌────────────────────────────┴────────────────────────────┐
-         │  SALA E-01 — RECEPÇÃO EXECUTIVA E HALL "ENERGIA LIMPA"  │
-         │  (Catracas biométricas, folhetos corporativos, vidro)   │
-         └──────────────┬───────────────────────────┬──────────────┘
-                        │                           │
-   ┌────────────────────┴──────────┐     ┌──────────┴──────────────────────┐
-   │ SALA E-02 — JURÍDICO,         │     │  SALA E-03 — SALA DE REUNIÕES   │
-   │ COMPLIANCE E CONTABILIDADE    │◄───►│  E ARQUIVO ESTRATÉGICO NEXUS    │
-   │ • Burocracia e contratos      │     │  • Estudo: Morte de Gwen Stacy  │
-   │ • Passivos Oscorp / Stacy     │     │    (Ponto Nexus) vs. Ativo NX-01│
-   └──────────────┬────────────────┘     └──────────┬───────────┬──────────┘
-                  │                                 │           │
-   ┌──────────────┴────────────────┐     ┌──────────┴─────┐  ┌──┴────────────────┐
-   │ SALA E-04 — ARQUIVO MORTO     │◄───►│ SALA E-05 —    │  │ SALA E-06 —       │
-   │ E AUDITORIA FÍSICA            │     │ CENTRAL CFTV,  │  │ DIRETORIA REGIONAL│
-   │ • Plantas reais do prédio     │     │ SERVIDORES E   │  │ • Cofre executivo │
-   │ • Pasta selada: Espólio Stacy │     │ CONTROLE       │  │ • Crachá Nível 3  │
-   └───────────────────────────────┘     └────────────────┘  │ • Acesso ao 3º    │
-                                                             └───────────────────┘
+       [ Telhado / Claraboias — Acesso Superior / Descida da Sala T-06 ]
+                    (Escada A │ Elevador Sul │ Dutos do Teto)
+                                       │
+          ┌────────────────────────────┴────────────────────────────┐
+          │  SALA E-01 — RECEPÇÃO EXECUTIVA E HALL "ENERGIA LIMPA"  │
+          │  (Catracas biométricas, folhetos corporativos, vidro)   │
+          └──────────────┬───────────────────────────┬──────────────┘
+                         │                           │
+    ┌────────────────────┴──────────┐     ┌──────────┴──────────────────────┐
+    │ SALA E-02 — JURÍDICO,         │     │  SALA E-03 — SALA DE REUNIÕES   │
+    │ COMPLIANCE E CONTABILIDADE    │◄───►│  E ARQUIVO ESTRATÉGICO NEXUS    │
+    │ • Burocracia e contratos      │     │  • Estudo: Morte de Gwen Stacy  │
+    │ • Passivos Oscorp / Stacy     │     │    (Ponto Nexus) vs. Ativo NX-01│
+    └──────────────┬────────────────┘     └──────────┬───────────┬──────────┘
+                   │                                 │           │
+    ┌──────────────┴────────────────┐     ┌──────────┴─────┐  ┌──┴────────────────┐
+    │ SALA E-04 — ARQUIVO MORTO     │◄───►│ SALA E-05 —    │  │ SALA E-06 —       │
+    │ E AUDITORIA FÍSICA            │     │ CENTRAL CFTV,  │  │ DIRETORIA REGIONAL│
+    │ • Plantas reais (alçapão T-04)│     │ SERVIDORES E   │  │ • Cofre executivo │
+    │ • Pasta selada: Espólio Stacy │     │ CONTROLE       │  │ • Crachá Nível 3  │
+    └───────────────────────────────┘     │ • CAM-SUB-04   │  │   (abre alçapão)  │
+                                          └────────────────┘  └───────────────────┘
 ```
 
 ### Ambiente, iluminação e presença inimiga
 
 * **Contraste arquitetônico:** Carpete escuro antiderrapante, divisórias de vidro fumê com persianas venezianas, forro acústico rebaixado (espaço suficiente acima das placas para infiltração furtiva vinda dos dutos da [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção|Sala T-06]]) e cheiro seco de ar-condicionado e papel impresso.
 * **Rotina noturna e vigilância:** Os escritórios corporativos estão vazios durante a madrugada, mas o andar mantém **1× [[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Operador Técnico da Roxxon (Rank 1)]]** de plantão dentro da cabine envidraçada da [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]] (`Vigilance Defense 12`). Caso o operador perceba movimentação pelas câmeras do corredor, ele pode trancar remotamente as portas magnéticas do andar e alertar a guarnição do prédio em 1 turno.
-* **Fluxo invisível de energia e tubos:** Atrás das paredes falsas revestidas de madeira sintética no corredor leste, os jogadores com sentidos aguçados (`Vigilance TN 14`) ouvem o zumbido grave dos barramentos de alta tensão e o pulsar discreto das tubulações do `Composto G-IX` passando direto pelo 2º andar rumo ao **3º Andar**.
+* **Controle remoto sem acesso físico direto ao subsolo:** O 2º andar concentra a administração, os servidores de CFTV e as autorizações de segurança do complexo, mas não abriga o reator nem passagem direta para o [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]]. Todos os dados aqui apontam de volta para a descida oculta na [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] do térreo.
 
 ---
 
@@ -77,11 +77,11 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 
 ### [[Sala E-05 - Central de CFTV, Servidores e Controle]]
 - [ ] **Inimigos:** **1× Operador Técnico** na cabine (`Health 30`, `Vigilance Defense 12`; [[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]).
-- [ ] **Itens:** [[Manual dos 3 Selos e Console CFTV (E-05)]] (**Edge** ou `1/3` selo desativado no [[Ato 2 - O Impasse no Contêiner|Ato 2]], mais clipe do telhado contra [[Kindred (Gabriel e Sarah Stacy)|Kindred]]).
+- [ ] **Itens:** [[Manual dos 3 Selos e Console CFTV (E-05)]] (**Edge** ou `1/3` selo desativado no [[Ato 2 - O Impasse no Contêiner|Ato 2]], canal `CAM-SUB-04` / destravamento do alçapão na `Sala T-04` e clipe do telhado contra [[Kindred (Gabriel e Sarah Stacy)|Kindred]]).
 
 ### [[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar]]
 - [ ] **Itens:** [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] | [[Memorando de Dissipação Térmica (Túneis de Astoria)]].
-- [ ] **Ganchos e Saída:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] e acesso ao 3º andar / [[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — Invasão da Câmara Oculta (Ala C-04) e Combate contra a Roxxon|Câmara C-04]].
+- [ ] **Ganchos e Saída:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] e liberação silenciosa do [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão da Sala T-04]] para o [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
 
 ---
 
@@ -89,9 +89,9 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 
 | Sala (Módulo) | Itens e Handouts | Teste principal (`d616`) | Recompensa narrativa / tática |
 | :--- | :--- | :--- | :--- |
-| **[[Sala E-01 - Recepção Executiva e Hall Energia Limpa\|E-01]]** | [[Tablet de Registro e Circular Nível 3 (E-01)\|Tablet e Circular]] | `Logic` ou `Agility TN 12` | Passagem silenciosa pelas catracas e confirmação da restrição de Nível 3 para E-04 e 3º andar. |
+| **[[Sala E-01 - Recepção Executiva e Hall Energia Limpa\|E-01]]** | [[Tablet de Registro e Circular Nível 3 (E-01)\|Tablet e Circular]] | `Logic` ou `Agility TN 12` | Passagem silenciosa pelas catracas e confirmação da restrição de Nível 3 para E-04 e 3º andar (subterrâneo). |
 | **[[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade\|E-02]]** | [[Contratos de Fachada e Planilhas (Projeto Fonte-Zero)\|Contratos e Planilhas]], [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)\|DOC-RX-06]] | `Logic` ou `Vigilance TN 12–14` | Menção burocrática a **Gabriel** e **Sarah Stacy**, trilhas financeiras (Liam) e fraude legal (Advogada). |
-| **[[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus\|E-03]]** | [[Console e Tela Panorâmica de Ressonância Nexus (E-03)\|Console Nexus]], [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01\|DOC-RX-05]] | `Logic TN 14` | Equivalência de `98,4%` entre a morte de **Gwen Stacy** (Ponto Nexus) e o **`Ativo NX-01`** (`+1 Pista`). |
-| **[[Sala E-04 - Arquivo Morto Físico e Auditoria\|E-04]]** | [[Plantas Clandestinas do Galpão 09 (Astoria-09)\|Plantas]], [[Caixa Selada - Espólio Stacy (E-04)\|Espólio Stacy]] | `Vigilance` ou `Logic TN 12–14` | Plantas reais dos 3 andares (`+1 Pista`), fichas antigas de **Gabriel** e **Sarah Stacy** e provas de propina. |
-| **[[Sala E-05 - Central de CFTV, Servidores e Controle\|E-05]]** | [[Manual dos 3 Selos e Console CFTV (E-05)\|Manual e CFTV]] | `Logic` ou `Ego TN 14` | Manual dos 3 selos (**Edge** no Ato 2 ou `1/3` selo remoto), controle de câmeras e clipe do telhado. |
-| **[[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar\|E-06]]** | [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)\|Cartão Nível 3]], [[Memorando de Dissipação Térmica (Túneis de Astoria)\|Memorando Túneis]] | `Logic` ou `Agility TN 14` | **Cartão de Acesso Nível 3** (libera o 3º andar sem alarme) e memorando de risco nos túneis (gancho de Vênus). |
+| **[[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus\|E-03]]** | [[Console e Tela Panorâmica de Ressonância Nexus (E-03)\|Console Nexus]], [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01\|DOC-RX-05]] | `Logic TN 14` | Equivalência de `98,4%` entre a morte de **Gwen Stacy** (Ponto Nexus) e o **`Ativo NX-01`** no nível subterrâneo (`+1 Pista`). |
+| **[[Sala E-04 - Arquivo Morto Físico e Auditoria\|E-04]]** | [[Plantas Clandestinas do Galpão 09 (Astoria-09)\|Plantas]], [[Caixa Selada - Espólio Stacy (E-04)\|Espólio Stacy]] | `Vigilance` ou `Logic TN 12–14` | Plantas reais dos 3 andares revelando o alçapão na `T-04` (`+1 Pista`), fichas antigas de **Gabriel** e **Sarah Stacy** e provas de propina. |
+| **[[Sala E-05 - Central de CFTV, Servidores e Controle\|E-05]]** | [[Manual dos 3 Selos e Console CFTV (E-05)\|Manual e CFTV]] | `Logic` ou `Ego TN 14` | Manual dos 3 selos (**Edge** no Ato 2 ou `1/3` selo remoto), destravamento do alçapão (`CAM-SUB-04`) e clipe do telhado. |
+| **[[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar\|E-06]]** | [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)\|Cartão Nível 3]], [[Memorando de Dissipação Térmica (Túneis de Astoria)\|Memorando Túneis]] | `Logic` ou `Agility TN 14` | **Cartão de Acesso Nível 3** (libera o alçapão da `T-04` sem alarme) e memorando de risco nos túneis (gancho de Vênus). |

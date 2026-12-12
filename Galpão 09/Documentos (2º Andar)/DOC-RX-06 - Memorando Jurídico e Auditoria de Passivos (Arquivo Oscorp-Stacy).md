@@ -37,7 +37,7 @@ classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 > | **`ANX-01 / ANX-02`** | Telemetria da noite do óbito de **Gwendolyne Stacy** e passivos de ex-fornecedores químicos da Oscorp ligados a **Norman Osborn** (origem dos fragmentos parciais usados sem contexto jurídico em `DOC-RX-01` e `DOC-RX-01B`). | Manter `ANX-01` sob sigilo Ômega-4 (Sala E-03), preservar `Resolução CR-088` e manter a Sala T-02 isolada dos registros nominais do 2º andar. |
 > | **`ANX-03 / ANX-04`** | Fundo fiduciário encerrado e antigo pedido bloqueado de acesso a prontuários clínicos da Oscorp em nome de **Gabriel Stacy** e **Sarah Stacy** (citando degeneração celular acelerada e composto experimental da Oscorp). | **Encerrar diligência.** Registros civilmente inativos há anos; remover da rede e trancar cópias físicas no Arquivo Morto (**Sala E-04**). |
 >
-> **3. Parecer conclusivo:** Os registros de **Gabriel Stacy** e **Sarah Stacy** pertencem a passivos extintos da esfera Oscorp/Osborn e não geram reivindicação patrimonial contra a Roxxon. Para proteger os contratos militares vinculados ao **`Ativo NX-01`**, determina-se **não reabrir consultas sobre o sobrenome Stacy**, evitar qualquer cruzamento com litígios de **Norman Osborn** e manter todos os anexos selados na **Sala E-04** até a transferência ao bunker subterrâneo.
+> **3. Parecer conclusivo:** Os registros de **Gabriel Stacy** e **Sarah Stacy** pertencem a passivos extintos da esfera Oscorp/Osborn e não geram reivindicação patrimonial contra a Roxxon. Para proteger os contratos militares vinculados ao **`Ativo NX-01`**, determina-se **não reabrir consultas sobre o sobrenome Stacy**, evitar qualquer cruzamento com litígios de **Norman Osborn** e manter todos os anexos selados na **Sala E-04** durante a selagem definitiva do 3º andar subterrâneo.
 >
 > *Assinado eletronicamente:* **H. Vance, Esq.** — *Gerência Sênior de Compliance, Divisão Nordeste (Roxxon Energy Corp.)*
 
@@ -49,7 +49,7 @@ classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 
 Em cumprimento às diretrizes de proteção societária para o trimestre atual, o Departamento Jurídico consolidou os três expedientes administrativos exigidos para manter o Galpão Logístico 09 fora de inspeções municipais e federais:
 
-* **Registro predial de fachada na Prefeitura de Nova York:** A planta protocolada sob licença `DOB-QNS-44910` declara o imóvel como galpão térreo vazio destinado a armazenamento de módulos fotovoltaicos da campanha pública *"Energia Limpa"*. As reformas das três lajes blindadas, dos laboratórios do térreo e do núcleo de contenção superior foram faturadas por meio de quatro empreiteiras subsidiárias registradas em Delaware e Nova Jersey, sem vínculo societário aparente com a Roxxon Energy.
+* **Registro predial de fachada na Prefeitura de Nova York:** A planta protocolada sob licença `DOB-QNS-44910` declara o imóvel como galpão térreo vazio destinado a armazenamento de módulos fotovoltaicos da campanha pública *"Energia Limpa"*. As reformas das lajes blindadas, dos laboratórios do térreo, do 2º andar corporativo e do grande galpão subterrâneo de contenção (3º andar) foram faturadas por meio de quatro empreiteiras subsidiárias registradas em Delaware e Nova Jersey, sem vínculo societário aparente com a Roxxon Energy.
 * **Desvio orçamentário de contratos de defesa:** As faturas de equipamentos de alta tensão, isolamento de chumbo e coletores de carga destinados ao programa de armamento militar permanecem distribuídas em dezessete centros de custo distintos de manutenção portuária da Costa Leste.
 * **Cláusula de silêncio sobre o subsolo de Astoria:** O parecer ambiental interno que aponta aquecimento anômalo e risco de descarga secundária nos ramais de metrô e galerias desativadas sob o quarteirão do galpão foi reclassificado como *"estudo preliminar descartado"*, sem envio ao Departamento de Proteção Ambiental da cidade.
 
@@ -74,7 +74,7 @@ Após tomar ciência do uso de registros históricos do **Evento Ponte** pela Di
 
 Do ponto de vista estritamente legal e patrimonial, os registros referentes a **Gabriel Stacy** e **Sarah Stacy** não configuram ameaça societária nem reivindicação ativa contra a Roxxon Energy, pois pertencem exclusivamente a passivos encerrados da esfera Oscorp/Osborn.
 
-Ainda assim, considerando que os contratos de armamento financiados pelo programa do **`Ativo NX-01`** exigem sigilo absoluto diante de órgãos federais e comitês do Congresso, recomenda-se **não reabrir consultas em cartórios ou bases hospitalares sobre o sobrenome Stacy**, evitar qualquer cruzamento documental entre os projetos da Unidade Astoria-09 e antigos litígios de Norman Osborn, e manter todos os anexos físicos trancados na **Sala E-04** até a transferência definitiva do ativo para o bunker subterrâneo.
+Ainda assim, considerando que os contratos de armamento financiados pelo programa do **`Ativo NX-01`** exigem sigilo absoluto diante de órgãos federais e comitês do Congresso, recomenda-se **não reabrir consultas em cartórios ou bases hospitalares sobre o sobrenome Stacy**, evitar qualquer cruzamento documental entre os projetos da Unidade Astoria-09 e antigos litígios de Norman Osborn, e manter todos os anexos físicos trancados na **Sala E-04** durante a selagem definitiva do ativo no 3º andar subterrâneo.
 
 ---
 
