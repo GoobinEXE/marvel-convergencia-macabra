@@ -15,7 +15,7 @@ proxima_sala: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
 ![[tabuleiro_galpao09_t02.jpg]]
 
 ## Checklist rápido da sala (T-02)
-- [ ] **Inimigos e Fichas:** Sala vazia à noite (setor diurno do **Dr. Karl Malus**; os 2× Guardas Táticos ficam estáticos na porta da [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]]).
+- [x] **Inimigos e Fichas:** Sala vazia à noite (setor diurno do **Dr. Karl Malus**; os 2× Guardas Táticos ficam estáticos na porta da [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]]).
 - [ ] **Personagens e Referências:** **Norman Osborn** ([[Duende Vermelho (Norman Osborn)|Ficha Rank 5]]), **Roderick Kingsley** e prontuário censurado de **`████████ Stacy`** (nome próprio tarjado; sem menção a Duende Cinza).
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Bomba Dosadora e Ampolas (Composto G-IX)]]
