@@ -105,3 +105,26 @@ A mesma bancada de alta tensão passou a ser usada para imitar poderes de herói
 **Recomendação:** manter Mason no banco de provas, destruir as cópias da revisão 1 que estiverem fora desta gaveta e não discutir patente por escrito.
 
 > **Anotação à mão na margem (Simon Krieger):** *"Se o garoto continuar reclamando de segurança nos testes da T-05, lembrar a ele quem assinou a cessão de direitos no primeiro contrato. A tecnologia já é nossa."*
+
+---
+
+### 7. Folha de patente registrada
+
+| Campo | Versão submetida por Mason | Versão registrada |
+| :--- | :--- | :--- |
+| **Título** | Rede modular de distribuição de energia limpa | Reator de Alta Densidade |
+| **Inventor** | **Rick Mason** | Comitê Executivo da Divisão Nordeste |
+| **Titular** | Em branco | Roxxon Energy Corporation |
+| **Aplicação declarada** | Abastecimento civil | Armazenamento industrial |
+| **Dispositivos de segurança** | Núcleo térmico e desarme automático | Nenhum declarado |
+
+---
+
+### 8. Condições de retenção do engenheiro
+
+* **Confidencialidade punitiva:** multa superior a qualquer renda que o engenheiro possa obter na vida profissional, cobrada também se a denúncia for verdadeira.
+* **Exclusividade:** tudo o que ele desenhar dentro ou fora do expediente pertence à Roxxon.
+* **Lotação fixa:** banco de provas da Sala T-05, sem acesso às salas de diretoria nem ao subsolo.
+* **Rescisão:** só por iniciativa da empresa.
+
+> **Último relatório de R. Mason recebido pela Diretoria:** *"Vocês estão usando meu banco de provas para fabricar armas com o que era um sistema para abastecer casas. Se continuarem ignorando os relatórios de risco, vou tirar minha assinatura disso."*

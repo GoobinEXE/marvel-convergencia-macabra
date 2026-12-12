@@ -111,6 +111,8 @@ Sem autorização de pagamento vigente, o contrato prevê o encerramento do regi
 > **ORDEM DE CUSTEIO CONDICIONAL — SALA E-06**  
 > *"AUTORIZAÇÃO CONDICIONAL DE PAGAMENTO: o repasse mensal deste boleto permanece vinculado exclusivamente à obediência operacional e ao sigilo absoluto do pesquisador da Estação 3C (1º Andar). Em caso de descumprimento, tentativa de acesso ao subsolo ou vazamento externo, executar **corte imediato de faturamento** sem aviso prévio à clínica."*
 
+**Fundamento jurídico (parecer do Compliance):** o custeio é registrado como *"benefício corporativo voluntário"*, revogável a qualquer momento. A condição de silêncio não consta do contrato assinado com a clínica nem de nenhum documento entregue à família. O parecer recomenda que ela seja comunicada apenas de viva voz e alerta que este carimbo, se apreendido, basta para caracterizar coação.
+
 **Rotina de renovação:**
 
 1. A Segurança envia um resumo semanal do comportamento do pesquisador.
@@ -119,3 +121,19 @@ Sem autorização de pagamento vigente, o contrato prevê o encerramento do regi
 4. A Diretoria não informa o pesquisador sobre a data da renovação.
 
 *Visto:* **S. Krieger**
+
+---
+
+### 7. Anotações de enfermagem repassadas ao pagador
+
+Trechos do prontuário restrito enviados à Diretoria junto com o resumo semanal:
+
+> *"Familiar perguntou se o mês seguinte já está confirmado. Informado de que o setor financeiro não antecipa essa informação. Ficou em silêncio por vários minutos."*
+
+> *"Trouxe um desenho feito por criança e prendeu ao lado do monitor. Pediu que ninguém retirasse."*
+
+> *"Fala com a paciente como se ela ouvisse. Ouvi parte: 'Eu vou trazer ela de volta, só preciso de tempo'."*
+
+> *"Solicitou cópia do laudo para avaliação em outra instituição. Pedido encaminhado ao pagador, sem resposta."*
+
+**Observação da Diretoria sobre o último item:** *"Negar. Nenhum documento sai da clínica."*

@@ -108,5 +108,21 @@ O poço do elevador industrial é a única ligação entre o térreo e a Ala C-0
 * **Drenagem sustentada acima de `70%`:** a galeria B ultrapassa `50 °C`. A engenharia não recomenda permanência de ninguém no local, e não há como avisar quem está lá.
 * **Inspeção municipal nas galerias:** informar que o aquecimento decorre de cabos antigos da rede pública.
 
+---
+
+### 7. Registro de campo da equipe de instalação
+
+Anotações dos técnicos que assentaram o duto de descarga na galeria B, anexadas ao parecer sem revisão:
+
+> *"Encontramos colchões, caixotes servindo de mesa, um fogareiro e desenhos nas paredes. Não é acampamento de passagem. Gente mora aqui."*
+
+> *"Um grupo pequeno, quase todos muito novos, dividindo comida. Saíram quando viram os uniformes e voltaram depois que ligamos o maçarico."*
+
+> *"Perguntei quem avisa o pessoal quando o duto começar a soprar. A supervisão mandou tirar a pergunta do relatório."*
+
+**Resposta da Diretoria:** equipe substituída e anotações retidas na Sala E-06.
+
+---
+
 *Aprovado para execução imediata,*  
 **Simon Krieger**, *Diretor Regional, Unidade Astoria-09*
