@@ -15,7 +15,7 @@ sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses]]"
 - [ ] Acionada ou rompida como cobertura tática em combate
 
 ## Mecânica ambiental (`d616`)
-* **Ativação / Ruptura:** A tubulação principal de nitrogênio líquido (`Defesa 10`, `10` de dano ou teste de `Logic TN 12` na válvula manual) pode ser aberta ou rompida pelos jogadores.
-* **Efeito em combate (2 rodadas):** Preenche a [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] e o corredor adjacente com névoa congelante espessa por **2 rodadas**.
-  * Impõe **Trouble** em todos os ataques à distância que atravessem a névoa.
-  * Exige teste de **`Agility TN 14`** para qualquer personagem correr ou investir no piso congelado sem escorregar.
+- [ ] **Ativação / Ruptura:** A tubulação vermelha principal de nitrogênio líquido (parede superior direita) possui resistência de objeto **`Defesa 10`, `10` de dano** para ser estourada à força, ou pode ser aberta manualmente na válvula (`Logic` ou `Melee TN 12`). **Ela não causa dano aos personagens** — sua função é puramente tática em combate contra os guardas.
+- [ ] **Efeitos em combate (2 rodadas):** Preenche a [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] e o corredor adjacente com névoa congelante espessa por **2 rodadas**:
+  * **Cobertura contra disparos:** Impõe **Trouble** em todos os ataques à distância que atravessem a névoa.
+  * **Piso congelado:** Exige teste de **`Agility TN 14`** para qualquer personagem correr ou investir pela sala sem escorregar e cair (*Prone*).

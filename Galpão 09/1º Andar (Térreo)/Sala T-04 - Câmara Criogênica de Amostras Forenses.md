@@ -23,7 +23,10 @@ subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
   - [ ] [[Lotes Forenses Criogênicos (-18 °C)]]
   - [ ] [[Válvula de Nitrogênio Líquido (T-04)]]
   - [ ] [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]]
-- [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia com data, bairro e código de coleta (`Vigilance TN 12`) e o **alçapão secreto no piso** que desce ao [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
+- [ ] **Handouts Estratégicos na Sala (Terminal de Miles Lipton / Parede Sul):**
+  - [ ] [[DOC-RX-07 - Inventário Criogênico - Super Soldado e Precursores Goblin|DOC-RX-07]] *(soros de Super Soldado e precursores Goblin mantidos a `-18 °C`)*
+  - [ ] [[DOC-RX-08 - Dossiê de Engenharia Reversa - Projeto Aracnídeo|DOC-RX-08]] *(tentativas de replicar poderes do Homem-Aranha)*
+- [ ] **O que encontram:** Login e jaleco de **Miles Lipton** no terminal da parede esquerda, lotes forenses espalhados nas fileiras, provas militares/genéticas (`DOC-RX-07` e `DOC-RX-08`) e o **alçapão secreto no piso** que desce ao [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
 
 > [!quote] Para ler aos jogadores (abrindo ou espiando a porta térmica)
 > "Uma nuvem baixa de vapor branco escapa pelo batente assim que a trava pneumática cede. A temperatura cai para dezoito graus negativos. Duas fileiras de gaveteiros metálicos numerados se estendem sob luz azulada fria, cada etiqueta identificando a data, o bairro de Nova York e o código do incidente em que a amostra foi recolhida clandestinamente. Na entrada e no fundo da câmara, dois guardas táticos da Roxxon com jaquetas térmicas se revezam na vigília: um observa o corredor pela porta enquanto o outro permanece próximo ao fundo da sala, onde filetes de névoa gelada são sugados devagar para baixo, desaparecendo por frestas retangulares quase invisíveis no piso metálico."
@@ -39,15 +42,16 @@ subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
 
 ## Conteúdo recuperável e utilidade na sessão
 
-* **Gavetas forenses etiquetadas ([[Lotes Forenses Criogênicos (-18 °C)]], `Vigilance TN 12` para examinar rapidamente):**
-  * `LOTE-ELC-19`: Asfalto vitrificado e fusível fundido de subestação após surto de **Electro** no Queens.
-  * `LOTE-LIZ-04`: Lâminas congeladas de tecido reptiliano desnaturado coletadas nos esgotos de Manhattan (**Lagarto**).
-  * `LOTE-GBL-08`: Resíduo cristalizado verde-escuro de fragmento de equipamento antigo atribuído ao **Duende Verde** (usado apenas como padrão de espectroscopia na Sala T-02).
-  * `LOTE-KLY-11`: Três tubos criogênicos com fragmentos inertes de biomassa **Klyntar** congelados a `-18 °C` para transporte.
-  * `LOTE-ARA-02`: Segmento de cabo de aço de ponte de Nova York magnetizado de maneira irregular após descarga do **Vigilante Aracnídeo Secundário**.
-  * `LOTE-SND-03`: Frasco selado com sílica granulada anômala recolhida após incidente com **Homem-Areia** (sem atividade residual).
-* **Valor narrativo para a Advogada e a S.W.O.R.D.:** Fotografar ou recolher as etiquetas de cadeia de custódia da Câmara Criogênica prova que a Roxxon mantém equipes clandestinas furtando material biológico e tecnológico de cenas de combate em Nova York (trunfo investigativo para a Advogada e moeda de barganha diante de [[Abigail Brand]]). Amostras no corpo dos heróis também atravessam a fenda no [[Epílogo - A Incursão do Doutor Destino|Epílogo]].
-* **Recurso tático de combate ([[Válvula de Nitrogênio Líquido (T-04)]]):** A tubulação principal de nitrogênio líquido (`Defesa 10`, `10` de dano ou `Logic TN 12` na válvula) pode ser rompida para encher a sala e o corredor adjacente com névoa congelante por 2 rodadas (impõe **Trouble** em ataques à distância que cruzem a névoa e exige `Agility TN 14` para correr sem escorregar).
+* **Responsável pela sala — Terminal e pertences de Miles Lipton (parede esquerda):** O monitor azulado exibe a sessão aberta **`M. LIPTON — CURADOR DE CRIOGENIA (TURNO DIURNO)`** com uma notificação do RH da Roxxon no canto (*"Parcela da Dívida Cibernética #441-B descontada em folha. Diretriz: manter compostos a -18 °C sem registro externo"*). Ao lado, há um jaleco térmico com o crachá de **Miles Lipton** e sua prancheta assinada.
+* **Onde ficam os lotes forenses ([[Lotes Forenses Criogênicos (-18 °C)]], `Vigilance TN 12`):**
+  * **Fileira central superior (4 gaveteiros):** Resíduos de energia e urbanos — `LOTE-ELC-19` (**Electro**), `LOTE-ARA-02` (**Vigilante Aracnídeo Secundário**) e `LOTE-SND-03` (**Homem-Areia**).
+  * **Fileira central inferior (4 gaveteiros):** Amostras biológicas e químicas — `LOTE-LIZ-04` (**Lagarto**), `LOTE-GBL-08` (**Duende Verde**) e `LOTE-KLY-11` (**Klyntar**).
+  * **8 tanques verticais nos cantos:** Reservatórios de nitrogênio líquido que mantêm a sala a `-18 °C`.
+* **Pistas estratégicas além do galpão (`Logic` ou `Vigilance TN 14` nos gaveteiros da parede sul / terminal de Miles Lipton):**
+  * **[[DOC-RX-07 - Inventário Criogênico - Super Soldado e Precursores Goblin|DOC-RX-07]]:** Confirma que a câmara guarda **variantes ilegais do Soro do Super Soldado** e precursores brutos do **Soro do Duende** que precisam de `-18 °C` para não oxidar ou vaporizar.
+  * **[[DOC-RX-08 - Dossiê de Engenharia Reversa - Projeto Aracnídeo|DOC-RX-08]]:** Documenta tentativas clandestinas da Roxxon de **replicar os poderes do Homem-Aranha** (força proporcional, aderência e reflexo pré-cognitivo) usando amostras congeladas.
+* **Valor narrativo para a Advogada e a S.W.O.R.D.:** Fotografar ou recolher as etiquetas de cadeia de custódia e os dossiês `DOC-RX-07` / `DOC-RX-08` comprova crimes militares e genéticos da Roxxon além do caso de Astoria (trunfo para a Advogada e para [[Abigail Brand]]; itens no corpo dos heróis atravessam o [[Epílogo - A Incursão do Doutor Destino|Epílogo]]).
+* **Recurso tático de combate ([[Válvula de Nitrogênio Líquido (T-04)]]):** A válvula vermelha na parede superior direita (`Logic`/`Melee TN 12`, ou quebrar o cano com `Defesa 10`, `10` PV do objeto) **não dá dano nos jogadores**: ela libera névoa congelante por **2 rodadas**, impondo **Trouble** em disparos à distância dos guardas e exigindo `Agility TN 14` para correr sem cair (*Prone*).
 
 ---
 
