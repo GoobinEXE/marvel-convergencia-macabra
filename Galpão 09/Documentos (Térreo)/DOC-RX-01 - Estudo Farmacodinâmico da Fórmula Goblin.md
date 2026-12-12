@@ -20,13 +20,29 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 
 ---
 
-## Versão resumida para mesa (Leitura rápida)
+## Versão resumida (Extrato técnico para impressão / PDF)
 
-> [!summary] Handout rápido — O que importa para a história
-> * **Soro proibido (`CR-088`):** A Roxxon estuda o **Soro do Duende Verde** usando apenas resíduo forense (`LOTE-GBL-08`). A diretoria proíbe recriar a fórmula original por causa da psicose irreversível de **Norman Osborn** e da instabilidade do **Duende Macabro** (ver anexo clínico censurado em [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]]).
-> * **O que criaram (`Composto G-IX`):** A Sala T-02 isolou um estimulante adrenal sub-limiar sem o vetor psicótico. O `G-IX` mantém o organismo em alerta extremo, eleva a taxa metabólica em até `340%` e força descargas energéticas repetidas.
-> * **Destino nos andares superiores:** O lote purificado `G-IX-04` foi conectado à bomba pressurizada da parede leste e enviado a um organismo receptor mantido acima do térreo, sem acesso ao prontuário pela equipe desta sala.
-> * **Nota de rodapé (objetivo final):** O estudo do soro tem como meta final apoiar a pesquisa bioenergética de outro pesquisador da divisão, **Cheese**, testando se o `G-IX` consegue **impulsionar** poderes bioelétricos e **controlar melhor** o ritmo e a intensidade das descargas. Também há um pico químico não identificado (`412,6 Da`) no resíduo da Oscorp que levanta dúvida sobre possível origem genética ou molecular compatível com o sujeito investigado nessa frente paralela.
+> **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
+> **Documento:** `RX-BIO-NY-0419-G` (Extrato Técnico — Rev. 4.2) | **Unidade:** Astoria-09, Sala T-02 | **Classificação:** `RESTRITO — ÔMEGA-2`
+>
+> **ESTUDO FARMACODINÂMICO COMPARATIVO: FÓRMULA GOBLIN E DERIVADO `G-IX`**
+>
+> **1. Diretriz de contenção (`Resolução CR-088`):** Por determinação do Comitê de Risco Técnico, permanece proibida a replicação integral do **Soro do Duende Verde** (Oscorp). Espectros do resíduo forense `LOTE-GBL-08` e registros de campo de **Norman Osborn** (Duende Verde), **Roderick Kingsley** (Duende Macabro) e do prontuário clínico anexo (`RX-BIO-NY-0419-G-ANX2`) confirmam degeneração límbica irreversível e psicose paranoide na fórmula original.
+>
+> **2. Derivado isolado (`Composto G-IX`):** A remoção do vetor lipossolúvel que atravessa a barreira hematoencefálica eliminou a mutação permanente e reduziu o risco psiquiátrico, preservando o bloqueio dos freios beta-adrenérgicos. Em ensaios *in vitro*, o `G-IX` eleva a fosforilação oxidativa em até `+340%` em menos de 90 segundos, gerando calor residual mensurável e picos de atividade bioelétrica sináptica sob sedação cortical leve.
+>
+> **3. Pendências operacionais e encaminhamento:**
+>
+> | Item técnico | Status / Parâmetro registrado |
+> | :--- | :--- |
+> | **Tolerância receptorial** | Dessensibilização beta-adrenérgica após `4 h` contínuas; exige alternância com pulsos elétricos externos. |
+> | **Pico espectral anômalo** | Fração não identificada de `412,6 Da` em `LOTE-GBL-08` (origem Oscorp sob investigação cruzada). |
+> | **Linha pressurizada (`G-IX-04`)** | Acoplada à bomba dosadora da parede leste rumo aos pavimentos superiores; prontuário do receptor restrito à gerência. |
+>
+> ---
+> *<sup>[1]</sup> **Nota de rodapé restrita — Objetivo Final (Fase II / Acoplamento Bioenergético):** Além da demanda imediata nos pavimentos superiores, a meta final da linha `G-IX` vincula-se à pesquisa bioelétrica conduzida por outro pesquisador da divisão (**Cheese**). Caso essa frente obtenha amostra viável ou contenção do sujeito monitorado, frações calibradas de `G-IX` deverão ser testadas para **impulsionar a potência das descargas energéticas** e **estabelecer controle fisiológico externo sobre disparo, cadência e alternância de regimes**. Permanecem abertas três questões: se o mecanismo gerador obedece a gatilhos simpáticos, se a proteção térmica do organismo (`< 1,8 °C`) tolera a sobrecarga metabólica do `G-IX` e se o pico de `412,6 Da` indica afinidade molecular com uma cepa genética paralela da Oscorp.*
+>
+> `CIRCULAÇÃO INTERNA RESTRITA — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-09`
 
 ---
 

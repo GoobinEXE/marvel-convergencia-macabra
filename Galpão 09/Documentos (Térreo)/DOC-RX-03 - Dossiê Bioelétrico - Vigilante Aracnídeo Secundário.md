@@ -20,14 +20,27 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 
 ---
 
-## Versão resumida para mesa (Leitura rápida)
+## Versão resumida (Extrato técnico para impressão / PDF)
 
-> [!summary] Handout rápido — O que importa para a história
-> * **O alvo (`Sujeito ARAC-02`) e autoria:** Dossiê conduzido pelo pesquisador **Cheese**, tendo como foco central do térreo o **Vigilante Aracnídeo Secundário** (traje preto com malha vermelha), cuja identidade civil a Roxxon **desconhece totalmente**.
-> * **O que ele faz:** Gera, absorve e redireciona descargas bioelétricas intensas sem depender da rede urbana (ao contrário de **Electro**), mantendo aumento térmico abaixo de `1,8 °C`. Ele também usa camuflagem óptica e desestabiliza biomassa **Klyntar** `4x` a `7x` mais rápido que armas da Roxxon.
-> * **Impasse científico (`0%` resolvido):** Todas as hipóteses biológicas, químicas e mecânicas falharam. Os cientistas não sabem como ele alterna entre toque paralisante, pulso destrutivo e envelope luminoso sem ferir a si mesmo.
-> * **Ligação com o estudo do soro (`DOC-RX-01`):** A equipe da Sala T-02 propôs usar o **Composto G-IX** para **impulsionar** e **controlar** essas descargas bioelétricas caso obtenham amostra biológica ou captura do alvo, investigando também se há ligação entre a origem genética de `ARAC-02` e o resíduo antigo da Oscorp (`412,6 Da`, [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]).
-> * **Decisão corporativa:** Proibido tentar capturá-lo com patrulhas comuns (risco de absorver tiros de pulso). Sem amostra biológica, a diretoria redirecionou **`82%` da energia do galpão** para a operação principal nos andares acima.
+> **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
+> **Documento:** `RX-BIO-NY-0701-ARAC02` (Extrato Técnico — Rev. 9.4) | **Unidade:** Astoria-09, Sala T-03 (Estação 3C) | **Classificação:** `PRIORIDADE ALFA — ÔMEGA-4`  
+> **Pesquisador Responsável:** Cheese | **Alvo:** `Sujeito ARAC-02` (*Vigilante Aracnídeo Secundário — traje preto com malha vermelha*) | **Identidade Civil:** `DESCONHECIDA`
+>
+> **DOSSIÊ DE ANOMALIA BIOELÉTRICA — SÍNTESE DE IMPASSE (`0%` RESOLUÇÃO MECANÍSTICA)**
+>
+> **1. Parâmetros empíricos verificados:** Em dezesseis meses de telemetria passiva e coleta forense (`LOTE-ARA-02`), o `Sujeito ARAC-02` demonstrou emissão bioelétrica autônoma em zonas isoladas da rede urbana (divergindo do modelo capacitor de **Electro**), fluxo bidirecional com absorção e redirecionamento de dezenas de quilojoules de reatores da Roxxon, camuflagem no espectro óptico e desestabilização de biomassa **Klyntar** `4x` a `7x` acima dos emissores industriais da Estação 3A.
+>
+> **2. Refutações e paradoxo de forma de onda:**
+>
+> | Eixo de análise | Diagnóstico atual da Estação 3C |
+> | :--- | :--- |
+> | **Modelos biológicos / mecânicos (`H1–H4`)** | Órgão eletrócito, capacitor externo e baterias ocultas no traje foram **refutados**. A via metabólica (`ATP`) permanece em **paradoxo aberto**: descargas de `15–80 kJ` elevam a temperatura superficial em `< 1,8 °C`. |
+> | **Seletividade de descarga (3 regimes)** | Alternância em tempo real entre pulso neuromotor não-letal ("Toque Paralisante", eficaz até contra **Rino**), arco disruptivo de alta potência e envelope luminoso coeso sem fuga para metal aterrado. |
+> | **Cruzamento farmacodinâmico (`Sala T-02`)** | Permanece em aberto se microdoses do `Composto G-IX` (`RX-BIO-NY-0419-G`) impulsionam e modulam esses regimes — e se uma cepa genética paralela da Oscorp compartilha afinidade com o pico de `412,6 Da` de `LOTE-GBL-08`. |
+>
+> **3. Diretriz operacional vigente:** Patrulhas padrão com armamento de pulso estão proibidas de engajar o alvo devido ao risco documentado de absorção e reversão de carga. Sem biópsia celular viável, a diretoria autorizou o redirecionamento de **`82%` da potência elétrica do Galpão 09** para a operação prioritária nos pavimentos superiores.
+>
+> `PRIORIDADE ALFA | CIRCULAÇÃO RESTRITA | UNIDADE ASTORIA-09 | PROTOCOLO RX-SEC-09`
 
 ---
 

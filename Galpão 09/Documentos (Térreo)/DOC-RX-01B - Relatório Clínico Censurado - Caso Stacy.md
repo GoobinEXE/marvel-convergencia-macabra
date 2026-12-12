@@ -22,13 +22,25 @@ classificacao: RESTRITO — ANEXO CLÍNICO CENSURADO (NÍVEL ÔMEGA-2)
 
 ---
 
-## Versão resumida para mesa (Leitura rápida)
+## Versão resumida (Extrato técnico para impressão / PDF)
 
-> [!summary] Handout rápido — O que importa para a história
-> * **Paciente (`████████ Stacy`):** Jovem do sexo masculino com envelhecimento celular acelerado e registros civis irregulares.
-> * **Por que usou o Soro do Duende:** A rede de **Norman Osborn** o convenceu de dois pontos ao mesmo tempo: que só uma dose integral do soro frearia sua degeneração letal e que o **Homem-Aranha original** causou a morte de **Gwendolyne Stacy**, alimentando rancor e busca por força para caçá-lo.
-> * **Resultado clínico:** Após acessar um depósito secreto da Oscorp e injetar o soro, o colapso celular parou, mas surgiram psicose severa e delírios; ele atuou brevemente sob a alcunha de **Duende Cinza**, sofreu trauma craniano com amnésia dissociativa e desapareceu dos registros.
-> * **Relevância para a investigação:** Sustenta a proibição `CR-088` contra replicar a fórmula integral e prova que trauma emocional intenso somado à adrenalina multiplica a descarga energética (base do `Composto G-IX` em [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]).
+> **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
+> **Documento:** `RX-BIO-NY-0419-G-ANX2` (Anexo Clínico — Rev. 2.1) | **Unidade:** Astoria-09, Sala T-02 | **Classificação:** `RESTRITO — ÔMEGA-2`
+>
+> **PRONTUÁRIO FORENSE RECONSTRUÍDO — SUJEITO: `████████ STACY`**
+>
+> **1. Perfil clínico e etiologia da exposição:** Sujeito do sexo masculino com aparência adulta jovem incompatível com a idade cronológica estimada, portador de **envelhecimento somático acelerado** e **instabilidade telomérica severa** com prognóstico letal em curto prazo. Registros recuperados de laboratório oculto da rede de **Norman Osborn** indicam administração voluntária de dose integral do **Soro do Duende** (retirado de reserva clandestina da Oscorp em Nova York) sob dois vetores combinados: instrução clínica de que apenas a fórmula estabilizaria a degeneração celular e condicionamento psicológico atribuindo a morte de **Gwendolyne Stacy** ao **Vigilante Aracnídeo Primário** (Homem-Aranha).
+>
+> **2. Evolução observada após administração:**
+>
+> | Fase | Parâmetros fisiológicos | Quadro neuropsiquiátrico |
+> | :--- | :--- | :--- |
+> | **Aguda (`0–72 h`)** | Estabilização abrupta da degeneração celular; ganho acentuado de força, velocidade e tolerância à dor. | Queda do controle inibitório, paranoia aguda, alucinações auditivas e agressividade extrema. |
+> | **Campo / Desfecho** | Atuação armada com planador sob alcunha policial de **Duende Cinza**; trauma craniano posterior em confronto urbano. | Dissociação severa de personalidade, amnésia dissociativa grave e evasão definitiva dos registros civis e hospitalares. |
+>
+> **3. Parecer farmacodinâmico (Sala T-02):** O caso `████████ Stacy` confirma a toxicidade psiquiátrica intrínseca da fórmula integral mesmo em receptor geneticamente predisposto, fundamentando a proibição da **Resolução `CR-088`**. Os laudos hematológicos também comprovam que a associação entre trauma emocional agudo e hiperativação adrenérgica multiplica a liberação metabólica do composto, parâmetro adotado no desenho do **Composto G-IX** (`RX-BIO-NY-0419-G`).
+>
+> `ANEXO CLÍNICO RESTRITO — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-09`
 
 ---
 

@@ -20,13 +20,26 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-3
 
 ---
 
-## Versão resumida para mesa (Leitura rápida)
+## Versão resumida (Extrato técnico para impressão / PDF)
 
-> [!summary] Handout rápido — O que importa para a história
-> * **Objetivo da pesquisa:** A Roxxon tentou transformar microculturas de simbiontes **Klyntar** (**Venom** no Cilindro 01 e **Carnificina** no Cilindro 02, comparados a Toxina, Antivenom, Fundação Vida e Sleeper) em células geradoras de energia contínua.
-> * **Por que o projeto fracassou (`-31%`):** Sem hospedeiro humano vivo, o rendimento cai e os anéis de contenção gastam mais energia do que a biomassa entrega. Injetar traços de **Composto G-IX** nos Cilindros 03 e 04 gerou expansão violenta de `420%` e forçou incineração de emergência.
-> * **Vulnerabilidades táticas úteis:** Tecido Klyntar sofre retração severa sob **ultrassom de `4–8 kHz`** (travado em `6,5 kHz` na sala) e **calor intenso acima de `450 °C`**. A linhagem **Carnificina** entrega picos `2,4x` a `3,1x` maiores e tolera um pouco mais de calor, mas entra em frenesi predatório contra qualquer falha de contenção.
-> * **Ganchos com `DOC-RX-03` e andares acima:** Choques industriais de `400 kV` quase não afetaram as amostras, enquanto a bioeletricidade do **Vigilante Aracnídeo Secundário** ([[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]]) desestabiliza simbiontes `4x` a `7x` mais rápido. Com o projeto Klyntar suspenso, a diretoria concentrou recursos na fonte alternativa nos pavimentos superiores.
+> **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
+> **Documento:** `RX-BIO-NY-0512-K` (Extrato Técnico — Rev. 6.0) | **Unidade:** Astoria-09, Sala T-03 (Estação 3A) | **Classificação:** `RESTRITO — ÔMEGA-3`
+>
+> **AVALIAÇÃO DE EXTRAÇÃO BIOENERGÉTICA EM BIOMASSA KLYNTAR (SIMBIONTES)**
+>
+> **1. Premissa e escopo experimental:** Organismos **Klyntar** conectados a hospedeiros humanos dissipam entre `45 kW` e `180 kW` equivalentes sem consumo calórico compatível. A Estação 3A analisou onze linhagens de referência (**Venom**, **Carnificina**, **Toxina**, **Antivenom**, **Grito**, **Agonia**, **Motim**, **Fago**, **Açoite**, **Híbrido** e **Sleeper**) e testou microculturas isoladas (`< 12 g`) sob contenção acústica contínua em `6,5 kHz` e bobinas de arco térmico de emergência (`0,4 s`).
+>
+> **2. Resultados de bancada (Cilindros 01 a 04):**
+>
+> | Cilindro / Amostra | Comportamento medido | Limites de contenção e vulnerabilidade |
+> | :--- | :--- | :--- |
+> | **01 (`KLY-V01` / Venom)** | Surtos de `1,9 kW` por `17 s` sob estresse elétrico; ataque aos isoladores acima de `14%` de drenagem. | Retração severa sob ultrassom (`4–8 kHz`) e degradação térmica acima de `450 °C`. |
+> | **02 (`KLY-C04` / Carnificina)** | Picos erráticos de `6,4 kW` (`< 5 g`), potência `2,4x–3,1x` acima de Venom e corrosão de eletrodos de tungstênio. | Tolerância térmica parcialmente superior; frenesi predatório se o feixe de `6,5 kHz` oscilar `> 50 ms`. |
+> | **03–04 (Acoplamento `G-IX`)** | Infusão de adrenalina sintética e traços de `Composto G-IX` causou expansão volumétrica de `+420%` em `< 3 s`. | Ruptura interna do policarbonato e acionamento automático de incineração por plasma. |
+>
+> **3. Parecer de suspensão (`Balanço Líquido: -31%`):** Sem sistema nervoso de hospedeiro vivo, os anéis ultrassônicos consomem mais potência do que a biomassa fornece. Observa-se ainda que descargas industriais de `400 kV` causaram retração mínima em `KLY-V01`, enquanto a emissão bioelétrica do **Vigilante Aracnídeo Secundário** (`RX-BIO-NY-0701-ARAC02`) desestabiliza tecido Klyntar com eficiência `4x` a `7x` superior. Recomenda-se manter os Cilindros 01 e 02 em observação passiva enquanto a diretoria opera a fonte alternativa nos pavimentos superiores.
+>
+> `CIRCULAÇÃO INTERNA RESTRITA — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-09`
 
 ---
 

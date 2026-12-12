@@ -21,13 +21,25 @@ classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 
 ---
 
-## Versão resumida para mesa (Leitura rápida)
+## Versão resumida (Memorando jurídico para impressão / PDF)
 
-> [!summary] Handout rápido — O que importa para a história
-> * **Fachada *"Energia Limpa"* e fraude:** A licença municipal (`DOB-QNS-44910`) declara o Galpão 09 como depósito térreo vazio de painéis solares, mas esconde três lajes blindadas e desvios milionários para **armamento militar** faturados via empresas de fachada e dezessete centros de custo. Um laudo interno sobre risco de descarga térmica/elétrica nos túneis de metrô sob Astoria foi ocultado da prefeitura.
-> * **Auditoria Oscorp-Stacy:** Como o relatório Nexus ([[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]]) utiliza dados da morte de **Gwendolyne Stacy**, o Jurídico revisou passivos ligados à **Oscorp** e a **Norman Osborn**, reforçando a Resolução `CR-088` sobre compostos adrenérgicos ([[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]).
-> * **Menção burocrática aos irmãos:** A varredura localizou um fundo fiduciário encerrado e um pedido antigo bloqueado de acesso a prontuários médicos da Oscorp em nome de **Gabriel Stacy** e **Sarah Stacy**, vinculados ao espólio de **Gwen Stacy** e hoje civilmente inativos.
-> * **Ordem de sigilo:** O Jurídico proíbe reabrir consultas sobre o sobrenome **Stacy** ou cruzá-lo com litígios de **Norman Osborn** para blindar os contratos militares do **`Ativo NX-01`**, mandando trancar os anexos físicos no Arquivo Morto (**Sala E-04**) até a transferência ao bunker subterrâneo.
+> **ROXXON ENERGY CORPORATION — GERÊNCIA DE COMPLIANCE E CONTENCIOSO REGULATÓRIO**  
+> **Protocolo:** `JUR-RX-NY-2026-114` (Síntese Jurídica) | **De:** Sala E-02 | **Para:** Diretoria Regional (Sala E-06) | **Classificação:** `CONFIDENCIAL`
+>
+> **ASSUNTO: COBERTURA REGULATÓRIA "ENERGIA LIMPA" E ENCERRAMENTO DE DILIGÊNCIA (`OSCORP / ESPÓLIO STACY`)**
+>
+> **1. Blindagem regulatória da Unidade Astoria-09:** A licença municipal `DOB-QNS-44910` registra o imóvel como depósito térreo vazio de módulos fotovoltaicos (*"Energia Limpa"*). As obras das três lajes blindadas foram faturadas via quatro empreiteiras subsidiárias (Delaware/Nova Jersey), e as compras de alta tensão destinadas ao **programa de armamento militar** permanecem fracionadas em dezessete centros de custo portuários. O laudo ambiental interno que indica aquecimento anômalo e risco de descarga secundária nos ramais de metrô sob Astoria foi arquivado como *"estudo preliminar descartado"*, sem notificação à cidade.
+>
+> **2. Auditoria de passivos históricos (`Evento Ponte` / `RX-EXEC-NY-0904-NX`):**
+>
+> | Anexo | Registro auditado | Recomendação jurídica |
+> | :--- | :--- | :--- |
+> | **`ANX-01 / ANX-02`** | Telemetria da noite do óbito de **Gwendolyne Stacy** e passivos químicos ligados a **Norman Osborn** (`RX-BIO-NY-0419-G`). | Manter `ANX-01` sob sigilo Ômega-4 (Sala E-03) e manter `Resolução CR-088` em vigor contra intimação federal. |
+> | **`ANX-03 / ANX-04`** | Fundo fiduciário encerrado e antigo pedido judicialmente bloqueado de acesso a prontuários clínicos da Oscorp em nome de **Gabriel Stacy** e **Sarah Stacy** (vinculados ao espólio de Gwendolyne Stacy). | **Encerrar diligência.** Registros civilmente inativos há anos; remover da rede e trancar cópias físicas no Arquivo Morto (**Sala E-04**). |
+>
+> **3. Parecer conclusivo:** Os registros de **Gabriel Stacy** e **Sarah Stacy** pertencem a passivos extintos da esfera Oscorp/Osborn e não geram reivindicação patrimonial contra a Roxxon. Para proteger os contratos militares vinculados ao **`Ativo NX-01`**, determina-se **não reabrir consultas sobre o sobrenome Stacy**, evitar qualquer cruzamento com litígios de **Norman Osborn** e manter todos os anexos selados na **Sala E-04** até a transferência ao bunker subterrâneo.
+>
+> *Assinado eletronicamente:* **H. Vance, Esq.** — *Gerência Sênior de Compliance, Divisão Nordeste (Roxxon Energy Corp.)*
 
 ---
 

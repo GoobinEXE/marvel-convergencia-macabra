@@ -17,12 +17,26 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 
 ---
 
-## Versão resumida para mesa (Leitura rápida)
+## Versão resumida (Extrato técnico para impressão / PDF)
 
-> [!summary] Handout rápido — O que importa para a história
-> * **Coleta clandestina em Nova York:** Equipes terceirizadas da Roxxon disfarçadas de manutenção elétrica recolhem destroços e amostras orgânicas em até `22 minutos` após batalhas urbanas, antes da polícia ou da Controle de Danos.
-> * **Triagem negativa de 17 vetores vilanescos:** Todos os alvos catalogados falharam para uso energético industrial: **Electro** depende da rede externa; **Duende Verde**, **Duende Macabro**, **Carnificina** e **Lagarto** colapsam mentalmente; **Escorpião** provou que combinar mutagênese química com simbionte acelera a degeneração psiquiátrica; **Shocker**, **Abutre** e **Consertador** dependem de baterias comuns; **Mysterio** é fraude óptica; e **Senhor Negativo** (que gerou o **Antivenom**) não pôde ser replicado.
-> * **Rivalidade e destino real do projeto:** A **A.I.M.** também disputa os mesmos destroços de **Electro**, **Venom** e do **Vigilante Aracnídeo Secundário**. No memorando final, a gerência encerra novas verbas para compostos de terceiros no térreo e confirma que **a solução energética definitiva já opera nos andares superiores**.
+> **ROXXON ENERGY CORPORATION — DIVISÃO DE INTELIGÊNCIA TÉCNICA E BIOENERGIA**  
+> **Documento:** `RX-BIO-NY-0608-M` (Extrato de Triagem — Rev. 5.1) | **Unidade:** Astoria-09, Sala T-03 (Estação 3B) | **Classificação:** `RESTRITO — ÔMEGA-2`
+>
+> **CONSOLIDAÇÃO DE TRIAGEM NEGATIVA: INCIDENTES METAHUMANOS (NOVA YORK)**
+>
+> **1. Protocolo de coleta forense:** Equipes terceirizadas operando sob cobertura de manutenção elétrica municipal dispõem de janela máxima de **`22 minutos`** após confrontos urbanos para recolher destroços, teias vitrificadas e resíduos biológicos (arquivados na Câmara Criogênica, Sala T-04) antes da intervenção da polícia de Nova York ou da Controle de Danos.
+>
+> **2. Síntese dos 17 vetores descartados para escala industrial:**
+>
+> | Categoria de descarte | Indivíduos catalogados | Parecer técnico consolidado |
+> | :--- | :--- | :--- |
+> | **Instabilidade neuropsiquiátrica / biológica** | **Duende Verde**, **Duende Macabro**, **Carnificina**, **Lagarto**, **Escorpião**, **Michael Morbius** | Psicose irreversível, colapso epigenético ou frenesi predatório; caso Mac Gargan comprova risco composto ao associar mutagênese química a organismo Klyntar. |
+> | **Dependência de rede ou hardware comum** | **Electro**, **Doutor Octopus**, **Shocker**, **Abutre**, **Consertador**, **Rino**, **Lápide** | Dependência de recarga externa na rede urbana (Max Dillon), baterias convencionais ou blindagem dérmica sem geração energética autônoma. |
+> | **Irreprodutibilidade ou falso positivo** | **Senhor Negativo**, **Venom**, **Homem-Areia**, **Hydro-Man**, **Kraven**, **Mysterio** | Sem amostra catalítica replicável (Martin Li / **Antivenom**), balanço negativo sem hospedeiro (`KLY-V01`) ou fraude óptica/alucinógena confirmada (Quentin Beck). |
+>
+> **3. Alerta de contraespionagem e memorando de encerramento:** Monitoramento de campo detectou incursões rivais da **A.I.M.** disputando destroços de **Electro**, **Venom** e do **Vigilante Aracnídeo Secundário**. Por determinação da Gerência da Unidade Astoria-09, ficam encerradas solicitações de verba para compostos de terceiros no térreo: *"Mantenham a bancada de `ARAC-02` ativa por amostra biológica e os cilindros Klyntar sob `6,5 kHz`; a solução energética definitiva já está em operação nos andares acima."*
+>
+> `CIRCULAÇÃO INTERNA RESTRITA — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-09`
 
 ---
 

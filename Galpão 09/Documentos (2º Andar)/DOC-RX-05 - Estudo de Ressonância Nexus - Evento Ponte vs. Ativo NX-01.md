@@ -21,13 +21,26 @@ classificacao: RESTRITO — CONSELHO EXECUTIVO (NÍVEL ÔMEGA-4)
 
 ---
 
-## Versão resumida para mesa (Leitura rápida)
+## Versão resumida (Extrato executivo para impressão / PDF)
 
-> [!summary] Handout rápido — O que importa para a história
-> * **Descoberta do Evento Ponte (morte de Gwen Stacy):** Registros antigos da Roxxon detectaram um pulso não-eletromagnético de `0,42 s` (`4,8` a `6,2 GJ`, desvio de relógio atômico de `11 ns` na `Banda R-616`) no instante exato da morte de **Gwendolyne "Gwen" Stacy** na ponte, classificando o evento como um **Ponto Nexus transitório**.
-> * **O `Ativo NX-01` (`98,4%` de equivalência):** Um organismo vivo de baixa massa corporal mantido sob custódia no complexo emite continuamente a **mesma energia (`Banda R-616`)** com superávit líquido acima de **`+640%`**, superando os impasses do térreo (`DOC-RX-02` e `DOC-RX-03`). Acima de `70%` de drenagem, o campo gera oscilações espaciais locais.
-> * **Uso do `Composto G-IX` e prioridade do prédio:** Microdoses do modulador da Sala T-02 ([[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]) elevam em **`+210%`** a emissão do `Ativo NX-01` sob estresse controlado, justificando a tubulação enviada aos andares acima e a realocação de **`82%` da energia do galpão**.
-> * **Nota administrativa (família Stacy) e urgência:** A auditoria sobre Gwen Stacy encontrou dois registros civis inativos ligados a antigas cláusulas de sigilo da Oscorp em nome de **Gabriel Stacy** e **Sarah Stacy**, removidos da pesquisa por orientação jurídica ([[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]]). O Conselho ordenou concluir os **três selos de contenção** ainda nesta madrugada para baixar o ativo ao subsolo.
+> **ROXXON ENERGY CORPORATION — DIRETORIA DE PROJETOS ESTRATÉGICOS E ANÁLISE DE ANOMALIAS**  
+> **Documento:** `RX-EXEC-NY-0904-NX` (Sumário Executivo — Rev. 3.7) | **Unidade:** Astoria-09, Sala E-03 | **Classificação:** `CONSELHO EXECUTIVO — ÔMEGA-4`
+>
+> **ESTUDO COMPARATIVO DE RESSONÂNCIA NEXUS: EVENTO PONTE vs. `ATIVO NX-01`**
+>
+> **1. Correspondência espectral (`98,4%` na `Banda R-616`):** Reanálise de telemetria atmosférica e sísmica da Roxxon identificou um pulso esférico não-eletromagnético (`0,42 s`, `4,8–6,2 GJ`, desvio sincronizado de relógio atômico de `11 ns` a `3,4 km`) emitido no milissegundo exato do óbito de **Gwendolyne "Gwen" Stacy** na ponte de Nova York, classificado como **Ponto Nexus transitório**. Espectrometria conduzida sobre o espécime biológico vivo de baixa massa corporal sob custódia corporativa (**`Ativo NX-01`**) comprovou **98,4% de coincidência** nos mesmos três picos harmônicos fractais.
+>
+> **2. Comparativo operacional e rendimento:**
+>
+> | Parâmetro | Evento Ponte (Gwen Stacy) | `Ativo NX-01` (Em contenção) |
+> | :--- | :--- | :--- |
+> | **Regime de emissão** | Instantâneo (`0,42 s`, irrepetível). | Contínuo e modulável sob estresse autonômico (`superávit líquido > +640%`, frente a `-31%` do Programa Klyntar e `0%` em `ARAC-02`). |
+> | **Acoplamento `G-IX` (`Sala T-02`)** | Gatilho por ruptura traumática aguda. | Microdoses de `Composto G-IX` elevam a taxa de emissão na `Banda R-616` em **`+210%`**. |
+> | **Limite de contenção** | Microfissura transitória local (`11 ns`). | Oscilações espaciais locais sempre que a drenagem ultrapassa **`70%`**; requer malha de chumbo e blindagem de Faraday. |
+>
+> **3. Deliberação do Conselho e nota de conformidade:** Aprovada a realocação definitiva de **`82%` da potência elétrica do Galpão 09** e da linha pressurizada `G-IX` para o **`Ativo NX-01`**, com conclusão dos **três selos de contenção** prevista para a madrugada atual antes da descida ao subsolo (sob cobertura orçamentária *"Energia Limpa"*). *Nota administrativa (Anexo Jurídico `JUR-RX-NY-2026-114`):* auditoria documental do núcleo familiar de Gwendolyne Stacy localizou registros civis inativos sob antigo sigilo da Oscorp em nome de **Gabriel Stacy** e **Sarah Stacy**, formalmente excluídos da modelagem energética por ausência de paradeiro verificável.
+>
+> `ACESSO RESTRITO AO CONSELHO EXECUTIVO — PROIBIDA REPRODUÇÃO EXTERNA — RX-SEC-09`
 
 ---
 
