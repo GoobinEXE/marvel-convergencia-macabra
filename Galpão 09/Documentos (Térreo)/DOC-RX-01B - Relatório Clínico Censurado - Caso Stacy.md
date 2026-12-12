@@ -16,7 +16,7 @@ classificacao: RESTRITO — ANEXO CLÍNICO CENSURADO (NÍVEL ÔMEGA-2)
 **Documento Interno:** `RX-BIO-NY-0419-G-ANX2`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-02)  
 **Anexo de Referência:** Complemento clínico ao relatório [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]  
-**Identificação do Sujeito:** `████████ Stacy` *(prenome censurado em todas as cópias laboratoriais por ordem da Gerência de Compliance — Sala E-02; tratado doravante apenas como **`Stacy`**)*  
+**Identificação do Sujeito:** `████████ Stacy` *(doravante **`Stacy`**)*  
 **Perfil Biométrico Registrado:** Sexo masculino; aparência adulta jovem em desacordo com a idade cronológica estimada nos registros civis irregulares  
 **Revisão:** 2.1 | **Status:** Estudo de caso arquivado (Apoio à Resolução `CR-088`)
 
@@ -25,10 +25,10 @@ classificacao: RESTRITO — ANEXO CLÍNICO CENSURADO (NÍVEL ÔMEGA-2)
 ## Versão resumida para mesa (Leitura rápida)
 
 > [!summary] Handout rápido — O que importa para a história
-> * **Paciente censurado (`████████ Stacy`):** Jovem com envelhecimento celular acelerado cujo prenome foi tarjado em todas as cópias por ordem do Departamento Jurídico no 2º andar (**Sala E-02**).
+> * **Paciente (`████████ Stacy`):** Jovem do sexo masculino com envelhecimento celular acelerado e registros civis irregulares.
 > * **Por que usou o Soro do Duende:** A rede de **Norman Osborn** o convenceu de dois pontos ao mesmo tempo: que só uma dose integral do soro frearia sua degeneração letal e que o **Homem-Aranha original** causou a morte de **Gwendolyne Stacy**, alimentando rancor e busca por força para caçá-lo.
 > * **Resultado clínico:** Após acessar um depósito secreto da Oscorp e injetar o soro, o colapso celular parou, mas surgiram psicose severa e delírios; ele atuou brevemente sob a alcunha de **Duende Cinza**, sofreu trauma craniano com amnésia dissociativa e desapareceu dos registros.
-> * **Relevância para a investigação:** Sustenta a proibição `CR-088` contra replicar a fórmula integral, prova que trauma emocional intenso somado à adrenalina multiplica a descarga energética (base do `Composto G-IX` em [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]) e aponta para a censura ativa da **Sala E-02** ([[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]]) sobre o sobrenome **Stacy**.
+> * **Relevância para a investigação:** Sustenta a proibição `CR-088` contra replicar a fórmula integral e prova que trauma emocional intenso somado à adrenalina multiplica a descarga energética (base do `Composto G-IX` em [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]).
 
 ---
 
@@ -79,8 +79,7 @@ A comparação entre o quadro pré-exposição e os relatórios de campo posteri
 
 ### 4. Conclusões farmacológicas para a Sala T-02
 
-O caso `████████ Stacy` consolidou três premissas técnicas aplicadas atualmente na Unidade Astoria-09:
+O caso `████████ Stacy` consolidou duas premissas técnicas aplicadas atualmente na Unidade Astoria-09:
 
 1. **Inviabilidade de uso terapêutico ou militar da fórmula integral:** Mesmo quando administrado em um organismo com compatibilidade genética prévia e motivação de estabilização clínica, o Soro do Duende manteve intacta a toxidez psiquiátrica observada em **Norman Osborn**. O prontuário de `Stacy` figura como prova documental definitiva que sustenta a proibição de replicação integral prevista na Resolução `CR-088`.
 2. **Confirmação do pico de saída sob estresse agudo:** Os dados hematológicos de `Stacy` demonstraram que a presença combinada de trauma emocional intenso e hiperativação adrenérgica multiplica a liberação metabólica do composto muito além do efeito puramente muscular — observação que orientou o desenho do **Composto G-IX** como estressor controlado na Sala T-02.
-3. **Restrição jurídica sobre dados nominais:** Por determinação expressa do Departamento Jurídico no 2º andar (Sala E-02), o prenome completo de `Stacy`, bem como quaisquer referências a registros familiares ou civis associados ao sobrenome, permanecem tarjados neste laboratório para impedir cruzamento indevido entre os ensaios farmacológicos da Roxxon e antigos passivos judiciais da Oscorp.
