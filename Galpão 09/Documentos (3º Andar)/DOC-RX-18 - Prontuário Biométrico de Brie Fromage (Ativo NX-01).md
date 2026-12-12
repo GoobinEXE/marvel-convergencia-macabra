@@ -6,13 +6,13 @@ atos_impactados:
   - "[[Ato 2 - O Impasse no Contêiner]]"
   - "[[Ato 3 - Colapso Dimensional]]"
   - "[[Epílogo - A Incursão do Doutor Destino]]"
-localizacao: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
+localizacao: "[[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]]"
 classificacao: ULTRASSECRETO — PRONTUÁRIO BIOMÉTRICO SEM CENSURA (ESTAÇÃO S-02)
 ---
 
 # DOC-RX-18 — Prontuário Biométrico de Brie Fromage (Ativo NX-01 — Estação S-02)
 
-**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → **Estação S-02 (`DOC-RX-18`)** → [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Próximo (Estação S-03): DOC-RX-19]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]], [[Ato 3 - Colapso Dimensional|Ato 3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])*
+**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] → **DOC-RX-18** → [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Próximo (Estação S-03): DOC-RX-19]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]], [[Ato 3 - Colapso Dimensional|Ato 3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])*
 
 **Documento Interno:** `RX-SUB-S02-0001-NX`  
 **Unidade Emissora:** Roxxon Energy Corporation — Estação de Biotelemetria (Estação S-02, Ala C-04)  

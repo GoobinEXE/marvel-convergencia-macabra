@@ -62,16 +62,40 @@ atos_no_local:
 * **Grande Sala-Contêiner Central (Apenas visível nesta etapa):** Estrutura blindada colossal no centro do salão, conectada a cabos azulados (`82%`) e tubulações verdes (`Composto G-IX`). O grupo **ainda não entra no contêiner** durante a investigação das estações — apenas vê os **3 selos luminosos** na trava frontal e **[[Brie (Ser Nexus)|Brie Fromage]]** atrás do visor blindado abraçada ao dinossauro de pelúcia.
 * **Tambores Voláteis e Cobertura:** Carrinhos de reagentes, divisórias móveis de aço e tambores químicos nas bordas (`Defesa 10`, `20` de dano em raio `2` quando detonados; `Agility TN 14` reduz à metade).
 
-### As 3 Estações de Investigação (Sem Censura — Handouts Prontos para Mesa)
+### Estações e Módulos do 3º Andar (Abas Individuais)
 
-1. **Estação S-01 — Arquivo Oscorp-Stacy Completo ([[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]]):**
-   * Remove todas as tarjas da campanha: confirma **Norman Osborn** (encerrando a dúvida da `E-06` sobre Harry), **Gwen Stacy**, **Gabriel Stacy** e **Sarah Stacy** e a manipulação dos gêmeos por Osborn.
-   * *Regra modular:* Se o grupo entrou pelo **Telhado (`Sala E-01`)**, a [[Caixa Selada - Espólio Stacy (E-04)]] está fisicamente sobre esta bancada.
-2. **Estação S-02 — Prontuário Biométrico de Brie Fromage ([[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]]):**
-   * Identifica sem censura o `Ativo NX-01` como **Brie Fromage**, filha biológica de **Cheese Fromage** (`Sala T-03`) e **Nǎilào Fromage** (`Leito UTI-404`, fatura da `Sala E-06`), detalhando a captura após o coma da mãe, a chantagem hospitalar e a infusão de `Composto G-IX`.
-3. **Estação S-03 — Engenharia de Carga (`82%`), Telemetria `Banda R-616` e Controle C-04 ([[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|DOC-RX-19]]):**
-   * Mostra as baterias militares montadas com a tecnologia roubada de **Rick Mason** (`T-05`/`E-06`), o alerta crítico de **microfissuras no teto acima de `70%` de drenagem** e o log sem censura provando que **Simon Krieger** transmitiu as coordenadas e a frequência da câmara para **Norman Osborn**.
-   * *Ações táticas locais (`Logic TN 14`):* Permite cortar o fluxo de `G-IX` (se não sabotaram na `T-02` → `+1` pulso extra de `+5 Focus` de Brie no Ato 3), travar o trilho de evacuação subterrânea e consultar o protocolo dos **3 selos** (caso tenham pulado a `E-05`).
+Cada estação e cada item interativo deste pavimento abre em sua própria nota/aba para consulta rápida na mesa:
+
+#### [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]
+- [ ] **Itens Clicáveis:** [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)]] *(regra modular: se o grupo entrou pelo **Telhado / `Sala E-01`**, a [[Caixa Selada - Espólio Stacy (E-04)]] está sobre esta bancada)*.
+- [ ] **Handout:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]].
+- [ ] **Foco da estação:** Remove todas as tarjas da campanha — confirma **Norman Osborn** (encerrando a dúvida da `E-06` sobre Harry), **Gwen Stacy**, **Gabriel Stacy** e **Sarah Stacy** e a manipulação dos gêmeos por Osborn.
+
+#### [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]]
+- [ ] **Itens Clicáveis:** [[Console de Biotelemetria e Interfone de Brie (S-02)]].
+- [ ] **Handout:** [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]].
+- [ ] **Foco da estação:** Identifica sem censura o `Ativo NX-01` como **[[Brie (Ser Nexus)|Brie Fromage]]**, filha biológica de **[[Cheese (Pesquisador da Roxxon)|Cheese Fromage]]** (`Sala T-03`) e **Nǎilào Fromage** (`Leito UTI-404`, fatura da `Sala E-06`), detalhando a captura, a chantagem hospitalar, a infusão de `Composto G-IX` e o limiar do **Selo 2 (`≤ 105 bpm`)**.
+
+#### [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]
+- [ ] **Itens Clicáveis:** [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] | [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)]] | [[Controle do Trilho Subterrâneo de Evacuação (S-03)]].
+- [ ] **Handout:** [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|DOC-RX-19]].
+- [ ] **Ações táticas locais (`Logic TN 14`):** Corte emergencial do `Composto G-IX` (se não sabotaram na `T-02` → `+1` pulso extra de `+5 Focus` de Brie no [[Ato 3 - Colapso Dimensional|Ato 3]]), trava do trilho de evacuação subterrânea e consulta ao protocolo dos **3 selos** (fallback caso tenham pulado a `E-05`).
+
+#### [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo]]
+- [ ] **Inimigos:** **2× Guardas Táticos** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) + **1× Operador Técnico** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]) + revelação dupla dos dois [[Kindred (Gabriel e Sarah Stacy)|Kindred]].
+- [ ] **Itens Clicáveis:** [[Grande Sala-Contêiner e os 3 Selos Luminosos (C-04)]] | [[Passarelas Elevadas e Tambores Voláteis (C-04)]].
+- [ ] **Foco da câmara:** Revelação de **[[Brie (Ser Nexus)|Brie]]** atrás do visor blindado ([[Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg|Visual]]), Protocolo de Selagem (`2 rodadas`) e ponte direta para o [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]].
+
+---
+
+## Resumo de testes e recompensas do 3º andar (Referência rápida do Mestre)
+
+| Estação / Área (Módulo) | Itens e Handouts | Teste principal (`d616`) | Recompensa narrativa / tática |
+| :--- | :--- | :--- | :--- |
+| **[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)\|S-01]]** | [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)\|Terminal Oscorp-Stacy]], [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)\|DOC-RX-17]] | Automático / `Logic TN 12` | Confirma **Norman Osborn** e manipulação dos gêmeos Stacy (**Edge** em `Ego` com Kindred no Ato 2); contém [[Caixa Selada - Espólio Stacy (E-04)\|Espólio Stacy]] na rota pelo telhado. |
+| **[[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)\|S-02]]** | [[Console de Biotelemetria e Interfone de Brie (S-02)\|Biotelemetria e Interfone]], [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)\|DOC-RX-18]] | Automático / `Logic TN 12` | Revela identidade de **Brie**, chantagem sobre **Cheese/Nǎilào** e libera o interfone (**Edge** em `Ego` para acalmar Brie e abrir o **Selo 2**). |
+| **[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04\|S-03]]** | [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)\|Painel B-00 / G-IX]], [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)\|Telemetria R-616]], [[Controle do Trilho Subterrâneo de Evacuação (S-03)\|Trilho Evacuação]], [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04\|DOC-RX-19]] | `Logic TN 14` | Corte de `G-IX` (`+1` pulso `+5 Focus` no Ato 3), trava do trilho de selagem, log `Krieger → Osborn` e protocolo dos **3 selos** (fallback da `E-05`). |
+| **[[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo\|C-04]]** | [[Grande Sala-Contêiner e os 3 Selos Luminosos (C-04)\|Sala-Contêiner e 3 Selos]], [[Passarelas Elevadas e Tambores Voláteis (C-04)\|Passarelas e Tambores]] | Combate / `Agility TN 14` | Neutralização da guarnição, tambores (`20` dano, raio `2`), revelação de **Brie** e aparição dupla dos **dois Kindred** (abertura do Ato 2). |
 
 ---
 

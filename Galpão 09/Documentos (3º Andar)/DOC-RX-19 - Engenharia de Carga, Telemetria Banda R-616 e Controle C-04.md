@@ -5,13 +5,13 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
   - "[[Ato 2 - O Impasse no Contêiner]]"
   - "[[Ato 3 - Colapso Dimensional]]"
-localizacao: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
+localizacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]"
 classificacao: ULTRASSECRETO — ENGENHARIA E TELEMETRIA DIMENSIONAL (ESTAÇÃO S-03)
 ---
 
 # DOC-RX-19 — Engenharia de Carga, Telemetria Banda R-616 e Controle C-04 (Estação S-03)
 
-**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → **Estação S-03 (`DOC-RX-19`)** → [[Ato 2 - O Impasse no Contêiner|Próximo: Ato 2 — O Impasse no Contêiner]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
+**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Estação S-03]] → **DOC-RX-19** → [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]] → [[Ato 2 - O Impasse no Contêiner|Próximo: Ato 2 — O Impasse no Contêiner]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
 
 **Documento Interno:** `RX-SUB-S03-8200-R616`  
 **Unidade Emissora:** Roxxon Energy Corporation — Engenharia de Potência e Telemetria Dimensional (Estação S-03, Ala C-04)  

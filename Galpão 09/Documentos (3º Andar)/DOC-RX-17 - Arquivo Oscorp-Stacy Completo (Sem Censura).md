@@ -5,13 +5,13 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
   - "[[Ato 2 - O Impasse no Contêiner]]"
   - "[[Ato 3 - Colapso Dimensional]]"
-localizacao: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
+localizacao: "[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]"
 classificacao: ULTRASSECRETO — ARQUIVO INTEGRAL SEM CENSURA (ESTAÇÃO S-01)
 ---
 
 # DOC-RX-17 — Arquivo Oscorp-Stacy Completo (Sem Censura — Estação S-01)
 
-**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → **Estação S-01 (`DOC-RX-17`)** → [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Próximo (Estação S-02): DOC-RX-18]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
+**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]] → **DOC-RX-17** → [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Próximo (Estação S-02): DOC-RX-18]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
 
 **Documento Interno:** `RX-SUB-S01-0001-FULL`  
 **Unidade Emissora:** Roxxon Energy Corporation — Arquivo Mestre do Subsolo (Estação S-01, Ala C-04)  

@@ -181,15 +181,30 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Inimigos e Fichas:** Sem guarda na passagem; acesso direto pelo [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão oculto no piso da Câmara Criogênica]].
 - [ ] **Geometria e Interativos:** Escada de mão vertical até patamar com parede cega à frente; atrás da escada abre-se um corredor reto de poucos passos (~`2,90 m` de altura, paredes lisas à esquerda e à direita, teto baixo onde pessoas altas precisam se abaixar) levando ao **elevador industrial** que desce ao grande galpão subterrâneo.
 
-#### Grande Galpão Subterrâneo / Câmara de Contenção C-04 ([[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|Nota do Pavimento]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]], [[Ato 3 - Colapso Dimensional|Ato 3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])
+#### [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]
+- [ ] **Módulo de Item:** [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)]] *(e [[Caixa Selada - Espólio Stacy (E-04)]] se o grupo entrou pelo Telhado / `E-01`)*.
+- [ ] **Handout:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]].
+- [ ] **O que encontram:** Confirmação sem censura de **Norman Osborn** (não Harry), **Gwen Stacy**, **Gabriel Stacy** e **Sarah Stacy** e a manipulação dos gêmeos por Osborn.
+
+#### [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]]
+- [ ] **Módulo de Item:** [[Console de Biotelemetria e Interfone de Brie (S-02)]].
+- [ ] **Handout:** [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]].
+- [ ] **O que encontram:** Identificação completa de **[[Brie (Ser Nexus)|Brie Fromage]]**, filiação com **[[Cheese (Pesquisador da Roxxon)|Cheese]]** (`T-03`) e **Nǎilào** (`UTI-404`), limiar do **Selo 2 (`≤ 105 bpm`)** e interfone para acalmar Brie (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]]).
+
+#### [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]
+- [ ] **Módulos de Itens:** [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] | [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)]] | [[Controle do Trilho Subterrâneo de Evacuação (S-03)]].
+- [ ] **Handout:** [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|DOC-RX-19]].
+- [ ] **Ações táticas (`Logic TN 14`):** Corte emergencial de `G-IX` (`+1` pulso `+5 Focus` no Ato 3), trava do trilho de selagem (`2 rodadas`), log `Krieger → Osborn` e fallback do protocolo dos **3 selos**.
+
+#### [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo]] ([[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|Nota do Pavimento]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]], [[Ato 3 - Colapso Dimensional|Ato 3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])
 - [ ] **Inimigos e Fichas (Ato 1):** **2× Guardas Táticos** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) + **1× Operador Técnico** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]), ou todos os 6 em Alarme Ativo.
 - [ ] **Personagens e Fichas (Ato 1 → Epílogo):**
   - [ ] [[Brie (Ser Nexus)]] ([[Brie (Ser Nexus)#Ficha / Mecânica em Jogo (d616)|Ficha Rank 1]] | [[Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg|Visual]]).
   - [ ] [[Kindred (Gabriel e Sarah Stacy)]] ([[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]]): formas base [[Gabriel Stacy (Forma Base)|Gabriel]] e [[Sarah Stacy (Forma Base)|Sarah]].
   - [ ] [[Duende Vermelho (Norman Osborn)]] ([[Duende Vermelho (Norman Osborn)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]] | [[duende_vermelho.webp|Visual]]).
   - [ ] [[Doutor Destino (Victor Von Doom)]] no Epílogo ([[Doutor Destino (Victor Von Doom)#Ficha / Referência Operacional (d616)|Ficha Rank 6]] | [[doutor_destino.webp|Visual]]).
-- [ ] **Itens e Interativos:** Grande contêiner central ("sala-contêiner") blindado com `3` selos luminosos (`Defesa 12`, `30` de dano no casco), laboratórios e pontos de pesquisa espalhados pelo salão moderno, trilho subterrâneo de selagem/evacuação (`2` rodadas após o alarme), tubulações verdes de `Composto G-IX`, passarelas elevadas (`6 m`), tambores voláteis (`Defesa 10`, `20` de dano em raio `2`) e estabilizador da Roxxon (Ato 3).
-- [ ] **O que encontram:** Revelação de [[Brie (Ser Nexus)]] dentro do grande contêiner central, disparando imediatamente o [[Ato 2 - O Impasse no Contêiner|Ato 2]].
+- [ ] **Módulos de Itens:** [[Grande Sala-Contêiner e os 3 Selos Luminosos (C-04)]] | [[Passarelas Elevadas e Tambores Voláteis (C-04)]].
+- [ ] **O que encontram:** Revelação de [[Brie (Ser Nexus)]] dentro do grande contêiner central e aparição dupla dos dois Kindred, disparando imediatamente o [[Ato 2 - O Impasse no Contêiner|Ato 2]].
 
 ---
 
@@ -211,6 +226,16 @@ Os arquivos abaixo compõem o acervo corporativo, jurídico e executivo encontra
 
 1. [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]] (encontrado na [[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus|Sala E-03]]): relatório executivo demonstrando `98,4%` de equivalência espectral entre o pico anômalo registrado na morte de **Gwen Stacy** (classificada como Ponto Nexus transitório) e a energia contínua do **`Ativo NX-01`**, com nota administrativa sutil sobre registros encerrados de **Gabriel Stacy** e **Sarah Stacy**.
 2. [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)]] (encontrado na [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade|Sala E-02]]): parecer jurídico e de compliance detalhando a fachada regulatória de *"Energia Limpa"*, desvios de contratos militares e a diligência arquivada envolvendo antigos registros da Oscorp ligados a **Gabriel Stacy** e **Sarah Stacy**.
+
+---
+
+## Documentos técnicos e handouts do 3º andar (Sem censura)
+
+Os arquivos abaixo estão disponíveis integralmente nas três estações ao redor da [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]]:
+
+1. [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)]] (encontrado na [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]]): consolidação sem tarjas confirmando **Norman Osborn**, **Gwen Stacy**, **Gabriel Stacy** e **Sarah Stacy** e a negociação direta entre Osborn e Simon Krieger.
+2. [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]] (encontrado na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]]): prontuário integral de **Brie Fromage**, filiação com **Cheese** e **Nǎilào**, regime de `Composto G-IX` e limiar do **Selo 2 (`≤ 105 bpm`)**.
+3. [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]] (encontrado na [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Estação S-03]]): distribuição do `Ramal B-00` (`82%`), alerta de microfissuras na laje (`> 70%`), log de transmissão `S. Krieger → Norman Osborn`, protocolo dos **3 selos** e controle do trilho de evacuação.
 
 ---
 
