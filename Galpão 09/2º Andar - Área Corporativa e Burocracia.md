@@ -58,8 +58,8 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba para consulta rápida na mesa:
 
 ### [[Sala E-01 - Recepção Executiva e Hall Energia Limpa]]
-- [ ] **Itens:** [[Tablet de Registro e Circular Nível 3 (E-01)]].
-- [ ] **Vigilância:** Sem guarda presencial; monitorada pelas câmeras da [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]].
+- [ ] **Itens:** [[Claraboias e Entrada pelo Telhado (E-01)]] | [[Mesa e Agenda de Sandi Brandenburg (E-01)]] | [[Tablet de Registro e Circular Nível 3 (E-01)]].
+- [ ] **Vigilância:** Sem guarda presencial (secretária **Sandi Brandenburg** atua apenas no turno diurno); monitorada pelas câmeras da [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]].
 
 ### [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade]]
 - [ ] **Itens:** [[Contratos de Fachada e Planilhas (Projeto Fonte-Zero)]].
