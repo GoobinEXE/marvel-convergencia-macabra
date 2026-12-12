@@ -38,7 +38,7 @@ proxima_sala: "[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]]"
 
 ## Itens interativos da sala (Acesso direto)
 
-* **Computador de Sandy Vincent — [[Diretório de Locais - Computador da Recepção (T-01)|Diretório de Locais]]:** Informa a divisão do **1º Andar (Laboratórios T-02 a T-06)** e localiza os executivos ("cabeções") no **2º Andar**, destacando a Diretoria Regional (**Carrington Pax**, Sala E-06, reportando a **Dario Agger** em Manhattan).
+* **Computador de Sandy Vincent — [[Diretório de Locais - Computador da Recepção (T-01)|Diretório de Locais]]:** Informa a divisão do **1º Andar (Laboratórios T-02 a T-06)** e localiza os executivos ("cabeções") no **2º Andar**, destacando a Diretoria Regional (**Simon Krieger**, Sala E-06, reportando a **Dario Agger** em Manhattan).
 * **Computador de Sandy Vincent — [[Escala de Cientistas do Setor - Computador da Recepção (T-01)|Escala de Cientistas do Setor]]:** Lista os cientistas do 1º andar (**Dr. Karl Malus**, **Dr. Erwin**, **Cheese Fromage**, **Miles Lipton** e **Rick Mason**), todos marcados como fora da unidade no turno noturno.
 * **Planilha ao lado da porta — [[Manifestos de Carga e Triagem (T-01)|Manifestos de Carga e Triagem]]:** Registro físico de entrada e saída de carga com pistas leves de nomenclatura (**Biomassa Klyntar**, **Composto G-IX**, **Resíduos Forenses Urbanos** e **Projeto Fonte-Zero** vindo da Sede Manhattan).
 * **Infraestrutura — [[Equipamentos da Doca e Eclusa Biométrica (T-01)|Equipamentos da Doca e Eclusa Biométrica]]:** Blindagem de Faraday, eclusa biométrica (`Logic TN 14`, crachá, `Phase Self` ou `Melee TN 14`) e armários com trajes hazmat da Roxxon.

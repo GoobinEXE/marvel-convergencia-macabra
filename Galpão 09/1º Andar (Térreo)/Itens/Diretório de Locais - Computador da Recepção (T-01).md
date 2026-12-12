@@ -49,4 +49,4 @@ sala: "[[Sala T-01 - Recepção Blindada, Doca e Eclusa]]"
 | **E-03** | Sala de Reuniões Executiva | Reuniões fechadas da diretoria e apresentações estratégicas. |
 | **E-04** | Arquivo Morto e Auditoria Física | Acesso restrito a credencial Nível 3. |
 | **E-05** | Central de CFTV e Servidores | Monitoramento de câmeras e controle de portas (plantão noturno ativo). |
-| **E-06** | **Diretoria Regional** | Gabinete de **Carrington Pax** *(Diretor Regional — Unidade Astoria-09)*, subordinado diretamente à matriz em Manhattan sob o CEO **Dario Agger**. |
+| **E-06** | **Diretoria Regional** | Gabinete de **Simon Krieger** *(Diretor Regional / VP — Unidade Astoria-09)*, subordinado diretamente à matriz em Manhattan sob o CEO **Dario Agger**. |
