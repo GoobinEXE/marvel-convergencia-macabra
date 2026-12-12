@@ -63,13 +63,14 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 
 ### [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade]]
 - [ ] **Itens:** [[Contratos de Fachada e Planilhas (Projeto Fonte-Zero)]].
-- [ ] **Handout:** [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]].
-- [ ] **Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]], [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] e menção burocrática a [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
+- [ ] **Handouts:** [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]] | [[DOC-RX-11 - Dossiê Conceitual - Seres Nexus, Pontos Nexus e Eventos Canônicos|DOC-RX-11]].
+- [ ] **Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]], [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] e menção burocrática censurada a **`Gabriel ████████`** e **`Sarah ████████`**.
 
 ### [[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus]]
-- [ ] **Itens:** [[Console e Tela Panorâmica de Ressonância Nexus (E-03)]] (`+1 Pista`).
-- [ ] **Handout:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]].
-- [ ] **Referências:** **Gwendolyne Stacy** (Ponto Nexus) e **`Ativo NX-01`** ([[Brie (Ser Nexus)]] sob sigilo).
+- [ ] **Inimigos:** **Flagrante:** Gabriel (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — já com `DOC-RX-05` em mãos; [[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]]).
+- [ ] **Itens:** [[Console e Tela Panorâmica de Ressonância Nexus (E-03)]] (`+1 Pista` — indicativo direto do alçapão na `T-04`).
+- [ ] **Handout:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] *(recuperado se derrotarem Gabriel)*.
+- [ ] **Referências:** **`Gwendolyne ████████`** (Ponto Nexus) e **`Ativo NX-01`** ([[Brie (Ser Nexus)]] sob sigilo; sobrenome `Stacy` censurado).
 
 ### [[Sala E-04 - Arquivo Morto Físico e Auditoria]]
 - [ ] **Itens:** [[Plantas Clandestinas do Galpão 09 (Astoria-09)]] (`+1 Pista`) | [[Caixa Selada - Espólio Stacy (E-04)]].

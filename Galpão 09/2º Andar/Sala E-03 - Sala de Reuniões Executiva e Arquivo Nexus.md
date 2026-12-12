@@ -13,13 +13,38 @@ proxima_sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade|Sala E-02]] → **Sala E-03** → [[Sala E-04 - Arquivo Morto Físico e Auditoria|Próxima: Sala E-04]]
 
 ## Checklist rápido da sala (E-03)
-- [ ] **Inimigos e Fichas:** Sala vazia durante a madrugada.
-- [ ] **Personagens e Referências:** **Gwendolyne Stacy** (Ponto Nexus), **`Ativo NX-01`** ([[Brie (Ser Nexus)]] sob sigilo) e nota administrativa sobre [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
+- [ ] **Inimigos e Fichas:** **Flagrante: Gabriel (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — sem revelar identidade)** já com os documentos em mãos ([[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]]).
+- [ ] **Personagens e Referências:** **`Gwendolyne ████████`** (Ponto Nexus), **`Ativo NX-01`** ([[Brie (Ser Nexus)]] sob sigilo) e nota administrativa censurada sobre **`Gabriel ████████`** e **`Sarah ████████`** *(sobrenome `Stacy` tarjado até o 3º andar subterrâneo)*.
 - [ ] **Módulo de Item na Sala:** [[Console e Tela Panorâmica de Ressonância Nexus (E-03)]].
-- [ ] **Handout e Pista na Sala:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] (`98,4%` de equivalência) e `+1 Pista de Localização` apontando contenção no 3º andar subterrâneo abaixo do térreo.
+- [ ] **Handout e Pista na Sala:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] *(em posse de Gabriel — recuperável se o derrotarem)* e **indicativo direto quase entregando de bandeja o alçapão na `Sala T-04`** (`+1 Pista de Localização`).
 
-> [!quote] Para ler aos jogadores (inspecionando a sala de reuniões)
-> "Atrás de paredes de vidro fumê, uma mesa longa de reuniões para catorze executivos domina o centro da sala. Na parede principal, uma tela panorâmica permanece ligada em modo de proteção de dados exibindo dois gráficos de ondas energéticas sobrepostos quase em perfeição: um pico agudo e isolado com data antiga sobre o mapa de uma ponte de Nova York, e uma curva contínua pulsando em azul sob o código 'ATIVO NX-01'. Sobre a mesa, uma pasta preta encadernada traz o título impresso em letras secas: 'ESTUDO COMPARATIVO DE RESSONÂNCIA NEXUS — EVENTO PONTE vs. ATIVO NX-01'."
+> [!quote] Para ler aos jogadores (abrindo ou espiando a Sala E-03)
+> "Atrás das paredes de vidro fumê, uma mesa longa de reuniões domina o centro da sala sob a luz azulada de uma tela panorâmica exibindo dois gráficos sobrepostos: um pico antigo sobre uma ponte de Nova York e uma curva contínua marcada como 'ATIVO NX-01'. No centro da mesa, porém, vocês não estão sozinhos: uma figura enfaixada sob manto escuro está de costas, segurando firme uma pasta preta encadernada enquanto arranca cabos do console. No instante em que vocês entram no campo de visão dela, a cabeça se vira devagar na direção da porta."
+
+---
+
+## Cena Especial — Flagrante na E-03: Gabriel (Kindred) com os Documentos
+
+**Contexto oculto:** **Gabriel Stacy** — coberto integralmente pelo manto e bandagens de **[[Kindred (Gabriel e Sarah Stacy)|Kindred]]** *(visualmente idêntico à figura que o grupo enfrentou na `Sala T-03`, alimentando a ilusão de onipresença dos gêmeos sem revelar quem são)* — invadiu a `Sala E-03` atrás das pesquisas sobre **Seres Nexus** e, principalmente, dos arquivos sobre a **mãe (`Gwendolyne ████████`) e sua família**.
+
+* **Gatilho Instantâneo (Flagrante):** Dispara assim que os jogadores abrem a porta ou observam a sala pelo vidro fumê (especialmente se vieram do 1º andar). Gabriel **já está com a pasta física do [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] em mãos** e parte imediatamente para o confronto para proteger os documentos.
+* **Postura de Gabriel em combate (`d616` — Ficha Rank 5):** Mais agressivo e direto que Sarah; usa **Bandagens Espectrais** para quebrar a linha de frente, **Enxame de Centopeias** ao redor da mesa e rajadas de `Ego` enquanto protege a pasta.
+
+### Desfechos do Confronto (Vitória vs. Derrota)
+1. **Se os jogadores DERROTAREM Gabriel (`0 Health` ou subjugarem) — Recuperam os documentos:**
+   * **Caso golpe LETAL (ou sem declarar não letal):** O golpe atravessa/destrói o corpo enfaixado, que colapsa em centopeias demoníacas e fuligem — **derrubando a pasta do `DOC-RX-05` sobre a mesa**. No segundo seguinte, a silhueta intacta reaparece nas sombras da parede (*Dualidade dos Gêmeos / Ressurreição infernal*), profere uma ameaça e some via **Shadow-Step (`Teleport 1`)**.
+   * **Caso ação NÃO LETAL (nocaute ou contenção):** Ao ser derrubado ou contido, ele larga a pasta do `DOC-RX-05`, dispara um pulso de **Visões de Culpa** e se dissolve em centopeias e sombras por baixo das bandagens, escapando via **Shadow-Step**.
+   * *Resultado:* O grupo **recupera [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]]** e lê o console intacto.
+2. **Se os jogadores PERDEREM (ou deixarem Gabriel escapar):**
+   * Gabriel recua pelas sombras **levando a pasta do `DOC-RX-05` consigo** e estilhaça/apaga a tela panorâmica antes de sumir — deixando o grupo **sem os documentos e dicas desta sala** (precisando avançar apenas com o indicativo da passagem secreta abaixo e com o que encontrarem nas demais salas).
+
+---
+
+## Indicativo Direto da Passagem Secreta (Quase de Bandeja)
+
+Mesmo que Gabriel leve o `DOC-RX-05`, uma nota fixa de alerta logístico no rodapé do console lateral (ou etiqueta impressa na borda da mesa) permanece visível para qualquer jogador que olhar a sala (`Vigilance TN 10` / automático ao examinar o console):
+* **Texto visível:** *"PROTOCOLO DE SELAGEM ATIVO — Acesso ao 3º Andar Subterrâneo (`Ativo NX-01`) localizado sob o piso da câmara de `-18 °C` no térreo (**Sala T-04**). Liberação silenciosa requer Cartão Nível 3 (`Sala E-06`) ou comando remoto (`Sala E-05`)."*
+* Concede **`+1 Pista de Localização`** praticamente entregando de bandeja onde fica o alçapão secreto.
 
 ---
 
@@ -27,9 +52,9 @@ proxima_sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 
 Esta sala guarda a justificativa científica e executiva de toda a operação secreta do Galpão 09. Os executivos da Roxxon apresentaram aqui ao conselho o relatório [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]], que demonstra duas descobertas centrais:
 
-1. **A morte de Gwen Stacy como Ponto Nexus:** Ao revisar antigos registros atmosféricos e eletromagnéticos de Nova York, analistas da Roxxon descobriram um **pico súbito e inexplicável de energia não-eletromagnética** (duração de `0,42 segundo`) disparado no milissegundo exato da morte de **Gwendolyne Stacy** na ponte, durante o antigo confronto envolvendo o Duende Verde e o Homem-Aranha original. O estudo classifica aquele óbito como um **Ponto Nexus transitório** — uma fratura irreversível na realidade local capaz de liberar uma descarga de energia de ordem de grandeza superior a qualquer reator convencional ou experimento do 1º andar.
-2. **Equivalência com o Ativo NX-01:** Meses atrás, quando a divisão de projetos especiais da Roxxon obteve um espécime vivo classificado como **`Ativo NX-01`**, os espectrômetros registraram **98,4% de coincidência espectral** entre a energia gerada pelo ativo contido e a assinatura histórica da morte de Gwen Stacy. Diferente do evento instantâneo na ponte, o `Ativo NX-01` produz essa mesma energia de maneira contínua sempre que mantido sob estresse controlado (alimentado pelo `Composto G-IX` vindo da [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02]]).
-3. **Menção sutil integrada ao anexo histórico:** Em uma nota de rodapé administrativa sobre o encerramento do levantamento forense da família de Gwendolyne Stacy, o documento registra brevemente que dois familiares com registros médicos e civis anômalos ligados à Oscorp — **Gabriel Stacy** e **Sarah Stacy** — tiveram seus processos removidos da modelagem energética por inatividade civil e ausência de paradeiro verificável.
+1. **A morte de `Gwendolyne ████████` como Ponto Nexus:** Ao revisar antigos registros atmosféricos e eletromagnéticos de Nova York, analistas da Roxxon descobriram um **pico súbito e inexplicável de energia não-eletromagnética** (duração de `0,42 segundo`) disparado no milissegundo exato da morte de **`Gwendolyne ████████`** na ponte, durante o antigo confronto envolvendo o Duende Verde e o Homem-Aranha original. O estudo classifica aquele óbito como um **Ponto Nexus transitório** — uma fratura irreversível na realidade local capaz de liberar uma descarga de energia de ordem de grandeza superior a qualquer reator convencional ou experimento do 1º andar.
+2. **Equivalência com o Ativo NX-01:** Meses atrás, quando a divisão de projetos especiais da Roxxon obteve um espécime vivo classificado como **`Ativo NX-01`**, os espectrômetros registraram **98,4% de coincidência espectral** entre a energia gerada pelo ativo contido e a assinatura histórica da morte de `Gwendolyne ████████`. Diferente do evento instantâneo na ponte, o `Ativo NX-01` produz essa mesma energia de maneira contínua sempre que mantido sob estresse controlado (alimentado pelo `Composto G-IX` vindo da [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02]]).
+3. **Menção sutil integrada ao anexo histórico:** Em uma nota de rodapé administrativa sobre o encerramento do levantamento forense da família de `Gwendolyne ████████`, o documento registra brevemente que dois familiares com registros médicos e civis anômalos ligados à Oscorp — **`Gabriel ████████`** e **`Sarah ████████`** *(sobrenome `Stacy` censurado)* — tiveram seus processos removidos da modelagem energética por inatividade civil e ausência de paradeiro verificável.
 
 ## Testes e recompensas (`d616`)
 
