@@ -18,6 +18,9 @@ sala: "[[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade]]"
 
 ## Handout digital para os jogadores (Planilha Contábil — Baia da Sala E-02)
 
+![[h_planilhas.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ARQUIVO INTERNO: `PROJETO_FONTE_ZERO_CONSOLIDADO.xlsx`**  
 > **Departamento:** Compliance e Contabilidade (`Sala E-02`) | **Carimbo:** `SIGILO FEDERAL — NÃO AUDITAR`
 >

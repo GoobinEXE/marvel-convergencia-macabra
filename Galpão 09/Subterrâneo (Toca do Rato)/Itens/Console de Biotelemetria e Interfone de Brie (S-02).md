@@ -24,6 +24,9 @@ estacao: "[[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-0
 
 ## O que aparece no monitor (Estação S-02)
 
+![[h_monitor-s02.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON BIOTELEMETRIA — `ATIVO NX-01` (`RX-SUB-S02-0001-NX`)**
 >
 > * **Identificação:** **Brie Fromage** (`6 anos`) | **Classificação:** Mutante — **Ser Nexus**

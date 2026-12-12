@@ -18,6 +18,9 @@ sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 
 ## Handout físico para os jogadores (Carimbo e Corte Arquitetônico — Tubo na E-04)
 
+![[h_plantas.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **CARIMBO DE OBRA CLANDESTINA — `ASTORIA-09 / NÃO REGISTRAR NA PREFEITURA`**  
 > **Declaração Pública (`DOB-QNS-44910`):** Galpão térreo vazio (1 pavimento).  
 > **Estrutura Real Executada (3 Pavimentos Blindados — Chumbo + Gaiola de Faraday):**

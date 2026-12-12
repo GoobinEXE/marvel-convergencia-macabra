@@ -31,6 +31,9 @@ classificacao: OSCORP — PRONTUÁRIO MÉDICO RESTRITO / ROXXON — LOTE OSC-STC
 
 ## Versão resumida (para impressão / PDF)
 
+![[h_sub-16.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **OSCORP INDUSTRIES — CLÍNICA PARTICULAR ARNAUD (HAUTES-ALPES)**  
 > **Documento:** `OSC-MED-STC-01/04` | **Classificação:** `PRONTUÁRIO MÉDICO RESTRITO`  
 > *Carimbo posterior em vermelho:* `ROXXON — LOTE OSC-STC — ESTAÇÃO S1 — NÃO DIGITALIZAR`

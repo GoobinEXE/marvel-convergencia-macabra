@@ -20,6 +20,9 @@ classificacao: CONFIDENCIAL — ENGENHARIA E INFRAESTRUTURA SUBTERRÂNEA
 
 ## Versão resumida (Memorando para impressão / PDF)
 
+![[h_doc-rx-14.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — DIRETORIA DE INFRAESTRUTURA E OPERAÇÕES**  
 > **Documento:** `DOC-RX-14` (`RX-INF-E06-0412-TER`) | **Unidade:** Galpão Logístico 09 (Astoria, Queens) | **Assinado por:** Simon Krieger | **Classificação:** `CONFIDENCIAL`
 >

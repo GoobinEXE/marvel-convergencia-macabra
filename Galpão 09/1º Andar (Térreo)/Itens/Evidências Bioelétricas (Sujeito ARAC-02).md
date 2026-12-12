@@ -19,6 +19,9 @@ sala: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
 
 ## Handout digital para os jogadores (Tela do Terminal — Estação 3C)
 
+![[h_arac-02.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY — TERMINAL DE TELEMETRIA BIOELÉTRICA (`ESTAÇÃO 3C`)**  
 > **Usuário:** `C. FROMAGE` | **Alvo:** `SUJEITO ARAC-02` *(Vigilante Aracnídeo Secundário — Traje Preto/Vermelho)*  
 > **Identidade Civil:** `DESCONHECIDA (0% DE CORRESPONDÊNCIA BIOMÉTRICA)`  

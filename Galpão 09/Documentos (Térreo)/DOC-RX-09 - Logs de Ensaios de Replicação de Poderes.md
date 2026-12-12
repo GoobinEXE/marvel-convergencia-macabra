@@ -18,6 +18,9 @@ classificacao: RESTRITO — BANCO DE PROVAS DE ENGENHARIA (NÍVEL ÔMEGA-2)
 
 ## Resumo dos ensaios práticos (Para entrega na mesa)
 
+![[h_doc-rx-09.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — BANCO DE PROVAS DE ALTA TENSÃO**  
 > **Documento:** `DOC-RX-09` (`RX-ENG-T05-0842-REP`) | **Responsável:** Rick Mason | **Local:** Câmara Isolada T-05
 >

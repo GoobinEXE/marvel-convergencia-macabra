@@ -25,6 +25,9 @@ classificacao: RESTRITO — ANEXO CLÍNICO CENSURADO (NÍVEL ÔMEGA-2)
 
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
+![[h_doc-rx-01b.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
 > **Documento:** `DOC-RX-01B` (`RX-BIO-T02-0420-S` — Anexo Clínico, Rev. 2.1) | **Unidade:** Astoria-09, Sala T-02 | **Classificação:** `RESTRITO — ÔMEGA-2`
 >

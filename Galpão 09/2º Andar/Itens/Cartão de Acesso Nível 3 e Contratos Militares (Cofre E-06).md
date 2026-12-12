@@ -10,6 +10,25 @@ sala: "[[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar]]"
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar|Sala E-06]] → **Cartão de Acesso Nível 3 e Contratos Militares**
 
+## Versão resumida (handout)
+
+![[h_cartao-n3.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
+> **VERSO DO CARTÃO — ACESSOS AUTORIZADOS**
+>
+> - alçapão secreto no piso da Sala T-04
+> - elevador industrial do subsolo
+> - porta restrita da Sala E-04 (Arquivo Morto Físico e Auditoria)
+
+---
+
+## Contratos militares da pasta selada
+
+![[h_doc-rx-13.png]]
+
+---
+
 ## Estado na sessão
 - [ ] Cofre atrás do quadro geométrico localizado e aberto (`Logic`/`Agility TN 14`)
 - [ ] **Cartão de Acesso Nível 3** coletado

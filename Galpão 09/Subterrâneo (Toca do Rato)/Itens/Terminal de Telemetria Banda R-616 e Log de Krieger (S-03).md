@@ -22,6 +22,9 @@ estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Contr
 
 ## O que aparece na tela de telemetria (Estação S-03)
 
+![[h_telemetria-s03.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ALERTA DE INTEGRIDADE ESPACIAL — `BANDA R-616` (`RX-SUB-S03-8200-R616`)**
 >
 > * **Drenagem Atual:** **`> 70%` (Regime exigido pelos contratos)** — microfissuras fractais abrindo e fechando na laje de concreto armado acima do salão. A `Banda R-616` mede a assinatura da realidade local (**Terra-616**): drenar um **Ser Nexus** (âncora viva do Multiverso) além do limite enfraquece a barreira entre universos. Qualquer sobrecarga súbita ou ataque energético externo causará **ruptura total do teto e convergência / incursão dimensional localizada**.

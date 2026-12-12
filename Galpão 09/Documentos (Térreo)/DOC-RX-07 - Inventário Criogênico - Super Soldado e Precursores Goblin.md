@@ -21,6 +21,9 @@ classificacao: RESTRITO — PROGRAMA DE APRIMORAMENTO MILITAR (NÍVEL ÔMEGA-3)
 
 ## Resumo do documento (Para entrega na mesa)
 
+![[h_doc-rx-07.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE CONTENÇÃO CRIOGÊNICA**  
 > **Documento:** `DOC-RX-07` (`RX-CRIO-T04-0911-SSG`) | **Curador:** Miles Lipton | **Temperatura Obrigatória:** `-18 °C`
 >

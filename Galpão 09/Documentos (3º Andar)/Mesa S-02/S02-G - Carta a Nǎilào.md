@@ -13,6 +13,11 @@ formato: carta inacabada
 
 ---
 
+## Versão resumida (handout)
+
+![[h_s02g.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > *Nǎi,*
 >
 > *Hoje eu vi a nossa filha. Trinta e quatro dias. Ela está atrás de um vidro e eu estou do lado de cá, com um microfone na minha frente que eu não posso ligar.*

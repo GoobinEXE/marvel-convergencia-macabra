@@ -12,6 +12,23 @@ sala: "[[Sala E-05 - Central de CFTV, Servidores e Controle]]"
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]] → **Manual dos 3 Selos e Console CFTV**
 
+## Versão resumida (handout)
+
+![[h_manual-selos.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
+> **MANUAL DE CONTENÇÃO — CÂMARA C-04**
+>
+> *"A porta da câmara central é protegida por três travas independentes que precisam cair para liberar a abertura sem descarga letal no interior.*
+>
+> *1. Selo 1 — Energia (Malha de Supressão): Corta o campo de drenagem elétrica. Pode ser desligado remotamente pela Central E-05 ou no painel lateral.*
+>
+> *2. Selo 2 — Biometria (Sensor de Batimentos): Fica travado enquanto o ocupante estiver em pânico ou taquicardia. Pode ser burlado no terminal ou liberado conversando pelo alto-falante para acalmar quem está lá dentro.*
+>
+> *3. Selo 3 — Contenção Física (Pinos Pneumáticos): Trava mecânica final da porta blindada; exige comando de alívio no painel ou manobra controlada para abrir sem estilhaçar o visor."*
+
+---
+
 ## Estado na sessão
 - [ ] Operador Técnico da cabine neutralizado ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]])
 - [ ] Servidores invadidos (`Logic`/`Ego TN 14`) → Manual dos 3 selos obtido (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]])

@@ -13,6 +13,19 @@ estacao: "[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]"
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|Subterrâneo (Toca do Rato)]] → [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]] → **Cofre de Mesa, Carta e Frascos GF-01**
 
+## Versão resumida (handout)
+
+![[h_carta-norman.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
+> **OSCORP — CORRESPONDÊNCIA PESSOAL**
+>
+> *"Arnaud, eles nunca vão me chamar de pai. Não quero isso no papel e não quero isso na boca deles. Digam que o Parker matou a mãe deles. Repitam até virar verdade. O ódio estabiliza melhor que qualquer soro, e quando o corpo deles não aguentar mais, o soro estará lá. Eu cuido disso. — N.O."*
+>
+> Laudo de filiação: Gwendolyne Maxine Stacy, mãe; Norman Virgil Osborn, pai (99,98%). Frascos vazios OSC — GF-01, da reserva pessoal de N.O.
+
+---
+
 ## Estado na sessão
 - [ ] Cofre aberto (combinação **`4936` = G-W-E-N** ou arrombado com `Defesa 14` / `20` de dano)
 - [ ] **Laudo de Filiação (`99,98%` — Norman Osborn e Gwen Stacy)** e **Termo de Tutela** recolhidos (`R5`)

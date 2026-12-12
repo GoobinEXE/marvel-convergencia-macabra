@@ -1,0 +1,412 @@
+#!/usr/bin/env python3
+"""Gera em PNG os handouts da campanha a partir do texto das próprias notas.
+
+Uso, na raiz do cofre:
+    python3 ferramentas/handouts/gerar_handouts.py                 # todos
+    python3 ferramentas/handouts/gerar_handouts.py doc-rx-13 s02g  # só os citados
+
+Cada imagem sai em Imagens/Handouts/h_<chave>.png. O texto é o bloco de citação
+da seção indicada na tabela HANDOUTS: edite a nota e rode de novo.
+Precisa de um Chrome ou Chromium instalado (o do Flatpak serve).
+"""
+import html
+import re
+import shutil
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parents[2]
+SAIDA = RAIZ / "Imagens" / "Handouts"
+BUILD = Path(__file__).resolve().parent / ".build"
+ESCALA = 1.5
+
+T = "Galpão 09/Documentos (Térreo)/"
+A2 = "Galpão 09/Documentos (2º Andar)/"
+A3 = "Galpão 09/Documentos (3º Andar)/"
+SUB = "Galpão 09/Documentos (Subterrâneo)/"
+I1 = "Galpão 09/1º Andar (Térreo)/Itens/"
+I2 = "Galpão 09/2º Andar/Itens/"
+IS = "Galpão 09/Subterrâneo (Toca do Rato)/Itens/"
+M = A3 + "Mesa S-02/"
+
+RESUMO = r"(Versão resumida|Resumo d)"
+HANDOUT = r"Handout (digital|para|físico)"
+MESA = r"Versão resumida"
+
+# chave: (nota, seção, estilo, texto do carimbo/título da janela)
+HANDOUTS = {
+    "doc-rx-01": (T + "DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-01b": (T + "DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy.md", RESUMO, "roxxon", "CENSURADO"),
+    "doc-rx-02": (T + "DOC-RX-02 - Extração Bioenergética em Organismos Klyntar.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-03": (T + "DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário.md", RESUMO, "roxxon", "PRIORIDADE ALFA"),
+    "doc-rx-04": (T + "DOC-RX-04 - Registro de Incidentes e Matriz de Vilões.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-05": (A2 + "DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01.md", RESUMO, "roxxon", "ÔMEGA-4"),
+    "doc-rx-06": (A2 + "DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy).md", RESUMO, "roxxon", "CONFIDENCIAL"),
+    "doc-rx-07": (T + "DOC-RX-07 - Inventário Criogênico - Super Soldado e Precursores Goblin.md", RESUMO, "roxxon", "USO MILITAR"),
+    "doc-rx-08": (T + "DOC-RX-08 - Dossiê de Engenharia Reversa - Projeto Aracnídeo.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-09": (T + "DOC-RX-09 - Logs de Ensaios de Replicação de Poderes.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-10": (T + "DOC-RX-10 - Projeto Martelo (Tentativa Fracassada de Replicação do Mjolnir).md", RESUMO, "roxxon", "CANCELADO"),
+    "doc-rx-11": (A2 + "DOC-RX-11 - Dossiê Conceitual - Seres Nexus, Pontos Nexus e Eventos Canônicos.md", RESUMO, "roxxon", "FONTE-ZERO"),
+    "doc-rx-12": (A2 + "DOC-RX-12 - Relatório de Falha de Segurança - Evasão do Carnificina.md", RESUMO, "roxxon", "SIGILO INTERNO"),
+    "doc-rx-13": (A2 + "DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06).md", RESUMO, "roxxon", "NÃO DIGITALIZAR"),
+    "doc-rx-14": (A2 + "DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria).md", RESUMO, "roxxon", "CONFIDENCIAL"),
+    "doc-rx-15": (A2 + "DOC-RX-15 - Planta e Relatório de Apropriação Tecnológica (Rick Mason).md", RESUMO, "roxxon", "NÃO CIRCULAR"),
+    "doc-rx-16": (A2 + "DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI).md", RESUMO, "clinica", "CONDICIONAL"),
+    "doc-rx-17": (A3 + "DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura).md", RESUMO, "roxxon", "SEM CENSURA"),
+    "doc-rx-18": (A3 + "DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md", RESUMO, "roxxon", "ULTRASSECRETO"),
+    "doc-rx-19": (A3 + "DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04.md", RESUMO, "roxxon", "SEM CENSURA"),
+    "sub-15": (SUB + "DOC-RX-15 - Dossiê de Filiação - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "PESSOAL"),
+    "sub-16": (SUB + "DOC-RX-16 - Prontuário Oscorp Completo - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "RESTRITO"),
+
+    "manifestos": (I1 + "Manifestos de Carga e Triagem (T-01).md", HANDOUT, "prancheta", ""),
+    "arac-02": (I1 + "Evidências Bioelétricas (Sujeito ARAC-02).md", HANDOUT, "terminal", "ESTAÇÃO 3C — telemetria"),
+    "lotes": (I1 + "Lotes Forenses Criogênicos (-18 °C).md", HANDOUT, "terminal", "SALA T-04 — inventário"),
+    "painel-t06": (I1 + "Painel de Telemetria de Carga (82% Superior).md", HANDOUT, "terminal", "SALA T-06 — painel elétrico"),
+    "escala": (I1 + "Escala de Cientistas do Setor - Computador da Recepção (T-01).md", HANDOUT, "intranet", "ponto-cientifico"),
+    "diretorio": (I1 + "Diretório de Locais - Computador da Recepção (T-01).md", MESA, "intranet", "diretorio"),
+    "legenda-klyntar": (I1 + "Legenda de Codinomes Klyntar (T-03).md", MESA, "terminal", "ESTAÇÃO 3A — codinomes"),
+    "fotos-cheese": (I1 + "Pertences Pessoais do Pesquisador Cheese (T-03).md", MESA, "fotos", ""),
+
+    "tablet-e01": (I2 + "Tablet de Registro e Circular Nível 3 (E-01).md", HANDOUT, "intranet", "visitantes"),
+    "planilhas": (I2 + "Contratos de Fachada e Planilhas (Projeto Fonte-Zero).md", HANDOUT, "intranet", "PROJETO_FONTE_ZERO_CONSOLIDADO.xlsx"),
+    "console-e03": (I2 + "Console e Tela Panorâmica de Ressonância Nexus (E-03).md", HANDOUT, "terminal", "SALA E-03 — ressonância"),
+    "plantas": (I2 + "Plantas Clandestinas do Galpão 09 (Astoria-09).md", HANDOUT, "planta", ""),
+    "agenda": (I2 + "Mesa e Agenda de Sandi Brandenburg (E-01).md", HANDOUT, "intranet", "agenda"),
+    "manual-selos": (I2 + "Manual dos 3 Selos e Console CFTV (E-05).md", MESA, "roxxon", "CONTENÇÃO"),
+    "espolio": (I2 + "Caixa Selada - Espólio Stacy (E-04).md", MESA, "arquivo", "ESPÓLIO STACY — ENCERRADO"),
+    "cartao-n3": (I2 + "Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06).md", MESA, "cartao", ""),
+
+    "terminal-s01": (IS + "Terminal de Arquivo Mestre Oscorp-Stacy (S-01).md", r"O que aparece", "terminal", "ESTAÇÃO S-01 — arquivo mestre"),
+    "carta-norman": (IS + "Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01).md", MESA, "carta-verde", "OSCORP"),
+    "monitor-s02": (IS + "Console de Biotelemetria e Interfone de Brie (S-02).md", r"O que aparece", "terminal", "ESTAÇÃO S-02 — biotelemetria"),
+    "telemetria-s03": (IS + "Terminal de Telemetria Banda R-616 e Log de Krieger (S-03).md", r"O que aparece", "terminal", "ESTAÇÃO S-03 — banda R-616"),
+
+    "s02a": (M + "S02-A - Ordem de Convocação Noturna.md", MESA, "roxxon", "ENTREGA EM MÃOS"),
+    "s02b": (M + "S02-B - Folha de Plantão do Interfone.md", MESA, "folha", ""),
+    "s02c": (M + "S02-C - Laudo Neurológico da Mãe.md", MESA, "clinica", "RESTRITO"),
+    "s02e": (M + "S02-E - Cartão de Krieger e Declaração.md", MESA, "caderno", ""),
+    "s02f": (M + "S02-F - Caderno de Cheese.md", MESA, "caderno", ""),
+    "s02g": (M + "S02-G - Carta a Nǎilào.md", MESA, "carta", ""),
+    "s02h": (M + "S02-H - Carta para Brie.md", MESA, "carta", ""),
+    "bilhete-nailao": (M + "S02-D - Celular e Bilhete da Mãe.md", r"Bilhete da geladeira", "bilhete", ""),
+}
+
+
+# ---------------------------------------------------------------- leitura
+def bloco_da_secao(nota: Path, secao: str) -> list[str]:
+    """Linhas de citação da primeira seção '## <secao>...' da nota, sem o '>' externo."""
+    linhas = nota.read_text(encoding="utf-8").split("\n")
+    for i, linha in enumerate(linhas):
+        if re.match(r"## " + secao, linha):
+            break
+    else:
+        raise ValueError(f"seção '{secao}' não encontrada em {nota.name}")
+    saida, dentro = [], False
+    for linha in linhas[i + 1:]:
+        if linha.startswith("## "):
+            break
+        if linha.startswith(">"):
+            if linha.startswith("> [!abstract]- Texto"):
+                continue
+            conteudo = re.sub(r"^> ?", "", linha)
+            conteudo = re.sub(r"^\[!\w+\][-+]?\s*(.*)$", lambda m: f"*{m.group(1)}*" if m.group(1) else "", conteudo)
+            saida.append(conteudo)
+            dentro = True
+        elif dentro and not linha.strip():
+            saida.append("")
+            dentro = False
+    if not any(x.strip() for x in saida):
+        raise ValueError(f"seção '{secao}' sem bloco de citação em {nota.name}")
+    return saida
+
+
+# ---------------------------------------------------------------- markdown
+def em_linha(s: str) -> str:
+    codigos = []
+
+    def guarda(m):
+        codigos.append(m.group(1))
+        return f"\x01{len(codigos) - 1}\x01"
+
+    s = re.sub(r"`([^`]*)`", guarda, s)
+    s = re.sub(r"!\[\[[^\]]*\]\]", "", s)
+    s = re.sub(r"\[\[([^\]]*?)\\?\|([^\]]*)\]\]", r"\2", s)
+    s = re.sub(r"\[\[([^\]#]*)(#[^\]]*)?\]\]", r"\1", s)
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
+    s = html.escape(s, quote=False)
+    s = re.sub(r"&lt;(/?(?:br|sup))\s*/?&gt;", r"<\1>", s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<!\*)\*(?![\s*])(.+?)(?<![\s*])\*(?!\*)", r"<em>\1</em>", s)
+    s = re.sub(r"~~(.+?)~~", r"<del>\1</del>", s)
+    return re.sub(r"\x01(\d+)\x01", lambda m: f"<code>{html.escape(codigos[int(m.group(1))])}</code>", s)
+
+
+def tabela(linhas):
+    def celulas(l):
+        l = l.strip().replace("\\|", "\x02").strip("|")
+        return [c.replace("\x02", "|").strip() for c in l.split("|")]
+
+    cab, corpo = celulas(linhas[0]), [celulas(l) for l in linhas[2:]]
+    h = "".join(f"<th>{em_linha(c)}</th>" for c in cab)
+    b = "".join("<tr>" + "".join(f"<td>{em_linha(c)}</td>" for c in r) + "</tr>" for r in corpo)
+    return f"<table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table>"
+
+
+def markdown(linhas: list[str]) -> str:
+    saida, i, n = [], 0, len(linhas)
+    item = re.compile(r"^(\s*)([*-]|\d+\.)\s+(.*)$")
+    while i < n:
+        l = linhas[i]
+        if not l.strip():
+            i += 1
+        elif l.lstrip().startswith(">"):
+            sub = []
+            while i < n and linhas[i].lstrip().startswith(">"):
+                c = re.sub(r"^\s*> ?", "", linhas[i])
+                sub.append(re.sub(r"^\[!\w+\][-+]?.*$", "", c))
+                i += 1
+            saida.append(f"<blockquote>{markdown(sub)}</blockquote>")
+        elif re.match(r"^\s*---+\s*$", l):
+            saida.append("<hr>")
+            i += 1
+        elif m := re.match(r"^(#{1,6})\s+(.*)$", l):
+            saida.append(f"<h3>{em_linha(m.group(2))}</h3>")
+            i += 1
+        elif l.lstrip().startswith("|"):
+            t = []
+            while i < n and linhas[i].lstrip().startswith("|"):
+                t.append(linhas[i])
+                i += 1
+            saida.append(tabela(t))
+        elif item.match(l):
+            tag = "ol" if item.match(l).group(2)[0].isdigit() else "ul"
+            itens = []
+            while i < n and (m := item.match(linhas[i])):
+                nivel = "sub" if len(m.group(1)) >= 2 else ""
+                itens.append(f'<li class="{nivel}">{em_linha(m.group(3))}</li>')
+                i += 1
+            saida.append(f"<{tag}>{''.join(itens)}</{tag}>")
+        else:
+            par = []
+            while i < n and linhas[i].strip() and not linhas[i].lstrip().startswith((">", "|", "#")) \
+                    and not item.match(linhas[i]) and not re.match(r"^\s*---+\s*$", linhas[i]):
+                par.append(em_linha(linhas[i].rstrip()))
+                i += 1
+            if not par:  # linha que começa com marcador sem casar nenhum bloco
+                par.append(em_linha(linhas[i]))
+                i += 1
+            saida.append(f"<p>{'<br>'.join(par)}</p>")
+    return "".join(saida)
+
+
+# ---------------------------------------------------------------- modelos
+BASE = """
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+#pag{width:900px;padding:34px;position:relative}
+.folha{position:relative;padding:40px 46px;font-size:17px;line-height:1.5;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+p{margin:0 0 12px} h3{font-size:18px;margin:16px 0 8px}
+hr{border:0;border-top:1px solid currentColor;opacity:.25;margin:16px 0}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:14.5px;line-height:1.4}
+th,td{border:1px solid rgba(128,128,128,.45);padding:7px 9px;text-align:left;vertical-align:top}
+ul,ol{margin:0 0 12px;padding-left:24px} li{margin-bottom:6px} li.sub{margin-left:22px}
+code{font-family:'DejaVu Sans Mono','Liberation Mono',monospace;font-size:.86em;background:rgba(128,128,128,.14);padding:0 4px;border-radius:3px;overflow-wrap:anywhere}
+blockquote{margin:8px 0 14px;padding:4px 16px;border-left:4px solid rgba(128,128,128,.5)}
+.carimbo{position:absolute;right:26px;top:14px;transform:rotate(7deg);border:3px solid #b3261e;color:#b3261e;font:bold 15px 'Liberation Sans',sans-serif;letter-spacing:2px;padding:3px 11px;opacity:.85;background:rgba(255,255,255,.75)}
+.mao{font-family:'Caladea','Liberation Serif',serif;font-style:italic;font-size:21px;line-height:1.65;color:#1b2a5c}
+"""
+
+CSS = {
+    "roxxon": "body{background:#4a4845} .folha{background:#fbfaf6;color:#1d1c1a;font-family:'Liberation Sans','DejaVu Sans',sans-serif;padding-top:0}"
+              ".marca{margin:0 -46px 26px;padding:18px 46px;background:#8c1d18;color:#fff}.marca b{font-size:27px;letter-spacing:9px}.marca small{display:block;font-size:11px;letter-spacing:5px;opacity:.8}"
+              ".carimbo{top:84px} thead th{background:#ece7de}",
+    "clinica": "body{background:#8fa3b5} .folha{background:#fff;color:#1c2430;font-family:'Carlito','Liberation Sans',sans-serif;font-size:18px;padding-top:0}"
+               ".marca{margin:0 -46px 26px;padding:18px 46px;border-bottom:5px solid #1d4e89;color:#1d4e89}.marca b{font-size:25px;letter-spacing:2px}.marca small{display:block;font-size:13px;letter-spacing:3px}"
+               ".carimbo{top:80px} thead th{background:#e3ecf5} table{font-size:15.5px}",
+    "oscorp": "body{background:#2e3a31} .folha{background:#f3eeda;color:#23241f;font-family:'Liberation Serif','Nimbus Roman',serif;font-size:18px;padding-top:0}"
+              ".marca{margin:0 -46px 26px;padding:16px 46px;border-bottom:6px double #1f5c3a;color:#1f5c3a}.marca b{font-size:30px;letter-spacing:12px}.marca small{display:block;font-size:12px;letter-spacing:4px}"
+              ".carimbo{top:78px} table{font-size:15.5px}",
+    "terminal": "body{background:#05080f} .folha{background:#0c1626;color:#cfe6ef;font-family:'DejaVu Sans Mono','Liberation Mono',monospace;font-size:15px;padding-top:0;border:1px solid #2b4a6b}"
+                ".barra{margin:0 -46px 24px;padding:11px 20px;background:#17304d;color:#8fd8ff;font-size:13px;letter-spacing:2px}"
+                "strong{color:#7dffbf} em{color:#ffd479} code{background:#1c3352;color:#fff} thead th{background:#17304d} table{font-size:13px} blockquote{border-left-color:#7dffbf}",
+    "intranet": "body{background:#7d8894} .folha{background:#fff;color:#20262d;font-family:'Liberation Sans','DejaVu Sans',sans-serif;padding-top:0;border-radius:10px}"
+                ".barra{margin:0 -46px 24px;padding:10px 16px;background:#dde3ea;border-radius:10px 10px 0 0;font-size:13px;color:#566}"
+                ".barra i{display:inline-block;width:12px;height:12px;border-radius:6px;background:#c9605a;margin-right:6px}.barra i+i{background:#d9b25a}.barra i+i+i{background:#6fae6a}"
+                ".barra span{display:inline-block;margin-left:14px;background:#fff;padding:3px 14px;border-radius:12px} thead th{background:#8c1d18;color:#fff}",
+    "prancheta": "body{background:#6b4a2f} #pag{padding-top:70px} .folha{background:#fdfcf7;color:#222;font-family:'Liberation Sans',sans-serif}"
+                 ".clipe{position:absolute;left:330px;top:-48px;width:240px;height:72px;border-radius:14px 14px 6px 6px;background:linear-gradient(#e8e8e8,#8d9196);box-shadow:0 4px 8px rgba(0,0,0,.4)}",
+    "planta": "body{background:#0b2440} .folha{background:#12395f;color:#e8f4ff;font-family:'DejaVu Sans Mono',monospace;font-size:15px;border:2px solid #cfe6ff;"
+              "background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:24px 24px}"
+              "code{background:rgba(255,255,255,.16)} svg{display:block;width:100%;margin:6px 0 18px}",
+    "arquivo": "body{background:#4d3a26} #pag{padding-top:66px} .folha{background:#e6cf9a;color:#2a2114;font-family:'Nimbus Mono PS','Liberation Mono',monospace;font-size:17px}"
+               ".aba{position:absolute;left:0;top:-34px;background:#e6cf9a;padding:8px 26px;border-radius:10px 10px 0 0;font-weight:bold;letter-spacing:2px;font-size:15px}",
+    "folha": "body{background:#4a4845} .folha{background:#fdfdf9;color:#222;font-family:'Liberation Sans',sans-serif}"
+             "td:nth-child(4){font-family:'Caladea',serif;font-style:italic;color:#1b2a5c;font-size:17px;width:34%} thead th{background:#e9e9e2}",
+    "caderno": "body{background:#3b3029} .folha{background:#fbf8ee;background-image:repeating-linear-gradient(transparent 0 33px,#b9cbe0 33px 34px);padding-left:92px;padding-top:34px}"
+               ".folha:before{content:'';position:absolute;left:68px;top:0;bottom:0;width:2px;background:#d98a8a}",
+    "carta": "body{background:#43362c} .folha{background:#f6efdd;padding:54px 66px}",
+    "carta-verde": "body{background:#2e3a31} .folha{background:#f3eeda;padding:0 66px 50px} .folha .mao{color:#1d6b3a;font-size:22px}"
+                   ".marca{margin:0 -66px 30px;padding:16px 66px;border-bottom:6px double #1f5c3a;color:#1f5c3a;font-family:'Liberation Serif',serif}.marca b{font-size:30px;letter-spacing:12px}",
+    "bilhete": "body{background:#cfd6da} #pag{width:640px;padding-top:60px} .folha{background:#ffee9e;padding:56px 44px 40px;transform:rotate(-1.4deg)} .folha .mao{font-size:25px}"
+               ".ima{position:absolute;left:240px;top:-30px;width:84px;height:62px}",
+    "fotos": "body{background:#6a513a} .folha{background:transparent;box-shadow:none;padding:0}"
+             ".polas{display:flex;gap:28px;justify-content:center;margin-bottom:26px}.pola{background:#fff;padding:14px 14px 18px;box-shadow:0 8px 18px rgba(0,0,0,.4);width:380px}.pola svg{width:100%;display:block}.pola div{font:italic 17px 'Caladea',serif;color:#333;margin-top:10px;text-align:center}"
+             ".pola:first-child{transform:rotate(-2.5deg)}.pola:last-child{transform:rotate(2deg)}.papel{background:#f6efdd;padding:36px 46px;box-shadow:0 8px 18px rgba(0,0,0,.4)}",
+    "cartao": "body{background:#2b2d30} .folha{background:transparent;box-shadow:none;padding:0}.cartao{margin:0 auto 24px;width:620px;display:block}"
+              ".verso{width:620px;margin:0 auto;background:#f4f4f1;color:#222;border-radius:14px;padding:22px 30px;font:16px 'Liberation Sans',sans-serif}",
+}
+
+MARCA = {
+    "roxxon": "<div class='marca'><b>ROXXON</b><small>ENERGY CORPORATION</small></div>",
+    "clinica": "<div class='marca'><b>ST. JUDE</b><small>PRIVATE NEUROLOGICAL CLINIC — NEW YORK</small></div>",
+    "oscorp": "<div class='marca'><b>OSCORP</b><small>INDUSTRIES</small></div>",
+    "carta-verde": "<div class='marca'><b>OSCORP</b></div>",
+}
+
+JITTER = """
+<script>
+const acaso=i=>{const x=Math.sin(i*12.9898)*43758.5453;return x-Math.floor(x)};
+let n=0;
+const andar=no=>[...no.childNodes].forEach(c=>{
+  if(c.nodeType===3){const f=document.createDocumentFragment();
+    c.textContent.split(/(\\s+)/).forEach(w=>{if(!w.trim()){f.appendChild(document.createTextNode(w));return}
+      n++;const s=document.createElement('span');s.style.display='inline-block';
+      s.style.transform=`translateY(${(acaso(n)-.5)*2.6}px) rotate(${(acaso(n+99)-.5)*2.8}deg)`;s.textContent=w;f.appendChild(s)});
+    c.replaceWith(f)}
+  else if(c.nodeType===1)andar(c)});
+document.querySelectorAll('.mao').forEach(andar);
+document.body.setAttribute('data-h',Math.ceil(document.getElementById('pag').getBoundingClientRect().height));
+</script>
+"""
+
+SVG_PLANTA = """
+<svg viewBox="0 0 720 400" fill="none" stroke="#e8f4ff" stroke-width="2.5" font-family="DejaVu Sans Mono" font-size="14">
+ <path d="M40 40H600V120H40Z M40 120H600V200H40Z M40 270H680V370H40Z"/>
+ <path d="M0 202H720" stroke-dasharray="10 6"/>
+ <path d="M430 40V120M515 40V120M430 120V200M515 120V200"/>
+ <path d="M90 40l18-22h40l18 22" />
+ <path d="M300 190h50M325 200V232H370V270" stroke="#ffd479" stroke-width="4"/>
+ <path d="M317 204h16M317 214h16M317 224h16" stroke="#ffd479"/>
+ <rect x="360" y="300" width="200" height="58" stroke="#7dffbf"/>
+ <g fill="#e8f4ff" stroke="none">
+  <text x="50" y="66">2º ANDAR — E-01 a E-06</text><text x="50" y="146">1º ANDAR — T-01 a T-06</text><text x="50" y="292">3º ANDAR (SUBSOLO) — ALA C-04</text>
+  <text x="606" y="196">nível da rua</text><text x="176" y="28">claraboia (só E-01)</text>
+  <text x="292" y="180" fill="#ffd479">T-04: alçapão</text><text x="384" y="240" fill="#ffd479">escada, corredor,</text><text x="384" y="258" fill="#ffd479">elevador industrial</text>
+  <text x="398" y="334" fill="#7dffbf">SALA-CONTÊINER</text>
+ </g>
+</svg>
+"""
+
+SVG_FOTO_CASAL = """<svg viewBox="0 0 360 260"><rect width="360" height="260" fill="#cfe3ef"/><rect y="180" width="360" height="80" fill="#9fbe7c"/>
+<circle cx="60" cy="110" r="46" fill="#6f9a5c"/><rect x="54" y="140" width="12" height="55" fill="#7a5a3c"/>
+<circle cx="160" cy="100" r="26" fill="#caa183"/><path d="M122 200q4-70 38-70t38 70z" fill="#56687d"/><path d="M134 92q6-26 34-20q18 6 18 22q-24 2-52-2z" fill="#2c221d"/>
+<circle cx="230" cy="112" r="24" fill="#e2b896"/><path d="M194 206q6-72 36-72t36 72z" fill="#b5544a"/><path d="M204 112q-6-40 28-40q32 2 26 46l-8 24q2-40-14-46q-14 14-32 16z" fill="#1d1614"/>
+<path d="M220 118q10 9 20 0M150 107q10 8 20 0" stroke="#5a3a2a" stroke-width="2.5" fill="none"/></svg>"""
+
+SVG_FOTO_FILHA = """<svg viewBox="0 0 360 260"><rect width="360" height="260" fill="#e9dcc6"/><rect x="230" y="30" width="96" height="80" fill="#bcd4e6" stroke="#8a6f52" stroke-width="6"/>
+<circle cx="150" cy="86" r="32" fill="#caa183"/><path d="M96 260q4-130 54-134t54 134z" fill="#56687d"/><path d="M118 80q6-34 40-28q26 6 24 30q-30 2-64-2z" fill="#2c221d"/>
+<circle cx="208" cy="140" r="25" fill="#e2b896"/><path d="M178 226q2-58 30-60t32 60z" fill="#e0662f"/><path d="M184 140q-4-34 26-34q28 2 24 36q-8-20-24-22q-12 12-26 20z" fill="#1d1614"/>
+<path d="M198 148q10 8 20 0M140 94q10 7 20 0" stroke="#5a3a2a" stroke-width="2.5" fill="none"/>
+<g fill="#3c8f4f"><ellipse cx="244" cy="198" rx="26" ry="22"/><circle cx="262" cy="172" r="15"/><path d="M224 204q-26 6-30-18q14 8 32 2z"/><path d="M234 178l7-12 7 11 7-11 5 13z"/></g><circle cx="267" cy="169" r="2.6" fill="#111"/></svg>"""
+
+SVG_IMA = """<svg class="ima" viewBox="0 0 84 62"><path d="M6 38L76 8v46H6z" fill="#f6b93b" stroke="#a86f08" stroke-width="3"/><circle cx="34" cy="43" r="5" fill="#a86f08"/><circle cx="58" cy="34" r="7" fill="#a86f08"/><circle cx="62" cy="48" r="3.5" fill="#a86f08"/></svg>"""
+
+
+def svg_cartao():
+    barras = "".join(f"<rect x='{360 + i * 7}' y='268' width='{2 + (i * 5) % 4}' height='46'/>" for i in range(30))
+    return f"""<svg class="cartao" viewBox="0 0 620 390" font-family="Liberation Sans">
+<rect width="620" height="390" rx="26" fill="#f4f4f1"/><path d="M0 26Q0 0 26 0h568q26 0 26 26v70H0z" fill="#8c1d18"/>
+<text x="34" y="52" fill="#fff" font-size="32" font-weight="bold" letter-spacing="9">ROXXON</text><text x="34" y="78" fill="#fff" font-size="12" letter-spacing="5">ENERGY CORPORATION</text>
+<rect x="34" y="124" width="150" height="180" rx="10" fill="#c9ccd1"/><circle cx="109" cy="184" r="34" fill="#80858d"/><path d="M54 304q6-78 55-78t55 78z" fill="#80858d"/>
+<text x="214" y="156" font-size="16" fill="#555">CREDENCIAL DE ACESSO</text><text x="214" y="212" font-size="52" font-weight="bold" fill="#8c1d18">NÍVEL 3</text>
+<text x="214" y="244" font-size="20" fill="#222">DIRETORIA — ASTORIA-09</text><g fill="#111">{barras}</g><text x="34" y="350" font-size="13" fill="#777">RX-ACC-E06 · uso pessoal e intransferível</text></svg>"""
+
+
+def pagina(estilo, linhas, rotulo):
+    corpo = markdown(linhas)
+    antes = ""
+    if estilo in MARCA:
+        antes = MARCA[estilo]
+    if estilo in ("roxxon", "clinica", "oscorp") and rotulo:
+        antes += f"<div class='carimbo'>{rotulo}</div>"
+    if estilo == "terminal":
+        antes = f"<div class='barra'>ROXXON · {html.escape(rotulo)}</div>"
+    if estilo == "intranet":
+        antes = f"<div class='barra'><i></i><i></i><i></i><span>intranet.roxxon / astoria-09 / {html.escape(rotulo)}</span></div>"
+    if estilo == "prancheta":
+        antes = "<div class='clipe'></div>"
+    if estilo == "planta":
+        antes = SVG_PLANTA
+    if estilo == "arquivo":
+        antes = f"<div class='aba'>{html.escape(rotulo)}</div>"
+    if estilo in ("carta", "carta-verde", "caderno"):
+        corpo = f"<div class='mao'>{corpo}</div>"
+    if estilo == "bilhete":
+        antes, corpo = SVG_IMA, f"<div class='mao'>{corpo}</div>"
+    if estilo == "fotos":
+        antes = (f"<div class='polas'><div class='pola'>{SVG_FOTO_CASAL}<div>no verso: quarto 404</div></div>"
+                 f"<div class='pola'>{SVG_FOTO_FILHA}<div>sem legenda</div></div></div>")
+        corpo = f"<div class='papel mao'>{corpo}</div>"
+    if estilo == "cartao":
+        antes, corpo = svg_cartao(), f"<div class='verso'>{corpo}</div>"
+    return (f"<!doctype html><html lang='pt-BR'><meta charset='utf-8'><style>{BASE}{CSS[estilo]}</style>"
+            f"<body><div id='pag'><div class='folha'>{antes}{corpo}</div></div>{JITTER}</body></html>")
+
+
+# ---------------------------------------------------------------- render
+def navegador():
+    for nome in ("chromium", "chromium-browser", "google-chrome"):
+        if caminho := shutil.which(nome):
+            return [caminho]
+    if shutil.which("flatpak"):
+        return ["flatpak", "run", f"--filesystem={BUILD}", f"--filesystem={SAIDA}", "com.google.Chrome"]
+    sys.exit("Nenhum Chrome ou Chromium encontrado.")
+
+
+def gerar(chave):
+    nota, secao, estilo, rotulo = HANDOUTS[chave]
+    fonte = pagina(estilo, bloco_da_secao(RAIZ / nota, secao), rotulo)
+    arquivo = BUILD / f"{chave}.html"
+    arquivo.write_text(fonte, encoding="utf-8")
+    largura = 640 if estilo == "bilhete" else 900
+    base = navegador() + ["--headless=new", "--disable-gpu", "--no-first-run", "--disable-extensions",
+                          "--hide-scrollbars", f"--user-data-dir={BUILD / ('perfil-' + chave)}",
+                          f"--force-device-scale-factor={ESCALA}"]
+    dom = subprocess.run(base + [f"--window-size={largura},900", "--dump-dom", arquivo.as_uri()],
+                         capture_output=True, text=True, timeout=120).stdout
+    altura = re.search(r'data-h="(\d+)"', dom)
+    if not altura:
+        raise RuntimeError("não consegui medir a página")
+    png = SAIDA / f"h_{chave}.png"
+    png.unlink(missing_ok=True)
+    subprocess.run(base + [f"--window-size={largura},{altura.group(1)}", f"--screenshot={png}", arquivo.as_uri()],
+                   capture_output=True, timeout=120)
+    if not png.exists():
+        raise RuntimeError("o navegador não gravou a imagem")
+    return f"{chave}: {largura}x{altura.group(1)}"
+
+
+def main():
+    chaves = sys.argv[1:] or list(HANDOUTS)
+    if desconhecidas := [c for c in chaves if c not in HANDOUTS]:
+        sys.exit(f"chaves desconhecidas: {desconhecidas}")
+    SAIDA.mkdir(parents=True, exist_ok=True)
+    BUILD.mkdir(exist_ok=True)
+
+    def tentar(chave):
+        try:
+            return "ok    " + gerar(chave)
+        except Exception as erro:  # um handout com problema não para os outros
+            return f"FALHA {chave}: {erro}"
+
+    with ThreadPoolExecutor(max_workers=4) as fila:
+        resultados = list(fila.map(tentar, chaves))
+    print("\n".join(resultados))
+    shutil.rmtree(BUILD, ignore_errors=True)
+    print(f"{sum(r.startswith('ok') for r in resultados)}/{len(chaves)} imagens em {SAIDA.relative_to(RAIZ)}")
+
+
+if __name__ == "__main__":
+    main()

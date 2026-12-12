@@ -21,6 +21,9 @@ sala: "[[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus]]"
 
 ## Handout digital para os jogadores (Tela Panorâmica e Console Lateral — E-03)
 
+![[h_console-e03.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON PROJETOS ESTRATÉGICOS — MONITOR DE RESSONÂNCIA NEXUS (`BANDA R-616`)**
 >
 > * **Curva Vermelha (Referência Histórica):** Evento Ponte — Óbito de **Gwendolyne "Gwen" Stacy** *(Pulso de `0,42 s` — Ponto Nexus Transitório)*
@@ -28,10 +31,12 @@ sala: "[[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus]]"
 > * **Comparativo de Rendimento:** Simbiontes (`T-03A`): `-31%` | Bioeletricidade (`T-03C`): `0%` | **`Brie (Ativo NX-01)`: `+640%`**
 >
 > ---
-> **ALERTA FIXO DO CONSOLE LATERAL *(permanece visível mesmo se a tela principal for quebrada)*:**  
+> **ALERTA FIXO DO CONSOLE LATERAL:**  
 > *"PROTOCOLO DE SELAGEM ATIVO — Acesso ao **3º Andar Subterrâneo** localizado sob o piso da câmara de `-18 °C` no térreo (**Sala T-04**). Liberação silenciosa requer **Cartão Nível 3 (`Sala E-06`)** ou comando remoto (**`Sala E-05`**)."*
 
 ---
+
+*Nota do Mestre: o alerta do console lateral permanece visível mesmo se a tela principal for quebrada.*
 
 ## Documento completo vinculado
 * [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]] *(em posse de Gabriel durante o flagrante na `Sala E-03`)*.

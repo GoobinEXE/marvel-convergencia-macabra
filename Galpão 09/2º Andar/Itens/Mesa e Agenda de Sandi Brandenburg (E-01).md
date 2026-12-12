@@ -18,6 +18,9 @@ sala: "[[Sala E-01 - Recepção Executiva e Hall Energia Limpa]]"
 
 ## Handout digital para os jogadores (Tela do Computador — Bancada E-01)
 
+![[h_agenda.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON EXEC — AGENDA E NOTAS DE SECRETARIADO**  
 > **Usuário:** `S. BRANDENBURG (Assistente Executiva — Turno Diurno)`
 >

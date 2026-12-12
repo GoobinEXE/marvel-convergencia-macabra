@@ -21,6 +21,9 @@ classificacao: RESTRITO — ENGENHARIA REVERSA GENÉTICA (NÍVEL ÔMEGA-3)
 
 ## Resumo do documento (Para entrega na mesa)
 
+![[h_doc-rx-08.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — PROGRAMA DE BIOLOGIA SINTÉTICA**  
 > **Documento:** `DOC-RX-08` (`RX-GEN-T04-0718-ARAC`) | **Curador:** Miles Lipton | **Temperatura Obrigatória:** `-18 °C`
 >

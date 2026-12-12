@@ -18,6 +18,9 @@ classificacao: ARQUIVADO — FRACASSO CRÍTICO (ENCERRADO)
 
 ## Resumo do documento (Para entrega na mesa)
 
+![[h_doc-rx-10.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — RELATÓRIO DE INCIDENTE E ENCERRAMENTO**  
 > **Documento:** `DOC-RX-10` (`PROJETO MARTELO — REPLICAÇÃO DE ARMA ASGARDIANA "MJOLNIR"`) | **Status:** **FRACASSO TOTAL**
 >

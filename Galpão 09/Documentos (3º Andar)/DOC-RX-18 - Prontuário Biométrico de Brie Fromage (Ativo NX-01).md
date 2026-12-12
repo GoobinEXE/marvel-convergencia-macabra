@@ -24,15 +24,20 @@ classificacao: ULTRASSECRETO — PRONTUÁRIO BIOMÉDICO SEM CENSURA (ESTAÇÃO S
 
 ## Versão resumida (Prontuário para impressão / PDF — Sem Censura)
 
+![[h_doc-rx-18.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — PRONTUÁRIO BIOMÉDICO DE CONTENÇÃO (ALA C-04)**  
 > **Nome:** **Brie Fromage** (`Ativo NX-01`) | **Idade:** 6 anos | **Peso:** 20 kg  
 > **Classificação:** **Mutante — Ser Nexus (âncora energética viva)**  
-> **Pai:** **Cheese Fromage**, pesquisador sênior (Estação 3C, 1º andar). Opera esta mesa nesta noite.  
-> **Mãe:** **Nǎilào Fromage**, em coma por aneurisma cerebral roto (UTI-404, St. Jude), custeio sob controle da Diretoria.
+> **Pai:** **Cheese Fromage**, pesquisador sênior (Estação 3C, 1º andar). Convocado para operar esta mesa nesta noite.  
+> **Mãe:** **Nǎilào Fromage**, em coma por aneurisma cerebral roto (UTI-404, St. Jude), custeio sob controle da Diretoria. A criança **não causou** a doença da mãe.
 >
 > **Quem é:** criança sem histórico de violência, confiante, ligada aos pais e a um dinossauro de pelúcia verde que chama de **Gorgonzola**. Acalma-se contando queijos, brincadeira ensinada pela mãe.
 >
 > **Por que está aqui:** ela emite de forma contínua a mesma assinatura na **`Banda R-616`** que o Evento Ponte emitiu por `0,42 s` (**98,4%** de correspondência). É o único vetor Nexus ao alcance da companhia. Sob estresse controlado produz **`+640%`** de excedente, que carrega as células de três contratos de armamento (**`US$ 1,22 bi`**).
+>
+> **Selo 2 da câmara (biometria):** liberável até **`105 bpm`**.
 >
 > **Prazo:** selagem definitiva às **`23h59`**, em regime permanente.
 >

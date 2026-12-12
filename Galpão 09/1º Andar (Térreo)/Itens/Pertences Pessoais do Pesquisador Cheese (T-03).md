@@ -13,6 +13,24 @@ sala: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios|1º Andar]] → [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3C — Bancada de prioridade alfa (Foco do laboratório: Vigilante Aracnídeo Secundário)|Sala T-03 (Estação 3C)]] → **Pertences Pessoais de Cheese**
 
+## Versão resumida (handout)
+
+![[h_fotos-cheese.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
+> **GAVETA DA ESTAÇÃO 3C — PERTENCES PESSOAIS**
+>
+> **Foto 1:** um homem e uma mulher sorridente num parque. No verso, a data de uma internação e o número de um quarto.
+> **Foto 2:** o mesmo homem com uma menina no colo, abraçada a um dinossauro de pelúcia verde. Sem legenda.
+>
+> **Bilhete dobrado dentro do caderno:**
+>
+> *"Minha querida Nǎilào,*
+> *Eu faria qualquer coisa por você. Qualquer coisa mesmo. Dói demais estar fazendo isso aqui dentro, todos os dias, sabendo o preço que está sendo cobrado — mas eu prometo que isso vai acabar. Só aguenta firme mais um pouco.*
+> *— Cheese"*
+
+---
+
 ## Estado na sessão
 - [ ] Fotos e cartinha encontradas na gaveta/canto da mesa da Estação 3C (`Vigilance` ou `Logic TN 14`, ou busca direta na escrivaninha de [[Cheese (Pesquisador da Roxxon)|Cheese]])
 - [ ] Conexão emocional feita ao ver [[Brie (Ser Nexus)|Brie]] na Câmara C-04 do 3º andar subterrâneo

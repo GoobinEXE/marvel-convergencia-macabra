@@ -19,6 +19,9 @@ sala: "[[Sala T-01 - Recepção Blindada, Doca e Eclusa]]"
 
 ## Handout para os jogadores (Prancheta física na portaria)
 
+![[h_manifestos.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — CONTROLE DE DOCA E TRIAGEM (UNIDADE ASTORIA-09)**  
 > **Turno:** Noturno | **Responsável Portaria:** S. Vincent | **Local:** Doca Frontal (`T-01`)
 >

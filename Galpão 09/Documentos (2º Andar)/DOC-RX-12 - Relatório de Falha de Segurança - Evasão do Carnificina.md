@@ -22,6 +22,9 @@ classificacao: RESTRITO — INCIDENTE DE SEGURANÇA (ENCOBRIMENTO INTERNO)
 
 ## Versão resumida (Relatório para impressão / PDF)
 
+![[h_doc-rx-12.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — CENTRAL DE SEGURANÇA E CFTV (ASTORIA-09)**  
 > **Documento:** `DOC-RX-12` (`INCIDENTE DE CONTENÇÃO — CILINDRO 02 / KLY-C04`) | **Local:** Sala T-03, Estação 3A | **Classificação:** `SIGILO INTERNO`
 >

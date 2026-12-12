@@ -19,6 +19,9 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
+![[h_doc-rx-04.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE INTELIGÊNCIA TÉCNICA E BIOENERGIA**  
 > **Documento:** `DOC-RX-04` (`RX-BIO-T03B-0422-M` — Extrato de Triagem, Rev. 5.1) | **Unidade:** Astoria-09, Sala T-03 (Estação 3B) | **Classificação:** `RESTRITO — ÔMEGA-2`
 >

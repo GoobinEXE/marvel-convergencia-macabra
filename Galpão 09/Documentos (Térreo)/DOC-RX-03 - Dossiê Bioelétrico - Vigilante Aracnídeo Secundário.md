@@ -22,6 +22,9 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
+![[h_doc-rx-03.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
 > **Documento:** `DOC-RX-03` (`RX-BIO-T03C-0423-ARAC02` — Extrato Técnico, Rev. 9.4) | **Unidade:** Astoria-09, Sala T-03 (Estação 3C) | **Classificação:** `PRIORIDADE ALFA — ÔMEGA-4`  
 > **Pesquisador Responsável:** Cheese Fromage | **Alvo:** `Sujeito ARAC-02` (*Vigilante Aracnídeo Secundário — traje preto com malha vermelha*) | **Identidade Civil:** `DESCONHECIDA`

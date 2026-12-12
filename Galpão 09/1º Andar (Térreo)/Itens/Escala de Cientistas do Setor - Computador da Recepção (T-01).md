@@ -18,6 +18,9 @@ sala: "[[Sala T-01 - Recepção Blindada, Doca e Eclusa]]"
 
 ## Handout digital para os jogadores (Tela do Computador — Portaria T-01)
 
+![[h_escala.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON INTRANET — REGISTRO DE PONTO CIENTÍFICO (UNIDADE ASTORIA-09 / 1º ANDAR)**
 >
 > | Pesquisador | Setor Alocado | Especialidade | Status Atual |

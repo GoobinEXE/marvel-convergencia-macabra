@@ -20,6 +20,9 @@ classificacao: CONFIDENCIAL — PROPRIEDADE INTELECTUAL (DIRETORIA REGIONAL)
 
 ## Versão resumida (Extrato de patente para impressão / PDF)
 
+![[h_doc-rx-15.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — REGISTRO DE PATENTE E TRANSFERÊNCIA INTERNA**  
 > **Documento:** `DOC-RX-15` (`RX-PAT-E06-0774-NF`) | **Responsável Executivo:** Simon Krieger | **Objeto:** Reator de Alta Densidade *(autor original: **Rick Mason**)*
 >

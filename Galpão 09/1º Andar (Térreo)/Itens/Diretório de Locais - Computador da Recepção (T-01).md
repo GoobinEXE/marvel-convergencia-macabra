@@ -10,6 +10,41 @@ sala: "[[Sala T-01 - Recepção Blindada, Doca e Eclusa]]"
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios|1º Andar]] → [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]] → **Diretório de Locais** | [[Escala de Cientistas do Setor - Computador da Recepção (T-01)|Escala de Cientistas]]
 
+## Versão resumida (handout)
+
+![[h_diretorio.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
+> **INTRANET ROXXON — UNIDADE ASTORIA-09**
+>
+> **DIRETÓRIO DE LOCAIS**
+>
+> **1º andar (térreo)**
+>
+> | Código | Setor | Função |
+> | :--- | :--- | :--- |
+> | **T-01** | Recepção Blindada e Doca | Controle de acesso e triagem de carga. |
+> | **T-02** | Laboratório de Farmacodinâmica | Análises bioquímicas e formulação experimental. |
+> | **T-03** | Laboratório de Bioenergia e Anomalias | Contenção biológica, correlação de campo e bioeletromagnetismo. |
+> | **T-04** | Câmara Criogênica | Armazenamento de amostras forenses a -18 °C. |
+> | **T-05** | Banco de Provas e Telemetria | Testes elétricos e instrumentação. |
+> | **T-06** | Núcleo de Acesso Vertical | Escada e elevador de acesso ao 2º andar. |
+>
+> **2º andar (superior)**
+>
+> | Código | Setor | Função |
+> | :--- | :--- | :--- |
+> | **E-01** | Recepção Executiva | Hall de visitantes corporativos. |
+> | **E-02** | Jurídico, Compliance e Contabilidade | Contratos, auditorias e blindagem regulatória. |
+> | **E-03** | Sala de Reuniões Executiva | Reuniões fechadas da diretoria. |
+> | **E-04** | Arquivo Morto e Auditoria Física | Acesso restrito a credencial Nível 3. |
+> | **E-05** | Central de CFTV e Servidores | Monitoramento de câmeras e controle de portas. |
+> | **E-06** | Diretoria Regional | Gabinete de Simon Krieger, Diretor Regional / VP. |
+>
+> Unidade subordinada diretamente à matriz em Manhattan, sob o CEO Dario Agger.
+
+---
+
 ## Estado na sessão
 - [ ] Acesso ao terminal de **Sandy Vincent** obtido (`Logic TN 12`, `Vigilance TN 12` ou interação social)
 - [ ] Mapa de setores do 1º e do 2º andar consultado

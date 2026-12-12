@@ -22,6 +22,9 @@ classificacao: CONFIDENCIAL — DESPESA CONDICIONAL DE RETENÇÃO
 
 ## Versão resumida (Fatura para impressão / PDF)
 
+![[h_doc-rx-16.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ST. JUDE PRIVATE NEUROLOGICAL CLINIC — NEW YORK, NY**  
 > **Fatura Mensal / Boleto de Liquidação Corporativa:** `#SJN-2026-4049`  
 > **Pagador Autorizado:** Roxxon Energy Corporation *(Centro de Custo: Diretoria Regional — S. Krieger)*  

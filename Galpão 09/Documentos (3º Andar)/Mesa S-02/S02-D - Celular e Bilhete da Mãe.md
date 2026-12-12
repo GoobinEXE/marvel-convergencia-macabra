@@ -40,8 +40,11 @@ formato: mensagens de celular (imagem) e bilhete manuscrito
 
 ## Bilhete da geladeira (letra de Nǎilào)
 
+![[h_bilhete-nailao.png]]
+
 Papel de bloco com um ímã em forma de queijo ainda grudado, gasto de tanto ser dobrado:
 
+> [!abstract]- Texto do resumo (fonte da imagem)
 > *"Amor, traz queijo na volta. O dela, o de casca vermelha, senão ela faz greve.*
 > *E fala pra Brie que, se o barulho da rua incomodar, é só fechar o olho e contar queijo que a mamãe já chega.*
 > *Já tô chegando. — Nǎi"*

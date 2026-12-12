@@ -20,6 +20,9 @@ sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses]]"
 
 ## Handout digital para os jogadores (Tela do Terminal — Parede Oeste da T-04)
 
+![[h_lotes.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON CRIOGENIA — INVENTÁRIO DE AMOSTRAS FORENSES (`SALA T-04 / -18 °C`)**  
 > **Operador Logado:** `M. LIPTON — CURADOR CRIOGÊNICO (TURNO DIURNO)`  
 > **Aviso RH:** *Parcela da Dívida Cibernética #441-B descontada em folha. Manter lacres sem registro policial externo.*

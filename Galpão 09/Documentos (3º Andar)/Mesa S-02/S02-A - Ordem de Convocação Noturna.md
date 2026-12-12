@@ -13,6 +13,11 @@ formato: memorando impresso
 
 ---
 
+## Versão resumida (handout)
+
+![[h_s02a.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — DIRETORIA REGIONAL**  
 > `RX-SEC-25` | **Entrega em mãos. Não registrar em sistema.**  
 > **De:** Simon Krieger  

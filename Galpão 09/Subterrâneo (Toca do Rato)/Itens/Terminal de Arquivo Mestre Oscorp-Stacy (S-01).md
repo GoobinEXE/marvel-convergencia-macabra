@@ -23,6 +23,9 @@ estacao: "[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]"
 
 ## O que aparece no terminal (Estação S-01)
 
+![[h_terminal-s01.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — ARQUIVO MESTRE DO SUBSOLO (`RX-SUB-S01-0001-FULL`)**
 > *Acesso autenticado: `OSCSTC` | Status: `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`*
 >

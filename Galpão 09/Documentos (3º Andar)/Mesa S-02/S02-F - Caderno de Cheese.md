@@ -13,6 +13,34 @@ formato: caderno manuscrito
 
 ---
 
+## Versão resumida (handout)
+
+![[h_s02f.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
+> **CADERNO MANUSCRITO — CHEESE**
+>
+> *"Três anos e meio. Chorou porque o balão estourou. O relógio do micro-ondas atrasou quatro minutos. Só o da cozinha."*
+>
+> **Dia 0.** *"Levei pra clínica parceira porque o convênio cobria. A escolha foi minha. Os sensores eram deles."*
+>
+> **Dia 12.** *"Me deram o rapaz do traje preto. Se eu achar outra fonte, eles não precisam dela."*
+>
+> **Dia 23.** *"Zero por cento. A eletricidade dele vive dentro do corpo, não passa pra rede. Se eu insistir, vão caçar o menino pra abrir e olhar. Parei. Não troco uma criança por outra."*
+>
+> **Dia 27.** *"A chefia pediu comparação de harmônicos com o subsolo. Escrevi como questão 13. Depois mandaram arquivar."*
+>
+> **Dia 30.** *"A T-02 acha que o G-IX é pra minha pesquisa. Eles não sabem quem recebe. Calculei a carga térmica num corpo de vinte quilos e mandei contraindicação. Voltou: prazo contratual mantido."*
+>
+> **Dia 39.** *"Vinte e quatro horas pra recolher ou censurar. Censurei o resto. A 13 ficou. Um dia alguém de fora vai ler."*
+>
+> **Dia 40.** *"O plano é um só. Tirar a Nǎi do alcance deles: ambulância de UTI, leito fora, outro nome. Sem ela na mão, eles não têm nada contra mim. Aí eu desço e busco a minha filha. Falta a ambulância. Falta alguém que acredite."*
+
+---
+
+## Texto integral (consulta do Mestre)
+
+
 ## Antes
 
 > *"Três anos e meio. Chorou porque o balão estourou. O relógio do micro-ondas atrasou quatro minutos. Só o da cozinha."*

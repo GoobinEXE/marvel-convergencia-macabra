@@ -26,6 +26,9 @@ classificacao: ULTRASSECRETO — ARQUIVO INTEGRAL SEM CENSURA (ESTAÇÃO S-01)
 
 ## Versão resumida (Arquivo mestre para impressão / PDF — Sem Censura)
 
+![[h_doc-rx-17.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — ARQUIVO INTEGRAL DE CORRELAÇÃO HISTÓRICA (ALA C-04)**  
 > **Protocolo:** `RX-SUB-S01-0001-FULL` | **Status:** `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`  
 > **Assunto:** Consolidação Nominal: **Norman Osborn**, **Gwendolyne "Gwen" Stacy**, **Gabriel Stacy** e **Sarah Stacy**

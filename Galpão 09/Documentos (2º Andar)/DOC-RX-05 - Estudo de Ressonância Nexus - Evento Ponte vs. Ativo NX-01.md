@@ -23,6 +23,9 @@ classificacao: RESTRITO — CONSELHO EXECUTIVO (NÍVEL ÔMEGA-4)
 
 ## Versão resumida (Extrato executivo para impressão / PDF)
 
+![[h_doc-rx-05.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — DIRETORIA DE PROJETOS ESTRATÉGICOS E ANÁLISE DE ANOMALIAS**  
 > **Documento:** `DOC-RX-05` (`RX-EXEC-E03-0425-NX` — Sumário Executivo, Rev. 3.7) | **Unidade:** Astoria-09, Sala E-03 | **Classificação:** `CONSELHO EXECUTIVO — ÔMEGA-4`
 >

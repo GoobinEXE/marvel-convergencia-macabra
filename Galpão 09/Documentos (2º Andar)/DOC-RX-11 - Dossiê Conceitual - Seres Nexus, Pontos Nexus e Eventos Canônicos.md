@@ -24,6 +24,9 @@ classificacao: RESTRITO — DIRETRIZ EXECUTIVA NEXUS (NÍVEL ÔMEGA-4)
 
 ## Versão resumida (Extrato executivo para impressão / PDF)
 
+![[h_doc-rx-11.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — GABINETE DA PRESIDÊNCIA E DIRETORIA REGIONAL**  
 > **Documento:** `DOC-RX-11` (`RX-DIR-NX-0001-CANON` — Síntese da Diretriz, Rev. 2.4) | **Unidade:** Astoria-09, Sala E-02 | **Classificação:** `RESTRITO — PROJETO FONTE-ZERO`
 >

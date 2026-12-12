@@ -13,6 +13,35 @@ formato: laudo médico
 
 ---
 
+## Versão resumida (handout)
+
+![[h_s02c.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
+> **ST. JUDE PRIVATE NEUROLOGICAL CLINIC — RELATÓRIO MÉDICO DE CIRCULAÇÃO RESTRITA**
+>
+> **Paciente:** Nǎilào Fromage, 33 anos | **Leito:** UTI-404
+> **Médica responsável:** Dra. Helena Okafor, neurointensivista
+>
+> **Admissão.** Segundo o marido, às 19h40 a paciente interrompeu o preparo do jantar com a queixa "é a pior dor de cabeça da minha vida", vomitou e perdeu a consciência na cozinha.
+>
+> **Diagnóstico.** Hemorragia subaracnóidea por aneurisma roto.
+>
+> **Conduta.** Embolização nas primeiras 24 horas. No quinto dia, vasoespasmo com lesão secundária. Coma desde então.
+>
+> **Ocorrência às 21h20.** Com a paciente em exame, os equipamentos da sala de espera e do box falharam por alguns segundos. **A hemorragia começou em casa, cerca de 1h40 antes desse evento. Não há relação causal entre a criança e a lesão.**
+>
+> **Transferência.** Só em ambulância de terapia intensiva, com equipe completa e leito equivalente no destino.
+>
+> **Cobertura.** Sem pagamento autorizado, o regime privado se encerra em 24 horas. A suspensão do suporte avançado leva ao óbito em poucas horas.
+>
+> *Anotação à mão, da médica, na margem: "Senhor Fromage: não posso lhe entregar a cópia que pediu. Recebi ordem. Guarde esta via e não diga que fui eu. — H.O."*
+
+---
+
+## Texto integral (consulta do Mestre)
+
+
 > **ST. JUDE PRIVATE NEUROLOGICAL CLINIC — RELATÓRIO MÉDICO DE CIRCULAÇÃO RESTRITA**  
 > **Paciente:** Nǎilào Fromage, 33 anos | **Leito:** UTI-404  
 > **Médica responsável:** Dra. Helena Okafor, neurointensivista

@@ -23,6 +23,9 @@ classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 
 ## Versão resumida (Memorando jurídico para impressão / PDF)
 
+![[h_doc-rx-06.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — GERÊNCIA DE COMPLIANCE E CONTENCIOSO REGULATÓRIO**  
 > **Documento:** `DOC-RX-06` (`RX-JUR-E02-0424-S` — Síntese Jurídica) | **De:** Sala E-02 | **Para:** Diretoria Regional (Sala E-06) | **Classificação:** `CONFIDENCIAL`
 >

@@ -30,6 +30,9 @@ classificacao: OSCORP — PESSOAL E CONFIDENCIAL (N.O.) / ROXXON — LOTE OSC-ST
 
 ## Versão resumida (para impressão / PDF)
 
+![[h_sub-15.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **OSCORP INDUSTRIES — LABORATÓRIO DE GENÉTICA — ARQUIVO PESSOAL**  
 > **Documento:** `OSC-GEN-NO-PRV-07` | **Destino:** Diretoria (uso exclusivo de N. Osborn) | **Classificação:** `PESSOAL E CONFIDENCIAL`  
 > *Carimbo posterior em vermelho:* `ROXXON — LOTE OSC-STC — RECEBIDO — ESTAÇÃO S1 — NÃO DIGITALIZAR`

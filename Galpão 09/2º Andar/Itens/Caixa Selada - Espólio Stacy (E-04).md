@@ -12,6 +12,22 @@ sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-04 - Arquivo Morto Físico e Auditoria|Sala E-04]] → **Caixa Selada - Espólio Stacy**
 
+## Versão resumida (handout)
+
+![[h_espolio.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
+> **ESPÓLIO STACY — CAIXA SELADA**
+>
+> - Recortes de jornal sobre a morte de Gwen Stacy na ponte.
+> - Cópia de um laudo atmosférico arquivado daquela noite.
+> - Duas fichas fotocopiadas, europeias: registro escolar e registro médico de Gabriel Stacy e de Sarah Stacy.
+> - Bilhete manuscrito de um auditor interno:
+>
+> *"Deixar trancado aqui no físico e apagar do servidor principal. O departamento jurídico não quer o nome Osborn associado às faturas de armamento do 3º andar (subterrâneo)."*
+
+---
+
 ## Estado na sessão
 - [ ] Caixa `DILIGÊNCIA EXTERNA — ESPÓLIO STACY (ENCERRADO)` encontrada (`Vigilance TN 14`)
 - [ ] Fichas europeias de [[Gabriel Stacy (Forma Base)|Gabriel]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]] examinadas

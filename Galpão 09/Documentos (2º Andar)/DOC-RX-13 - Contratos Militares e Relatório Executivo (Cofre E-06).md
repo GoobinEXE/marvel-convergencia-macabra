@@ -24,6 +24,9 @@ classificacao: ULTRASSECRETO — CONSELHO EXECUTIVO E DEFESA PRIVADA
 
 ## Versão resumida (Extrato executivo para impressão / PDF)
 
+![[h_doc-rx-13.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — DIRETORIA REGIONAL NORDESTE (ASTORIA-09)**  
 > **Documento:** `DOC-RX-13` (`RX-DEF-E06-0991-MIL`) | **De:** Simon Krieger | **Para:** Dario Agger (CEO) | **Classificação:** `ULTRASSECRETO — NÃO DIGITALIZAR`
 >

@@ -18,6 +18,9 @@ sala: "[[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]]"
 
 ## Handout digital para os jogadores (Visor do Painel Elétrico — Sala T-06)
 
+![[h_painel-t06.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY — DISTRIBUIÇÃO DE CARGA EM TEMPO REAL (`ASTORIA-09`)**
 >
 > * **Ramal `T-00` (1º Andar — Laboratórios T-01 a T-06):** `11%` da carga ativa *(modo noturno)*

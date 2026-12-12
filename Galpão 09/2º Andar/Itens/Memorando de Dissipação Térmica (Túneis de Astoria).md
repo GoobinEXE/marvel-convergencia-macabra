@@ -10,6 +10,12 @@ sala: "[[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar]]"
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar|Sala E-06]] → **Memorando de Dissipação Térmica**
 
+## Documento deste item
+
+![[h_doc-rx-14.png]]
+
+---
+
 ## Estado na sessão
 - [ ] Documento encontrado sobre a mesa da Diretoria Regional
 - [ ] Lido ou recolhido por [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] / equipe

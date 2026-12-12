@@ -13,6 +13,11 @@ formato: envelope lacrado
 
 ---
 
+## Versão resumida (handout)
+
+![[h_s02h.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > *Brie,*
 >
 > *Quando eu conheci a sua mãe, ela riu por dez minutos. Meu nome é queijo em inglês, o nome dela é queijo em chinês e o meu sobrenome é queijo em francês. Ela disse que casava só pra ver a cara do cartório. Casou. Quando você nasceu, não teve discussão.*

@@ -18,6 +18,9 @@ sala: "[[Sala E-01 - Recepção Executiva e Hall Energia Limpa]]"
 
 ## Handout digital para os jogadores (Tela do Tablet — Bancada E-01)
 
+![[h_tablet-e01.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY — CONTROLE DE VISITANTES ("INICIATIVA ENERGIA LIMPA")**
 >
 > **Últimos Registros Diurnos (Restritos à E-01 e E-03):**

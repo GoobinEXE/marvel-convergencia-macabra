@@ -23,6 +23,9 @@ classificacao: ULTRASSECRETO — ENGENHARIA E TELEMETRIA DIMENSIONAL (ESTAÇÃO 
 
 ## Versão resumida (Telemetria para impressão / PDF — Sem Censura)
 
+![[h_doc-rx-19.png]]
+
+> [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — TELEMETRIA DE CARGA E ESTABILIDADE DIMENSIONAL (ALA C-04)**  
 > **Protocolo:** `RX-SUB-S03-8200-R616` | **Diretoria Responsável:** Simon Krieger → Dario Agger  
 > **Status dos Barramentos:** **`82%` da potência do Galpão 09 concentrada nesta câmara (`Ramal B-00`)**
