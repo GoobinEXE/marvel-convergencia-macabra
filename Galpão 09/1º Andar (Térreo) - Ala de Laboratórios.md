@@ -56,6 +56,12 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 ![[tabuleiro_galpao09_t01.jpg]]
 
+### Checklist rápido da sala (T-01)
+- [ ] **Inimigos e Fichas:** 2× Guardas Táticos da Roxxon em ronda entre T-01, corredor e T-06 ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
+- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (cadeia de custódia ilegal) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (rotas de coleta em NY).
+- [ ] **Itens e Interativos:** Caminhão blindado vazio, eclusa biométrica (`Logic`/`Melee TN 14` ou `Phase Self`), trajes hazmat da Roxxon, balança industrial e carrinhos térmicos.
+- [ ] **O que encontram:** Manifesto de saída da Sede Roxxon, prancheta de triagem (`Vigilance`/`Logic TN 12`) e trilho magnético central (`+1 Pista de Localização`).
+
 > [!quote] Para ler aos jogadores (cruzando o portão interno)
 > "Logo atrás do portão metálico da doca de Astoria, a aparência de galpão comum desaparece em poucos metros. Um piso de epóxi cinza impecável leva até uma parede de aço fosco com leitor biométrico, uma eclusa de descontaminação com jatos de ar seco e armários metálicos cheios de trajes de proteção química com o logotipo da Roxxon Energy. Ao lado da balança industrial, carrinhos vazios de transporte térmico ainda pingam condensação fria sobre o piso."
 
@@ -70,6 +76,12 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 ## Sala T-02 — Laboratório de farmacodinâmica (Estudo da Fórmula Goblin)
 
 ![[tabuleiro_galpao09_t02.jpg]]
+
+### Checklist rápido da sala (T-02)
+- [ ] **Inimigos e Fichas:** Sem guarda fixo interno; sujeita à ronda dos 2× Guardas Táticos no corredor ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático]]).
+- [ ] **Personagens e Referências:** **Norman Osborn** ([[Duende Vermelho (Norman Osborn)|Ficha Rank 5]]), **Roderick Kingsley** e caso censurado `████████ Stacy` ([[Gabriel Stacy (Forma Base)|Forma Base Rank 2]] / [[Kindred (Gabriel e Sarah Stacy)|Kindred]]).
+- [ ] **Itens e Interativos:** Ampolas refrigeradas de **Composto G-IX**, centrífugas, cromatógrafos, tubulação pressurizada leste (`Vigilance TN 12`) e **bomba dosadora** sabotável (`Logic TN 12` → `+1` pulso de `+5 Focus` de [[Brie (Ser Nexus)]] no [[Ato 3 - Colapso Dimensional|Ato 3]]).
+- [ ] **O que encontram:** [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] e [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] (gaveta clínica trancada, `Logic`/`Vigilance TN 12`).
 
 > [!quote] Para ler aos jogadores (entrando na Sala T-02)
 > "O ar desta sala cheira a solvente estéril e cobre ozonizado. Sobre duas bancadas centrais de aço inoxidável, centrífugas silenciosas e cromatógrafos emolduram estantes refrigeradas cheias de ampolas de vidro contendo um líquido verde-esmeralda translúcido. Nos monitores suspensos, modelos tridimensionais de moléculas orgânicas giram ao lado de gráficos cerebrais em vermelho vivo. Um arquivo impresso aberto sobre a mesa traz no topo a marca d'água: 'ANÁLISE COMPARATIVA — FÓRMULA DO DUENDE VERDE / PROIBIÇÃO ESTRITA DE SÍNTESE INTEGRAL'."
@@ -93,6 +105,12 @@ O trabalho real da Roxxon nesta sala consiste em dissecar *por que* a fórmula o
 ## Sala T-03 — Laboratório principal de bioenergia e anomalias (Foco do térreo)
 
 ![[tabuleiro_galpao09_t03.jpg]]
+
+### Checklist rápido da sala (T-03)
+- [ ] **Inimigos e Riscos Ambientais:** Sem guarda fixo; anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano) liberam espasmo Klyntar por 1 rodada (`Agility TN 12` ou `5` de dano) se destruídos.
+- [ ] **Personagens e Referências:** Simbiontes (Venom, Carnificina, Toxina, Antivenom, Fundação Vida, Sleeper), 17 vilões de NY (sem Kindred) e **Vigilante Aracnídeo Secundário** (identidade desconhecida).
+- [ ] **Itens e Interativos:** 4 cilindros de policarbonato (`KLY-V01`, `KLY-C04` e 2 trincados), 3 cápsulas com teias vitrificadas, placa perfurada por bioeletricidade, osciloscópios, câmeras térmicas e cadernos rasurados.
+- [ ] **O que encontram:** [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|DOC-RX-02]] (Estação 3A), [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões|DOC-RX-04]] (Estação 3B) e [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]] (Estação 3C).
 
 Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visualmente em **três estações integradas** que compartilham o mesmo barramento de sensores, servidor local e painel de comparação científica.
 
@@ -145,6 +163,12 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
 
 ![[tabuleiro_galpao09_t04.jpg]]
 
+### Checklist rápido da sala (T-04)
+- [ ] **Inimigos e Riscos Ambientais:** Sem inimigos; tubulação de nitrogênio líquido (`Defesa 10`, `10` de dano ou `Logic TN 12`) cria névoa congelante por 2 rodadas (**Trouble** à distância e `Agility TN 14`).
+- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas materiais de furto forense) e moeda de barganha diante de [[Abigail Brand]].
+- [ ] **Itens e Interativos:** 6 lotes congelados a `-18 °C` (`LOTE-ELC-19`, `LOTE-LIZ-04`, `LOTE-GBL-08`, `LOTE-KLY-11`, `LOTE-ARA-02` e `LOTE-SND-03`) e válvula de nitrogênio líquido.
+- [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia com data, bairro e código de coleta (`Vigilance TN 12`).
+
 > [!quote] Para ler aos jogadores (abrindo a porta térmica)
 > "Uma nuvem baixa de vapor branco escapa pelo batente assim que a trava pneumática cede. A temperatura cai para dezoito graus negativos. Duas fileiras de gaveteiros metálicos numerados se estendem sob luz azulada fria, cada etiqueta identificando a data, o bairro de Nova York e o código do incidente em que a amostra foi recolhida clandestinamente."
 
@@ -166,6 +190,12 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
 
 ![[tabuleiro_galpao09_t05.jpg]]
 
+### Checklist rápido da sala (T-05)
+- [ ] **Inimigos e Fichas:** Sem inimigos fixos; câmara revestida em malha de cobre e placas acústicas.
+- [ ] **Personagens e Referências:** Simulações contra gel sintético Klyntar úteis para anular a regeneração do [[Duende Vermelho (Norman Osborn)|Duende Vermelho (Ficha Rank 5)]].
+- [ ] **Itens e Interativos:** **Capacitor Sônico-Elétrico Portátil** (`Logic TN 14`, granada única, alcance `5`, raio `2`, `15` de dano e interrompe regeneração por 1 rodada), banco de capacitores `400 kV` (`Logic TN 14` → desliga câmeras do térreo por 10 min) e manequins balísticos.
+- [ ] **O que encontram:** Registros de oscilografia comprovando o fracasso dos pulsos artificiais frente ao Vigilante Secundário.
+
 > [!quote] Para ler aos jogadores (inspecionando a Sala T-05)
 > "As paredes internas desta câmara são revestidas por malha grossa de cobre e placas acústicas escurecidas por fuligem. No centro do piso isolado por borracha industrial, dois manequins balísticos vestidos com coletes táticos da Roxxon apresentam marcas de queimadura em estrela no peito. Ao lado, um banco de capacitores de quatrocentos quilovolts permanece ligado em modo de espera, com cabos grossos conectados a um bloco derretido de gel sintético usado para simular biomassa Klyntar."
 
@@ -181,6 +211,12 @@ Nesta câmara de testes fechada, engenheiros da Roxxon tentaram reproduzir artif
 ## Sala T-06 — Núcleo de acesso vertical, sub-servidores e manutenção
 
 ![[tabuleiro_galpao09_t06.jpg]]
+
+### Checklist rápido da sala (T-06)
+- [ ] **Inimigos e Fichas:** Ponto final da ronda dos 2× Guardas Táticos do térreo ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
+- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (**Edge** nas presilhas frouxas do shaft) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (leitura dos disjuntores).
+- [ ] **Itens e Interativos:** **Escada A** (`Logic TN 14`, crachá ou `Phase Self`), **Elevador de Carga Sul** (`Logic TN 16`) e **Shaft de Dutos e Barramentos** (`Agility TN 12`).
+- [ ] **O que encontram:** Painel de telemetria (`Logic`/`Vigilance TN 12`) indicando `18%` de consumo no térreo e **`82%` subindo ao 2º e 3º andares**.
 
 > [!quote] Para ler aos jogadores (chegando aos fundos do térreo)
 > "O corredor dos laboratórios termina em um saguão estreito de concreto bruto com três saídas verticais bem definidas: uma porta de aço cinza marcada como 'ESCADA A — NÍVEL 2+', as portas duplas amarelas de um elevador de carga industrial e uma grade alta de manutenção por onde passam dutos largos de ventilação e três barramentos elétricos espessos que vibram com carga pesada subindo para os andares superiores."

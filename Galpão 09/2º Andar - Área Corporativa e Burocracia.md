@@ -55,6 +55,12 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 ## Sala E-01 — Recepção executiva e hall "Energia Limpa"
 
+### Checklist rápido da sala (E-01)
+- [ ] **Inimigos e Fichas:** Sem guarda presencial; monitorada pelas câmeras da Sala E-05 ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha: Operador Técnico, Rank 1]]).
+- [ ] **Personagens e Referências:** Visitantes diurnos (auditores, fundos e advogados) restritos à recepção.
+- [ ] **Itens e Interativos:** Catracas biométricas de vidro (`Logic`/`Agility TN 12` ou passagem pelo forro acústico), tablet de registro e folhetos *"Energia Limpa"*.
+- [ ] **O que encontram:** Circular interna restringindo **Sala E-04** e **3º Andar** a portadores de **liberação Nível 3** (`Logic`/`Vigilance TN 12`).
+
 > [!quote] Para ler aos jogadores (saindo da escada ou do elevador no 2º andar)
 > "Ao cruzar a porta blindada do segundo andar, o cheiro químico dos laboratórios some de vez. Vocês pisam em um carpete azul-escuro impecável diante de um painel iluminado com o logotipo prateado da Roxxon Energy e a frase: 'ENERGIA LIMPA PARA A NOVA YORK DO AMANHÃ'. Há poltronas de couro cinza, uma bancada de recepção de mármore sintético, catracas de vidro temperado e folhetos institucionais empilhados em ordem milimétrica. Nenhuma janela dá para a rua; todo o perímetro continua lacrado por concreto e aço por trás do acabamento de escritório."
 
@@ -66,6 +72,12 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 ---
 
 ## Sala E-02 — Departamento jurídico, compliance e contabilidade
+
+### Checklist rápido da sala (E-02)
+- [ ] **Inimigos e Fichas:** 12 baias vazias na madrugada (sob CFTV da Sala E-05).
+- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (licenças fraudulentas), [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (empresas de fachada na Costa Leste) e primeira menção burocrática sutil a [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
+- [ ] **Itens e Interativos:** Arquivos metálicos trancados, fragmentadoras, impressoras laser e pastas de contratos municipais.
+- [ ] **O que encontram:** [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]] (`Logic`/`Vigilance TN 14`) e planilhas contábeis do `PROJETO FONTE-ZERO`.
 
 > [!quote] Para ler aos jogadores (entrando na ala burocrática)
 > "Uma fileira de doze baias silenciosas ocupa este bloco, cercada por arquivos metálicos trancados, duas fragmentadoras de papel cheias até a metade e impressoras laser em modo de espera. As mesas acumulam pastas cinzentas de contratos municipais, pareceres ambientais, notas fiscais de empresas de logística e relatórios de conformidade fiscal. Tudo aqui parece tedioso demais para um galpão cercado por seguranças armados — até vocês repararem nos carimbos vermelhos de sigilo federal escondidos sob as capas comuns."
@@ -81,6 +93,12 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 ---
 
 ## Sala E-03 — Sala de reuniões executiva e arquivo estratégico Nexus
+
+### Checklist rápido da sala (E-03)
+- [ ] **Inimigos e Fichas:** Sala vazia durante a madrugada.
+- [ ] **Personagens e Referências:** **Gwendolyne Stacy** (Ponto Nexus), **`Ativo NX-01`** ([[Brie (Ser Nexus)]] sob sigilo) e nota administrativa sobre [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
+- [ ] **Itens e Interativos:** Tela panorâmica com curvas espectrais sobrepostas, console da mesa executiva (`Logic TN 14`) e pasta preta encadernada.
+- [ ] **O que encontram:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] (`98,4%` de equivalência espectral) e `+1 Pista de Localização` apontando contenção acima do 2º andar.
 
 > [!quote] Para ler aos jogadores (inspecionando a sala de reuniões)
 > "Atrás de paredes de vidro fumê, uma mesa longa de reuniões para catorze executivos domina o centro da sala. Na parede principal, uma tela panorâmica permanece ligada em modo de proteção de dados exibindo dois gráficos de ondas energéticas sobrepostos quase em perfeição: um pico agudo e isolado com data antiga sobre o mapa de uma ponte de Nova York, e uma curva contínua pulsando em azul sob o código 'ATIVO NX-01'. Sobre a mesa, uma pasta preta encadernada traz o título impresso em letras secas: 'ESTUDO COMPARATIVO DE RESSONÂNCIA NEXUS — EVENTO PONTE vs. ATIVO NX-01'."
@@ -102,6 +120,12 @@ Esta sala guarda a justificativa científica e executiva de toda a operação se
 
 ## Sala E-04 — Arquivo morto físico e auditoria
 
+### Checklist rápido da sala (E-04)
+- [ ] **Inimigos e Fichas:** Sem vigia interno; porta restrita a Nível 3, invasão ou fase.
+- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (**Edge** nas plantas estruturais), [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas físicas de propina) e fichas antigas de [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
+- [ ] **Itens e Interativos:** Estantes deslizantes, tubos com plantas arquitetônicas, microfilmes e caixa física `DILIGÊNCIA EXTERNA — ESPÓLIO STACY (ENCERRADO)`.
+- [ ] **O que encontram:** Plantas reais dos 3 andares (`+1 Pista de Localização`), recortes da ponte de Gwen Stacy, bilhete manuscrito sobre faturas do 3º andar e envelopes de propina municipal.
+
 > [!quote] Para ler aos jogadores (abrindo o arquivo de papel)
 > "Ao contrário do restante do andar, esta sala estreita não tem telas nem vidro decorativo. Estantes deslizantes de aço cinza vão do piso ao teto, carregadas com centenas de caixas-arquivo numeradas, plantas arquitetônicas enroladas em tubos plásticos e microfilmes. Um cheiro forte de papel guardado e poeira de toner toma o ambiente."
 
@@ -114,6 +138,12 @@ Esta sala guarda a justificativa científica e executiva de toda a operação se
 ---
 
 ## Sala E-05 — Central de CFTV, servidores corporativos e controle
+
+### Checklist rápido da sala (E-05)
+- [ ] **Inimigos e Fichas:** **1× Operador Técnico da Roxxon** de plantão na cabine (`Health 30`, `Vigilance Defense 12`; [[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha: Operador Técnico, Rank 1]]).
+- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (**Edge** nos servidores) e clipe externo da silhueta no telhado confirmando o alerta de [[Abigail Brand]] sobre [[Kindred (Gabriel e Sarah Stacy)|Kindred]].
+- [ ] **Itens e Interativos:** 12 monitores de CFTV, 3 racks de servidores (`Logic`/`Ego TN 14`), painel mestre de travas/alarme e **comando remoto para desativar `1/3` selos**.
+- [ ] **O que encontram:** **Manual dos 3 selos** (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]]), arquivos do arsenal militar e clipe de 3 segundos no telhado (`Vigilance TN 14`).
 
 > [!quote] Para ler aos jogadores (observando a cabine de controle)
 > "Uma parede inteira de vidro reforçado revela uma ilha semicircular com doze monitores de vigilância, três racks de servidores piscando em verde e um painel mestre de travas magnéticas. Sentado na cadeira giratória com um fone de ouvido em uma das orelhas, um operador da Roxxon revisa planilhas de consumo elétrico enquanto bebe café frio de um copo descartável."
@@ -130,6 +160,12 @@ Esta sala guarda a justificativa científica e executiva de toda a operação se
 ---
 
 ## Sala E-06 — Diretoria regional e acesso ao 3º andar
+
+### Checklist rápido da sala (E-06)
+- [ ] **Inimigos e Fichas:** Escritório vazio; porta lateral bloqueada por leitor biométrico Nível 3.
+- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (memorando descartando o risco aos jovens nos túneis de metrô sob Astoria).
+- [ ] **Itens e Interativos:** Cofre executivo atrás do quadro (`Logic`/`Agility TN 14`) com **Cartão de Acesso Nível 3**, porta para Escada A / Elevador Sul e acesso pelos dutos no teto (`Agility TN 12`).
+- [ ] **O que encontram:** Pasta selada com contratos militares do conselho e parecer técnico de dissipação térmica nos túneis subterrâneos.
 
 > [!quote] Para ler aos jogadores (entrando na sala da diretoria)
 > "O escritório de canto é maior que todas as baias juntas. Uma mesa pesada de madeira escura ocupa o centro diante de uma estante de prêmios corporativos, um aparador de bebidas intacto e um cofre embutido atrás de um quadro geométrico. À esquerda da mesa, uma porta blindada discreta sem placa numérica possui leitor biométrico vermelho com a inscrição iluminada: 'NÍVEL 3 — ACESSO RESTRITO'."
