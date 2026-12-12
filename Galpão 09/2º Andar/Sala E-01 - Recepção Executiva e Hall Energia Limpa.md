@@ -13,11 +13,11 @@ proxima_sala: "[[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade]
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → **Sala E-01** → [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade|Próxima: Sala E-02]]
 
 ## Checklist rápido da sala (E-01)
-- [ ] **Inimigos e Fichas:** Sem guarda presencial; monitorada pelas câmeras da [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]] ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha: Operador Técnico, Rank 1]]).
-- [ ] **Personagens e Referências:** **Sandi Brandenburg** (secretária executiva diurna, ausente à noite — treinamento militar/defesa pessoal); visitantes diurnos restritos à recepção e à sala de apresentações.
+- [x] **Inimigos e Fichas:** Sem guarda presencial; monitorada pelas câmeras da [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]] ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha: Operador Técnico, Rank 1]]).
+- [x] **Personagens e Referências:** **Sandi Brandenburg** (secretária executiva diurna, ausente à noite — treinamento militar/defesa pessoal); visitantes diurnos restritos à recepção e à sala de apresentações.
 - [ ] **Módulos de Itens na Sala:**
-  - [ ] [[Claraboias e Entrada pelo Telhado (E-01)]] *(única brecha na blindagem de chumbo do telhado; acesso exclusivo à E-01)*
-  - [ ] [[Mesa e Agenda de Sandi Brandenburg (E-01)]] *(nomes da chefia, agenda com Norman Osborn e dica tática de CFTV / Cartão Nível 3 na E-06)*
+  - [x] [[Claraboias e Entrada pelo Telhado (E-01)]] *(única brecha na blindagem de chumbo do telhado; acesso exclusivo à E-01)*
+  - [x] [[Mesa e Agenda de Sandi Brandenburg (E-01)]] *(nomes da chefia, agenda com Norman Osborn e dica tática de CFTV / Cartão Nível 3 na E-06)*
   - [ ] [[Tablet de Registro e Circular Nível 3 (E-01)]]
 - [ ] **O que encontram:** Circular interna restringindo a [[Sala E-04 - Arquivo Morto Físico e Auditoria|Sala E-04]] e o **3º Andar (Subterrâneo)** a portadores de **liberação Nível 3** (`Logic`/`Vigilance TN 12`).
 
