@@ -13,7 +13,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-3
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3A — Módulo de extração bioenergética Klyntar (Simbiontes)|Sala T-03, Estação 3A]] → **DOC-RX-02** → [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões|Próximo: DOC-RX-04]] *(impacto contra o Duende Vermelho em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
 
-**Documento Interno:** `RX-BIO-NY-0512-K`  
+**Documento Interno:** `RX-BIO-T03A-0421-K`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-03, Estação 3A)  
 **Natureza do Estudo:** Viabilidade de geração elétrica contínua a partir de biomassa alienígena Klyntar sob contenção acústico-térmica  
 **Revisão:** 6.0 | **Status:** Suspenso para escala industrial (Rendimento instável — Retido em bancada)
@@ -23,7 +23,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-3
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
-> **Documento:** `DOC-RX-02` (`RX-BIO-NY-0512-K` — Extrato Técnico, Rev. 6.0) | **Unidade:** Astoria-09, Sala T-03 (Estação 3A) | **Classificação:** `RESTRITO — ÔMEGA-3`
+> **Documento:** `DOC-RX-02` (`RX-BIO-T03A-0421-K` — Extrato Técnico, Rev. 6.0) | **Unidade:** Astoria-09, Sala T-03 (Estação 3A) | **Classificação:** `RESTRITO — ÔMEGA-3`
 >
 > **AVALIAÇÃO DE EXTRAÇÃO BIOENERGÉTICA EM BIOMASSA KLYNTAR (SIMBIONTES)**
 >
@@ -39,7 +39,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-3
 >
 > **3. Parecer de suspensão (`Balanço Líquido: -31%`):** Sem sistema nervoso de hospedeiro vivo, os anéis ultrassônicos consomem mais potência do que a biomassa fornece. Observa-se ainda que descargas industriais de `400 kV` causaram retração mínima em `KLY-V01`, enquanto a emissão bioelétrica do **Vigilante Aracnídeo Secundário** (`DOC-RX-03`) desestabiliza tecido Klyntar com eficiência `4x` a `7x` superior. Recomenda-se manter os Cilindros 01 e 02 em observação passiva enquanto a diretoria opera a fonte alternativa no 3º andar subterrâneo.
 >
-> `CIRCULAÇÃO INTERNA RESTRITA — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-09`
+> `CIRCULAÇÃO INTERNA RESTRITA — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-11`
 
 ---
 

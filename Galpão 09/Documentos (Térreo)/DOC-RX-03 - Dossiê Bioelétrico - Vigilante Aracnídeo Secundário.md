@@ -10,7 +10,7 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3C — Bancada de prioridade alfa (Foco do laboratório: Vigilante Aracnídeo Secundário)|Sala T-03, Estação 3C]] → **DOC-RX-03** → [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|Próximo (2º Andar): DOC-RX-06]]
 
-**Documento Interno:** `RX-BIO-NY-0701-ARAC02`  
+**Documento Interno:** `RX-BIO-T03C-0423-ARAC02`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-03, Estação 3C)  
 **Pesquisador Responsável:** Cheese  
 **Designação do Alvo:** `Sujeito ARAC-02` (*Vigilante Aracnídeo Secundário — variante de traje preto com malha vermelha, distinto do Vigilante Aracnídeo Primário de traje vermelho e azul*)  
@@ -23,7 +23,7 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
-> **Documento:** `DOC-RX-03` (`RX-BIO-NY-0701-ARAC02` — Extrato Técnico, Rev. 9.4) | **Unidade:** Astoria-09, Sala T-03 (Estação 3C) | **Classificação:** `PRIORIDADE ALFA — ÔMEGA-4`  
+> **Documento:** `DOC-RX-03` (`RX-BIO-T03C-0423-ARAC02` — Extrato Técnico, Rev. 9.4) | **Unidade:** Astoria-09, Sala T-03 (Estação 3C) | **Classificação:** `PRIORIDADE ALFA — ÔMEGA-4`  
 > **Pesquisador Responsável:** Cheese | **Alvo:** `Sujeito ARAC-02` (*Vigilante Aracnídeo Secundário — traje preto com malha vermelha*) | **Identidade Civil:** `DESCONHECIDA`
 >
 > **DOSSIÊ DE ANOMALIA BIOELÉTRICA — SÍNTESE DE IMPASSE (`0%` RESOLUÇÃO MECANÍSTICA)**
@@ -41,7 +41,7 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 >
 > **3. Diretriz operacional vigente:** Patrulhas padrão com armamento de pulso estão proibidas de engajar o alvo devido ao risco documentado de absorção e reversão de carga. Sem biópsia celular viável, a diretoria autorizou o redirecionamento de **`82%` da potência elétrica do Galpão 09** para a operação prioritária no 3º andar subterrâneo.
 >
-> `PRIORIDADE ALFA | CIRCULAÇÃO RESTRITA | UNIDADE ASTORIA-09 | PROTOCOLO RX-SEC-09`
+> `PRIORIDADE ALFA | CIRCULAÇÃO RESTRITA | UNIDADE ASTORIA-09 | PROTOCOLO RX-SEC-13`
 
 ---
 

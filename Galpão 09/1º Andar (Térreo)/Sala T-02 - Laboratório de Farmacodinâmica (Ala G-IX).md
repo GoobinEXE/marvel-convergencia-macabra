@@ -16,8 +16,10 @@ proxima_sala: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
 
 ## Checklist rápido da sala (T-02)
 - [ ] **Inimigos e Fichas:** Sala vazia à noite (setor diurno do **Dr. Karl Malus**; os 2× Guardas Táticos ficam estáticos na porta da [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]]).
-- [ ] **Personagens e Referências:** **Norman Osborn** ([[Duende Vermelho (Norman Osborn)|Ficha Rank 5]]), **Roderick Kingsley** e prontuário censurado de **`Gabriel ████████`** e **`Sarah ████████`** *(sobrenomes tarjados até o 3º andar subterrâneo; sem menção a Duende Cinza)*.
-- [ ] **Módulo de Item na Sala:** [[Bomba Dosadora e Ampolas (Composto G-IX)]].
+- [ ] **Personagens e Referências:** **Norman Osborn** ([[Duende Vermelho (Norman Osborn)|Ficha Rank 5]]), **Roderick Kingsley** e prontuário censurado de **`████████ Stacy`** (nome próprio tarjado; sem menção a Duende Cinza).
+- [ ] **Módulos de Itens na Sala:**
+  - [ ] [[Bomba Dosadora e Ampolas (Composto G-IX)]]
+  - [ ] [[Granada Química de Composto G-IX (T-02)]] *(1× unidade única — dispositivo de teste pressurizado pronto para arremesso)*
 - [ ] **Handouts na Sala:**
   - [ ] [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] (sobre a bancada)
   - [ ] [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] (gaveta clínica trancada, `Logic`/`Vigilance TN 14`)
@@ -38,7 +40,8 @@ O trabalho real da Roxxon nesta sala consiste em dissecar *por que* a fórmula o
 * **Inspeção das bancadas e ampolas ([[Bomba Dosadora e Ampolas (Composto G-IX)]]):** `Logic` ou `Vigilance TN 14`, com **Edge** para `Scientific Expertise` ou `First Aid`. Confirma que as ampolas verdes não possuem os agentes mutagênicos completos da fórmula do Duende Verde, mas mantêm o núcleo estimulante adrenérgico que provoca taquicardia intensa, hipervigilância e descarga metabólica em cobaias vivas.
 * **Tubulação pressurizada na parede (`Vigilance TN 12`):** Três linhas finas de aço revestido saem de uma bomba dosadora acoplada às ampolas de **Composto G-IX** e descem por um duto blindado sob o piso, seguindo na direção da [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] rumo ao [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] (`+1 Pista de Localização`).
 * **Interação tática (Sabotagem da bomba dosadora — `Logic TN 14`):** Os jogadores podem drenar o reservatório ou injetar solução salina neutra no circuito dosador, reduzindo o estresse químico enviado ao nível subterrâneo sem disparar o alarme geral do prédio. Garante **`+1` pulso extra de `+5 Focus`** de [[Brie (Ser Nexus)]] no [[Ato 3 - Colapso Dimensional|Ato 3]]. Em caso de falha, um vazamento de vapor de `Composto G-IX` atinge quem está junto à bomba (`Resilience TN 14` ou sofre **`5` de dano de `Focus`** por taquicardia/estresse adrenérgico).
-* **Gaveta clínica trancada / arquivo anexo (`Logic` ou `Vigilance TN 14`):** Ao lado do dossiê principal da fórmula, há o relatório clínico [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] com o **sobrenome tarjado em preto** (**`Gabriel ████████`** e menção à irmã gêmea **`Sarah ████████`**). O texto relata a tentativa desesperada de `Gabriel` de conter a degeneração celular acelerada com a fórmula de Norman Osborn e o surto psiquiátrico posterior — **sem nenhuma menção a "Duende Cinza" nem ao sobrenome `Stacy`** (que só é descensurado no 3º andar subterrâneo).
+* **Dispositivo de teste pressurizado ([[Granada Química de Composto G-IX (T-02)]]):** Sobre o suporte de ensaios da bancada há uma única bombinha montada a partir de uma ampola de `Composto G-IX` com válvula de ruptura rápida (**`1×` granada química de uso único**, raio `1` espaço, `Resilience TN 14` ou `10` de dano de `Focus` e **Trouble** em `Logic`/`Vigilance` por 1 rodada; metade no sucesso).
+* **Gaveta clínica trancada / arquivo anexo (`Logic` ou `Vigilance TN 14`):** Ao lado do dossiê principal da fórmula, há o relatório clínico [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] com o **nome próprio tarjado em preto** (**`████████ Stacy`** e menção à irmã gêmea **`████████ Stacy`**). O texto relata a tentativa desesperada de `Stacy` de conter a degeneração celular acelerada com a fórmula de Norman Osborn e o surto psiquiátrico posterior (sem menção a "Duende Cinza").
 * **Handouts completos disponíveis na sala:** [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin]] e [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy]].
 
 ---

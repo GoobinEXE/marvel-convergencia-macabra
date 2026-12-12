@@ -111,7 +111,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 #### [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]] ([[tabuleiro_galpao09_t02.jpg|Tabuleiro]])
 - [ ] **Inimigos e Fichas:** Sem guarda fixo interno; sujeita à ronda dos 2× Guardas Táticos no corredor ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático]]).
 - [ ] **Personagens e Referências:** **Norman Osborn** ([[Duende Vermelho (Norman Osborn)|Ficha Rank 5]]), **Roderick Kingsley** e caso censurado `████████ Stacy` ([[Gabriel Stacy (Forma Base)|Forma Base Rank 2]] / [[Kindred (Gabriel e Sarah Stacy)|Kindred]]).
-- [ ] **Módulo de Item:** [[Bomba Dosadora e Ampolas (Composto G-IX)]] (`Logic TN 12` → `+1` pulso de `+5 Focus` de [[Brie (Ser Nexus)]] no [[Ato 3 - Colapso Dimensional|Ato 3]]).
+- [ ] **Módulos de Itens:** [[Bomba Dosadora e Ampolas (Composto G-IX)]] (`Logic TN 14` → `+1` pulso de `+5 Focus` de [[Brie (Ser Nexus)]] no [[Ato 3 - Colapso Dimensional|Ato 3]]) | [[Granada Química de Composto G-IX (T-02)]] (`1×` granada única).
 - [ ] **Handouts:** [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] e [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] (gaveta clínica trancada, `Logic`/`Vigilance TN 12`).
 
 #### [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]] ([[tabuleiro_galpao09_t03.jpg|Tabuleiro]])

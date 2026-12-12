@@ -14,7 +14,7 @@ classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade|Sala E-02 (2º Andar)]] → **DOC-RX-06** → [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|Próximo: DOC-RX-05]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
 
-**Protocolo Jurídico:** `JUR-RX-NY-2026-114`  
+**Protocolo Jurídico:** `RX-JUR-E02-0424-S`  
 **De:** Gerência de Conformidade Regulatória e Risco Corporativo (Sala E-02, Unidade Astoria-09)  
 **Para:** Diretoria Regional de Operações (Sala E-06)  
 **Assunto:** Blindagem contratual da reforma em Astoria, prestação de contas "Energia Limpa" e encerramento de diligência documental sobre passivos de terceiros (`Lote Oscorp / Espólio Stacy`)
@@ -24,7 +24,7 @@ classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 ## Versão resumida (Memorando jurídico para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — GERÊNCIA DE COMPLIANCE E CONTENCIOSO REGULATÓRIO**  
-> **Documento:** `DOC-RX-06` (`JUR-RX-NY-2026-114` — Síntese Jurídica) | **De:** Sala E-02 | **Para:** Diretoria Regional (Sala E-06) | **Classificação:** `CONFIDENCIAL`
+> **Documento:** `DOC-RX-06` (`RX-JUR-E02-0424-S` — Síntese Jurídica) | **De:** Sala E-02 | **Para:** Diretoria Regional (Sala E-06) | **Classificação:** `CONFIDENCIAL`
 >
 > **ASSUNTO: COBERTURA REGULATÓRIA "ENERGIA LIMPA" E ENCERRAMENTO DE DILIGÊNCIA (`OSCORP / ESPÓLIO STACY`)**
 >
@@ -40,6 +40,8 @@ classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 > **3. Parecer conclusivo:** Os registros de **Gabriel Stacy** e **Sarah Stacy** pertencem a passivos extintos da esfera Oscorp/Osborn e não geram reivindicação patrimonial contra a Roxxon. Para proteger os contratos militares vinculados ao **`Ativo NX-01`**, determina-se **não reabrir consultas sobre o sobrenome Stacy**, evitar qualquer cruzamento com litígios de **Norman Osborn** e manter todos os anexos selados na **Sala E-04** durante a selagem definitiva do 3º andar subterrâneo.
 >
 > *Assinado eletronicamente:* **H. Vance, Esq.** — *Gerência Sênior de Compliance, Divisão Nordeste (Roxxon Energy Corp.)*
+>
+> `CONFIDENCIAL | COMPLIANCE E CONTENCIOSO | UNIDADE ASTORIA-09 | PROTOCOLO RX-SEC-14`
 
 ---
 

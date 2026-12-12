@@ -10,7 +10,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3B — Painel de correlação e situações de vilões|Sala T-03, Estação 3B]] → **DOC-RX-04** → [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|Próximo: DOC-RX-03]]
 
-**Documento Interno:** `RX-BIO-NY-0608-M`  
+**Documento Interno:** `RX-BIO-T03B-0422-M`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Inteligência Técnica e Pesquisa Bioenergética (Unidade Astoria-09, Sala T-03, Estação 3B)  
 **Finalidade:** Banco comparativo de ocorrências, anomalias fisiológicas e tecnologia envolvendo vilões e heróis em Nova York para balizar os projetos energéticos do térreo  
 **Revisão:** 5.1 | **Status:** Base ativa de consulta laboratorial
@@ -20,7 +20,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE INTELIGÊNCIA TÉCNICA E BIOENERGIA**  
-> **Documento:** `DOC-RX-04` (`RX-BIO-NY-0608-M` — Extrato de Triagem, Rev. 5.1) | **Unidade:** Astoria-09, Sala T-03 (Estação 3B) | **Classificação:** `RESTRITO — ÔMEGA-2`
+> **Documento:** `DOC-RX-04` (`RX-BIO-T03B-0422-M` — Extrato de Triagem, Rev. 5.1) | **Unidade:** Astoria-09, Sala T-03 (Estação 3B) | **Classificação:** `RESTRITO — ÔMEGA-2`
 >
 > **CONSOLIDAÇÃO DE TRIAGEM NEGATIVA: 19 INDIVÍDUOS METAHUMANOS (NOVA YORK)**
 >
@@ -37,7 +37,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 >
 > **3. Memorando de encerramento do trimestre (Gerência da Unidade Astoria-09):** Ficam encerradas solicitações de verba para compostos ou engenharia reversa de terceiros no térreo: *"Os dezenove perfis catalogados cumpriram o papel de triagem negativa. Mantenham a bancada de `ARAC-02` ativa por amostra biológica e os cilindros Klyntar sob `6,5 kHz`; a solução energética definitiva já está em operação no 3º andar subterrâneo."*
 >
-> `CIRCULAÇÃO INTERNA RESTRITA — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-09`
+> `CIRCULAÇÃO INTERNA RESTRITA — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-12`
 
 ---
 

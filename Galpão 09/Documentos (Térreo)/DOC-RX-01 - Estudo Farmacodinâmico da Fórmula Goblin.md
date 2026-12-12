@@ -13,7 +13,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02 (1º Andar)]] → **DOC-RX-01** → [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|Próximo: DOC-RX-01B]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
 
-**Documento Interno:** `RX-BIO-NY-0419-G`  
+**Documento Interno:** `RX-BIO-T02-0419-G`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-02)  
 **Natureza do Estudo:** Análise espectroscópica, toxicologia neuroquímica e isolamento de vias adrenérgicas (Protocolo Analítico — Proibição Formal de Replicação Integral)  
 **Revisão:** 4.2 | **Status:** Em andamento (Fase de Modulação Sub-Limiar `G-IX`)
@@ -23,7 +23,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
-> **Documento:** `DOC-RX-01` (`RX-BIO-NY-0419-G` — Extrato Técnico, Rev. 4.2) | **Unidade:** Astoria-09, Sala T-02 | **Classificação:** `RESTRITO — ÔMEGA-2`
+> **Documento:** `DOC-RX-01` (`RX-BIO-T02-0419-G` — Extrato Técnico, Rev. 4.2) | **Unidade:** Astoria-09, Sala T-02 | **Classificação:** `RESTRITO — ÔMEGA-2`
 >
 > **ESTUDO FARMACODINÂMICO COMPARATIVO: FÓRMULA GOBLIN E DERIVADO `G-IX`**
 >

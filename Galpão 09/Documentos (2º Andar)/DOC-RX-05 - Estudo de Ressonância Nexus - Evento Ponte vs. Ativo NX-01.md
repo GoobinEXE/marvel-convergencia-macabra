@@ -14,7 +14,7 @@ classificacao: RESTRITO — CONSELHO EXECUTIVO (NÍVEL ÔMEGA-4)
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus|Sala E-03 (2º Andar)]] → **DOC-RX-05** → [[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — A Descida e Invasão do 3º Andar Subterrâneo (Ala C-04)|3º Andar Subterrâneo (Ato 1)]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]] / [[Ato 3 - Colapso Dimensional|Ato 3]]
 
-**Documento Interno:** `RX-EXEC-NY-0904-NX`  
+**Documento Interno:** `RX-EXEC-E03-0425-NX`  
 **Unidade Emissora:** Roxxon Energy Corporation — Diretoria de Projetos Estratégicos e Análise de Anomalias (Unidade Astoria-09, Sala E-03)  
 **Destinatário:** Comitê Executivo de Energia e Contratos de Defesa (Sede Manhattan)  
 **Revisão:** 3.7 | **Status:** Validado pelo Conselho — Base Técnica da Operação Superior
@@ -24,7 +24,7 @@ classificacao: RESTRITO — CONSELHO EXECUTIVO (NÍVEL ÔMEGA-4)
 ## Versão resumida (Extrato executivo para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — DIRETORIA DE PROJETOS ESTRATÉGICOS E ANÁLISE DE ANOMALIAS**  
-> **Documento:** `DOC-RX-05` (`RX-EXEC-NY-0904-NX` — Sumário Executivo, Rev. 3.7) | **Unidade:** Astoria-09, Sala E-03 | **Classificação:** `CONSELHO EXECUTIVO — ÔMEGA-4`
+> **Documento:** `DOC-RX-05` (`RX-EXEC-E03-0425-NX` — Sumário Executivo, Rev. 3.7) | **Unidade:** Astoria-09, Sala E-03 | **Classificação:** `CONSELHO EXECUTIVO — ÔMEGA-4`
 >
 > **ESTUDO COMPARATIVO DE RESSONÂNCIA NEXUS: EVENTO PONTE vs. `ATIVO NX-01`**
 >
@@ -40,7 +40,7 @@ classificacao: RESTRITO — CONSELHO EXECUTIVO (NÍVEL ÔMEGA-4)
 >
 > **3. Deliberação do Conselho e conformidade:** Aprovada a realocação definitiva de **`82%` da potência elétrica do Galpão 09** e da linha pressurizada `G-IX` para o **`Ativo NX-01`** no **3º Andar (Subterrâneo)**. Após a transferência noturna da Sede em Manhattan pelo East River para o perímetro blindado de Astoria-09 e a descida pela câmara criogênica até o grande galpão subterrâneo, determina-se concluir os **três selos de contenção** e acionar a selagem definitiva ainda nesta madrugada, antes que **sensores orbitais externos** consigam triangular o desvio harmônico residual deixado na travessia sobre o Queens (sob cobertura *"Energia Limpa"*). Tendo o Conselho tomado ciência de registros técnicos fora das Salas E-03 e E-06 com menções indevidas a assinaturas de Classe Nexus e ao projeto subterrâneo, determina-se o recolhimento e entrega imediata dessa documentação à Diretoria Regional (Sala E-06) — ou sua censura integral — em até `24 horas`; a omissão na entrega ou na censura implicará penalidades contratuais, disciplinares e suspensão imediata de convênios e benefícios corporativos vinculados ao responsável. *Nota administrativa (`DOC-RX-06`):* registros civis inativos de **Gabriel Stacy** e **Sarah Stacy** (antigo sigilo Oscorp) foram excluídos da modelagem energética.
 >
-> `ACESSO RESTRITO AO CONSELHO EXECUTIVO — PROIBIDA REPRODUÇÃO EXTERNA — RX-SEC-09`
+> `ACESSO RESTRITO AO CONSELHO EXECUTIVO — PROIBIDA REPRODUÇÃO EXTERNA — PROTOCOLO RX-SEC-15`
 
 ---
 
