@@ -89,7 +89,7 @@ Os bancos usam as células de alta densidade desenvolvidas por **Rick Mason**, n
 | **Acima de `70%`** | **Microfissuras na laje de teto e oscilação espacial** | **Regime exigido pelos contratos** |
 | Sobrecarga súbita ou ataque externo | Ruptura total do teto e colapso dimensional localizado | Sem contramedida |
 
-Os sensores da `Banda R-616` registram degradação estrutural severa na laje acima do salão. As fissuras acompanham um padrão que o concreto comum não produz: abrem durante o pulso, fecham parcialmente depois e reaparecem no mesmo desenho. A engenharia interpreta o fenômeno como tensão no próprio espaço, transmitida à laje.
+Os sensores da `Banda R-616` registram degradação estrutural severa na laje acima do salão. As fissuras acompanham um padrão que o concreto comum não produz: abrem durante o pulso, fecham parcialmente depois e reaparecem no mesmo desenho. A engenharia interpreta o fenômeno como tensão no próprio tecido da **Terra-616**, transmitida à laje. Por se tratar de um **Ser Nexus** (âncora viva do Multiverso, ver [[DOC-RX-11 - Dossiê Conceitual - Seres Nexus, Pontos Nexus e Eventos Canônicos|DOC-RX-11]]), a drenagem acima de `70%` enfraquece a barreira entre realidades vizinhas; uma sobrecarga súbita ou ataque energético externo na mesma frequência desencadeia **convergência / incursão localizada**, trazendo fragmentos de outros universos para o mesmo espaço físico.
 
 > **Parecer do plantão:** *"Recomendo limitar a drenagem a 65%. A laje não foi projetada para isso e nenhuma laje seria."* **Resposta da Diretoria:** *"Os contratos preveem carga plena."*
 
@@ -118,16 +118,17 @@ A `Banda R-616` em uso nesta noite apresenta três picos harmônicos em padrão 
 
 ---
 
-### 6. Protocolo de evacuação por trilho
+### 6. Protocolo de evacuação por trilho e gatilho de homem-morto
 
-Acionado o **Protocolo de Selagem**, o Operador Técnico desliza o contêiner pelo trilho subterrâneo de carga, que sai do salão por um túnel selado.
+O **Protocolo de Selagem** desliza o contêiner pelo trilho subterrâneo de carga para fora do salão por um túnel selado. Ele dispara por **acionamento manual** do Operador Técnico (em caso de alerta, susto ou ataque) **ou automaticamente por gatilho de homem-morto** (pulseira biométrica vinculada aos sinais vitais do operador — **a morte do técnico sela a `Câmara C-04` imediatamente**).
 
 | Item | Especificação |
 | :--- | :--- |
 | **Tempo até a saída completa** | `2 rodadas` |
+| **Prevenção sem disparo** | Abordagem pacífica do Operador Técnico (ele trava o trilho manualmente) ou bloqueio prévio na `Sala E-05` |
 | **Cancelamento por console** | `Logic TN 14`, na Estação S-03 |
 | **Cancelamento por força** | `20 pontos de dano` (`Defesa 12`) nas travas hidráulicas |
-| **Cancelamento na origem** | Neutralizar o Operador Técnico antes do comando |
+| **Atenção (Homem-Morto)** | **Abater letalmente o Operador Técnico dispara a selagem**; apenas contenção/nocaute não letal silencioso mantém a pulseira estável |
 
 ---
 

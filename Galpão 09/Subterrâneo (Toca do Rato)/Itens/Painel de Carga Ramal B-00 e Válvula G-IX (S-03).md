@@ -22,7 +22,8 @@ estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Contr
 
 ## Dados técnicos e ações táticas (`d616`)
 * **Arquitetura sem desarme automático:** Os bancos de células de alta densidade usam o projeto apropriado de **Rick Mason** sem o núcleo de estabilidade térmica. Qualquer sobrecarga nos bancos retorna diretamente para a sala-contêiner; o desligamento é estritamente manual neste painel.
-* **Corte emergencial do `Composto G-IX` (`Logic TN 14`):** Fecha a válvula principal da tubulação verde (`G-IX-04`) que desce da [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02]]. Se o grupo não sabotou a [[Bomba Dosadora e Ampolas (Composto G-IX)|bomba dosadora na T-02]], esta ação alivia o estresse químico de Brie e libera **`+1` pulso extra de `+5 Focus`** dela durante o [[Ato 3 - Colapso Dimensional|Ato 3]].
+* **Corte emergencial do `Composto G-IX` (`Logic TN 14`, ou automático se o Operador Técnico colaborar):** Fecha a válvula principal da tubulação verde (`G-IX-04`) que desce da [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02]]. Se o grupo não sabotou a [[Bomba Dosadora e Ampolas (Composto G-IX)|bomba dosadora na T-02]], esta ação alivia o estresse químico de Brie e libera **`+1` pulso extra de `+5 Focus`** dela durante o [[Ato 3 - Colapso Dimensional|Ato 3]].
+* **Dissipação térmica:** Confirma o descarte de calor residual nas galerias subterrâneas sob Astoria ([[DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria)|DOC-RX-14]] — gancho de **Vênus**).
 * **Atenção:** Desligar a carga bruta sem neutralizar primeiro o **Selo 1 (Energia)** gera retorno de tensão na malha do contêiner.
 
 ## Documento completo vinculado

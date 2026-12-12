@@ -24,10 +24,10 @@ estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Contr
 
 > **ALERTA DE INTEGRIDADE ESPACIAL — `BANDA R-616` (`RX-SUB-S03-8200-R616`)**
 >
-> * **Drenagem Atual:** **`> 70%` (Regime exigido pelos contratos)** — microfissuras fractais abrindo e fechando na laje de concreto armado acima do salão. Qualquer sobrecarga súbita ou ataque energético externo causará **ruptura total do teto e colapso dimensional localizado**.
+> * **Drenagem Atual:** **`> 70%` (Regime exigido pelos contratos)** — microfissuras fractais abrindo e fechando na laje de concreto armado acima do salão. A `Banda R-616` mede a assinatura da realidade local (**Terra-616**): drenar um **Ser Nexus** (âncora viva do Multiverso) além do limite enfraquece a barreira entre universos. Qualquer sobrecarga súbita ou ataque energético externo causará **ruptura total do teto e convergência / incursão dimensional localizada**.
 > * **Log de Transmissão Externa (`Hoje, 22h58`):**
 >   `REMETENTE: S. KRIEGER | DESTINATÁRIO: NORMAN OSBORN`
->   *Anexo:* Coordenadas exatas da Ala C-04 (Astoria) e os três picos harmônicos da `Banda R-616` em operação nesta madrugada.
+>   *Anexo:* Coordenadas exatas da Ala C-04 (Astoria) e os três picos harmônicos da `Banda R-616` em operação nesta madrugada (sinal atravessa a blindagem de chumbo).
 > * **Protocolo de Emergência — 3 Selos da Sala-Contêiner:**
 >   1. **Selo 1 (Energia):** Corte da malha de supressão elétrica (`Logic`).
 >   2. **Selo 2 (Biometria):** Burlar leitor (`Logic`) ou acalmar a criança pelo interfone (`Ego`, abaixo de `105 bpm`).

@@ -13,20 +13,24 @@ estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Contr
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|Subterrâneo (Toca do Rato)]] → [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Estação S-03]] → **Controle do Trilho de Evacuação**
 
 ## Estado na sessão
-- [ ] Protocolo de Selagem acionado pelo Operador Técnico (`Rodada 2`, se não travado na `E-05`)
-- [ ] Trilho subterrâneo travado via console (`Logic TN 14`) ou travas hidráulicas destruídas (`Defesa 12`, `20` de dano)
+- [ ] Operador Técnico abordado de forma pacífica e mantido vivo → trilho travado sem selagem
+- [ ] Protocolo de Selagem disparado *(por susto/combate ou morte do operador via pulseira de homem-morto)*
+- [ ] Trilho subterrâneo cancelado via console (`Logic TN 14`) ou travas hidráulicas destruídas (`Defesa 12`, `20` de dano)
 
 ---
 
-## Mecânica do Protocolo de Selagem (`d616`)
-Acionado pelo Operador Técnico na **Rodada 2** do combate no subsolo (caso o sistema não tenha sido previamente bloqueado na [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]]), o trilho subterrâneo desliza a grande sala-contêiner para fora do salão através de um túnel blindado de carga.
+## Mecânica do Protocolo de Selagem e Gatilho de Homem-Morto (`d616`)
+O **Protocolo de Selagem** desliza a `Câmara C-04` para fora do salão por um túnel subterrâneo blindado em **`2 rodadas`**. Ele é acionado em dois casos (salvo se já foi bloqueado remotamente na [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]]):
+1. **Pânico ou abordagem hostil:** se o Operador Técnico se assustar, for ameaçado com armas ou ver combate irromper no salão, ele aciona a chave acrílica na console.
+2. **Gatilho de Homem-Morto (morte do operador):** o operador usa uma **pulseira biométrica** conectada ao sistema. **Matar o operador dispara automaticamente a selagem da `Câmara C-04`** — eliminar o técnico não impede a evacuação.
 
 | Parâmetro | Regra em jogo (`d616`) |
 | :--- | :--- |
 | **Prazo de evacuação** | **`2 rodadas`** completas após o acionamento |
+| **Prevenção pacífica (ideal)** | Abordar o Operador Técnico de forma calma e não violenta (`Ego TN 12`, **Edge** com provas da `S-01`/`S-02`): ele mesmo insere a trava de manutenção sem selar a `C-04` |
+| **Nocaute não letal silencioso** | Não dispara o gatilho de homem-morto (pulso permanece estável), mas exige travar o console manualmente |
 | **Cancelamento por console** | **`Logic TN 14`** neste terminal da `Estação S-03` |
 | **Cancelamento físico** | **`20` pontos de dano** nas travas hidráulicas do trilho (**`Defesa 12`**) |
-| **Cancelamento na origem** | Neutralizar o **Operador Técnico** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]) antes do comando |
 
-## Referência vinculada
+## Handout vinculado
 * [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]
