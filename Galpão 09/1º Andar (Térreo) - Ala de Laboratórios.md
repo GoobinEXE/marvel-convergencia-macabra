@@ -87,8 +87,8 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 - [ ] **Payoff:** Granada sônico-elétrica contra o [[Duende Vermelho (Norman Osborn)|Duende Vermelho]] nos [[Ato 2 - O Impasse no Contêiner|Atos 2]] e [[Ato 3 - Colapso Dimensional|3]], ou blecaute silencioso de 10 minutos no térreo.
 
 ### [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]] ([[tabuleiro_galpao09_t06.jpg|Tabuleiro T-06]])
-- [ ] **Inimigos:** Extremidade leste da ronda dos 2× Guardas Táticos ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]).
-- [ ] **Itens:** [[Painel de Telemetria de Carga (82% Superior)]] (`+1 Pista`).
+- [ ] **Presenças:** **1× Guarda Tático matando serviço** (passivo, finge que não viu — easter egg de *Zelda*; [[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]] se atacado).
+- [ ] **Itens:** [[Subestação Traseira e Dutos (T-06)]] | [[Painel de Telemetria de Carga (82% Superior)]] (`+1 Pista`).
 - [ ] **Ganchos e Rotas:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]], [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] e subida ao [[2º Andar - Área Corporativa e Burocracia|2º Andar]].
 
 ---

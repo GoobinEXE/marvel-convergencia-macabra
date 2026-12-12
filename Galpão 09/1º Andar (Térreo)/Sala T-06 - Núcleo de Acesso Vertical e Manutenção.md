@@ -15,15 +15,25 @@ proxima_sala: "[[Sala E-01 - Recepção Executiva e Hall Energia Limpa]]"
 ![[tabuleiro_galpao09_t06.jpg]]
 
 ## Checklist rápido da sala (T-06)
-- [ ] **Inimigos e Fichas:** Sala técnica vazia (os 2× Guardas Táticos do térreo permanecem estáticos na porta da [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]]).
+- [ ] **Presenças (Easter Egg — Passivo):** **1× Guarda Tático da Roxxon matando serviço** encostado na Escada A ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]], mas **passivo** — referência ao guarda entediado de *The Legend of Zelda: Ocarina of Time*).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (**Edge** nas presilhas frouxas da grade) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (leitura dos disjuntores e dimensionamento dos dutos).
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Subestação Traseira e Dutos (T-06)]] *(entrada furtiva pelos fundos, poças energizadas, exaustor e travas de saída)*
   - [ ] [[Painel de Telemetria de Carga (82% Superior)]]
 - [ ] **Travas de Saída da Sala:** Porta para `T-03` (`Logic TN 14`), **Escada A** (`Logic TN 14`), **Elevador de Carga Sul** (`Logic TN 16`) e **Shaft de Dutos** (`Agility TN 14`) — ver [[Galpão Logístico 09 - Mapa dos 3 Andares#Circulação vertical entre os 3 andares|Circulação Vertical]].
 
-> [!quote] Para ler aos jogadores (chegando aos fundos do térreo)
-> "O corredor dos laboratórios termina em um saguão estreito de concreto bruto com três saídas verticais bem definidas para o pavimento superior: uma porta de aço cinza marcada como 'ESCADA A — 2º ANDAR', as portas duplas amarelas de um elevador de carga industrial e uma grade alta de manutenção por onde passam dutos largos de ventilação. Junto à parede, porém, três barramentos elétricos espessos vibram com carga pesada e mergulham diretamente através da laje do piso, descendo rumo ao subsolo."
+> [!quote] Para ler aos jogadores (chegando aos fundos do térreo ou saindo do duto)
+> "O corredor dos laboratórios termina em um saguão estreito de concreto bruto com três saídas verticais bem definidas para o pavimento superior: uma porta de aço cinza marcada como 'ESCADA A — 2º ANDAR', as portas duplas amarelas de um elevador de carga industrial e uma grade alta de manutenção por onde passam dutos largos de ventilação. Junto à parede, três barramentos elétricos espessos vibram com carga pesada e mergulham diretamente através da laje do piso, descendo rumo ao subsolo. Encostado no corrimão perto da escada, com o capacete debaixo do braço e um copo de café frio na mão, um guarda da Roxxon suspira alto para o nada: 'Mais uma noite morta... zero movimento, zero ação. Eu só queria um pouco de movimento nesse turno...'"
+
+---
+
+## Guarda da T-06 — Easter Egg Passivo (*Zelda*)
+
+* **Comportamento:** Este guarda está **fugindo do trabalho / matando serviço** no fundo do galpão, entediado com o turno noturno (referência direta ao guarda da guarita de *The Legend of Zelda: Ocarina of Time* que passa o tempo inteiro reclamando que precisa de "movimento").
+* **Reação aos heróis (Passivo — Finge que não viu):** Assim que vê um grupo de super-humanos invadindo a sala, ele olha de cima a baixo, pesa o próprio salário contra o risco de morte e **finge que não viu nada**:
+  * *"Olha... eu passei a noite toda pedindo movimento, mas não nesse nível. Não vi ninguém, não ouvi ninguém. Se vocês precisarem subir, eu vou ali para o canto conferir a parede por uns dez minutos."*
+* **Se os heróis conversarem:** Sem precisar de combate, ele resmunga que não sabe o que fazem no prédio, só sabe que a maior parte da energia desce pelo piso e que ninguém do térreo tem autorização para perguntar.
+* **Se os heróis atacarem mesmo assim:** Usa a ficha de [[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Guarda Tático (Rank 2)]], mas **não aciona o rádio de alarme** na 1ª rodada e se rende imediatamente se sofrer qualquer golpe forte ou ficar cercado.
 
 ---
 

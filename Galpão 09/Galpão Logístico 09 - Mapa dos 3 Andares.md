@@ -136,9 +136,9 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **O que encontram:** Logs de **Rick Mason** sobre testes de replicação de poderes (heróis e vilões) e o relatório patético da tentativa fracassada de copiar o **Mjolnir do Thor**.
 
 #### [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]] ([[tabuleiro_galpao09_t06.jpg|Tabuleiro]])
-- [ ] **Inimigos e Fichas:** Ponto final da ronda dos 2× Guardas Táticos do térreo ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
+- [ ] **Presenças e Fichas:** **1× Guarda Tático matando serviço** (passivo, finge que não viu — easter egg de *Zelda*; [[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]] apenas se atacado).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (**Edge** na grade frouxa do shaft) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (leitura dos disjuntores).
-- [ ] **Módulo de Item e Rotas:** [[Painel de Telemetria de Carga (82% Superior)]] (`+1 Pista de Localização` — mostra `82%` descendo sob o térreo), **Escada A** (`Logic TN 14`), **Elevador de Carga Sul** (`Logic TN 16`) e **Shaft de Dutos** (`Agility TN 12`) ligando 1º e 2º andares.
+- [ ] **Módulos de Itens e Rotas:** [[Subestação Traseira e Dutos (T-06)]] | [[Painel de Telemetria de Carga (82% Superior)]] (`+1 Pista` — `82%` descendo sob o térreo); travas em `T-03` (`TN 14`), **Escada A** (`TN 14`), **Elevador Sul** (`TN 16`) e **Shaft de Dutos** (`TN 14`).
 
 ### 2º Andar: Área Corporativa, Burocracia e Controle ([[2º Andar - Área Corporativa e Burocracia|Nota Completa]])
 
