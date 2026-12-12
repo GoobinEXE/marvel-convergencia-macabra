@@ -14,29 +14,37 @@ proxima_sala: "[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]]"
 ![[tabuleiro_galpao09_t01.jpg]]
 
 ## Checklist rápido da sala (T-01)
-- [ ] **Inimigos e Fichas:** 2× Guardas Táticos da Roxxon em ronda entre T-01, corredor e [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção|Sala T-06]] ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
-- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (cadeia de custódia ilegal) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (rotas de coleta em NY).
-- [ ] **Módulos de Itens na Sala:**
-  - [ ] [[Equipamentos da Doca e Eclusa Biométrica (T-01)]]
-  - [ ] [[Manifestos de Carga e Triagem (T-01)]]
-- [ ] **Pista de Localização:** Trilho magnético com marcas frescas de peso extremo seguindo para a ala oeste / T-04 (`+1 Pista de Localização`).
+- [ ] **Inimigos (Estáticos na porta):** 2× Guardas Táticos da Roxxon parados bloqueando a entrada interna ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
+- [ ] **NPC Civil na Recepção:** **Sandy Vincent** (`Civil — Rank 1`), recepcionista noturna da Roxxon na mesa ao lado da porta.
+- [ ] **Módulos de Itens Clicáveis na Sala:**
+  - [ ] [[Diretório de Locais - Computador da Recepção (T-01)]] *(onde ficam os "cabeções" e o mapa dos setores do 1º e 2º andares)*
+  - [ ] [[Escala de Cientistas do Setor - Computador da Recepção (T-01)]] *(lista de cientistas reais da Marvel alocados no 1º andar)*
+  - [ ] [[Manifestos de Carga e Triagem (T-01)]] *(planilha física ao lado da porta com origem, destino e nomenclaturas leves de carga)*
+  - [ ] [[Equipamentos da Doca e Eclusa Biométrica (T-01)]] *(blindagem Faraday, eclusa biométrica e armários com trajes hazmat)*
+- [ ] **Sigilo da sala:** Nenhuma pista direta sobre o 3º andar subterrâneo, o `Ativo NX-01` ou [[Brie (Ser Nexus)|Brie]]. Esta sala serve apenas para bloqueio inicial, orientação básica do prédio e nomenclaturas leves.
 
 > [!quote] Para ler aos jogadores (cruzando o portão interno)
-> "No instante em que vocês cruzam o perímetro interno do galpão, um estalo seco corta os fones da S.W.O.R.D. e apaga o sinal de qualquer celular. A blindagem pesada do prédio isola por completo todas as comunicações com o exterior. Logo atrás do portão metálico da doca de Astoria, a aparência de galpão comum desaparece em poucos metros. Um piso de epóxi cinza impecável leva até uma parede de aço fosco com leitor biométrico, uma eclusa de descontaminação com jatos de ar seco e armários metálicos cheios de trajes de proteção química com o logotipo da Roxxon Energy. Ao lado da balança industrial, carrinhos vazios de transporte térmico ainda pingam condensação fria sobre o piso."
+> "No instante em que vocês cruzam o perímetro interno do galpão, um estalo seco corta os fones da S.W.O.R.D. e apaga o sinal de qualquer celular. A blindagem pesada do prédio isola por completo todas as comunicações com o exterior. Logo atrás do portão metálico da doca de Astoria, a aparência de depósito comum desaparece. À esquerda, a área de descarga com balança industrial dá acesso a uma eclusa biométrica central; do outro lado, armários de aço exibem trajes químicos amarelos da Roxxon e carrinhos de transporte térmico ainda pingam condensação fria. Junto à porta interna, dois guardas táticos da Roxxon permanecem imóveis de prontidão, barrando a entrada, enquanto uma recepcionista entediada acompanha o monitor em uma mesa lateral com uma prancheta de carga ao alcance da mão."
 
 ---
 
-## Elementos da sala e ações de mesa (`d616`)
+## Presenças e interações na sala (`d616`)
 
-* **Eclusa biométrica principal ([[Equipamentos da Doca e Eclusa Biométrica (T-01)]]):** Separa a doca externa do corredor interno dos laboratórios. Pode ser aberta com crachá de um guarda, invasão eletrônica (`Logic TN 14`), travessia intangível (`Phase Self`) ou abertura forçada no motor pneumático (`Melee TN 14`, ruído alto que alerta a ronda no corredor).
-* **Prancheta de triagem e manifestos de carga ([[Manifestos de Carga e Triagem (T-01)]]):** Registra a entrada recente de caixas seladas vindas da sede da Roxxon em Manhattan e entregas periódicas de "resíduos forenses urbanos — limpeza pós-incidente" coletados por empresas terceirizadas da própria Roxxon após confrontos em Nova York (`Vigilance` ou `Logic TN 12`).
-* **Corte imediato de comunicações:** Assim que entram no galpão, rádios da S.W.O.R.D. e celulares perdem todo o sinal por causa da malha de chumbo e Faraday. A comunicação externa só retorna caso alguém saia fisicamente para fora do prédio.
-* **Caminhão blindado vazio e trilhos:** O caminhão preto estacionado na doca ainda está com o motor estalando quente, condensação criogênica e faíscas azuladas na caçamba. Os trilhos magnéticos saem da rampa para três portas falsas, mas apenas um ramal mostra marcas frescas de peso extremo e rastros de condensação fria seguindo na direção oeste dos laboratórios, rumo à [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] (`+1 Pista de Localização`).
-* **Gancho para a Advogada e Liam Blake:** A Advogada identifica imediatamente inconsistências legais graves nas guias de cadeia de custódia (a Roxxon está apropriando-se de evidências de cenas de combate metahumano sem autorização policial ou da Controle de Danos). Liam Blake nota que as rotas de coleta anotadas nos lotes cruzam pontos específicos de Manhattan, Queens, Brooklyn e Harlem.
-* **Impacto tático:** Neutralizar em silêncio os **2 Guardas da ronda** aqui reduz pela metade os guardas presentes no confronto final no 3º andar subterrâneo ([[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — A Descida e Invasão do 3º Andar Subterrâneo (Ala C-04)|Cena 1.3]]).
+* **2× Guardas Táticos da Roxxon (Estáticos na porta):** Permanecem fixos impedindo a entrada para os laboratórios. Não patrulham o resto do andar. Podem ser enfrentados em combate, neutralizados em silêncio, distraídos na área da doca ou contornados por furtividade, ilusão ou intangibilidade (`Phase Self`).
+  * *Impacto tático:* Neutralizar silenciosamente estes **2 Guardas** aqui impede que sejam acionados como reforço no confronto do 3º andar subterrâneo ([[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — A Descida e Invasão do 3º Andar Subterrâneo (Ala C-04)|Cena 1.3]]).
+* **Sandy Vincent (Recepcionista — Civil Rank 1):** Personagem canônica da Terra-616 que trabalha como secretária/recepcionista na Roxxon apenas para pagar as contas, sem fazer perguntas sobre o que entra ou sai do galpão. Não é combatente (`Health 30`, `Focus 30`, `Defesas 10–11`): se houver briga, abaixa-se atrás da mesa ou se rende. Em abordagem social (`Ego TN 12`), blefe de entrega, intimidação ou telepatia, ela entrega o que sabe sem resistência — apenas o que consta em seu computador e na rotina da portaria.
+
+---
+
+## Itens interativos da sala (Acesso direto)
+
+* **Computador de Sandy Vincent — [[Diretório de Locais - Computador da Recepção (T-01)|Diretório de Locais]]:** Informa a divisão do **1º Andar (Laboratórios T-02 a T-06)** e localiza os executivos ("cabeções") no **2º Andar**, destacando a Diretoria Regional (**Carrington Pax**, Sala E-06, reportando a **Dario Agger** em Manhattan).
+* **Computador de Sandy Vincent — [[Escala de Cientistas do Setor - Computador da Recepção (T-01)|Escala de Cientistas do Setor]]:** Lista os cientistas do 1º andar (**Dr. Karl Malus**, **Dr. Karl Lykos**, **Pesquisador Cheese**, **Dr. Jonas Harrow** e **Dr. Elihas Starr**), todos marcados como fora da unidade no turno noturno.
+* **Planilha ao lado da porta — [[Manifestos de Carga e Triagem (T-01)|Manifestos de Carga e Triagem]]:** Registro físico de entrada e saída de carga com pistas leves de nomenclatura (**Biomassa Klyntar**, **Composto G-IX**, **Resíduos Forenses Urbanos** e **Projeto Fonte-Zero** vindo da Sede Manhattan).
+* **Infraestrutura — [[Equipamentos da Doca e Eclusa Biométrica (T-01)|Equipamentos da Doca e Eclusa Biométrica]]:** Blindagem de Faraday, eclusa biométrica (`Logic TN 14`, crachá, `Phase Self` ou `Melee TN 14`) e armários com trajes hazmat da Roxxon.
 
 ---
 
 ## Conexões desta sala
 * **Saída externa:** Portão de Carga / Doca Frontal (Astoria).
-* **Salas adjacentes:** [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02]] e [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias|Sala T-03]].
+* **Salas adjacentes:** [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02]] (porta blindada esquerda) e [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias|Sala T-03]] (porta blindada direita).

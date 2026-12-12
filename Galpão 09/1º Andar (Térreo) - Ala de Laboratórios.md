@@ -51,7 +51,7 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 * **Divisórias internas:** As paredes entre `T-02` e `T-03` possuem janelas panorâmicas de vidro laminado blindado (`Defesa 12`, `15` pontos de dano para estilhaçar), permitindo inspeção visual entre os laboratórios antes de abrir as portas pneumáticas.
 * **Iluminação e som ambiente:** O andar opera em modo noturno reduzido, com luminárias LED brancas em 40% de potência, zumbido constante de exaustores HEPA e um apito agudo quase inaudível vindo dos emissores ultrassônicos da [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias|Sala T-03]] (`Vigilance TN 14` ou sentidos aguçados percebem o som a `6,5 kHz` antes mesmo de cruzar a porta).
-* **Guarnição sugerida no térreo:** Dois [[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Guardas Táticos da Roxxon (Rank 2)]] circulam em ronda lenta entre [[Sala T-01 - Recepção Blindada, Doca e Eclusa|T-01]], o corredor central e [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção|T-06]]. Os cientistas do turno diurno já deixaram o prédio; apenas sistemas automatizados de telemetria e contenção permanecem ativos durante a madrugada.
+* **Guarnição sugerida no térreo:** Dois [[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Guardas Táticos da Roxxon (Rank 2)]] permanecem estáticos na porta da [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]] barrando a entrada, junto à recepcionista **Sandy Vincent** (`Civil — Rank 1`). Os cientistas do turno diurno já deixaram o prédio; apenas sistemas automatizados de telemetria e contenção permanecem ativos durante a madrugada.
 
 ---
 
@@ -60,9 +60,9 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba para consulta rápida na mesa:
 
 ### [[Sala T-01 - Recepção Blindada, Doca e Eclusa]] ([[tabuleiro_galpao09_t01.jpg|Tabuleiro T-01]])
-- [ ] **Inimigos:** 2× Guardas Táticos em ronda ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]).
-- [ ] **Itens:** [[Equipamentos da Doca e Eclusa Biométrica (T-01)]] | [[Manifestos de Carga e Triagem (T-01)]].
-- [ ] **Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]], [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] e trilho magnético com marcas seguindo para a ala oeste / T-04 (`+1 Pista`).
+- [ ] **Presenças:** 2× Guardas Táticos estáticos na porta ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) + **Sandy Vincent** (Recepcionista, `Civil — Rank 1`).
+- [ ] **Itens Clicáveis:** [[Diretório de Locais - Computador da Recepção (T-01)]] | [[Escala de Cientistas do Setor - Computador da Recepção (T-01)]] | [[Manifestos de Carga e Triagem (T-01)]] | [[Equipamentos da Doca e Eclusa Biométrica (T-01)]].
+- [ ] **Foco da sala:** Bloqueio inicial, localização dos "cabeções" no 2º andar, lista de cientistas do 1º andar e nomenclaturas leves de carga (sem pistas diretas do subsolo).
 
 ### [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]] ([[tabuleiro_galpao09_t02.jpg|Tabuleiro T-02]])
 - [ ] **Itens:** [[Bomba Dosadora e Ampolas (Composto G-IX)]] (`Logic TN 12` → `+1` pulso extra de `+5 Focus` no [[Ato 3 - Colapso Dimensional|Ato 3]]).
@@ -95,7 +95,7 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 
 | Sala (Módulo) | Itens e Handouts | Teste principal (`d616`) | Recompensa narrativa / tática |
 | :--- | :--- | :--- | :--- |
-| **[[Sala T-01 - Recepção Blindada, Doca e Eclusa\|T-01]]** | [[Equipamentos da Doca e Eclusa Biométrica (T-01)\|Eclusa]], [[Manifestos de Carga e Triagem (T-01)\|Manifestos]] | `Logic` ou `Vigilance TN 12–14` | Acesso furtivo ao térreo, `+1 Pista` e prova da coleta ilegal de destroços em NY. |
+| **[[Sala T-01 - Recepção Blindada, Doca e Eclusa\|T-01]]** | [[Diretório de Locais - Computador da Recepção (T-01)\|Diretório]], [[Escala de Cientistas do Setor - Computador da Recepção (T-01)\|Escala de Cientistas]], [[Manifestos de Carga e Triagem (T-01)\|Manifestos]], [[Equipamentos da Doca e Eclusa Biométrica (T-01)\|Eclusa]] | `Logic`, `Vigilance` ou `Ego TN 12–14` | Acesso ao térreo, mapa de setores/executivos do 2º andar, lista de cientistas e nomenclaturas leves de carga. |
 | **[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)\|T-02]]** | [[Bomba Dosadora e Ampolas (Composto G-IX)\|Bomba G-IX]], [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin\|DOC-RX-01]], [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy\|DOC-RX-01B]] | `Logic TN 12–14` | Sabotagem da bomba química (`+5 Focus` no Ato 3) e dossiê censurado de `Stacy`. |
 | **[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias\|T-03]]** | [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)\|Cilindros]], [[Evidências Bioelétricas (Sujeito ARAC-02)\|Evidências ARAC-02]], [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar\|DOC-RX-02]], [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário\|DOC-RX-03]], [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões\|DOC-RX-04]] | `Logic` ou `Vigilance TN 12–14` | Fraqueza sônica Klyntar (`4–8 kHz`), matriz de vilões de NY e migração do projeto para o 3º andar subterrâneo (`+1 Pista`). |
 | **[[Sala T-04 - Câmara Criogênica de Amostras Forenses\|T-04]]** | [[Lotes Forenses Criogênicos (-18 °C)\|6 Lotes]], [[Válvula de Nitrogênio Líquido (T-04)\|Válvula N₂]], [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)\|Alçapão Secreto]] | `Vigilance` ou `Logic TN 12–16` | Provas materiais de cadeia de custódia, névoa congelante e **alçapão secreto para o 3º andar subterrâneo**. |

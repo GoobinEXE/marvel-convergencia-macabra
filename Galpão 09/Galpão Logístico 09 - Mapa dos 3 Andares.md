@@ -104,10 +104,9 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 ### 1º Andar (Térreo): Ala de Laboratórios ([[1º Andar (Térreo) - Ala de Laboratórios|Nota Completa]] | [[tabuleiro_galpao09_andar1.jpg|Tabuleiro Geral]])
 
 #### [[Sala T-01 - Recepção Blindada, Doca e Eclusa]] ([[tabuleiro_galpao09_t01.jpg|Tabuleiro]])
-- [ ] **Inimigos e Fichas:** 2× Guardas Táticos da Roxxon em ronda entre T-01, corredor central e T-06 ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
-- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (quebra de cadeia de custódia) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (rotas de coleta em NY).
-- [ ] **Módulos de Itens:** [[Equipamentos da Doca e Eclusa Biométrica (T-01)]] | [[Manifestos de Carga e Triagem (T-01)]].
-- [ ] **O que encontram:** Manifesto da Sede Roxxon (Manhattan), prancheta de triagem (`Vigilance`/`Logic TN 12`) e trilho magnético com marcas seguindo para a ala oeste / T-04 (`+1 Pista de Localização`).
+- [ ] **Presenças e Fichas:** 2× Guardas Táticos da Roxxon estáticos na porta ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]) + **Sandy Vincent** (Recepcionista, `Civil — Rank 1`).
+- [ ] **Módulos de Itens:** [[Diretório de Locais - Computador da Recepção (T-01)]] | [[Escala de Cientistas do Setor - Computador da Recepção (T-01)]] | [[Manifestos de Carga e Triagem (T-01)]] | [[Equipamentos da Doca e Eclusa Biométrica (T-01)]].
+- [ ] **O que encontram:** Diretório de setores (executivos no 2º andar), escala dos cientistas do térreo e planilha de carga ao lado da porta com nomenclaturas leves (sem pistas diretas do subsolo).
 
 #### [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]] ([[tabuleiro_galpao09_t02.jpg|Tabuleiro]])
 - [ ] **Inimigos e Fichas:** Sem guarda fixo interno; sujeita à ronda dos 2× Guardas Táticos no corredor ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático]]).
