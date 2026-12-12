@@ -14,8 +14,8 @@ sala: "[[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus]]"
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus|Sala E-03]] → **Console e Tela Panorâmica Nexus**
 
 ## Estado na sessão
-- [ ] Tela panorâmica / console lateral lido (`Logic TN 14` se intacto; aviso lateral visível mesmo se Gabriel escapar)
-- [ ] Alçapão secreto na `Sala T-04` confirmado (`+1 Pista de Localização`)
+- [x] Tela panorâmica / console lateral lido (`Logic TN 14` se intacto; aviso lateral visível mesmo se Gabriel escapar)
+- [x] Alçapão secreto na `Sala T-04` confirmado (`+1 Pista de Localização`)
 
 ---
 
