@@ -78,7 +78,7 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 
 ### [[Sala E-05 - Central de CFTV, Servidores e Controle]]
 - [ ] **Inimigos:** **1× Operador Técnico** na cabine (`Health 30`, `Vigilance Defense 12`; [[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]).
-- [ ] **Itens:** [[Manual dos 3 Selos e Console CFTV (E-05)]] (**Edge** ou `1/3` selo desativado no [[Ato 2 - O Impasse no Contêiner|Ato 2]], canal `CAM-SUB-04` / destravamento do alçapão na `Sala T-04` e clipe do telhado contra [[Kindred (Gabriel e Sarah Stacy)|Kindred]]).
+- [ ] **Itens e Handouts:** [[Manual dos 3 Selos e Console CFTV (E-05)]] (**Edge** ou `1/3` selo desativado no [[Ato 2 - O Impasse no Contêiner|Ato 2]], canal `CAM-SUB-04` / destravamento do alçapão na `Sala T-04` e clipe do telhado contra [[Kindred (Gabriel e Sarah Stacy)|Kindred]]) | [[DOC-RX-12 - Relatório de Falha de Segurança - Evasão do Carnificina|DOC-RX-12]] *(evasão do Carnificina)*.
 
 ### [[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar]]
 - [ ] **Itens:** [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] | [[Memorando de Dissipação Térmica (Túneis de Astoria)]].

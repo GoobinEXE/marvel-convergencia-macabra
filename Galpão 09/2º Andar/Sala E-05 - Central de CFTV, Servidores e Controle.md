@@ -15,7 +15,9 @@ proxima_sala: "[[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar]]"
 ## Checklist rápido da sala (E-05)
 - [ ] **Inimigos e Fichas:** **1× Operador Técnico da Roxxon** de plantão na cabine (`Health 30`, `Vigilance Defense 12`; [[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha: Operador Técnico, Rank 1]]).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (**Edge** nos servidores) e clipe externo da silhueta no telhado confirmando o alerta de [[Abigail Brand]] sobre [[Kindred (Gabriel e Sarah Stacy)|Kindred]].
-- [ ] **Módulo de Item na Sala:** [[Manual dos 3 Selos e Console CFTV (E-05)]].
+- [ ] **Módulos de Itens e Handouts na Sala:**
+  - [ ] [[Manual dos 3 Selos e Console CFTV (E-05)]]
+  - [ ] [[DOC-RX-12 - Relatório de Falha de Segurança - Evasão do Carnificina|DOC-RX-12]] *(relatório da falha de segurança explicando o sumiço do Carnificina da `Sala T-03`)*
 - [ ] **O que encontram:** **Manual dos 3 selos** (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]] ou `1/3` selo desativado remotamente), arquivos do arsenal militar, canal `CAM-SUB-04` (destrava o alçapão na `Sala T-04`) e clipe de 3 segundos no telhado (`Vigilance TN 14`).
 
 > [!quote] Para ler aos jogadores (observando a cabine de controle)
@@ -31,6 +33,7 @@ proxima_sala: "[[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar]]"
   2. **Manual dos 3 selos de contenção:** Explica claramente aos jogadores o que são os **3 selos** da sala-contêiner do subsolo e como abrir cada um sem ferir quem está dentro (**Selo 1: Energia** — desligável daqui ou no painel; **Selo 2: Biometria** — `Logic` ou acalmar a ocupante pelo alto-falante com `Ego`; **Selo 3: Contenção Física** — pinos pneumáticos no painel ou telecinese), garantindo **Edge** nos testes do [[Ato 2 - O Impasse no Contêiner|Ato 2]] e permitindo já desativar **`1/3` selos** remotamente.
   3. **Controle de CFTV, Canal Subterrâneo (`CAM-SUB-04`) e Alçapão:** Permite travar o alarme geral do prédio, abrir portas magnéticas dos dois primeiros andares sem ruído, visualizar pelo canal isolado `CAM-SUB-04` o grande galpão moderno no [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] (com pontos de pesquisa espalhados ao redor de uma sala-contêiner gigante) e **destravar remotamente o [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão secreto da Sala T-04]]** e o protocolo de selagem subterrânea.
   4. **Gravação corrompida das câmeras externas (`Vigilance TN 14`):** Um clipe de três segundos gravado há duas horas nas câmeras do telhado mostra uma interferência súbita de estática e uma silhueta escura não identificada deslizando perto dos dutos superiores sem disparar os sensores de movimento — confirmando o aviso de [[Abigail Brand]] sobre uma terceira força hostil rondando o complexo, sem revelar quem ela é (impede surpresa contra [[Kindred (Gabriel e Sarah Stacy)|Kindred]] no [[Ato 2 - O Impasse no Contêiner|Ato 2]]).
+  5. **Relatório de falha de segurança — Carnificina ([[DOC-RX-12 - Relatório de Falha de Segurança - Evasão do Carnificina|DOC-RX-12]]):** Log arquivado explicando que o **Cilindro 02 (`KLY-C04`)** da `Sala T-03` foi desligado por `47 segundos` com credencial executiva liberada após a visita de **Norman Osborn**, permitindo o desaparecimento completo do simbionte Carnificina sob encobrimento da diretoria.
 
 ---
 
