@@ -1,5 +1,5 @@
 ---
-tags: [item, galpao-09, andar-1, terreo, sala-t03, bioeletricidade]
+tags: [item, handout, galpao-09, andar-1, terreo, sala-t03, bioeletricidade]
 campanha: "[[Convergência Macabra]]"
 ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 andar: "[[1º Andar (Térreo) - Ala de Laboratórios]]"
@@ -15,11 +15,24 @@ sala: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
 - [ ] Terminal da Estação 3C acessado (`Logic TN 14`)
 - [ ] Migração do orçamento para o 3º andar subterrâneo confirmada (`+1 Pista de Localização`)
 
-## Descrição e testes (`d616`)
-* **Conteúdo da bancada (`Vigilance` ou `Logic TN 12`):**
-  * Três cápsulas seladas contendo fios de teia sintética parcialmente vitrificados por arcos elétricos de origem interna.
-  * Uma chapa de blindagem de exoesqueleto/gerador da Roxxon perfurada por descarga localizada com baixo dano térmico periférico (padrão incompatível com arco voltaico comum).
-  * Imagens de câmeras térmicas de rua (Harlem, Brooklyn e pontes de Manhattan) mostrando o vigilante descarregando energia amarelada/azulada enquanto sua temperatura corporal superficial sobe menos de `1,8 °C`.
-  * Cadernos de anotações rasurados por três pesquisadores diferentes com interrogações em vermelho, fórmulas termodinâmicas riscadas e carimbo `CLASSIFICAÇÃO: ALTA LACUNA TEÓRICA — DADOS INSUFICIENTES PARA MODELAGEM`.
-* **Acesso ao terminal (`Logic TN 14`):** Confirma que a Roxxon desconhece a identidade civil do segundo Homem-Aranha (traje preto com teias vermelhas) e que o impasse desta pesquisa transferiu a prioridade máxima para o "Ativo Alternativo de Alta Saída" isolado no **3º Andar (Subterrâneo)** abaixo do térreo (`+1 Pista de Localização`).
-* **Documento vinculado:** [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]].
+---
+
+## Handout digital para os jogadores (Tela do Terminal — Estação 3C)
+
+> **ROXXON ENERGY — TERMINAL DE TELEMETRIA BIOELÉTRICA (`ESTAÇÃO 3C`)**  
+> **Usuário:** `C. FROMAGE` | **Alvo:** `SUJEITO ARAC-02` *(Vigilante Aracnídeo Secundário — Traje Preto/Vermelho)*  
+> **Identidade Civil:** `DESCONHECIDA (0% DE CORRESPONDÊNCIA BIOMÉTRICA)`  
+> **Status da Pesquisa:** `IMPASSE EXPERIMENTAL — ALTA LACUNA TEÓRICA`
+>
+> **Evidências físicas sobre a bancada:**
+> * 3 cápsulas seladas com teia sintética parcialmente vitrificada por descarga bioelétrica interna.
+> * 1 placa de blindagem de exoesqueleto Roxxon perfurada com baixo calor residual (`< 1,8 °C` de variação térmica nas câmeras de rua).
+> * Cadernos de laboratório rasurados em vermelho com fórmulas termodinâmicas incompletas.
+>
+> **Notificação da Diretoria (Rodapé da tela):**  
+> *"Devido ao impasse contínuo nas Estações 3A e 3C, 82% da potência e do orçamento da Unidade Astoria-09 foram realocados para o **Ativo Alternativo de Alta Saída** no **3º Andar (Subterrâneo)**. Manter a Estação 3C em monitoramento passivo."*
+
+---
+
+## Documento completo vinculado
+* [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]]

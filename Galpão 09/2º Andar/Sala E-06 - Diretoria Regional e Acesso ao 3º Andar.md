@@ -18,6 +18,8 @@ proxima_sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses|Alçapão 
   - [ ] [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] *(Cartão Nível 3 no cofre — abre o alçapão da `Sala T-04` e a `Sala E-04` sem alarme)*
   - [ ] [[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)|DOC-RX-13]] *(Handout: contratos militares, cientista coagido sem nome e caso `████████ Osborn` sem citar Gwen)*
   - [ ] [[DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria)|DOC-RX-14]] *(Handout: descarga de calor nos túneis sob Astoria e justificativa do alçapão na `Sala T-04`)*
+  - [ ] [[DOC-RX-15 - Planta e Relatório de Apropriação Tecnológica (Rick Mason)|DOC-RX-15]] *(Handout: planta e relatório do projeto roubado de Rick Mason por Simon Krieger)*
+  - [ ] [[DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI)|DOC-RX-16]] *(Handout: fatura mensal de `US$ 184.500,00` da UTI de `N. Fromage` paga sob chantagem pela Roxxon)*
 - [ ] **Liberação do 3º Andar (Subterrâneo):** O Cartão Nível 3 abre o [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão secreto na Sala T-04]] e o elevador industrial do subsolo sem alarme.
 
 > [!quote] Para ler aos jogadores (entrando na sala da diretoria)
@@ -29,6 +31,9 @@ proxima_sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses|Alçapão 
 
 * **Cofre executivo ([[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]], `Logic` ou `Agility TN 14`):** Contém o **Cartão de Acesso Nível 3 (Diretoria)** — que destrava silenciosamente o **[[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão secreto no piso da Sala T-04]]**, o elevador industrial subterrâneo e a porta da `Sala E-04` — junto à pasta selada **[[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)|DOC-RX-13]]** (assinada por **Simon Krieger** e **Dario Agger**, detalhando os contratos militares, a coerção sobre o pesquisador sem citar nomes e o caso de **`████████ Osborn`** com o Ponto Nexus sem mencionar Gwen).
 * **Memorando sobre a mesa ([[DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria)|DOC-RX-14]]):** Handout assinado por **Simon Krieger** autorizando o despejo de calor e sobrecarga elétrica nos túneis de metrô sob Astoria (classificando ocupantes civis dos túneis como *"passivo urbano irrelevante"*) e confirmando que o alçapão de acesso fica sob o piso de `-18 °C` da **Sala T-04** (`+1 Pista de Localização`).
+* **Gaveta executiva de Simon Krieger (`Logic` ou `Vigilance TN 12` — 2 handouts adicionais):**
+  * **[[DOC-RX-15 - Planta e Relatório de Apropriação Tecnológica (Rick Mason)|DOC-RX-15]]:** Planta e registro interno provando que **Simon Krieger** apropriou-se da patente de energia limpa de **Rick Mason** para redirecioná-la a armamentos na `Sala T-05`.
+  * **[[DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI)|DOC-RX-16]]:** Fatura/boleto mensal de `US$ 184.500,00` da clínica neurológica privada referente ao suporte vital de **`N. Fromage` (Leito UTI-404)**, com carimbo de corte imediato caso o pesquisador da Estação 3C desobedeça à diretoria.
 
 ---
 

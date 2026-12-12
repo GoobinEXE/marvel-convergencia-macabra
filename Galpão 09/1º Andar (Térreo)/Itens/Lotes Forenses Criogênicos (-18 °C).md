@@ -1,5 +1,5 @@
 ---
-tags: [item, galpao-09, andar-1, terreo, sala-t04, criogenia]
+tags: [item, handout, galpao-09, andar-1, terreo, sala-t04, criogenia]
 campanha: "[[Convergência Macabra]]"
 ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
@@ -13,22 +13,32 @@ sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses]]"
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios|1º Andar]] → [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] → **Lotes Forenses Criogênicos**
 
 ## Estado na sessão
-- [ ] Gavetas criogênicas examinadas (`Vigilance TN 12`)
+- [ ] Terminal de **Miles Lipton** e gavetas criogênicas examinados (`Vigilance TN 12`)
 - [ ] Etiquetas de cadeia de custódia fotografadas ou recolhidas
-- [ ] Amostras ou rótulos levados pelos heróis (atravessam o [[Epílogo - A Incursão do Doutor Destino|Epílogo]])
 
-## Disposição física dos lotes no tabuleiro (`Vigilance TN 12`)
-* **Fileira central superior (4 gaveteiros horizontais — energia e resíduos urbanos):**
-  * **`LOTE-ELC-19`:** Asfalto vitrificado e fusível fundido de subestação após surto de **Electro** no Queens.
-  * **`LOTE-ARA-02`:** Segmento de cabo de aço de ponte de Nova York magnetizado de maneira irregular após descarga do **Vigilante Aracnídeo Secundário**.
-  * **`LOTE-SND-03`:** Frasco selado com sílica granulada anômala recolhida após incidente com **Homem-Areia** (sem atividade residual).
-* **Fileira central inferior (4 gaveteiros horizontais — amostras biológicas e químicas):**
-  * **`LOTE-LIZ-04`:** Lâminas congeladas de tecido reptiliano desnaturado coletadas nos esgotos de Manhattan (**Lagarto**).
-  * **`LOTE-GBL-08`:** Resíduo cristalizado verde-escuro de fragmento de equipamento antigo atribuído ao **Duende Verde** (usado apenas como padrão de espectroscopia na [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02]]).
-  * **`LOTE-KLY-11`:** Três tubos criogênicos com fragmentos inertes de biomassa **Klyntar** congelados a `-18 °C` para transporte.
-* **Gaveteiros da parede sul (reservas estratégicas de `-18 °C`):** Armazenam os frascos de variante do **Soro do Super Soldado**, precursores **Goblin** ([[DOC-RX-07 - Inventário Criogênico - Super Soldado e Precursores Goblin|DOC-RX-07]]) e amostras do **Projeto Aracnídeo** ([[DOC-RX-08 - Dossiê de Engenharia Reversa - Projeto Aracnídeo|DOC-RX-08]]).
-* **8 tanques verticais nos cantos:** Reservatórios de nitrogênio líquido que mantêm a câmara a `-18 °C`.
+---
 
-## Utilidade narrativa e em sessão
-* **Prova jurídica e barganha:** Fotografar ou recolher as etiquetas com data, bairro e código de incidente comprova o furto clandestino de material biológico e tecnológico em Nova York, servindo de trunfo para [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] e moeda de troca diante de [[Abigail Brand]].
-* **Sobrevivência no [[Epílogo - A Incursão do Doutor Destino|Epílogo]]:** Apenas itens ou registros carregados no corpo dos heróis atravessam a última fenda para o Multiverso.
+## Handout digital para os jogadores (Tela do Terminal — Parede Oeste da T-04)
+
+> **ROXXON CRIOGENIA — INVENTÁRIO DE AMOSTRAS FORENSES (`SALA T-04 / -18 °C`)**  
+> **Operador Logado:** `M. LIPTON — CURADOR CRIOGÊNICO (TURNO DIURNO)`  
+> **Aviso RH:** *Parcela da Dívida Cibernética #441-B descontada em folha. Manter lacres sem registro policial externo.*
+>
+> **Fileira Central Superior (Energia e Resíduos Urbanos):**
+> * **`LOTE-ELC-19`:** Asfalto vitrificado e fusível fundido pós-surto de **Electro** *(Queens)*.
+> * **`LOTE-ARA-02`:** Segmento de cabo de ponte magnetizado por descarga do **Vigilante Aracnídeo Secundário**.
+> * **`LOTE-SND-03`:** Frasco selado com sílica granulada anômala — incidente **Homem-Areia** *(inerte)*.
+>
+> **Fileira Central Inferior (Amostras Biológicas e Químicas):**
+> * **`LOTE-LIZ-04`:** Lâminas congeladas de tecido reptiliano — esgotos de Manhattan (**Lagarto**).
+> * **`LOTE-GBL-08`:** Resíduo cristalizado verde-escuro — padrão de espectroscopia (**Duende Verde** / `T-02`).
+> * **`LOTE-KLY-11`:** 3 tubos criogênicos com fragmentos inertes de biomassa **Klyntar** a `-18 °C`.
+>
+> **Parede Sul (Reservas Restritas — Acesso Nível 2+):**
+> * Frascos sob sigilo militar e genético — consultar [[DOC-RX-07 - Inventário Criogênico - Super Soldado e Precursores Goblin|DOC-RX-07]] e [[DOC-RX-08 - Dossiê de Engenharia Reversa - Projeto Aracnídeo|DOC-RX-08]].
+
+---
+
+## Notas para o Mestre (Neutro para qualquer grupo)
+* **Valor de prova:** Fotografar ou recolher as etiquetas com data, bairro e código comprova furto clandestino de evidências metahumanas em Nova York (trunfo jurídico ou moeda de barganha diante da S.W.O.R.D.).
+* **Sobrevivência no [[Epílogo - A Incursão do Doutor Destino|Epílogo]]:** Itens e registros carregados no corpo dos heróis atravessam a última fenda.

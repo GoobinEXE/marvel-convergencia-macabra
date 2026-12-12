@@ -1,5 +1,5 @@
 ---
-tags: [item, galpao-09, andar-2, sala-e04, plantas, pista]
+tags: [item, handout, galpao-09, andar-2, sala-e04, plantas, pista]
 campanha: "[[Convergência Macabra]]"
 ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 andar: "[[2º Andar - Área Corporativa e Burocracia]]"
@@ -13,8 +13,23 @@ sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 ## Estado na sessão
 - [ ] Tubo `ASTORIA-09 — REFORMA ESTRUTURAL` localizado (`Vigilance`/`Logic TN 12`)
 - [ ] Alçapão na [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] e planta do 3º andar subterrâneo mapeados (`+1 Pista de Localização`)
-- [ ] Envelopes de propina municipal recolhidos para [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]]
 
-## Descrição e testes (`d616`)
-* **Plantas reais versus planta pública (`Vigilance` ou `Logic TN 12`, Edge para [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]]):** Tubo plástico marcado `ASTORIA-09 — REFORMA ESTRUTURAL (NÃO REGISTRAR NA PREFEITURA)` comparando o galpão vazio declarado à prefeitura de Nova York com a obra clandestina de três pavimentos reais: **2º Andar (corporativo, no topo)**, **1º Andar (térreo)** e **3º Andar (subterrâneo — grande galpão aberto e moderno)**. O corte transversal mostra um **alçapão secreto sob o piso da Câmara Criogênica ([[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]])**, ligado por escada de mão e corredor reto curto (`~2,90 m` de altura) a um elevador industrial de alta tonelagem que desce direto para o subsolo (**`+1 Pista de Localização`**).
-* **Provas de propina municipal:** Envelopes de remessa e protocolos de propina guardados nas estantes de aço constituem prova material completa de fraude regulatória e ocultação de risco urbano para [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]].
+---
+
+## Handout físico para os jogadores (Carimbo e Corte Arquitetônico — Tubo na E-04)
+
+> **CARIMBO DE OBRA CLANDESTINA — `ASTORIA-09 / NÃO REGISTRAR NA PREFEITURA`**  
+> **Declaração Pública (`DOB-QNS-44910`):** Galpão térreo vazio (1 pavimento).  
+> **Estrutura Real Executada (3 Pavimentos Blindados — Chumbo + Gaiola de Faraday):**
+> * **2º Andar (Topo):** Escritórios corporativos (`E-01` a `E-06`). Claraboias apenas sobre `E-01`; forro isolado por divisórias corta-fogo.
+> * **1º Andar (Térreo):** Laboratórios (`T-01` a `T-06`).
+> * **3º Andar (Subterrâneo — Grande Salão Aberto / Ala C-04):** Escavado sob a fundação.
+>
+> **Anotação a lápis no corte transversal (Acesso ao Subsolo):**  
+> *"Alçapão camuflado no piso da **Câmara Criogênica (`Sala T-04`, `-18 °C`)** → escada de mão vertical → patamar com parede cega à frente → virando para trás, corredor reto de poucos passos (`~2,90 m` de altura) → **Elevador Industrial** descendo direto ao grande galpão subterrâneo."*
+
+---
+
+## Notas para o Mestre (Neutro para qualquer grupo)
+* **Testes (`Vigilance` ou `Logic TN 12`, Edge para engenharia/arquitetura/investigação):** Torna automática a localização do alçapão na `Sala T-04`.
+* **Envelopes anexos na mesma estante:** Comprovantes de propina municipal e fraude regulatória servem como prova material completa contra a Roxxon em qualquer mesa.

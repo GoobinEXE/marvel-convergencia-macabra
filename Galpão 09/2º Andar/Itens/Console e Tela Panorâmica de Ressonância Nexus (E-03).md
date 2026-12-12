@@ -1,5 +1,5 @@
 ---
-tags: [item, galpao-09, andar-2, sala-e03, ponto-nexus, pista]
+tags: [item, handout, galpao-09, andar-2, sala-e03, ponto-nexus, pista]
 campanha: "[[Convergência Macabra]]"
 ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
@@ -14,12 +14,24 @@ sala: "[[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus]]"
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus|Sala E-03]] → **Console e Tela Panorâmica Nexus**
 
 ## Estado na sessão
-- [ ] Gráficos da tela panorâmica comparados
-- [ ] Console da mesa executiva analisado (`Logic TN 14`)
-- [ ] Contenção no 3º andar subterrâneo confirmada (`+1 Pista de Localização`)
+- [ ] Tela panorâmica / console lateral lido (`Logic TN 14` se intacto; aviso lateral visível mesmo se Gabriel escapar)
+- [ ] Alçapão secreto na `Sala T-04` confirmado (`+1 Pista de Localização`)
 
-## Descrição e testes (`d616`)
-* **Tela panorâmica:** Exibe em proteção de dados dois gráficos sobrepostos quase em perfeição: o pico agudo de `0,42 s` na morte de **Gwendolyne Stacy** na ponte (**Ponto Nexus transitório**) e a curva contínua azul do **`Ativo NX-01`** (`98,4%` de coincidência espectral).
-* **Análise do console (`Logic TN 14`):** Confirma por que o 1º andar perdeu orçamento para o projeto subterrâneo, visto que simbiontes (`DOC-RX-02`) e o Vigilante Secundário (`DOC-RX-03`) empacaram no térreo, enquanto o `Ativo NX-01` entrega a mesma classe de energia do Ponto Nexus sob estresse com `Composto G-IX`. Concede **`+1 Pista de Localização`** apontando que a contenção real fica no 3º andar subterrâneo abaixo do prédio.
-* **Impacto nos [[Ato 2 - O Impasse no Contêiner|Atos 2]] e [[Ato 3 - Colapso Dimensional|3]]:** Os dados sobre a morte de Gwen Stacy dão aos heróis munição narrativa direta para explorar a fissura entre [[Kindred (Gabriel e Sarah Stacy)|Kindred]] e o [[Duende Vermelho (Norman Osborn)|Duende Vermelho]].
-* **Documento vinculado:** [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]].
+---
+
+## Handout digital para os jogadores (Tela Panorâmica e Console Lateral — E-03)
+
+> **ROXXON PROJETOS ESTRATÉGICOS — MONITOR DE RESSONÂNCIA NEXUS (`BANDA R-616`)**
+>
+> * **Curva Vermelha (Referência Histórica):** Evento Ponte — Óbito de **Gwendolyne "Gwen" Stacy** *(Pulso de `0,42 s` — Ponto Nexus Transitório)*
+> * **Curva Azul (Contenção Ativa):** **`Brie (Ativo NX-01)`** — **Coincidência Espectral: `98,4%`** *(Emissão contínua sob estímulo de `Composto G-IX`)*
+> * **Comparativo de Rendimento:** Simbiontes (`T-03A`): `-31%` | Bioeletricidade (`T-03C`): `0%` | **`Brie (Ativo NX-01)`: `+640%`**
+>
+> ---
+> **ALERTA FIXO DO CONSOLE LATERAL *(permanece visível mesmo se a tela principal for quebrada)*:**  
+> *"PROTOCOLO DE SELAGEM ATIVO — Acesso ao **3º Andar Subterrâneo** localizado sob o piso da câmara de `-18 °C` no térreo (**Sala T-04**). Liberação silenciosa requer **Cartão Nível 3 (`Sala E-06`)** ou comando remoto (**`Sala E-05`**)."*
+
+---
+
+## Documento completo vinculado
+* [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]] *(em posse de Gabriel durante o flagrante na `Sala E-03`)*.
