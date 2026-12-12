@@ -23,7 +23,7 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
-> **Documento:** `RX-BIO-NY-0701-ARAC02` (Extrato Técnico — Rev. 9.4) | **Unidade:** Astoria-09, Sala T-03 (Estação 3C) | **Classificação:** `PRIORIDADE ALFA — ÔMEGA-4`  
+> **Documento:** `DOC-RX-03` (`RX-BIO-NY-0701-ARAC02` — Extrato Técnico, Rev. 9.4) | **Unidade:** Astoria-09, Sala T-03 (Estação 3C) | **Classificação:** `PRIORIDADE ALFA — ÔMEGA-4`  
 > **Pesquisador Responsável:** Cheese | **Alvo:** `Sujeito ARAC-02` (*Vigilante Aracnídeo Secundário — traje preto com malha vermelha*) | **Identidade Civil:** `DESCONHECIDA`
 >
 > **DOSSIÊ DE ANOMALIA BIOELÉTRICA — SÍNTESE DE IMPASSE (`0%` RESOLUÇÃO MECANÍSTICA)**

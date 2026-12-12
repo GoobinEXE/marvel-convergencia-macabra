@@ -23,7 +23,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-3
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
-> **Documento:** `RX-BIO-NY-0512-K` (Extrato Técnico — Rev. 6.0) | **Unidade:** Astoria-09, Sala T-03 (Estação 3A) | **Classificação:** `RESTRITO — ÔMEGA-3`
+> **Documento:** `DOC-RX-02` (`RX-BIO-NY-0512-K` — Extrato Técnico, Rev. 6.0) | **Unidade:** Astoria-09, Sala T-03 (Estação 3A) | **Classificação:** `RESTRITO — ÔMEGA-3`
 >
 > **AVALIAÇÃO DE EXTRAÇÃO BIOENERGÉTICA EM BIOMASSA KLYNTAR (SIMBIONTES)**
 >
@@ -33,11 +33,11 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-3
 >
 > | Cilindro / Amostra | Comportamento medido | Limites de contenção e vulnerabilidade |
 > | :--- | :--- | :--- |
-> | **01 (`KLY-V01` / Venom)** | Surtos de `1,9 kW` por `17 s` sob estresse elétrico; ataque aos isoladores acima de `14%` de drenagem. | Retração severa sob ultrassom (`4–8 kHz`) e degradação térmica acima de `450 °C`. |
+> | **01 (`KLY-V01` / Venom)** | Surtos de `1,9 kW` por `17 s` sob estresse elétrico; saída estável até `11%` de drenagem e reação hostil contra os isoladores acima de `14%`. | Retração severa sob ultrassom (`4–8 kHz`) e degradação térmica acima de `450 °C`. |
 > | **02 (`KLY-C04` / Carnificina)** | Picos erráticos de `6,4 kW` (`< 5 g`), potência `2,4x–3,1x` acima de Venom e corrosão de eletrodos de tungstênio. | Tolerância térmica parcialmente superior; frenesi predatório se o feixe de `6,5 kHz` oscilar `> 50 ms`. |
-> | **03–04 (Acoplamento `G-IX`)** | Infusão de adrenalina sintética e traços de `Composto G-IX` causou expansão volumétrica de `+420%` em `< 3 s`. | Ruptura interna do policarbonato e acionamento automático de incineração por plasma. |
+> | **03–04 (Acoplamento `G-IX`)** | Infusão de adrenalina sintética e traços de `Composto G-IX` requisitados à Sala T-02 causou expansão volumétrica de `+420%` em `< 3 s` *(incidente retido na Estação 3A, sem retorno do laudo à T-02)*. | Ruptura interna do policarbonato e acionamento automático de incineração por plasma. |
 >
-> **3. Parecer de suspensão (`Balanço Líquido: -31%`):** Sem sistema nervoso de hospedeiro vivo, os anéis ultrassônicos consomem mais potência do que a biomassa fornece. Observa-se ainda que descargas industriais de `400 kV` causaram retração mínima em `KLY-V01`, enquanto a emissão bioelétrica do **Vigilante Aracnídeo Secundário** (`RX-BIO-NY-0701-ARAC02`) desestabiliza tecido Klyntar com eficiência `4x` a `7x` superior. Recomenda-se manter os Cilindros 01 e 02 em observação passiva enquanto a diretoria opera a fonte alternativa nos pavimentos superiores.
+> **3. Parecer de suspensão (`Balanço Líquido: -31%`):** Sem sistema nervoso de hospedeiro vivo, os anéis ultrassônicos consomem mais potência do que a biomassa fornece. Observa-se ainda que descargas industriais de `400 kV` causaram retração mínima em `KLY-V01`, enquanto a emissão bioelétrica do **Vigilante Aracnídeo Secundário** (`DOC-RX-03`) desestabiliza tecido Klyntar com eficiência `4x` a `7x` superior. Recomenda-se manter os Cilindros 01 e 02 em observação passiva enquanto a diretoria opera a fonte alternativa nos pavimentos superiores.
 >
 > `CIRCULAÇÃO INTERNA RESTRITA — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-09`
 
@@ -59,7 +59,7 @@ Antes de aprovar os ensaios de drenagem elétrica nos cilindros da Sala T-03, a 
 
 | Espécime Klyntar | Hospedeiros / Incidentes de referência | Perfil bioenergético e metabólico observado | Avaliação para geração de energia (Roxxon) |
 | :--- | :--- | :--- | :--- |
-| **Venom** | Eddie Brock; Mac Gargan (**Escorpião**); Flash Thompson. | Biomassa densa e alta estabilidade estrutural quando há compatibilidade voluntária com o hospedeiro; excelente absorção cinética. | **Base de referência (`Amostra KLY-V01`).** Mantém saída elétrica estável apenas até `11%` de drenagem; vulnerabilidade severa a `4–8 kHz` e acima de `450 °C`. |
+| **Venom** | Eddie Brock; Mac Gargan (**Escorpião**); Flash Thompson. | Biomassa densa e alta estabilidade estrutural quando há compatibilidade voluntária com o hospedeiro; excelente absorção cinética. | **Base de referência (`Amostra KLY-V01`).** Mantém saída elétrica estável apenas até `11%` de drenagem, entrando em reação hostil acima de `14%`; vulnerabilidade severa a `4–8 kHz` e acima de `450 °C`. |
 | **Carnificina** | Cletus Kasady. | Prole ligada diretamente à corrente sanguínea; proliferação de massa e saída de potência estimadas em `2,4x` a `3,1x` acima do Venom, com tolerância térmica parcialmente superior. | **Rendimento de pico mais alto (`Amostra KLY-C04`), porém incontrolável.** Corrói eletrodos de tungstênio e entra em frenesi agressivo no primeiro ciclo de extração. |
 | **Toxina** | Prole direta de Carnificina (registros de campo em NY). | Relatórios observacionais indicam densidade de biomassa e geração de força superiores tanto a Venom quanto a Carnificina. | **Sem amostra física.** Considerado perigoso demais para coleta de campo pela própria equipe de limpeza da Roxxon. |
 | **Antivenom** | Mutação leucocitária de resíduo de Venom exposto à energia do **Senhor Negativo** (Martin Li). | Biomassa desprovida de consciência parasitária; imune às faixas sônicas e térmicas convencionais; propriedades cáusticas contra outros Klyntar. | **Interesse teórico extremo.** A ausência de hostilidade cognitiva resolveria o problema da contenção, mas o catalisador de Martin Li não pôde ser reproduzido em bancada. |
@@ -76,9 +76,9 @@ Antes de aprovar os ensaios de drenagem elétrica nos cilindros da Sala T-03, a 
 
 Os ensaios na Sala T-03 utilizaram apenas **microculturas celulares isoladas** (inferiores a `12 gramas` de massa úmida), mantidas sob anéis emissores de ultrassom travados em `6,5 kHz` e bobinas de arco térmico de emergência capazes de incinerar a câmara em `0,4 segundo`.
 
-1. **Cilindro 01 (`KLY-V01` — Resíduo associado a Venom):** Em repouso sob supressão sônica, a amostra gera uma corrente residual desprezível (`0,8 A` a `14 V`). Ao reduzir a supressão ultrassônica para `40%` e aplicar estímulo de estresse elétrico nos coletores de platina, a amostra respondeu com surtos de `1,9 kW` durante `17 segundos`. Ao tentar ultrapassar `14%` da carga extraída, a biomassa lançou filamentos contra os isoladores, forçando disparo imediato de contenção acústica.
+1. **Cilindro 01 (`KLY-V01` — Resíduo associado a Venom):** Em repouso sob supressão sônica, a amostra gera uma corrente residual desprezível (`0,8 A` a `14 V`). Ao reduzir a supressão ultrassônica para `40%` e aplicar estímulo de estresse elétrico nos coletores de platina, a amostra respondeu com surtos de `1,9 kW` durante `17 segundos`. A saída manteve-se estável apenas até `11%` de drenagem; ao ultrapassar `14%` da carga extraída, a biomassa entrou em reação hostil e lançou filamentos contra os isoladores, forçando disparo imediato de contenção acústica.
 2. **Cilindro 02 (`KLY-C04` — Resíduo hematogênico associado a Carnificina):** Mesmo com massa inferior a `5 gramas`, a cultura produziu picos erráticos de `6,4 kW` por frações de segundo, acompanhados de aquecimento súbito na base de aço e oxidação química acelerada nos eletrodos de tungstênio. A amostra exibe comportamento predatório direcionado à fonte de corrente sempre que o feixe de `6,5 kHz` oscila por mais de `50 milissegundos`.
-3. **Cilindros 03 e 04 (Ensaios de acoplamento forçado — Falha crítica):** A tentativa de nutrir microculturas com solução dopada de adrenalina sintética e traços do **Composto G-IX** (Sala T-02) resultou em expansão volumétrica abrupta de `420%` em menos de três segundos, trincando o revestimento interno de policarbonato e acionando a incineração automática por plasma térmico.
+3. **Cilindros 03 e 04 (Ensaios de acoplamento forçado — Falha crítica):** A tentativa de nutrir microculturas com solução dopada de adrenalina sintética e traços do **Composto G-IX** (requisitados à Sala T-02 sob compartimentalização operacional) resultou em expansão volumétrica abrupta de `420%` em menos de três segundos, trincando o revestimento interno de policarbonato e acionando a incineração automática por plasma térmico. Por diretriz interna de retenção de incidentes da Estação 3A, o laudo de incompatibilidade com tecido Klyntar não foi repassado de volta à equipe farmacodinâmica da Sala T-02.
 
 ---
 

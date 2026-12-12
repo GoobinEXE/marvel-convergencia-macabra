@@ -23,11 +23,11 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
-> **Documento:** `RX-BIO-NY-0419-G` (Extrato Técnico — Rev. 4.2) | **Unidade:** Astoria-09, Sala T-02 | **Classificação:** `RESTRITO — ÔMEGA-2`
+> **Documento:** `DOC-RX-01` (`RX-BIO-NY-0419-G` — Extrato Técnico, Rev. 4.2) | **Unidade:** Astoria-09, Sala T-02 | **Classificação:** `RESTRITO — ÔMEGA-2`
 >
 > **ESTUDO FARMACODINÂMICO COMPARATIVO: FÓRMULA GOBLIN E DERIVADO `G-IX`**
 >
-> **1. Diretriz de contenção (`Resolução CR-088`):** Por determinação do Comitê de Risco Técnico, permanece proibida a replicação integral do **Soro do Duende Verde** (Oscorp). Espectros do resíduo forense `LOTE-GBL-08` e registros de campo de **Norman Osborn** (Duende Verde), **Roderick Kingsley** (Duende Macabro) e do prontuário clínico anexo (`RX-BIO-NY-0419-G-ANX2`) confirmam degeneração límbica irreversível e psicose paranoide na fórmula original.
+> **1. Diretriz de contenção (`Resolução CR-088`):** Por determinação do Comitê de Risco Técnico, permanece proibida a replicação integral do **Soro do Duende Verde** (Oscorp). Espectros do resíduo forense `LOTE-GBL-08` e registros de campo de **Norman Osborn** (Duende Verde), **Roderick Kingsley** (Duende Macabro) e do prontuário clínico anexo (`DOC-RX-01B`) confirmam degeneração límbica irreversível e psicose paranoide na fórmula original.
 >
 > **2. Derivado isolado (`Composto G-IX`):** A remoção do vetor lipossolúvel que atravessa a barreira hematoencefálica eliminou a mutação permanente e reduziu o risco psiquiátrico, preservando o bloqueio dos freios beta-adrenérgicos. Em ensaios *in vitro*, o `G-IX` eleva a fosforilação oxidativa em até `+340%` em menos de 90 segundos, gerando calor residual mensurável e picos de atividade bioelétrica sináptica sob sedação cortical leve.
 >
@@ -35,7 +35,7 @@ classificacao: RESTRITO — NÍVEL ÔMEGA-2
 >
 > | Item técnico | Status / Parâmetro registrado |
 > | :--- | :--- |
-> | **Tolerância receptorial** | Dessensibilização beta-adrenérgica após `4 h` contínuas; exige alternância com pulsos elétricos externos. |
+> | **Tolerância receptorial** | Dose única dura poucos minutos (exigindo infusão contínua por bomba dosadora); dessensibilização beta-adrenérgica após `4 h` contínuas exige alternância com pulsos elétricos externos. |
 > | **Pico espectral anômalo** | Fração não identificada de `412,6 Da` em `LOTE-GBL-08` (origem Oscorp sob investigação cruzada). |
 > | **Linha pressurizada (`G-IX-04`)** | Acoplada à bomba dosadora da parede leste rumo aos pavimentos superiores; prontuário do receptor restrito à gerência. |
 >
@@ -74,7 +74,7 @@ A comparação entre os espectros residuais de `LOTE-GBL-08` e ensaios *in vitro
 
 * **Gatilho adrenérgico em cascata sem autorregulação:** Em fisiologia humana padrão, o eixo hipotálamo-hipófise-adrenal aciona freios inibitórios após picos prolongados de adrenalina e noradrenalina. A fração primária da Fórmula do Duende Verde bloqueia os receptores de retroalimentação negativa, mantendo a célula em estado permanente de resposta de luta ou fuga.
 * **Sobrecarga mitocondrial de curta latência:** Tecidos expostos à fração análoga `G-IX` elevam o consumo de glicose e a taxa de fosforilação oxidativa em até 340% em menos de noventa segundos, gerando calor residual mensurável e atividade bioelétrica sináptica muito acima da linha de base. Esse excedente térmico levanta uma restrição direta para a Fase II prevista com a linha de pesquisa do pesquisador **Cheese**: desconhece-se, sem acesso aos dados clínicos daquela frente, se um organismo bioelétrico de alta saída tolera picos metabólicos equivalentes sem hipertermia.
-* **Ruptura da barreira hematoencefálica na fórmula original:** O estudo concluiu que a psicose característica do **Duende Verde** decorre diretamente do vetor lipossolúvel que carrega o núcleo ativo até o córtex pré-frontal e a amígdala. A remoção desse vetor elimina a mutação muscular permanente e reduz o risco psicótico, porém reduz a duração do pico metabólico de horas para poucos minutos.
+* **Ruptura da barreira hematoencefálica na fórmula original:** O estudo concluiu que a psicose característica do **Duende Verde** decorre diretamente do vetor lipossolúvel que carrega o núcleo ativo até o córtex pré-frontal e a amígdala. A remoção desse vetor elimina a mutação muscular permanente e reduz o risco psicótico, porém reduz a duração do pico metabólico de uma dose isolada de horas para poucos minutos — motivo pelo qual a operação sustentada do `G-IX` requer infusão contínua por bomba dosadora.
 * **Assinatura cromática recorrente:** Mesmo nas frações purificadas de uso estritamente analítico (`G-VII` a `G-IX`), a presença do radical quelato organometálico responsável pela estabilidade térmica confere às soluções refrigeradas a tonalidade verde-esmeralda translúcida historicamente associada aos frascos do **Duende Verde**.
 
 ---
@@ -100,7 +100,7 @@ Embora a replicação do Soro do Duende Verde permaneça vetada, o derivado sub-
 
 #### Limitações em aberto no laboratório
 
-1. **Tolerância receptorial acelerada:** Após quatro horas de infusão contínua de `G-IX`, culturas celulares exibem dessensibilização progressiva dos receptores beta-adrenérgicos, exigindo alternância com pulsos elétricos externos para sustentar a saída energética. Isso deixa em aberto se o composto conseguiria manter controle contínuo sobre um emissor bioelétrico autônomo (conforme a meta de Fase II descrita na nota `[1]`) sem oscilações de intensidade.
+1. **Tolerância receptorial acelerada:** Embora a infusão contínua por bomba dosadora contorne a meia-vida curta de poucos minutos de cada microdose, após quatro horas de administração ininterrupta de `G-IX` culturas celulares exibem dessensibilização progressiva dos receptores beta-adrenérgicos, exigindo alternância com pulsos elétricos externos para sustentar a saída energética. Isso deixa em aberto se o composto conseguiria manter controle contínuo sobre um emissor bioelétrico autônomo (conforme a meta de Fase II descrita na nota `[1]`) sem oscilações de intensidade.
 2. **Origem do catalisador original da Oscorp:** Os espectros de `LOTE-GBL-08` ainda apresentam um pico de massa anômalo em `412,6 Da` sem correspondência nos bancos de química orgânica da Roxxon. A equipe desconhece se esse pico pertence a um aditivo proprietário de Norman Osborn, a um contaminante de combate ou a um marcador bioquímico derivado de outros programas genéticos da Oscorp que possa interferir no acoplamento previsto com a frente de **Cheese**.
 3. **Encaminhamento de linha pressurizada:** Por ordem da gerência da Unidade Astoria-09, o lote purificado `G-IX-04` foi conectado diretamente à bomba dosadora da parede leste com destino aos pavimentos superiores. A equipe da Sala T-02 não recebeu acesso ao prontuário do organismo receptor alocado acima deste andar.
 

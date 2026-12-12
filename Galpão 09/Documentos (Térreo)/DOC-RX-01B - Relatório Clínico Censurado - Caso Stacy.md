@@ -25,7 +25,7 @@ classificacao: RESTRITO — ANEXO CLÍNICO CENSURADO (NÍVEL ÔMEGA-2)
 ## Versão resumida (Extrato técnico para impressão / PDF)
 
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
-> **Documento:** `RX-BIO-NY-0419-G-ANX2` (Anexo Clínico — Rev. 2.1) | **Unidade:** Astoria-09, Sala T-02 | **Classificação:** `RESTRITO — ÔMEGA-2`
+> **Documento:** `DOC-RX-01B` (`RX-BIO-NY-0419-G-ANX2` — Anexo Clínico, Rev. 2.1) | **Unidade:** Astoria-09, Sala T-02 | **Classificação:** `RESTRITO — ÔMEGA-2`
 >
 > **PRONTUÁRIO FORENSE RECONSTRUÍDO — SUJEITO: `████████ STACY`**
 >
@@ -38,7 +38,7 @@ classificacao: RESTRITO — ANEXO CLÍNICO CENSURADO (NÍVEL ÔMEGA-2)
 > | **Aguda (`0–72 h`)** | Estabilização abrupta da degeneração celular; ganho acentuado de força, velocidade e tolerância à dor. | Queda do controle inibitório, paranoia aguda, alucinações auditivas e agressividade extrema. |
 > | **Campo / Desfecho** | Atuação armada com planador sob alcunha policial de **Duende Cinza**; trauma craniano posterior em confronto urbano. | Dissociação severa de personalidade, amnésia dissociativa grave e evasão definitiva dos registros civis e hospitalares. |
 >
-> **3. Parecer farmacodinâmico (Sala T-02):** O caso `████████ Stacy` confirma a toxicidade psiquiátrica intrínseca da fórmula integral mesmo em receptor geneticamente predisposto, fundamentando a proibição da **Resolução `CR-088`**. Os laudos hematológicos também comprovam que a associação entre trauma emocional agudo e hiperativação adrenérgica multiplica a liberação metabólica do composto, parâmetro adotado no desenho do **Composto G-IX** (`RX-BIO-NY-0419-G`).
+> **3. Parecer farmacodinâmico (Sala T-02):** O caso `████████ Stacy` confirma a toxicidade psiquiátrica intrínseca da fórmula integral mesmo em receptor geneticamente predisposto, fundamentando a proibição da **Resolução `CR-088`**. Os laudos hematológicos também comprovam que a associação entre trauma emocional agudo e hiperativação adrenérgica multiplica a liberação metabólica do composto, parâmetro adotado no desenho do **Composto G-IX** (`DOC-RX-01`).
 >
 > `ANEXO CLÍNICO RESTRITO — UNIDADE ASTORIA-09 — PROTOCOLO RX-SEC-09`
 
