@@ -132,7 +132,7 @@ Trechos do prontuário restrito enviados à Diretoria junto com o resumo semanal
 
 > *"Trouxe um desenho feito por criança e prendeu ao lado do monitor. Pediu que ninguém retirasse."*
 
-> *"Fala com a paciente como se ela ouvisse. Ouvi parte: 'Eu vou trazer ela de volta, só preciso de tempo'."*
+> *"Fala com a paciente como se ela ouvisse. Ouvi parte: 'Ela está bem. Eu prometo que está bem'."*
 
 > *"Solicitou cópia do laudo para avaliação em outra instituição. Pedido encaminhado ao pagador, sem resposta."*
 
