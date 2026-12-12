@@ -18,7 +18,7 @@ proxima_sala: "[[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade]
 - [ ] **Módulos de Itens na Sala:**
   - [x] [[Claraboias e Entrada pelo Telhado (E-01)]] *(única brecha na blindagem de chumbo do telhado; acesso exclusivo à E-01)*
   - [x] [[Mesa e Agenda de Sandi Brandenburg (E-01)]] *(nomes da chefia, agenda com Norman Osborn e dica tática de CFTV / Cartão Nível 3 na E-06)*
-  - [ ] [[Tablet de Registro e Circular Nível 3 (E-01)]]
+  - [x] [[Tablet de Registro e Circular Nível 3 (E-01)]]
 - [ ] **O que encontram:** Circular interna restringindo a [[Sala E-04 - Arquivo Morto Físico e Auditoria|Sala E-04]] e o **3º Andar (Subterrâneo)** a portadores de **liberação Nível 3** (`Logic`/`Vigilance TN 12`).
 
 > [!quote] Para ler aos jogadores (saindo da escada ou do elevador no 2º andar)
