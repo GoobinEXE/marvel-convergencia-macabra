@@ -124,7 +124,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
   - [ ] [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3C — Bancada de prioridade alfa (Foco do laboratório: Vigilante Aracnídeo Secundário)|Estação 3C]]: [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]].
 
 #### [[Sala T-04 - Câmara Criogênica de Amostras Forenses]] ([[tabuleiro_galpao09_t04.jpg|Tabuleiro]])
-- [ ] **Inimigos e Riscos Ambientais:** Sem inimigos; [[Válvula de Nitrogênio Líquido (T-04)]] (`Defesa 10`, `10` de dano ou `Logic TN 12`) gera névoa congelante por 2 rodadas (**Trouble** à distância e `Agility TN 14`).
+- [ ] **Inimigos e Riscos Ambientais:** **2× Guardas Táticos** em revezamento entre a porta e o alçapão ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]; abatidos aqui, não descem como reforço); [[Válvula de Nitrogênio Líquido (T-04)]] (`Defesa 10`, `10` de dano ou `Logic TN 12`) gera névoa congelante por 2 rodadas (**Trouble** à distância e `Agility TN 14`).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas de furto forense) e moeda de barganha diante de [[Abigail Brand]].
 - [ ] **Módulos de Itens:** [[Lotes Forenses Criogênicos (-18 °C)]] | [[Válvula de Nitrogênio Líquido (T-04)]] | [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]].
 - [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia pós-combate (`Vigilance TN 12`) e o **alçapão secreto no piso** levando ao 3º andar subterrâneo.

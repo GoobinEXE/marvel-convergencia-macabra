@@ -16,7 +16,8 @@ subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
 ![[tabuleiro_galpao09_t04.jpg]]
 
 ## Checklist rápido da sala (T-04)
-- [ ] **Inimigos e Riscos Ambientais:** Sem inimigos; tubulação de nitrogênio líquido manipulável ([[Válvula de Nitrogênio Líquido (T-04)]]).
+- [ ] **Inimigos e Fichas:** **2× Guardas Táticos da Roxxon** em revezamento entre a porta (vigiando os corredores) e o interior da câmara perto do alçapão ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
+- [ ] **Risco Ambiental:** Tubulação de nitrogênio líquido manipulável ([[Válvula de Nitrogênio Líquido (T-04)]]).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas materiais de furto forense) e moeda de barganha diante de [[Abigail Brand]].
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Lotes Forenses Criogênicos (-18 °C)]]
@@ -24,8 +25,15 @@ subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
   - [ ] [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]]
 - [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia com data, bairro e código de coleta (`Vigilance TN 12`) e o **alçapão secreto no piso** que desce ao [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
 
-> [!quote] Para ler aos jogadores (abrindo a porta térmica)
-> "Uma nuvem baixa de vapor branco escapa pelo batente assim que a trava pneumática cede. A temperatura cai para dezoito graus negativos. Duas fileiras de gaveteiros metálicos numerados se estendem sob luz azulada fria, cada etiqueta identificando a data, o bairro de Nova York e o código do incidente em que a amostra foi recolhida clandestinamente. No fundo da sala, perto do chão, filetes de névoa gelada não sobem: são sugados devagar para baixo, desaparecendo por frestas retangulares quase invisíveis entre as placas do piso metálico."
+> [!quote] Para ler aos jogadores (abrindo ou espiando a porta térmica)
+> "Uma nuvem baixa de vapor branco escapa pelo batente assim que a trava pneumática cede. A temperatura cai para dezoito graus negativos. Duas fileiras de gaveteiros metálicos numerados se estendem sob luz azulada fria, cada etiqueta identificando a data, o bairro de Nova York e o código do incidente em que a amostra foi recolhida clandestinamente. Na entrada e no fundo da câmara, dois guardas táticos da Roxxon com jaquetas térmicas se revezam na vigília: um observa o corredor pela porta enquanto o outro permanece próximo ao fundo da sala, onde filetes de névoa gelada são sugados devagar para baixo, desaparecendo por frestas retangulares quase invisíveis no piso metálico."
+
+---
+
+## Presenças e impacto tático (`d616`)
+
+* **2× Guardas Táticos da Roxxon (Revezamento porta ↔ alçapão):** Usam jaquetas térmicas sobre o colete tático ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]). Por causa do frio de `-18 °C`, eles fazem ronda curta dentro da sala e se revezam: **um guarda fica na porta** vigiando os corredores adjacentes (`T-02` e `T-05`) enquanto **o outro guarda permanece dentro da sala** diante do fundo da câmara (protegendo a área do alçapão).
+* **Impacto no subsolo:** Se os jogadores neutralizarem esses **2 soldados** na `Sala T-04`, eles **deixam de aparecer no 3º andar subterrâneo como reforço** durante o confronto da Câmara C-04.
 
 ---
 
