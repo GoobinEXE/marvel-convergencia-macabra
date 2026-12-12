@@ -12,6 +12,7 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 
 **Documento Interno:** `RX-BIO-NY-0701-ARAC02`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-03, Estação 3C)  
+**Pesquisador Responsável:** Cheese  
 **Designação do Alvo:** `Sujeito ARAC-02` (*Vigilante Aracnídeo Secundário — variante de traje preto com malha vermelha, distinto do Vigilante Aracnídeo Primário de traje vermelho e azul*)  
 **Identidade Civil:** `DESCONHECIDA` (sem correspondência biométrica, registro de DNA utilizável ou padrão de voz isolado)  
 **Revisão:** 9.4 | **Índice de Resolução Científica:** `11%` (Observacional) / `0%` (Mecanístico)  
@@ -22,7 +23,7 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 ## Versão resumida para mesa (Leitura rápida)
 
 > [!summary] Handout rápido — O que importa para a história
-> * **O alvo (`Sujeito ARAC-02`):** O foco central do térreo é o **Vigilante Aracnídeo Secundário** (traje preto com malha vermelha), cuja identidade civil a Roxxon **desconhece totalmente**.
+> * **O alvo (`Sujeito ARAC-02`) e autoria:** Dossiê conduzido pelo pesquisador **Cheese**, tendo como foco central do térreo o **Vigilante Aracnídeo Secundário** (traje preto com malha vermelha), cuja identidade civil a Roxxon **desconhece totalmente**.
 > * **O que ele faz:** Gera, absorve e redireciona descargas bioelétricas intensas sem depender da rede urbana (ao contrário de **Electro**), mantendo aumento térmico abaixo de `1,8 °C`. Ele também usa camuflagem óptica e desestabiliza biomassa **Klyntar** `4x` a `7x` mais rápido que armas da Roxxon.
 > * **Impasse científico (`0%` resolvido):** Todas as hipóteses biológicas, químicas e mecânicas falharam. Os cientistas não sabem como ele alterna entre toque paralisante, pulso destrutivo e envelope luminoso sem ferir a si mesmo.
 > * **Ligação com o estudo do soro (`DOC-RX-01`):** A equipe da Sala T-02 propôs usar o **Composto G-IX** para **impulsionar** e **controlar** essas descargas bioelétricas caso obtenham amostra biológica ou captura do alvo, investigando também se há ligação entre a origem genética de `ARAC-02` e o resíduo antigo da Oscorp (`412,6 Da`, [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]).
