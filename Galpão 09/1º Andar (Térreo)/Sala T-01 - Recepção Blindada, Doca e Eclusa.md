@@ -33,7 +33,7 @@ proxima_sala: "[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]]"
 * **Corte imediato de comunicações:** Assim que entram no galpão, rádios da S.W.O.R.D. e celulares perdem todo o sinal por causa da malha de chumbo e Faraday. A comunicação externa só retorna caso alguém saia fisicamente para fora do prédio.
 * **Caminhão blindado vazio e trilhos:** O caminhão preto estacionado na doca ainda está com o motor estalando quente, condensação criogênica e faíscas azuladas na caçamba. Os trilhos magnéticos saem da rampa para três portas falsas, mas apenas um ramal mostra marcas frescas de peso extremo e rastros de condensação fria seguindo na direção oeste dos laboratórios, rumo à [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] (`+1 Pista de Localização`).
 * **Gancho para a Advogada e Liam Blake:** A Advogada identifica imediatamente inconsistências legais graves nas guias de cadeia de custódia (a Roxxon está apropriando-se de evidências de cenas de combate metahumano sem autorização policial ou da Controle de Danos). Liam Blake nota que as rotas de coleta anotadas nos lotes cruzam pontos específicos de Manhattan, Queens, Brooklyn e Harlem.
-* **Impacto tático:** Neutralizar em silêncio os **2 Guardas da ronda** aqui reduz pela metade os guardas presentes no confronto final da Câmara C-04 ([[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — Invasão da Câmara Oculta (Ala C-04) e Combate contra a Roxxon|Cena 1.3]]).
+* **Impacto tático:** Neutralizar em silêncio os **2 Guardas da ronda** aqui reduz pela metade os guardas presentes no confronto final no 3º andar subterrâneo ([[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — A Descida e Invasão do 3º Andar Subterrâneo (Ala C-04)|Cena 1.3]]).
 
 ---
 

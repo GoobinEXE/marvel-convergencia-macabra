@@ -38,4 +38,4 @@ proxima_sala: "[[Sala E-01 - Recepção Executiva e Hall Energia Limpa]]"
 
 ## Conexões desta sala
 * **No térreo:** [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias|Sala T-03]] e acesso externo traseiro (Subestação / Dutos).
-* **Subida ao 2º Andar:** [[Sala E-01 - Recepção Executiva e Hall Energia Limpa|Sala E-01]] (via Escada A / Elevador Sul) ou forro acústico acima do 2º andar.
+* **Subida ao 2º Andar:** [[Sala E-01 - Recepção Executiva e Hall Energia Limpa|Sala E-01]] (via Escada A / Elevador Sul) ou forro acústico do 2º andar.
