@@ -115,19 +115,19 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Handouts:** [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] e [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] (gaveta clínica trancada, `Logic`/`Vigilance TN 12`).
 
 #### [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]] ([[tabuleiro_galpao09_t03.jpg|Tabuleiro]])
-- [ ] **Inimigos e Riscos Ambientais:** Sem guarda fixo; anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano) liberam espasmo Klyntar por 1 rodada (`Agility TN 12` ou `5` de dano) se destruídos.
-- [ ] **Personagens e Referências:** Simbiontes (Venom, Carnificina, Toxina, Antivenom, Fundação Vida, Sleeper), 17 vilões de NY (sem Kindred) e **Vigilante Aracnídeo Secundário** (identidade desconhecida).
-- [ ] **Módulos de Itens:** [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]] | [[Evidências Bioelétricas (Sujeito ARAC-02)]] | [[Pertences Pessoais do Pesquisador Cheese (T-03)]].
+- [ ] **Inimigos e Riscos Ambientais:** **1º Confronto: Sarah (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — escaramuça com gatilho ativo/passivo)**; anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano) liberam espasmo Klyntar por 1 rodada (`Agility TN 14` ou `5` de dano) se destruídos.
+- [ ] **Personagens e Referências:** Simbiontes (Venom, Carnificina em falta, Toxina, Antivenom, Fundação Vida, Sleeper), 17 vilões de NY (sem Kindred) e **Vigilante Aracnídeo Secundário** (identidade desconhecida).
+- [ ] **Módulos de Itens:** [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]] | [[Legenda de Codinomes Klyntar (T-03)]] | [[Evidências Bioelétricas (Sujeito ARAC-02)]] | [[Pertences Pessoais do Pesquisador Cheese (T-03)]].
 - [ ] **Handouts (`+1 Pista de Localização`):**
   - [ ] [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3A — Módulo de extração bioenergética Klyntar (Simbiontes)|Estação 3A]]: [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|DOC-RX-02]].
   - [ ] [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3B — Painel de correlação e situações de vilões|Estação 3B]]: [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões|DOC-RX-04]].
   - [ ] [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3C — Bancada de prioridade alfa (Foco do laboratório: Vigilante Aracnídeo Secundário)|Estação 3C]]: [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário|DOC-RX-03]].
 
 #### [[Sala T-04 - Câmara Criogênica de Amostras Forenses]] ([[tabuleiro_galpao09_t04.jpg|Tabuleiro]])
-- [ ] **Inimigos e Riscos Ambientais:** **1º Confronto: Sarah (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — escaramuça com gatilho ativo/passivo)**; [[Válvula de Nitrogênio Líquido (T-04)]] (`Defesa 10`, `10` de dano ou `Logic TN 12`) gera névoa congelante por 2 rodadas (**Trouble** à distância e `Agility TN 14`).
+- [ ] **Inimigos e Riscos Ambientais:** Sem inimigos; [[Válvula de Nitrogênio Líquido (T-04)]] (`Defesa 10`, `10` de dano ou `Logic TN 12`) gera névoa congelante por 2 rodadas (**Trouble** à distância e `Agility TN 14`).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas de furto forense) e moeda de barganha diante de [[Abigail Brand]].
-- [ ] **Módulos de Itens:** [[Lotes Forenses Criogênicos (-18 °C)]] *(lote do Carnificina em falta)* | [[Válvula de Nitrogênio Líquido (T-04)]] | [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]].
-- [ ] **O que encontram:** Sala revirada, ausência documentada do lote Carnificina (`LOTE-KLY-02`), etiquetas de cadeia de custódia (`Vigilance TN 14`) e o **alçapão secreto no piso** levando ao 3º andar subterrâneo.
+- [ ] **Módulos de Itens:** [[Lotes Forenses Criogênicos (-18 °C)]] | [[Válvula de Nitrogênio Líquido (T-04)]] | [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]].
+- [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia pós-combate (`Vigilance TN 12`) e o **alçapão secreto no piso** levando ao 3º andar subterrâneo.
 
 #### [[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria]] ([[tabuleiro_galpao09_t05.jpg|Tabuleiro]])
 - [ ] **Inimigos e Fichas:** Sem inimigos fixos; câmara isolada com cobre e placas acústicas.

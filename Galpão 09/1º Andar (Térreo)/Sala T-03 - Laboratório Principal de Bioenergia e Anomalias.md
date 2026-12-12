@@ -15,10 +15,11 @@ proxima_sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses]]"
 ![[tabuleiro_galpao09_t03.jpg]]
 
 ## Checklist rápido da sala (T-03)
-- [ ] **Inimigos e Riscos Ambientais:** Sem guarda fixo; anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano) liberam espasmo Klyntar por 1 rodada (`Agility TN 12` ou `5` de dano) se destruídos.
+- [ ] **Inimigos e Riscos Ambientais:** **1º Confronto: Sarah (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — sem revelar identidade)** escondida na sala; anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano) liberam espasmo Klyntar por 1 rodada (`Agility TN 14` ou `5` de dano) se destruídos.
 - [ ] **Personagens e Referências:** Simbiontes (Venom, Carnificina, Toxina, Antivenom, Fundação Vida, Sleeper), 17 vilões de NY (sem Kindred) e **Vigilante Aracnídeo Secundário** (identidade desconhecida).
 - [ ] **Módulos de Itens na Sala:**
-  - [ ] [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]]
+  - [ ] [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]] *(Cilindro 02 / Carnificina em falta)*
+  - [ ] [[Legenda de Codinomes Klyntar (T-03)]] *(tabela de siglas no computador da Estação 3A)*
   - [ ] [[Evidências Bioelétricas (Sujeito ARAC-02)]]
   - [ ] [[Pertences Pessoais do Pesquisador Cheese (T-03)]] *(fotos com a esposa e com a criança + cartinha manuscrita)*
 - [ ] **Handouts por Estação:**
@@ -29,7 +30,7 @@ proxima_sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses]]"
 Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visualmente em **três estações integradas** que compartilham o mesmo barramento de sensores, servidor local e painel de comparação científica.
 
 > [!quote] Para ler aos jogadores (entrando na Sala T-03)
-> "A sala principal ocupa quase metade do pavimento. À esquerda, quatro cilindros altos de policarbonato reforçado zumbem sob anéis metálicos emissores de ultrassom; dentro de dois deles, pequenas manchas negras e carmesins de tecido orgânico viscoso contraem-se lentamente sempre que uma bobina elétrica testa a base do vidro. Na parede ao fundo, um mural digital curvo exibe fotografias forenses, curvas espectrais e fichas técnicas de mais de uma dúzia de supervilões de Nova York. No centro exato do laboratório, cercada por osciloscópios blindados e bandejas com teias sintéticas carbonizadas, destaca-se uma bancada isolada sob luz branca forte. No monitor principal pisca em destaque o dossiê de prioridade máxima: 'ANOMALIA BIOELÉTRICA — VIGILANTE ARACNÍDEO SECUNDÁRIO (ORIGEM DESCONHECIDA)'."
+> "A sala principal ocupa quase metade do pavimento, mas está visivelmente mais bagunçada do que o restante do andar: papéis e cadernos espalhados pelo chão, cadeiras deslocadas e cabos de diagnóstico puxados às pressas. À esquerda, quatro cilindros altos de policarbonato reforçado zumbem sob anéis metálicos emissores de ultrassom — dentro do primeiro, uma mancha negra viscosa contrai-se sob o feixe, enquanto o segundo cilindro está vazio e com a trava violada, e os outros dois mostram marcas antigas de plasma. Na parede ao fundo, um mural digital curvo exibe fotografias forenses, curvas espectrais e fichas técnicas de mais de uma dúzia de supervilões de Nova York. No centro exato do laboratório, cercada por osciloscópios blindados e bandejas com teias sintéticas carbonizadas, destaca-se uma bancada isolada sob luz branca forte. No monitor principal pisca em destaque o dossiê de prioridade máxima: 'ANOMALIA BIOELÉTRICA — VIGILANTE ARACNÍDEO SECUNDÁRIO (ORIGEM DESCONHECIDA)'."
 
 ---
 
@@ -38,7 +39,7 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
 * **Objetivo da Roxxon:** A divisão energética percebeu que organismos simbiontes (espécie **Klyntar**) violam o balanço calórico comum ao produzir centenas de quilos de biomassa elástica e força cinética sem ingestão proporcional de nutrientes. A Roxxon tenta converter fragmentos microscópicos de tecido Klyntar recuperados após batalhas em Nova York em **células geradoras de energia** contínuas.
 * **O que há nos cilindros ([[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]]):**
   * **Cilindro 01 (`Amostra KLY-V01`):** Microcultura negra atribuída a resíduo de combate do **Venom**; permanece em dormência sob feixe contínuo de `6,5 kHz`.
-  * **Cilindro 02 (`Amostra KLY-C04`):** Microcultura avermelhada hematogênica associada a incidente do **Carnificina**; apresenta pulsos elétricos erráticos e corrosão visível nas garras internas de tungstênio.
+  * **Cilindro 02 (`Amostra KLY-C04` — AUSENTE):** O cilindro referente à linhagem **Carnificina** está vazio, com a trava de contenção aberta e registro de retirada/evasão documentado no terminal da Estação 3A (`[[Legenda de Codinomes Klyntar (T-03)]]`). É o **único simbionte em falta** na sala.
   * **Cilindros 03 e 04:** Vazios e trincados por dentro, com marcas de plasma térmico de contenção emergencial após colapso de experimentos anteriores.
 * **Simbiontes analisados nos registros:** O relatório técnico compara dados de campo, biópsias e arquivos vazados de múltiplos simbiontes: **Venom** (hospedeiros Eddie Brock, Mac Gargan e Flash Thompson), **Carnificina** (Cletus Kasady), **Toxina**, **Antivenom**, os cinco derivados da Fundação Vida (**Grito**, **Motim**, **Fago**, **Açoite** e **Agonia**, incluindo o estágio **Híbrido**) e **Sleeper**.
 * **Risco ambiental na estação:** Se o combate destruir os anéis ultrassônicos (`Defesa 11`, `10` de dano), as microamostras despertam em espasmo agressivo por 1 rodada (não são simbiontes completos capazes de assumir hospedeiro, mas lançam filamentos reativos em raio de 1 espaço causando `Agility TN 14` ou `5` de dano ácido/cortante antes de serem incineradas automaticamente pelo arco térmico reserva do cilindro).
@@ -73,6 +74,29 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
 * **Mesa e gaveta pessoal de Cheese ([[Pertences Pessoais do Pesquisador Cheese (T-03)]], `Vigilance` ou `Logic TN 14`):** Escondidos entre recibos hospitalares, há **fotos de Cheese com a esposa**, **fotos dele com uma criança abraçada a um dinossauro de pelúcia** ([[Brie (Ser Nexus)|Brie]], sem nome ou vínculo corporativo declarado) e uma **pequena cartinha manuscrita** dizendo que ele faria tudo pela esposa, que dói muito estar fazendo isso, mas promete que vai acabar.
 * **Testes e descobertas adicionais (`Logic TN 14`):** O terminal confirma que a Roxxon **não faz ideia de quem está sob a máscara** e que a frustração com o impasse desta pesquisa (e o fracasso do rendimento energético com simbiontes na Estação 3A) pressionou a diretoria a transferir a prioridade máxima para um "Ativo Alternativo de Alta Saída" confinado no **3º Andar (Subterrâneo)** abaixo do prédio (`+1 Pista de Localização`).
 * **Handout completo disponível na estação:** [[DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário]].
+
+---
+
+## Cena Especial — Primeiro Confronto: Sarah (Kindred) nas Sombras
+
+**Contexto oculto:** **Sarah Stacy** — coberta integralmente pelo manto escuro e pelas bandagens de **[[Kindred (Gabriel e Sarah Stacy)|Kindred]]** *(sem revelar nome, gênero ou parentesco aos jogadores)* — infiltrou-se na Sala T-03 pouco antes do grupo. Ela **já sabe que o Carnificina (`KLY-C04`) fugiu/foi levado para se ligar a Norman Osborn**, e invadiu justamente este laboratório porque aqui estão reunidas todas as frentes que ela precisa:
+1. **Mais informações sobre o Carnificina e outros simbiontes:** Arquivos técnicos da Estação 3A e o **Cilindro 01 (`KLY-V01` / Venom)**, que ela pretende extrair e levar.
+2. **Informações sobre Cheese:** A estação de trabalho de **[[Cheese (Pesquisador da Roxxon)|Cheese Fromage]]** (Estação 3C), onde ela busca descobrir quem controla a pesquisa bioelétrica e onde está o `Ativo NX-01`.
+
+**Interrompida pelos jogadores:** Quando o grupo entra na `Sala T-03`, Sarah ainda está no meio da busca (por isso a sala está revirada e bagunçada). **São os próprios jogadores que a interrompem e impedem** que ela conclua o roubo de outro simbionte ou termine de reunir os dados sobre o Carnificina e Cheese, forçando-a a confrontá-los e recuar sem levar o que veio buscar.
+
+### Os Dois Gatilhos do Encontro
+
+* **Gatilho Ativo (Reativo às ações dos jogadores):**
+  * Dispara imediatamente se algum jogador **inspecionar o Cilindro 02 vazio (Carnificina)**, **acessar o computador da Estação 3A/3C**, **mexer na gaveta/pertences de Cheese** ou **detectar sua presença nas sombras (`Vigilance TN 16`)**. Sarah ataca primeiro para afastar os invasores dos terminais e das amostras.
+* **Gatilho Passivo (Sem ação direta dos jogadores):**
+  * Se os jogadores circularem pela sala sem investigar esses pontos e **permanecerem `2` turnos no laboratório** (ou começarem a sair por uma das portas), o estalo de vidro pisado sob as botas dela — ou o farfalhar de centopeias sob o manto — entrega sua posição nas sombras no instante em que o grupo cruza o centro da sala.
+
+### Como Conduzir a Escaramuça (`d616` — Ficha Rank 5)
+* **Postura tática de Sarah:** Fria, silenciosa e evasiva (usa [[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha de Kindred — Rank 5]]). Prefere controle de campo a troca franca de socos: abre com **Visões de Culpa** (*Trouble* no alvo mais próximo dos terminais), usa **Bandagens Espectrais** para puxar/afastar quem tentar cercá-la e lança **Enxame de Centopeias Demoníacas** para bloquear o corredor entre as bancadas.
+* **Condição de Fuga (Não é luta até a morte):** Assim que **sofrer `40+` de dano**, **passarem `2` rodadas completas de combate**, ou **alguém romper um dos anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano)**, Sarah recua com **Shadow-Step (`Teleport 1`)** para as sombras da saída mais próxima e desaparece no complexo.
+* **Fala de saída (sem entregar identidade):** *"Vocês chegam tarde e ainda servem aos cegos. Nem imaginam o que a Roxxon enterrou abaixo deste piso — mas vão sangrar tentando descobrir."*
+* **Payoff na campanha:** Confirma em cena a "terceira força hostil" mencionada por [[Abigail Brand]], explica por que a Sala T-03 está revirada e prepara o reencontro direto no [[Ato 2 - O Impasse no Contêiner|Ato 2]].
 
 ---
 
