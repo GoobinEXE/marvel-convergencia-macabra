@@ -102,18 +102,12 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
 * **Fala de saída (enquanto se desfaz ou recua nas sombras):** *"Vocês chegam tarde e ainda servem aos cegos. Nem imaginam o que a Roxxon enterrou abaixo deste piso — mas vão sangrar tentando descobrir."*
 * **Payoff na campanha:** Confirma em cena a "terceira força hostil" mencionada por [[Abigail Brand]], exibe os poderes sobrenaturais de Kindred antes do clímax, explica por que a Sala T-03 está revirada e prepara o reencontro direto no [[Ato 2 - O Impasse no Contêiner|Ato 2]].
 
-### Mecânica de Ruído e Alerta dos Soldados (`Sala T-01` / `Sala E-05`)
-Se os **2× Guardas Táticos da [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]]** já tiverem sido neutralizados pelo grupo, não há reforço no térreo. Caso ainda estejam ativos na portaria, o combate na `T-03` (que possui isolamento acústico apenas parcial) pode atraí-los conforme o **nível de ruído acumulado**:
+### Mecânica Simples de Alerta dos Soldados (`Sala T-01` e `Sala T-04`)
+Caso ainda existam guardas ativos no térreo (**2× na `Sala T-01`** e/ou **os guardas em frente ao alçapão na `Sala T-04`**):
 
-* **O que soma `+1` Ponto de Ruído:**
-  * Quebrar um **Cilindro Klyntar / Anel Ultrassônico** ou estilhaçar uma das janelas panorâmicas (`T-02 ↔ T-03`).
-  * Usar armas de fogo, explosões ou poderes barulhentos de área (`+1` por rodada em que forem usados).
-  * Arremessar alguém contra bancadas metálicas, servidores ou portas.
-* **O que mantém o combate silencioso (`0` Ruído):** Ataques corpo a corpo limpos, poderes mentais/telepáticos, ataques silenciosos ou manter a porta norte (`T-03 → T-01`) trancada/vedada (reduz em `1` o ruído percebido fora da sala).
-* **Reação dos 2× Guardas Táticos:**
-  * **`0–1` Ponto de Ruído:** Os guardas na `T-01` não percebem nada acima do zumbido dos exaustores.
-  * **`2` Pontos de Ruído (Suspeita):** Um guarda sai da portaria para averiguar a porta da `T-03`, chegando em **2 rodadas**. Se encontrar combate ou invasores, aciona o colega e a `Sala E-05`.
-  * **`3+` Pontos de Ruído (Alerta Imediato):** Os **2× Guardas Táticos** ouvem o estrondo, avisam a `Sala E-05` pelo rádio interno e entram pela porta norte da `T-03` após **2 rodadas**, pressionando o grupo no meio da luta contra Sarah.
+* **Luta silenciosa (sem alerta):** Socos, poderes mentais e golpes comuns dentro da `Sala T-03` com as portas fechadas são abafados pelas paredes — os guardas não ouvem nada.
+* **1º Barulho Alto** *(tiro, explosão, quebrar vidro/cilindro ou lutar com alguma porta aberta)*: Os guardas mais próximos escutam e **1 guarda** sai para verificar a porta da `T-03`, chegando em **2 rodadas**.
+* **Se o barulho continuar (ou se o guarda abrir a porta e vir o combate):** Ele aciona o colega e a central (`Sala E-05`) pelo rádio interno, e os **guardas restantes do setor entram em combate na `T-03`**.
 
 ---
 
