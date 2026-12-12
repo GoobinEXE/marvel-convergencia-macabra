@@ -13,8 +13,8 @@ proxima_sala: "[[Sala E-05 - Central de CFTV, Servidores e Controle]]"
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus|Sala E-03]] → **Sala E-04** → [[Sala E-05 - Central de CFTV, Servidores e Controle|Próxima: Sala E-05]]
 
 ## Checklist rápido da sala (E-04)
-- [ ] **Inimigos e Fichas:** Sem vigia interno; porta restrita a Nível 3, invasão ou fase.
-- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (**Edge** nas plantas estruturais), [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas físicas de propina) e fichas antigas de [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
+- [x] **Inimigos e Fichas:** Sem vigia interno; porta restrita a Nível 3, invasão ou fase.
+- [x] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (**Edge** nas plantas estruturais), [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas físicas de propina) e fichas antigas de [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Plantas Clandestinas do Galpão 09 (Astoria-09)]]
   - [ ] [[Caixa Selada - Espólio Stacy (E-04)]]
