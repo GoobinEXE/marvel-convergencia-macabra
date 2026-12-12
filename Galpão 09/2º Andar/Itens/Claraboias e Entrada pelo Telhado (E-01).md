@@ -35,7 +35,7 @@ A chuva fria de Astoria deixa as paredes e tubulações metálicas externas esco
 | :--- | :---: | :---: | :--- |
 | **Poder vertical** (`Flight`, `Teleport`, `Jump` alto, `Wallcrawling`) | **1 rodada** (`~6 s`) | Automático | — |
 | **Içamento por corda / ajuda de colega no topo / telecinese** | **2 rodadas** (`~12 s`) por pessoa | `Agility TN 12` *(ou Edge)* | Escorregão na corda: **+1 rodada** extra e ruído contra a parede. |
-| **Escalada manual pelas tubulações molhadas** | **3 rodadas** (`~18 s`) por pessoa | `Agility TN 14` | **Falha por 1–3:** escorrega e se segura no limite (**+2 rodadas** e ruído metálico).<br>**Falha por 4+:** cai de ~5 m no asfalto molhado (**`10` de dano**, reduzível à metade com `Agility TN 12` ou `DR`), faz barulho alto e precisa reiniciar a subida (**+3 rodadas**). |
+| **Escalada manual pelas tubulações molhadas** | **3 rodadas** (`~18 s`) por pessoa | `Agility TN 14` | **Falha por 1–3 pontos abaixo do TN:** escorrega e se segura no limite (**+2 rodadas** e ruído metálico).<br>**Falha por 4+ pontos abaixo do TN:** cai de ~5 m no asfalto molhado (**`10` de dano**, reduzível à metade com `Agility TN 12` ou `DR`), faz barulho alto e precisa reiniciar a subida (**+3 rodadas**). |
 
 ### 2. Sensor de vibração na claraboia
 O vidro laminado possui sensor ligado diretamente à cabine do Operador Técnico na [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]].
