@@ -22,22 +22,18 @@ subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
   - [ ] [[Lotes Forenses Criogênicos (-18 °C)]]
   - [ ] [[Válvula de Nitrogênio Líquido (T-04)]]
   - [ ] [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]]
-- [ ] **O que encontram:** Etiquetas oficiais de cadeia de custódia com data, bairro e código de coleta (`Vigilance TN 12`) e o **alçapão secreto no piso** que desce ao [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
+- [ ] **O que encontram:** Sala parcialmente revirada, etiquetas de cadeia de custódia com data/bairro/código (`Vigilance TN 14`), **ausência documentada exclusiva do lote do Carnificina (`LOTE-KLY-02`)** e o **alçapão secreto no piso** que desce ao [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
 
 > [!quote] Para ler aos jogadores (abrindo a porta térmica)
-> "Uma nuvem baixa de vapor branco escapa pelo batente assim que a trava pneumática cede. A temperatura cai para dezoito graus negativos. Duas fileiras de gaveteiros metálicos numerados se estendem sob luz azulada fria, cada etiqueta identificando a data, o bairro de Nova York e o código do incidente em que a amostra foi recolhida clandestinamente. No fundo da sala, perto do chão, filetes de névoa gelada não sobem: são sugados devagar para baixo, desaparecendo por frestas retangulares quase invisíveis entre as placas do piso metálico."
+> "Uma nuvem baixa de vapor branco escapa pelo batente assim que a trava pneumática cede. A temperatura cai para dezoito graus negativos. Duas fileiras de gaveteiros metálicos numerados se estendem sob luz azulada fria, mas o local não está tão organizado quanto os outros laboratórios: uma bandeja metálica está caída perto do terminal da esquerda, há lascas de gelo pisoteadas no piso e um dos gaveteiros de contenção biológica permanece entreaberto com o lacre de segurança rompido. No fundo da sala, perto do chão, filetes de névoa gelada não sobem: são sugados devagar para baixo, desaparecendo por frestas retangulares quase invisíveis entre as placas do piso metálico."
 
 ---
 
 ## Conteúdo recuperável e utilidade na sessão
 
-* **Gavetas forenses etiquetadas ([[Lotes Forenses Criogênicos (-18 °C)]], `Vigilance TN 12` para examinar rapidamente):**
-  * `LOTE-ELC-19`: Asfalto vitrificado e fusível fundido de subestação após surto de **Electro** no Queens.
-  * `LOTE-LIZ-04`: Lâminas congeladas de tecido reptiliano desnaturado coletadas nos esgotos de Manhattan (**Lagarto**).
-  * `LOTE-GBL-08`: Resíduo cristalizado verde-escuro de fragmento de equipamento antigo atribuído ao **Duende Verde** (usado apenas como padrão de espectroscopia na Sala T-02).
-  * `LOTE-KLY-11`: Três tubos criogênicos com fragmentos inertes de biomassa **Klyntar** congelados a `-18 °C` para transporte.
-  * `LOTE-ARA-02`: Segmento de cabo de aço de ponte de Nova York magnetizado de maneira irregular após descarga do **Vigilante Aracnídeo Secundário**.
-  * `LOTE-SND-03`: Frasco selado com sílica granulada anômala recolhida após incidente com **Homem-Areia** (sem atividade residual).
+* **Gavetas forenses etiquetadas e amostra em falta ([[Lotes Forenses Criogênicos (-18 °C)]], `Vigilance` ou `Logic TN 14`):**
+  * Todos os lotes de reserva (**`LOTE-ELC-19`** Electro, **`LOTE-LIZ-04`** Lagarto, **`LOTE-GBL-08`** Duende Verde, **`LOTE-KLY-11`** Venom, **`LOTE-ARA-02`** Vigilante Aracnídeo Secundário e **`LOTE-SND-03`** Homem-Areia) estão intactos e congelados.
+  * **Única ausência documentada (`LOTE-KLY-02` — Linhagem Carnificina):** A gaveta do **Carnificina** está vazia, com o lacre térmico rompido e cristais de gelo espalhados ao redor. Tanto na prancheta de conferência quanto no log do terminal criogênico há um registro recente de **retirada fora de protocolo** (*"Remoção física sem devolução — Autorização Executiva / Sem assinatura do responsável diurno Miles Lipton"*), confirmando que alguém levou exclusivamente a amostra do Carnificina pouco antes da invasão.
 * **Valor narrativo para a Advogada e a S.W.O.R.D.:** Fotografar ou recolher as etiquetas de cadeia de custódia da Câmara Criogênica prova que a Roxxon mantém equipes clandestinas furtando material biológico e tecnológico de cenas de combate em Nova York (trunfo investigativo para a Advogada e moeda de barganha diante de [[Abigail Brand]]). Amostras no corpo dos heróis também atravessam a fenda no [[Epílogo - A Incursão do Doutor Destino|Epílogo]].
 * **Recurso tático de combate ([[Válvula de Nitrogênio Líquido (T-04)]]):** A tubulação principal de nitrogênio líquido (`Defesa 10`, `10` de dano ou `Logic TN 12` na válvula) pode ser rompida para encher a sala e o corredor adjacente com névoa congelante por 2 rodadas (impõe **Trouble** em ataques à distância que cruzem a névoa e exige `Agility TN 14` para correr sem escorregar).
 
@@ -46,7 +42,7 @@ subterraneo: "[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04]]"
 ## Passagem Secreta no Piso ([[Alçapão Secreto e Acesso ao Subterrâneo (T-04)]])
 
 * **Localização e disfarce:** Entre as fileiras de gaveteiros ao fundo da câmara, o frio constante de `-18 °C` mascara a assinatura térmica do subsolo e esconde um **alçapão secreto** rente ao piso de aço.
-* **Como encontrar (`d616`):** `Vigilance TN 16` sem pistas prévias (notando a névoa branca sendo sugada para baixo e uma vibração grave sob os pés); **`TN 12`** caso tenham seguido o trilho/condensação da `Sala T-01`, a linha `G-IX` da `Sala T-02` ou a queda de carga da `Sala T-06`; **automático** se possuírem as [[Plantas Clandestinas do Galpão 09 (Astoria-09)|Plantas Clandestinas (E-04)]] ou o [[Memorando de Dissipação Térmica (Túneis de Astoria)|Memorando da Diretoria (E-06)]]. **Vênus** e sentidos aguçados recebem **Edge**.
+* **Como encontrar (`d616`):** `Vigilance TN 16` sem pistas prévias (notando a névoa branca sendo sugada para baixo e uma vibração grave sob os pés); **`TN 12`** caso tenham seguido a linha `G-IX` da `Sala T-02` ou a queda de carga da `Sala T-06`; **automático** se possuírem as [[Plantas Clandestinas do Galpão 09 (Astoria-09)|Plantas Clandestinas (E-04)]] ou o [[Memorando de Dissipação Térmica (Túneis de Astoria)|Memorando da Diretoria (E-06)]]. **Vênus** e sentidos aguçados recebem **Edge**.
 * **Como abrir:** [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)|Cartão Nível 3 (E-06)]], comando remoto na [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]], invasão direta (`Logic TN 14`), `Phase Self` ou força bruta (`Melee TN 14`, dispara **Alarme Ativo**).
 * **O trajeto exato da descida:**
   1. Pelo alçapão desce uma **escada de mão vertical** até um patamar apertado.
