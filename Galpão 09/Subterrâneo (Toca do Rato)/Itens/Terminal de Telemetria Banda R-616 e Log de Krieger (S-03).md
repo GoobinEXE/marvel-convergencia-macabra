@@ -1,5 +1,5 @@
 ---
-tags: [item, handout, galpao-09, subterraneo, toca-do-rato, estacao-s03, banda-r616, selos]
+tags: [item, galpao-09, subterraneo, toca-do-rato, estacao-s03, banda-r616, selos]
 campanha: "[[Convergência Macabra]]"
 ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
@@ -20,7 +20,7 @@ estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Contr
 
 ---
 
-## Handout digital para os jogadores (Telemetria ao Vivo — Estação S-03)
+## O que aparece na tela de telemetria (Estação S-03)
 
 > **ALERTA DE INTEGRIDADE ESPACIAL — `BANDA R-616` (`RX-SUB-S03-8200-R616`)**
 >

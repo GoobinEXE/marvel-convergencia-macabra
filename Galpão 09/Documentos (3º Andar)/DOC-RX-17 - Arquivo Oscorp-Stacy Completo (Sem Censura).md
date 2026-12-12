@@ -33,13 +33,16 @@ classificacao: ULTRASSECRETO — ARQUIVO INTEGRAL SEM CENSURA (ESTAÇÃO S-01)
 > **1. Identificação do contato externo (Encerrando o sigilo de `DOC-RX-13`):**  
 > O intermediário ocultado sob o rótulo `████████ Osborn` nos memorandos do 2º andar é **Norman Osborn** (ex-CEO da Oscorp Industries — não seu filho Harry). Foi **Norman Osborn** quem negociou pessoalmente com **Simon Krieger** a entrega dos dados legados da Oscorp sobre o **Evento Ponte** em troca de acesso irrestrito ao laboratório biológico do 1º andar (`Sala T-03`).
 >
-> **2. Reconstrução integral do núcleo familiar Stacy:**  
-> * **Gwendolyne "Gwen" Stacy:** Óbito registrado na ponte de Nova York durante confronto entre **Norman Osborn** (Duende Verde) e o Homem-Aranha original. O evento disparou o **Ponto Nexus transitório** (`0,42 s`, `Banda R-616`) que serviu de molde para localizar o `Ativo NX-01`.
-> * **Gabriel Stacy e Sarah Stacy:** Irmãos gêmeos nascidos com herança genética alterada ligada diretamente a **Norman Osborn** e **Gwen Stacy**, portadores de **envelhecimento somático acelerado** e **instabilidade telomérica severa** (prontuário anteriormente censurado em `DOC-RX-01B` e `DOC-RX-06`).
-> * **Manipulação de Norman Osborn:** Registros confiscados da antiga rede Oscorp provam que **Norman Osborn** condicionou os dois irmãos desde cedo contra o Homem-Aranha e induziu **Gabriel Stacy** a injetar uma dose integral do Soro do Duende em um esconderijo clandestino, desencadeando colapso psiquiátrico grave antes do desaparecimento de ambos.
+> **2. Reconstrução integral do núcleo familiar Stacy (Laudo `OSC-GEN-NO-PRV-07`):**  
+> * **Gwendolyne "Gwen" Maxine Stacy (Mãe biológica):** Óbito registrado na ponte de Nova York durante confronto entre **Norman Osborn** (Duende Verde) e o Homem-Aranha original. O evento disparou o **Ponto Nexus transitório** (`0,42 s`, `Banda R-616`) que serviu de molde para localizar o `Ativo NX-01`.
+> * **Norman Virgil Osborn (Pai biológico — `99,98%`):** Laudo genético da Oscorp confirma paternidade biológica de ambos os gêmeos e presença de marcadores do **composto experimental `OZ`** herdados exclusivamente do pai (causa do envelhecimento acelerado e da instabilidade telomérica). O termo de tutela concedeu guarda única a Norman na Europa (Clínica Dr. Lucien Arnaud, custeada por holding suíça ligada ao fundo `ANX-03`) sob **cláusula expressa de sigilo paterno**.
+> * **Gabriel Stacy e Sarah Stacy (Filhos gêmeos):** Condicionados desde a infância por ordem escrita de Norman contra Peter Parker / Homem-Aranha. **Gabriel Stacy** injetou dose integral do Soro do Duende proveniente da reserva pessoal de Norman (`OSC — GF-01`), atuou como **Duende Cinza** e sofreu colapso psiquiátrico e amnésia (`DOC-RX-01B`). **Sarah Stacy** não tem registro de exposição ao soro e desapareceu junto ao irmão.
 >
-> **3. Alerta de risco da Estação S-01:**  
-> Caso **Gabriel Stacy** e **Sarah Stacy** tenham sobrevivido ou obtido meios anômalos de retorno, ambos possuem motivação direta contra **Norman Osborn** e contra qualquer corporação que explore a mesma assinatura Nexus ligada à morte de **Gwen Stacy**.
+> **3. Carta manuscrita anexada ao cofre (`N.O.` → Dr. Lucien Arnaud, tinta verde):**  
+> *"Eles nunca vão me chamar de pai. Não quero isso no papel e não quero isso na boca deles. Digam que o Parker matou a mãe deles. Repitam até virar verdade. O ódio estabiliza melhor que qualquer soro, e quando o corpo deles não aguentar mais, o soro estará lá. Eu cuido disso. — N.O."*
+>
+> **4. Alerta de risco e correspondência recente (`Gaveta G8` — usuário `GUEST-OSB`):**  
+> Em e-mail trocado há três dias com a Diretoria Regional, o representante jurídico de **Norman Osborn** declarou: *"Meu cliente está ciente de que o fenômeno não reverte óbitos passados. Ele não tem interesse em reversão. O interesse é a escala da descarga."* Caso **Gabriel Stacy** e **Sarah Stacy** tenham sobrevivido ou obtido meios anômalos de retorno, ambos possuem motivação direta contra **Norman Osborn** e contra qualquer corporação que explore a assinatura Nexus ligada à morte de **Gwen Stacy**.
 >
 > `ARQUIVO MESTRE DO SUBSOLO | SEM CENSURA | UNIDADE ASTORIA-09 | PROTOCOLO RX-SEC-22`
 
@@ -85,33 +88,36 @@ Aquela leitura é o molde que permitiu reconhecer o `Ativo NX-01`. A contenção
 
 ---
 
-### 4. Os gêmeos Stacy
+### 4. Os gêmeos Stacy — Laudo de Filiação (`OSC-GEN-NO-PRV-07`) e Tutela
 
-**Gabriel Stacy** e **Sarah Stacy** são filhos de **Gwen Stacy** e **Norman Osborn**. A alteração genética herdada fez os dois envelhecerem em ritmo muito superior ao normal, com instabilidade telomérica severa. O prontuário clínico e o dossiê jurídico que circulam acima ([[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] e [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]]) são recortes tarjados deste mesmo material.
+**Gabriel Stacy** e **Sarah Stacy** são filhos biológicos de **Gwendolyne "Gwen" Maxine Stacy** e **Norman Virgil Osborn** (`99,98%` de probabilidade no painel genético da Oscorp). A alteração genética herdada do pai — marcadores do **composto experimental `OZ`**, ausentes na mãe — fez os dois envelhecerem em ritmo muito superior ao normal, com instabilidade telomérica severa. O prontuário clínico e o dossiê jurídico que circulam acima ([[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] e [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]]) são recortes tarjados deste mesmo material.
 
-| Ficha | **Gabriel Stacy** | **Sarah Stacy** |
+| Marcador / Registro | **Gabriel Stacy** | **Sarah Stacy** |
 | :--- | :--- | :--- |
-| **Aparência registrada** | Cabelos escuros | Loira, com forte semelhança com a mãe |
+| **Mãe biológica** | Gwendolyne Maxine Stacy | Gwendolyne Maxine Stacy |
+| **Pai biológico** | **Norman Virgil Osborn** (`99,98%`, ocultado das certidões civis) | **Norman Virgil Osborn** (`99,98%`, ocultado das certidões civis) |
+| **Marcadores do composto `OZ`** | Presente (herança paterna) | Presente (herança paterna) |
+| **Aparência registrada** | Cabelos escuros | Loira, forte semelhança com a mãe |
 | **Atividade anterior** | Atuou como **Duende Cinza** | Nenhuma atividade como vilã |
-| **Condicionamento** | Contra o Homem-Aranha | Contra o Homem-Aranha |
-| **Soro do Duende** | Injetou o soro completo por indução de Osborn | Sem registro de aplicação |
-| **Último estado conhecido** | Colapso psiquiátrico severo e traumatismo craniano após confronto urbano | Desaparecida |
+| **Condicionamento** | Contra o Homem-Aranha (ordem escrita de Norman) | Contra o Homem-Aranha (ordem escrita de Norman) |
+| **Soro do Duende** | Injetou dose integral da reserva pessoal de Norman (`OSC — GF-01`) | Sem registro de aplicação |
+| **Último estado conhecido** | Colapso psiquiátrico severo, trauma craniano e amnésia dissociativa | Desaparecida junto ao irmão |
 
 **Sequência reconstruída:**
 
-1. Infância breve, com registros escolares e médicos na Europa.
-2. Aceleração somática: em poucos anos de vida, ambos aparentam idade adulta.
-3. **Norman Osborn** apresenta-se aos dois com uma versão falsa dos fatos e direciona o ódio deles contra o Homem-Aranha.
-4. Osborn apresenta a dose integral do Soro do Duende como única forma de deter a degeneração, e Gabriel a injeta em um refúgio oculto da Oscorp em Nova York.
-5. Gabriel sofre colapso psiquiátrico, confronto urbano e traumatismo, com **amnésia dissociativa** documentada. Pouco depois, os dois desaparecem.
+1. Parto sigiloso na Europa e infância na propriedade particular sob cuidados do **Dr. Lucien Arnaud** (Hautes-Alpes, França), custeada por holding suíça da Oscorp (`ANX-03`).
+2. **Cláusula de sigilo paterno:** o termo de tutela de Norman proíbe constar seu nome nas certidões civis ou revelar a paternidade aos gêmeos.
+3. Aceleração somática: aos 3 anos já apresentam idade óssea aparente de 8; em poucos anos atingem aparência adulta com prognóstico de falência orgânica.
+4. **Norman Osborn** direciona o ódio dos dois contra o Homem-Aranha (*"Digam que o Parker matou a mãe deles. Repitam até virar verdade."*) e disponibiliza a reserva clandestina `OSC — GF-01` do Soro do Duende em Nova York.
+5. Gabriel injeta a dose integral, sofre colapso psiquiátrico, confronto urbano e traumatismo com **amnésia dissociativa**. Pouco depois, os dois desaparecem.
 
 ---
 
-### 5. Pendências administrativas
+### 5. Correspondência recente (`Gavetas G7 e G8` — `GUEST-OSB`) e pendências administrativas
 
-As buscas abertas pela própria família foram interrompidas por via judicial ou financeira. O fundo fiduciário ligado aos gêmeos, com contas na Europa e em Nova York, está fechado. Um pedido antigo de acesso aos prontuários foi bloqueado por ordem de um tribunal privado.
-
-A caixa de espólio guardada na `Sala E-04` contém os originais de época: recortes de jornal, relatório atmosférico daquela noite e registros europeus.
+* **Aquisição do arquivo (`G7`):** O lote `OSC-STC` foi transferido da massa falida da Oscorp para a Roxxon via intermediário de Norman Osborn, com Cláusula 4 mantendo a proibição de revelar a filiação paterna aos sujeitos.
+* **E-mail de confirmação (`G8`, 3 dias atrás):** Após leitura remota pelo usuário externo **`GUEST-OSB`**, o representante de Norman registrou por escrito para Simon Krieger: *"Meu cliente está ciente de que o fenômeno não reverte óbitos passados. Ele não tem interesse em reversão. O interesse é a escala da descarga."*
+* **Pendências administrativas:** As buscas abertas pela família foram interrompidas por via judicial. O fundo fiduciário (`ANX-03`) está encerrado. A [[Caixa Selada - Espólio Stacy (E-04)|caixa guardada na Sala E-04]] contém apenas as fotocópias europeias de auditoria; os **originais completos** encontram-se aqui na Estação S-01.
 
 ---
 

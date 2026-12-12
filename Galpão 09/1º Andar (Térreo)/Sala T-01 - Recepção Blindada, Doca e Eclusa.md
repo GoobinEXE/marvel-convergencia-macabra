@@ -16,7 +16,7 @@ proxima_sala: "[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]]"
 ## Checklist rápido da sala (T-01)
 - [ ] **Inimigos (Estáticos na porta):** 2× Guardas Táticos da Roxxon parados bloqueando a entrada interna ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha: Guarda Tático, Rank 2]]).
 - [ ] **NPC Civil na Recepção:** **Sandy Vincent** (`Civil — Rank 1`), recepcionista noturna da Roxxon na mesa ao lado da porta.
-- [ ] **Módulos de Itens Clicáveis na Sala:**
+- [ ] **Itens na Sala:**
   - [ ] [[Diretório de Locais - Computador da Recepção (T-01)]] *(onde ficam os "cabeções" e o mapa dos setores do 1º e 2º andares)*
   - [ ] [[Escala de Cientistas do Setor - Computador da Recepção (T-01)]] *(lista de cientistas reais da Marvel alocados no 1º andar)*
   - [ ] [[Manifestos de Carga e Triagem (T-01)]] *(planilha física ao lado da porta com origem, destino e nomenclaturas leves de carga)*

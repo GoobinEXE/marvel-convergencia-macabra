@@ -1,5 +1,5 @@
 ---
-tags: [item, handout, galpao-09, subterraneo, toca-do-rato, estacao-s02, brie, biometria]
+tags: [item, galpao-09, subterraneo, toca-do-rato, estacao-s02, brie, biometria]
 campanha: "[[Convergência Macabra]]"
 ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
@@ -21,7 +21,7 @@ estacao: "[[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-0
 
 ---
 
-## Handout digital para os jogadores (Monitor Biométrico — Estação S-02)
+## O que aparece no monitor (Estação S-02)
 
 > **ROXXON BIOTELEMETRIA — `ATIVO NX-01` (`RX-SUB-S02-0001-NX`)**
 >

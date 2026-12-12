@@ -182,7 +182,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Geometria e Interativos:** Escada de mão vertical até patamar com parede cega à frente; atrás da escada abre-se um corredor reto de poucos passos (~`2,90 m` de altura, paredes lisas à esquerda e à direita, teto baixo onde pessoas altas precisam se abaixar) levando ao **elevador industrial** que desce ao grande galpão subterrâneo.
 
 #### [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]
-- [ ] **Módulo de Item:** [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)]] *(e [[Caixa Selada - Espólio Stacy (E-04)]] se o grupo entrou pelo Telhado / `E-01`)*.
+- [ ] **Itens:** [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)]] | [[Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01)]] *(e [[Caixa Selada - Espólio Stacy (E-04)]] se o grupo entrou pelo Telhado / `E-01`)*.
 - [ ] **Handout:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]].
 - [ ] **O que encontram:** Confirmação sem censura de **Norman Osborn** (não Harry), **Gwen Stacy**, **Gabriel Stacy** e **Sarah Stacy** e a manipulação dos gêmeos por Osborn.
 

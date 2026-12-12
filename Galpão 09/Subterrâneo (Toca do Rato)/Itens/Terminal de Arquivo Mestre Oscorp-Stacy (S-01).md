@@ -1,5 +1,5 @@
 ---
-tags: [item, handout, galpao-09, subterraneo, toca-do-rato, estacao-s01, stacy, osborn]
+tags: [item, galpao-09, subterraneo, toca-do-rato, estacao-s01, stacy, osborn]
 campanha: "[[Convergência Macabra]]"
 ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
@@ -14,26 +14,28 @@ estacao: "[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]"
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|Subterrâneo (Toca do Rato)]] → [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]] → **Terminal de Arquivo Mestre Oscorp-Stacy**
 
 ## Estado na sessão
-- [ ] Terminal aberto — identidade de **Norman Osborn** confirmada (encerra a dúvida da `Sala E-06`)
-- [ ] Dossiê completo de **Gwen**, **Gabriel** e **Sarah Stacy** lido sem tarjas (`DOC-RX-17`)
+- [ ] Terminal acessado (senha `OSCSTC` — `Logic TN 12` com etiqueta das caixas / `TN 16` sem pista)
+- [ ] Vídeos `REF_BIO_STC` reproduzidos (voz de Norman Osborn: `Vigilance TN 16`)
+- [ ] Log de acesso externo **`GUEST-OSB` (há 3 dias)** descoberto
 - [ ] *(Rota pelo Telhado / `Sala E-01`)* [[Caixa Selada - Espólio Stacy (E-04)]] encontrada fisicamente sobre esta bancada
 
 ---
 
-## Handout digital para os jogadores (Tela Desbloqueada — Estação S-01)
+## O que aparece no terminal (Estação S-01)
 
 > **ROXXON ENERGY CORPORATION — ARQUIVO MESTRE DO SUBSOLO (`RX-SUB-S01-0001-FULL`)**
-> *Status: `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`*
+> *Acesso autenticado: `OSCSTC` | Status: `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`*
 >
-> * **Parceiro Externo Confirmado:** **Norman Osborn** (ex-CEO da Oscorp Industries — não Harry). Entregou dados legados do **Evento Ponte** e dos gêmeos Stacy em troca de acesso irrestrito à `Sala T-03` (onde desapareceu o Cilindro 02 — Carnificina).
-> * **Núcleo Familiar Stacy:** **Gabriel Stacy** e **Sarah Stacy** (filhos de **Gwen Stacy** e **Norman Osborn**) — envelhecimento somático acelerado e instabilidade telomérica. Condicionados por Norman Osborn contra o Homem-Aranha; Gabriel injetou a dose integral do Soro do Duende por indução de Osborn e sofreu colapso psiquiátrico antes do desaparecimento de ambos.
-> * **Alerta da Diretoria:** Não admitir Gabriel ou Sarah sem contenção pronta; não exibir este arquivo durante visitas de **Norman Osborn**; destruir esta via após a selagem do contêiner.
+> * **Pasta `REF_BIO_STC` (Vídeos Digitalizados):** Registros antigos em um jardim europeu mostrando duas crianças pequenas (menino de cabelo escuro e menina loira). Um homem de terno fora de foco segura a mão da menina e diz: *"Muito bem, minha pequena."*
+> * **Log de Auditoria Recente:** Última leitura realizada há **3 dias** pelo usuário externo **`GUEST-OSB`** (acesso autorizado pela Diretoria Regional para consulta ao arquivo Stacy e aos dados do `Ativo NX-01`).
+> * **Índice Cruzado (`Lote OSC-STC`):** Vincula os prontuários das gavetas `G1`–`G4` (versão original sem tarjas do `DOC-RX-01B`), certidões francesas (`G5`), cronologia e fundo `ANX-03` (`G6`), cofre físico de mesa (`OSC-GEN-NO-PRV-07`) e correspondência de aquisição (`G7`–`G8`).
 
 ---
 
 ## Uso em mesa (`d616`)
-* **Argumento narrativo no [[Ato 2 - O Impasse no Contêiner|Ato 2]]:** Apresentar aos dois [[Kindred (Gabriel e Sarah Stacy)|Kindred]] a prova documental da negociação entre **Norman Osborn** e **Simon Krieger** desestabiliza a hostilidade imediata dos gêmeos e concede **Edge** em testes de `Ego` para negociar ou direcionar a fúria deles contra Osborn.
+* **Falha com avanço:** Errar o login trava o terminal por 1 rodada (ou 1 minuto fora de combate), permitindo nova tentativa sem penalidade. `Disrupt Electronics` ou poder equivalente passa direto.
+* **Conexão com os andares superiores:** Prova que o contato `████████ Osborn` de [[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)|DOC-RX-13]] é **Norman Osborn** (não Harry) e explica a autorização de visita à [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias|Sala T-03]].
 * **Regra modular (Telhado):** Se o grupo entrou pela [[Sala E-01 - Recepção Executiva e Hall Energia Limpa|Sala E-01]], a [[Caixa Selada - Espólio Stacy (E-04)]] está ao lado deste monitor.
 
-## Documento completo vinculado
+## Handout completo vinculado
 * [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]

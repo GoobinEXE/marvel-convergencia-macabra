@@ -57,11 +57,11 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 ## Salas e Módulos do 1º Andar (Abas Individuais)
 
-Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba para consulta rápida na mesa:
+Cada sala e cada item deste pavimento abre em sua própria nota/aba para consulta rápida na mesa:
 
 ### [[Sala T-01 - Recepção Blindada, Doca e Eclusa]] ([[tabuleiro_galpao09_t01.jpg|Tabuleiro T-01]])
 - [ ] **Presenças:** 2× Guardas Táticos estáticos na porta ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) + **Sandy Vincent** (Recepcionista, `Civil — Rank 1`).
-- [ ] **Itens Clicáveis:** [[Diretório de Locais - Computador da Recepção (T-01)]] | [[Escala de Cientistas do Setor - Computador da Recepção (T-01)]] | [[Manifestos de Carga e Triagem (T-01)]] | [[Equipamentos da Doca e Eclusa Biométrica (T-01)]].
+- [ ] **Itens:** [[Diretório de Locais - Computador da Recepção (T-01)]] | [[Escala de Cientistas do Setor - Computador da Recepção (T-01)]] | [[Manifestos de Carga e Triagem (T-01)]] | [[Equipamentos da Doca e Eclusa Biométrica (T-01)]].
 - [ ] **Foco da sala:** Bloqueio inicial, localização dos "cabeções" no 2º andar, lista de cientistas do 1º andar e nomenclaturas leves de carga (sem pistas diretas do subsolo).
 
 ### [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]] ([[tabuleiro_galpao09_t02.jpg|Tabuleiro T-02]])

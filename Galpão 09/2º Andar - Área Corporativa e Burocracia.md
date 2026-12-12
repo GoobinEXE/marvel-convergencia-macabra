@@ -55,7 +55,7 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 ## Salas e Módulos do 2º Andar (Abas Individuais)
 
-Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba para consulta rápida na mesa:
+Cada sala e cada item deste pavimento abre em sua própria nota/aba para consulta rápida na mesa:
 
 ### [[Sala E-01 - Recepção Executiva e Hall Energia Limpa]]
 - [ ] **Itens:** [[Claraboias e Entrada pelo Telhado (E-01)]] | [[Mesa e Agenda de Sandi Brandenburg (E-01)]] | [[Tablet de Registro e Circular Nível 3 (E-01)]].
