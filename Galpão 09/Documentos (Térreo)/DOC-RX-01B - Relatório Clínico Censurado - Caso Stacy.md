@@ -5,13 +5,13 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
   - "[[Ato 2 - O Impasse no Contêiner]]"
   - "[[Ato 3 - Colapso Dimensional]]"
-localizacao: "[[1º Andar (Térreo) - Ala de Laboratórios#Sala T-02 — Laboratório de farmacodinâmica (Estudo da Fórmula Goblin)]]"
+localizacao: "[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]]"
 classificacao: RESTRITO — ANEXO CLÍNICO CENSURADO (NÍVEL ÔMEGA-2)
 ---
 
 # DOC-RX-01B — Relatório clínico forense (Censurado): Caso ████████ Stacy
 
-**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[1º Andar (Térreo) - Ala de Laboratórios#Sala T-02 — Laboratório de farmacodinâmica (Estudo da Fórmula Goblin)|Sala T-02 (1º Andar)]] → **DOC-RX-01B** → [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|Próximo: DOC-RX-02]] *(conecta a [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02 (1º Andar)]] → **DOC-RX-01B** → [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|Próximo: DOC-RX-02]] *(conecta a [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
 
 **Documento Interno:** `RX-BIO-NY-0419-G-ANX2`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-02)  

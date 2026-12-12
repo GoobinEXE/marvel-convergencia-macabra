@@ -1,0 +1,37 @@
+---
+tags: [local, galpao-09, andar-2, sala-e04, arquivo-morto, plantas]
+campanha: "[[Convergência Macabra]]"
+ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
+andar_pai: "[[2º Andar - Área Corporativa e Burocracia]]"
+mapa_geral: "[[Galpão Logístico 09 - Mapa dos 3 Andares]]"
+sala_anterior: "[[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus]]"
+proxima_sala: "[[Sala E-05 - Central de CFTV, Servidores e Controle]]"
+---
+
+# Sala E-04 — Arquivo morto físico e auditoria
+
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus|Sala E-03]] → **Sala E-04** → [[Sala E-05 - Central de CFTV, Servidores e Controle|Próxima: Sala E-05]]
+
+## Checklist rápido da sala (E-04)
+- [ ] **Inimigos e Fichas:** Sem vigia interno; porta restrita a Nível 3, invasão ou fase.
+- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (**Edge** nas plantas estruturais), [[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)|Advogada]] (provas físicas de propina) e fichas antigas de [[Gabriel Stacy (Forma Base)|Gabriel Stacy]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]].
+- [ ] **Módulos de Itens na Sala:**
+  - [ ] [[Plantas Clandestinas do Galpão 09 (Astoria-09)]]
+  - [ ] [[Caixa Selada - Espólio Stacy (E-04)]]
+- [ ] **Pista de Localização:** Plantas reais dos 3 andares (`+1 Pista de Localização`).
+
+> [!quote] Para ler aos jogadores (abrindo o arquivo de papel)
+> "Ao contrário do restante do andar, esta sala estreita não tem telas nem vidro decorativo. Estantes deslizantes de aço cinza vão do piso ao teto, carregadas com centenas de caixas-arquivo numeradas, plantas arquitetônicas enroladas em tubos plásticos e microfilmes. Um cheiro forte de papel guardado e poeira de toner toma o ambiente."
+
+---
+
+## Descobertas no arquivo físico
+
+* **Plantas reais versus planta pública ([[Plantas Clandestinas do Galpão 09 (Astoria-09)]], `Vigilance` ou `Logic TN 12`, Edge para Liam Blake):** Um tubo marcado `ASTORIA-09 — REFORMA ESTRUTURAL (NÃO REGISTRAR NA PREFEITURA)` compara o galpão vazio declarado à prefeitura de Nova York com a obra clandestina de três pavimentos, destacando reforços de aço e chumbo nos andares superiores e trilhos de carga de altíssima tonelagem (**`+1 Pista de Localização`**).
+* **Caixa `DILIGÊNCIA EXTERNA — ESPÓLIO STACY (ENCERRADO)` ([[Caixa Selada - Espólio Stacy (E-04)]], `Vigilance TN 14`):** Guarda recortes de jornal da época da morte de Gwen Stacy na ponte, cópias de um laudo atmosférico arquivado daquela noite e duas fichas fotocopiadas antigas de registro escolar e médico europeu em nome de **Gabriel Stacy** e **Sarah Stacy**, acompanhadas de um bilhete manuscrito de um auditor interno: *"Deixar trancado aqui no físico e apagar do servidor principal. O departamento jurídico não quer o nome Osborn associado às faturas de armamento do 3º andar."*
+* **Provas documentais para a Advogada:** Os envelopes de remessa e protocolos de propina municipal guardados nesta sala constituem prova material completa de fraude regulatória e ocultação de risco urbano.
+
+---
+
+## Conexões desta sala
+* **Salas adjacentes:** [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade|Sala E-02]] e [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]].

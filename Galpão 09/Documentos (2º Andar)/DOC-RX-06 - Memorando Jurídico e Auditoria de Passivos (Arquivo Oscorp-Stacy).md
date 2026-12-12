@@ -6,13 +6,13 @@ atos_impactados:
   - "[[Ato 2 - O Impasse no Contêiner]]"
   - "[[Ato 3 - Colapso Dimensional]]"
   - "[[Epílogo - A Incursão do Doutor Destino]]"
-localizacao: "[[2º Andar - Área Corporativa e Burocracia#Sala E-02 — Departamento jurídico, compliance e contabilidade]]"
+localizacao: "[[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade]]"
 classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 ---
 
 # DOC-RX-06 — Memorando jurídico: cobertura regulatória e auditoria de passivos (Arquivo Oscorp-Stacy)
 
-**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia#Sala E-02 — Departamento jurídico, compliance e contabilidade|Sala E-02 (2º Andar)]] → **DOC-RX-06** → [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|Próximo: DOC-RX-05]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade|Sala E-02 (2º Andar)]] → **DOC-RX-06** → [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|Próximo: DOC-RX-05]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
 
 **Protocolo Jurídico:** `JUR-RX-NY-2026-114`  
 **De:** Gerência de Conformidade Regulatória e Risco Corporativo (Sala E-02, Unidade Astoria-09)  

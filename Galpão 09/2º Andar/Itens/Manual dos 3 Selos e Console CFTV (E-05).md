@@ -1,0 +1,26 @@
+---
+tags: [item, galpao-09, andar-2, sala-e05, cftv, selos]
+campanha: "[[Convergência Macabra]]"
+ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
+atos_impactados:
+  - "[[Ato 2 - O Impasse no Contêiner]]"
+andar: "[[2º Andar - Área Corporativa e Burocracia]]"
+sala: "[[Sala E-05 - Central de CFTV, Servidores e Controle]]"
+---
+
+# Manual dos 3 Selos e Console CFTV (E-05)
+
+**Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]] → **Manual dos 3 Selos e Console CFTV**
+
+## Estado na sessão
+- [ ] Operador Técnico da cabine neutralizado ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]])
+- [ ] Servidores invadidos (`Logic`/`Ego TN 14`) → Manual dos 3 selos obtido (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]])
+- [ ] `1/3` selos desativado remotamente pelo console
+- [ ] Clipe externo do telhado assistido (`Vigilance TN 14`) → evita surpresa no [[Ato 2 - O Impasse no Contêiner|Ato 2]]
+
+## Recursos do console e servidores (`d616`)
+* **Invasão dos 3 racks de servidores (`Logic` ou `Ego TN 14`; Edge para Advogada, `Disrupt Electronics` ou `Phase Self`):**
+  1. **Fachada desmascarada:** Confirma nos arquivos criptografados que a campanha *"Energia Limpa"* financia um arsenal militar de grande porte movido à drenagem do `Ativo NX-01`.
+  2. **Manual dos 3 selos de contenção:** Entrega o protocolo técnico das travas bioenergéticas do contêiner (**Edge** nos testes para abrir os selos no [[Ato 2 - O Impasse no Contêiner|Ato 2]], ou desativa **`1/3` selos** remotamente já daqui).
+  3. **Painel mestre de CFTV e travas:** Trava o alarme geral do prédio e abre portas magnéticas dos dois primeiros andares sem ruído.
+  4. **Gravação corrompida das câmeras externas (`Vigilance TN 14`):** Clipe de 3 segundos gravado há duas horas no telhado mostrando estática súbita e uma silhueta escura não identificada deslizando perto dos dutos superiores (confirma o alerta de [[Abigail Brand]] sobre a terceira força hostil e impede que o grupo seja pego de surpresa na entrada de [[Kindred (Gabriel e Sarah Stacy)|Kindred]] no [[Ato 2 - O Impasse no Contêiner|Ato 2]]).
