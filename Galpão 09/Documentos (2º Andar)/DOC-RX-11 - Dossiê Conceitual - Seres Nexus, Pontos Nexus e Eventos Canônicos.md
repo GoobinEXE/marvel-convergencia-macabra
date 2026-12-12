@@ -26,7 +26,7 @@ classificacao: RESTRITO — DIRETRIZ EXECUTIVA NEXUS (NÍVEL ÔMEGA-4)
 > **De:** Dario Agger (CEO) / Simon Krieger (Diretor Regional — Unidade Astoria-09)  
 > **Para:** Departamentos Estratégico e Jurídico (2º Andar)  
 >
-> *"A partir da detecção histórica da anomalia registrada na noite do Evento Ponte (`Gwendolyne ████████`) e da captura subsequente do `Ativo NX-01`, fica **imposta como prioridade absoluta** a consolidação de toda inteligência disponível sobre **Pontos Nexus** e **Seres Nexus**. A Roxxon não vai limitar-se a petróleo ou baterias químicas enquanto existirem âncoras de realidade capazes de gerar potência infinita. Qualquer menção a esses vetores deve permanecer blindada sob o orçamento do Projeto Fonte-Zero."*
+> *"A partir da detecção histórica da anomalia registrada na noite do Evento Ponte (**Gwendolyne Stacy**) e da captura subsequente do `Ativo NX-01`, fica **imposta como prioridade absoluta** a consolidação de toda inteligência disponível sobre **Pontos Nexus** e **Seres Nexus**. A Roxxon não vai limitar-se a petróleo ou baterias químicas enquanto existirem âncoras de realidade capazes de gerar potência infinita. Qualquer menção a esses vetores deve permanecer blindada sob o orçamento do Projeto Fonte-Zero."*
 
 ---
 
@@ -51,5 +51,19 @@ Lista compilada a partir de vazamentos da S.H.I.E.L.D., registros de incidentes 
 | **Odin**                                  | **Âncora Asgardiana / Classe Nexus**                              | Fora de jurisdição terrestre; mencionado apenas em modelos teóricos comparativos.                                                   |
 | **Homem-Coisa (*Man-Thing*)**             | **Guardião Biológico do Nexus** *(identidade civil desconhecida)* | Vinculado diretamente ao *Nexus de Todas as Realidades*; descartado por inviabilidade de captura.                                   |
 | **`Ativo NX-01` *(Classificado)***        | **Ser Nexus Jovem — Sob Custódia Roxxon**                         | **Único vetor Nexus acessível e contido pela corporação** — base real do Projeto Fonte-Zero no nível subterrâneo.                   |
-|                                           |                                                                   |                                                                                                                                     |
-|                                           |                                                                   |                                                                                                                                     |
+
+---
+
+## 4. Catálogo de Pontos Nexus ("Eventos Canônicos") Registrados
+
+Acontecimentos publicamente conhecidos no mundo (além de um incidente interno menor da própria Roxxon) catalogados pela Diretoria de Projetos Estratégicos como **Pontos Nexus / "Eventos Canônicos"**:
+
+| Evento Canônico / Ponto Nexus | Classificação Roxxon | Impacto Medido / Observação |
+| :--- | :--- | :--- |
+| **Óbito de Gwendolyne "Gwen" Stacy (Evento Ponte — NY)** | **Ponto Nexus Transitório (Verificado)** | Único evento com telemetria bruta da própria Roxxon (`0,42 s`, `Banda R-616`); serviu de molde para identificar `Brie (Ativo NX-01)`. |
+| **Dia M ("Chega de Mutantes" — Feiticeira Escarlate)** | **Colapso Nexus Global (Grau Ômega)** | Alteração instantânea da realidade em escala planetária causada por **Wanda Maximoff**, dizimando o gene X em segundos. |
+| **Queda da Fênix Negra (Óbito de Jean Grey na Lua)** | **Pulso Cósmico-Psíquico Classe Nexus** | Descarga extraterrestre detectada por observatórios orbitais; associada diretamente à entidade Fênix. |
+| **Tempestade de Raios Cósmicos (Origem do Quarteto Fantástico)** | **Ruptura Energética Fundacional** | Anomalia espacial que inaugurou a era moderna de super-humanos e abriu caminho para o nascimento de **Franklin Richards**. |
+| **Queda de Steve Rogers no Ártico (Capitão América)** | **Nó Histórico-Temporal** | Ponto de inflexão geopolítico que moldou todos os programas de supersoldados subsequentes (incluindo os projetos clandestinos da Roxxon). |
+| **Batalha da Ponte / Incursão de Nova York (Vingadores)** | **Convergência Urbana de Alta Densidade** | Concentração incomum de assinaturas metahumanas e tecnologia exótica que acelerou o mercado de coleta forense em NY. |
+| **Incidente Menor — Oscilação da Subestação Roxxon (Harlem / Astoria)** | **Micro-Evento Nexus Localizado (Interno)** | Durante um teste de sobrecarga elétrica em uma planta da Roxxon (ligado a um protótipo de energia experimental de **Rick Mason**), os sensores registraram um salto de `3,2 segundos` nos relógios locais — o primeiro indício técnico que levou a diretoria a cruzar dados com o Evento Ponte. |

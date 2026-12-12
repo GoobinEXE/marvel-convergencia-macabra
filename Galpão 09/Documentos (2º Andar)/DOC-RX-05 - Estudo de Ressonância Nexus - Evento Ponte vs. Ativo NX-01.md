@@ -28,11 +28,11 @@ classificacao: RESTRITO — CONSELHO EXECUTIVO (NÍVEL ÔMEGA-4)
 >
 > **ESTUDO COMPARATIVO DE RESSONÂNCIA NEXUS: EVENTO PONTE vs. `BRIE (ATIVO NX-01)`**
 >
-> **1. Correspondência espectral (`98,4%` na `Banda R-616`):** Reanálise de telemetria atmosférica e sísmica da Roxxon identificou um pulso esférico não-eletromagnético (`0,42 s`, `4,8–6,2 GJ`, desvio sincronizado de relógio atômico de `11 ns` a `3,4 km`) emitido no milissegundo exato do óbito de **Gwendolyne "Gwen" ████████** na ponte de Nova York, classificado como **Ponto Nexus transitório**. Espectrometria conduzida sobre a criança biológica sob custódia corporativa (**`Brie (Ativo NX-01)`**) comprovou **98,4% de coincidência** nos mesmos três picos harmônicos fractais.
+> **1. Correspondência espectral (`98,4%` na `Banda R-616`):** Reanálise de telemetria atmosférica e sísmica da Roxxon identificou um pulso esférico não-eletromagnético (`0,42 s`, `4,8–6,2 GJ`, desvio sincronizado de relógio atômico de `11 ns` a `3,4 km`) emitido no milissegundo exato do óbito de **Gwendolyne "Gwen" Stacy** na ponte de Nova York, classificado como **Ponto Nexus transitório**. Espectrometria conduzida sobre a criança biológica sob custódia corporativa (**`Brie (Ativo NX-01)`**) comprovou **98,4% de coincidência** nos mesmos três picos harmônicos fractais.
 >
 > **2. Comparativo operacional e rendimento:**
 >
-> | Parâmetro | Evento Ponte (Gwen ████████) | `Brie (Ativo NX-01)` (Em contenção) |
+> | Parâmetro | Evento Ponte (Gwen Stacy) | `Brie (Ativo NX-01)` (Em contenção) |
 > | :--- | :--- | :--- |
 > | **Regime de emissão** | Instantâneo (`0,42 s`, irrepetível). | Contínuo e modulável sob estresse autonômico (`superávit líquido > +640%`, frente a `-31%` em `DOC-RX-02` e `0%` em `DOC-RX-03`). |
 > | **Acoplamento `G-IX` (`DOC-RX-01`)** | Gatilho por ruptura traumática aguda. | Microdoses de `Composto G-IX` elevam a taxa de emissão na `Banda R-616` em **`+210%`**. |
@@ -52,7 +52,7 @@ Durante os últimos três anos, a Divisão de Pesquisa Bioenergética no térreo
 
 A solução operacional veio de uma revisão retrospectiva do banco de telemetria atmosférica da Roxxon em Nova York cruzada com as medições recentes do espécime biológico mantido sob custódia corporativa, identificado neste relatório diretamente como **`Brie (Ativo NX-01)`** *(primeiro documento do complexo a citar seu nome diretamente)*.
 
-A análise espectral comprovou uma **correspondência de 98,4%** entre a energia emitida por `Brie (Ativo NX-01)` e um pulso anômalo não-eletromagnético registrado anos atrás no instante exato do falecimento de **Gwendolyne "Gwen" ████████** em uma ponte de Nova York. O presente estudo documenta por que aquele incidente histórico comportou-se fisicamente como um **Ponto Nexus** e demonstra como `Brie (Ativo NX-01)` replica, de maneira contínua e explorável, a mesma exata classe de energia.
+A análise espectral comprovou uma **correspondência de 98,4%** entre a energia emitida por `Brie (Ativo NX-01)` e um pulso anômalo não-eletromagnético registrado anos atrás no instante exato do falecimento de **Gwendolyne "Gwen" Stacy** em uma ponte de Nova York. O presente estudo documenta por que aquele incidente histórico comportou-se fisicamente como um **Ponto Nexus** e demonstra como `Brie (Ativo NX-01)` replica, de maneira contínua e explorável, a mesma exata classe de energia.
 
 ---
 

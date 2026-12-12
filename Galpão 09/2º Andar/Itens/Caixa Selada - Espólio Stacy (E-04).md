@@ -17,7 +17,12 @@ sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 - [ ] Fichas europeias de [[Gabriel Stacy (Forma Base)|Gabriel]] e [[Sarah Stacy (Forma Base)|Sarah Stacy]] examinadas
 - [ ] Bilhete sobre Norman Osborn e faturas do 3º andar usado no [[Ato 3 - Colapso Dimensional|Ato 3]]
 
-## Conteúdo da caixa (`Vigilance TN 14`)
+## Regra Modular de Localização (Para o Mestre)
+Esta caixa **não possui censura** — ela revela abertamente os nomes completos de **Gabriel Stacy** e **Sarah Stacy** como filhos ligados ao espólio de **Gwen Stacy** e à Oscorp. Para controlar o ritmo da revelação:
+* **Se o grupo entrou pelo 1º Andar** (`Portão T-01` ou `Dutos T-06`) e subiu ao 2º andar depois: a caixa **está aqui na [[Sala E-04 - Arquivo Morto Físico e Auditoria|Sala E-04]]**.
+* **Se o grupo entrou por cima (Telhado → `Sala E-01`)**: a caixa **não está na `Sala E-04`** (há apenas uma guia de transferência indicando envio para conferência no subsolo) — ela passa a ser encontrada em uma das bancadas/arquivos do **[[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar Subterrâneo]]**.
+
+## Conteúdo da caixa (`Vigilance TN 14` — Sem Censura)
 * **Recortes de jornal e laudo atmosférico:** Matérias da época da morte de **Gwen Stacy** na ponte junto a cópias de um laudo atmosférico arquivado daquela noite (base histórica de [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]]).
 * **Duas fichas fotocopiadas antigas:** Registros escolar e médico europeu em nome de **[[Gabriel Stacy (Forma Base)|Gabriel Stacy]]** e **[[Sarah Stacy (Forma Base)|Sarah Stacy]]**.
 * **Bilhete manuscrito de um auditor interno:** *"Deixar trancado aqui no físico e apagar do servidor principal. O departamento jurídico não quer o nome Osborn associado às faturas de armamento do 3º andar (subterrâneo)."*
