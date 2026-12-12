@@ -13,22 +13,22 @@ proxima_sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses|Alçapão 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[2º Andar - Área Corporativa e Burocracia|2º Andar]] → [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]] → **Sala E-06** → [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Descer pelo Alçapão (Sala T-04)]]
 
 ## Checklist rápido da sala (E-06)
-- [ ] **Inimigos e Fichas:** Escritório vazio; cofre executivo atrás do quadro geométrico.
-- [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (memorando sobre os túneis de metrô sob Astoria).
-- [ ] **Módulos de Itens na Sala:**
-  - [ ] [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]]
-  - [ ] [[Memorando de Dissipação Térmica (Túneis de Astoria)]]
+- [ ] **Inimigos e Fichas:** Escritório vazio à noite (gabinete de **Simon Krieger**); cofre executivo atrás do quadro geométrico.
+- [ ] **Itens e Handouts Prontos para Mesa:**
+  - [ ] [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] *(Cartão Nível 3 no cofre — abre o alçapão da `Sala T-04` e a `Sala E-04` sem alarme)*
+  - [ ] [[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)|DOC-RX-13]] *(Handout: contratos militares, cientista coagido sem nome e caso `████████ Osborn` sem citar Gwen)*
+  - [ ] [[DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria)|DOC-RX-14]] *(Handout: descarga de calor nos túneis sob Astoria e justificativa do alçapão na `Sala T-04`)*
 - [ ] **Liberação do 3º Andar (Subterrâneo):** O Cartão Nível 3 abre o [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão secreto na Sala T-04]] e o elevador industrial do subsolo sem alarme.
 
 > [!quote] Para ler aos jogadores (entrando na sala da diretoria)
-> "O escritório de canto é maior que todas as baias juntas. Uma mesa pesada de madeira escura ocupa o centro diante de uma estante de prêmios corporativos, um aparador de bebidas intacto e um cofre embutido atrás de um quadro geométrico. Não há nenhuma outra saída nem escada para cima: sobre o console ao lado da mesa, um indicador luminoso marca 'NÍVEL 3 — ACESSO SUBTERRÂNEO RESTRITO (CÂMARA T-04)'."
+> "O escritório de canto é maior que todas as baias juntas. Uma mesa pesada de madeira escura com a placa 'SIMON KRIEGER — DIRETORIA REGIONAL' ocupa o centro diante de uma estante de prêmios corporativos, um aparador de bebidas intacto e um cofre embutido atrás de um quadro geométrico. Não há nenhuma outra saída nem escada para cima: sobre o console ao lado da mesa, um indicador luminoso marca 'NÍVEL 3 — ACESSO SUBTERRÂNEO RESTRITO (CÂMARA T-04)'."
 
 ---
 
-## Itens, ganchos individuais e acesso ao 3º andar subterrâneo
+## Itens, handouts e acesso ao 3º andar subterrâneo
 
-* **Cofre executivo ([[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]], `Logic` ou `Agility TN 14`):** Contém um **Cartão de Acesso Nível 3 (Diretoria)**, que destrava silenciosamente o **[[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão secreto no piso da Sala T-04]]**, o elevador industrial subterrâneo e a porta restrita da `Sala E-04`, além de uma pasta selada com a assinatura dos contratos militares do conselho da Roxxon.
-* **Memorando de impacto subterrâneo sobre a mesa ([[Memorando de Dissipação Térmica (Túneis de Astoria)]] — Gancho direto para Vênus):** Um parecer técnico de engenharia assinado pelo diretor regional autoriza a dissipação de excesso térmico e sobrecarga elétrica do grande galpão subterrâneo (3º andar) nos túneis de metrô e galerias desativadas sob Astoria, classificando a presença de jovens sem-teto nos túneis como *"passivo urbano irrelevante absorvido por cláusula de sigilo"*. O documento também justifica a instalação do alçapão de acesso na **Câmara Criogênica (Sala T-04)** para que o frio de `-18 °C` mascare a assinatura térmica do poço subterrâneo.
+* **Cofre executivo ([[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]], `Logic` ou `Agility TN 14`):** Contém o **Cartão de Acesso Nível 3 (Diretoria)** — que destrava silenciosamente o **[[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão secreto no piso da Sala T-04]]**, o elevador industrial subterrâneo e a porta da `Sala E-04` — junto à pasta selada **[[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)|DOC-RX-13]]** (assinada por **Simon Krieger** e **Dario Agger**, detalhando os contratos militares, a coerção sobre o pesquisador sem citar nomes e o caso de **`████████ Osborn`** com o Ponto Nexus sem mencionar Gwen).
+* **Memorando sobre a mesa ([[DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria)|DOC-RX-14]]):** Handout assinado por **Simon Krieger** autorizando o despejo de calor e sobrecarga elétrica nos túneis de metrô sob Astoria (classificando ocupantes civis dos túneis como *"passivo urbano irrelevante"*) e confirmando que o alçapão de acesso fica sob o piso de `-18 °C` da **Sala T-04** (`+1 Pista de Localização`).
 
 ---
 

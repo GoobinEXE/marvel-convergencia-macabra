@@ -81,8 +81,8 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 - [ ] **Itens e Handouts:** [[Manual dos 3 Selos e Console CFTV (E-05)]] (**Edge** ou `1/3` selo desativado no [[Ato 2 - O Impasse no Contêiner|Ato 2]], canal `CAM-SUB-04` / destravamento do alçapão na `Sala T-04` e clipe do telhado contra [[Kindred (Gabriel e Sarah Stacy)|Kindred]]) | [[DOC-RX-12 - Relatório de Falha de Segurança - Evasão do Carnificina|DOC-RX-12]] *(evasão do Carnificina)*.
 
 ### [[Sala E-06 - Diretoria Regional e Acesso ao 3º Andar]]
-- [ ] **Itens:** [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] | [[Memorando de Dissipação Térmica (Túneis de Astoria)]].
-- [ ] **Ganchos e Saída:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] e liberação silenciosa do [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão da Sala T-04]] para o [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
+- [ ] **Itens e Handouts:** [[Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06)]] | [[DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06)|DOC-RX-13]] | [[DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria)|DOC-RX-14]].
+- [ ] **Saída:** Liberação silenciosa do [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão da Sala T-04]] para o [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]].
 
 ---
 
