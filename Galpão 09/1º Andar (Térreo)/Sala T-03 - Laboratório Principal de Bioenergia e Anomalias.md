@@ -93,10 +93,27 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
   * Se os jogadores circularem pela sala sem investigar esses pontos e **permanecerem `2` turnos no laboratório** (ou começarem a sair por uma das portas), o estalo de vidro pisado sob as botas dela — ou o farfalhar de centopeias sob o manto — entrega sua posição nas sombras no instante em que o grupo cruza o centro da sala.
 
 ### Como Conduzir a Escaramuça (`d616` — Ficha Rank 5)
-* **Postura tática de Sarah:** Fria, silenciosa e evasiva (usa [[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha de Kindred — Rank 5]]). Prefere controle de campo a troca franca de socos: abre com **Visões de Culpa** (*Trouble* no alvo mais próximo dos terminais), usa **Bandagens Espectrais** para puxar/afastar quem tentar cercá-la e lança **Enxame de Centopeias Demoníacas** para bloquear o corredor entre as bancadas.
-* **Condição de Fuga (Não é luta até a morte):** Assim que **sofrer `40+` de dano**, **passarem `2` rodadas completas de combate**, ou **alguém romper um dos anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano)**, Sarah recua com **Shadow-Step (`Teleport 1`)** para as sombras da saída mais próxima e desaparece no complexo.
-* **Fala de saída (sem entregar identidade):** *"Vocês chegam tarde e ainda servem aos cegos. Nem imaginam o que a Roxxon enterrou abaixo deste piso — mas vão sangrar tentando descobrir."*
-* **Payoff na campanha:** Confirma em cena a "terceira força hostil" mencionada por [[Abigail Brand]], explica por que a Sala T-03 está revirada e prepara o reencontro direto no [[Ato 2 - O Impasse no Contêiner|Ato 2]].
+* **Postura tática de Sarah (Combate letal):** Fria, silenciosa e implacável (usa [[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha de Kindred — Rank 5]]). Ela **não segura os golpes**: se os jogadores não conseguirem derrotá-la, **ela os mata**. Em combate, combina controle e pressão sobrenatural: abre com **Visões de Culpa** (*Trouble* no alvo mais próximo dos terminais), usa **Bandagens Espectrais** para agarrar e arremessar quem tentar cercá-la, lança **Enxame de Centopeias Demoníacas** entre as bancadas e, se ficar pressionada, tenta **Infecção por Centopeia** (`15 Focus`) ou usa **Shadow-Step** para flanquear.
+* **Se for derrotada (`0 Health` ou subjugada) — Opções Pré-Pensadas de Fuga e Revelação de Poderes:**
+  Escolha a cena conforme o tipo de golpe final declarado pelos jogadores (em ambos os casos ela **sobrevive e escapa**, exibindo os poderes sobrenaturais de Kindred sem revelar quem é):
+  1. **Caso os jogadores deem um golpe LETAL (ou não declarem que é não letal):** O golpe final atravessa ou destroça o corpo enfaixado — mas, em vez de sangue ou cadáver humano, **as bandagens murcham e explodem em centenas de centopeias demoníacas e fuligem escura**. No instante seguinte, a silhueta intacta de Kindred reaparece na sombra de um dos cilindros ou perto da porta (exibindo a **Dualidade dos Gêmeos / Ressurreição infernal**), solta a fala de saída e some via **Shadow-Step (`Teleport 1`)**, deixando claro que matá-la normalmente não funciona.
+  2. **Caso os jogadores declarem ação NÃO LETAL (nocaute, imobilização ou contenção):** Quando o grupo tenta segurá-la ou arrancar as bandagens, o corpo caído libera um pulso curto de **Visões de Culpa** que faz quem está perto hesitar por um segundo, enquanto **centopeias e sombras vivas escorrem por baixo das bandagens**, desfazendo amarras ou contornando o agarre. Ela desliza pelas sombras até a saída mais próxima via **Shadow-Step**, profere sua provocação e desaparece no complexo.
+  3. **Contingência genérica (se trancarem as portas ou cercarem a sala):** Se todas as portas estiverem seladas, ela se dissolve através da grelha de ventilação do teto ou pela fresta escura sob o batente usando o enxame e o teleporte entre sombras.
+* **Fala de saída (enquanto se desfaz ou recua nas sombras):** *"Vocês chegam tarde e ainda servem aos cegos. Nem imaginam o que a Roxxon enterrou abaixo deste piso — mas vão sangrar tentando descobrir."*
+* **Payoff na campanha:** Confirma em cena a "terceira força hostil" mencionada por [[Abigail Brand]], exibe os poderes sobrenaturais de Kindred antes do clímax, explica por que a Sala T-03 está revirada e prepara o reencontro direto no [[Ato 2 - O Impasse no Contêiner|Ato 2]].
+
+### Mecânica de Ruído e Alerta dos Soldados (`Sala T-01` / `Sala E-05`)
+Se os **2× Guardas Táticos da [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]]** já tiverem sido neutralizados pelo grupo, não há reforço no térreo. Caso ainda estejam ativos na portaria, o combate na `T-03` (que possui isolamento acústico apenas parcial) pode atraí-los conforme o **nível de ruído acumulado**:
+
+* **O que soma `+1` Ponto de Ruído:**
+  * Quebrar um **Cilindro Klyntar / Anel Ultrassônico** ou estilhaçar uma das janelas panorâmicas (`T-02 ↔ T-03`).
+  * Usar armas de fogo, explosões ou poderes barulhentos de área (`+1` por rodada em que forem usados).
+  * Arremessar alguém contra bancadas metálicas, servidores ou portas.
+* **O que mantém o combate silencioso (`0` Ruído):** Ataques corpo a corpo limpos, poderes mentais/telepáticos, ataques silenciosos ou manter a porta norte (`T-03 → T-01`) trancada/vedada (reduz em `1` o ruído percebido fora da sala).
+* **Reação dos 2× Guardas Táticos:**
+  * **`0–1` Ponto de Ruído:** Os guardas na `T-01` não percebem nada acima do zumbido dos exaustores.
+  * **`2` Pontos de Ruído (Suspeita):** Um guarda sai da portaria para averiguar a porta da `T-03`, chegando em **2 rodadas**. Se encontrar combate ou invasores, aciona o colega e a `Sala E-05`.
+  * **`3+` Pontos de Ruído (Alerta Imediato):** Os **2× Guardas Táticos** ouvem o estrondo, avisam a `Sala E-05` pelo rádio interno e entram pela porta norte da `T-03` após **2 rodadas**, pressionando o grupo no meio da luta contra Sarah.
 
 ---
 

@@ -70,7 +70,7 @@ Cada sala e cada item interativo deste pavimento abre em sua própria nota/aba p
 - [ ] **Referências:** **Norman Osborn** ([[Duende Vermelho (Norman Osborn)|Ficha Rank 5]]) e `████████ Stacy` ([[Gabriel Stacy (Forma Base)|Forma Base]] / [[Kindred (Gabriel e Sarah Stacy)|Kindred]]).
 
 ### [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]] ([[tabuleiro_galpao09_t03.jpg|Tabuleiro T-03]])
-- [ ] **Inimigos:** **1º Confronto:** Sarah (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — escaramuça com gatilho ativo/passivo).
+- [ ] **Inimigos:** **1º Confronto:** Sarah (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — combate letal com gatilho ativo/passivo; foge revelando poderes se derrotada).
 - [ ] **Itens:** [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]] *(Carnificina em falta)* | [[Legenda de Codinomes Klyntar (T-03)]] | [[Evidências Bioelétricas (Sujeito ARAC-02)]] | [[Pertences Pessoais do Pesquisador Cheese (T-03)]].
 - [ ] **Handouts:**
   - [ ] [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias#Estação 3A — Módulo de extração bioenergética Klyntar (Simbiontes)|Estação 3A]]: [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|DOC-RX-02]].

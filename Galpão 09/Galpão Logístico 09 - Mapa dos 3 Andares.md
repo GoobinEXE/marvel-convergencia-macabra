@@ -115,7 +115,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Handouts:** [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] e [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] (gaveta clínica trancada, `Logic`/`Vigilance TN 12`).
 
 #### [[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]] ([[tabuleiro_galpao09_t03.jpg|Tabuleiro]])
-- [ ] **Inimigos e Riscos Ambientais:** **1º Confronto: Sarah (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — escaramuça com gatilho ativo/passivo)**; anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano) liberam espasmo Klyntar por 1 rodada (`Agility TN 14` ou `5` de dano) se destruídos.
+- [ ] **Inimigos e Riscos Ambientais:** **1º Confronto: Sarah (como [[Kindred (Gabriel e Sarah Stacy)|Kindred]], sob bandagens — combate letal com gatilho ativo/passivo; foge revelando poderes se derrotada)**; anéis ultrassônicos de `6,5 kHz` (`Defesa 11`, `10` de dano) liberam espasmo Klyntar por 1 rodada (`Agility TN 14` ou `5` de dano) se destruídos.
 - [ ] **Personagens e Referências:** Simbiontes (Venom, Carnificina em falta, Toxina, Antivenom, Fundação Vida, Sleeper), 17 vilões de NY (sem Kindred) e **Vigilante Aracnídeo Secundário** (identidade desconhecida).
 - [ ] **Módulos de Itens:** [[Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz)]] | [[Legenda de Codinomes Klyntar (T-03)]] | [[Evidências Bioelétricas (Sujeito ARAC-02)]] | [[Pertences Pessoais do Pesquisador Cheese (T-03)]].
 - [ ] **Handouts (`+1 Pista de Localização`):**
