@@ -72,9 +72,10 @@ Cada estação e cada item deste pavimento abre em sua própria nota/aba para co
 - [ ] **Foco da estação:** Remove todas as tarjas da campanha — confirma **Norman Osborn** (encerrando a dúvida da `E-06` sobre Harry), **Gwen Stacy**, **Gabriel Stacy** e **Sarah Stacy** e a manipulação dos gêmeos por Osborn.
 
 ### [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]]
-- [ ] **Itens:** [[Console de Biotelemetria e Interfone de Brie (S-02)]].
+- [ ] **Itens:** [[Console de Biotelemetria e Interfone de Brie (S-02)]] e as peças `S02-A` a `S02-I` (lista na nota da estação).
 - [ ] **Handout:** [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]].
 - [ ] **Foco da estação:** Identifica sem censura o `Ativo NX-01` como **[[Brie (Ser Nexus)|Brie Fromage]]**, filha biológica de **[[Cheese (Pesquisador da Roxxon)|Cheese Fromage]]** (`Sala T-03`) e **Nǎilào Fromage** (`Leito UTI-404`, fatura da `Sala E-06`), detalhando a captura, a chantagem hospitalar, a infusão de `Composto G-IX` e o limiar do **Selo 2 (`≤ 105 bpm`)**.
+- [ ] **Cena:** [[Cheese (Pesquisador da Roxxon)|Cheese]] opera a mesa e responde ao grupo. O **Duende Vermelho** o mata em cena fixa e o Operador da S-03 lacra o C-04.
 
 ### [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]
 - [ ] **Presença crítica:** **1× Operador Técnico** de plantão com **pulseira de homem-morto** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]): **morrer ou se assustar sela a `C-04` (`2 rodadas`)**; abordagem pacífica e saudável (especialmente como 2ª estação) evita a selagem e entrega todas as respostas.

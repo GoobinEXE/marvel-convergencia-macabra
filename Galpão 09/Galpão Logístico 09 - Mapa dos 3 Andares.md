@@ -190,6 +190,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Módulo de Item:** [[Console de Biotelemetria e Interfone de Brie (S-02)]].
 - [ ] **Handout:** [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]].
 - [ ] **O que encontram:** Identificação completa de **[[Brie (Ser Nexus)|Brie Fromage]]**, filiação com **[[Cheese (Pesquisador da Roxxon)|Cheese]]** (`T-03`) e **Nǎilào** (`UTI-404`), limiar do **Selo 2 (`≤ 105 bpm`)** e interfone para acalmar Brie (**Edge** no [[Ato 2 - O Impasse no Contêiner|Ato 2]]).
+- [ ] **Cena:** [[Cheese (Pesquisador da Roxxon)|Cheese]] na mesa, peças `S02-A` a `S02-I`, morte pelo **Duende Vermelho** e lacre do C-04 pelo Operador da S-03.
 
 #### [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]
 - [ ] **Módulos de Itens:** [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] | [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)]] | [[Controle do Trilho Subterrâneo de Evacuação (S-03)]].

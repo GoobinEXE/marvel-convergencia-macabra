@@ -21,6 +21,9 @@ proxima_estacao: "[[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo]
 > * **Presença crítica:** **1× Operador Técnico da Roxxon** de plantão na console ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]). Ele usa uma **pulseira biométrica com gatilho de homem-morto** ligada ao **Protocolo de Selagem da Câmara C-04**.
 > * **Regra central da estação:** a forma como o grupo aborda o operador define o destino do contêiner. **Matá-lo ou assustá-lo sela a `Câmara C-04` automaticamente (`2 rodadas`).** Abordá-lo de forma calma, saudável e pacífica — sobretudo se a `S-03` for a **2ª estação explorada** — evita a selagem e faz com que ele entregue **todas as respostas** sobre engenharia, telemetria, os 3 selos e o risco de convergência multiversal.
 
+> [!warning] Se o grupo vem da S-02
+> Cheese acabou de morrer: o operador já entrou em pânico, virou a chave e a `C-04` está lacrada (`2 rodadas`). Detalhes em [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)#O lacre do C-04 (Operador da S-03)|O lacre do C-04]]. A tabela de abordagem abaixo vale para quem chega aqui antes da S-02.
+
 ## Checklist rápido da estação (S-03)
 - [ ] **Presença:** **1× Operador Técnico da Roxxon** de plantão ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]] — **vivo e calmo = cooperação total; morto ou em pânico = selagem imediata da C-04**).
 - [ ] **Itens na Estação:** [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] | [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)]] | [[Controle do Trilho Subterrâneo de Evacuação (S-03)]].

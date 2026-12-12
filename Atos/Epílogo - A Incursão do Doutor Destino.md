@@ -49,6 +49,7 @@ Materiais de encerramento na ordem das duas cenas finais:
 
 ### Mecânica da Fuga Final (2 Rodadas Cinematográficas)
 * **Rodada 1 — Cruzando o Chão em Desintegração (`TN 14`):** Cada jogador descreve como usa seus poderes ou físico (`Agility`, `Melee`, `Vigilance` ou atributo principal de mobilidade/poder) para atravessar as vigas e o chão virando pó branco em direção à última fenda aberta por Brie.
+* **O celular de Cheese (se o grupo o carrega):** o teto aberto devolve o sinal por um instante na Rodada 1. Leia a mensagem em [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)#Como o arco da família fecha|Como o arco da família fecha]]; a cena depois da fenda está no mesmo trecho.
 * **Rodada 2 — Salto Pela Última Fenda (`TN 16`):** A onda de antimatéria engole o restante do galpão. Quem carrega [[Brie (Ser Nexus)]] faz o teste final com **Edge** concedido pelo campo instintivo dela; aliados que já tenham chegado à borda podem usar a ação para dar **Edge** a quem ainda estiver atrás.
 * **Regra *Fail-Forward* na Fuga (Sem Morte Injusta no Epílogo):** Se algum personagem falhar na rolagem da Rodada 1 ou 2, ele **não morre instantaneamente**. Em vez disso, escolhe (ou narra) um custo dramático: gastar **`1` Karma** para reverter a queda, sofrer **`15` de dano** pelos estilhaços dimensionais enquanto um colega (ou um puxão elástico/telecinético/de fase) o arrasta no último segundo pela borda do portal, ou perder um equipamento secundário no colapso.
 

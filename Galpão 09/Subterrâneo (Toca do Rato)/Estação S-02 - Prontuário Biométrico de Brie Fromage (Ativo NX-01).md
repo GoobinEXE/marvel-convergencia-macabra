@@ -20,8 +20,8 @@ proxima_estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616
 - [ ] **1. Chegada:** o grupo encontra [[Cheese (Pesquisador da Roxxon)|Cheese]] operando a mesa.
 - [ ] **2. Peças:** prontuário e documentos `S02-A` a `S02-I` sobre a mesa, na gaveta e no jaleco.
 - [ ] **3. Conversa:** perguntas a Cheese e interfone com [[Brie (Ser Nexus)|Brie]].
-- [ ] **4. Evento fixo:** o **Duende Macabro** mata Cheese. Sem rolagem e sem reação.
-- [ ] **5. Lacre:** antes de o grupo chegar à S-03, o Operador Técnico lacra o **C-04** (`2 rodadas` de trilho).
+- [ ] **4. Evento fixo:** o **Duende Vermelho** mata Cheese. Sem rolagem e sem reação.
+- [ ] **5. Lacre:** antes de o grupo chegar à S-03, o Operador Técnico da S-03 lacra o **C-04** (`2 rodadas` de trilho).
 
 > [!quote] Para ler aos jogadores (aproximando-se da Estação S-02)
 > "No quadrante nordeste do salão há uma mesa médica com três monitores. Um traçado cardíaco oscila em 112 ao lado da foto de uma criança. Sentado diante dela, um homem de uns trinta e poucos anos, jaleco gasto da Roxxon, olheiras fundas. Ele levanta as mãos devagar, sem sair da cadeira. Na frente dele há um microfone desligado, e uma luz vermelha mostra que o som do contêiner está chegando até ali. Ele fala antes de vocês: 'Não apontem pra ela. Podem apontar pra mim.'"
@@ -140,6 +140,7 @@ Qualquer herói pode apertar o botão. A frequência começa em **`112 bpm`**.
 * **Mostrar as fotos da `T-03`:** ele passa a **Confia** na hora: *"Isso estava na minha gaveta."*
 * **Invadir o console** (`Logic TN 12`): lê os parâmetros e a folha. A malha de supressão não se desliga daqui.
 * **Ignorar Cheese e seguir para a S-03:** ele chama: *"Vocês. Por favor. Tem uma criança aqui."* Se mesmo assim saírem, o evento fixo dispara na saída.
+* **Nunca passarem pela S-02:** a morte acontece diante da [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]] (**Rota B**).
 * **Chegar à S-02 com o combate ainda rolando:** Cheese está embaixo da mesa gritando para não atirarem na direção do visor. A conversa começa quando o último guarda cair.
 
 ---
@@ -159,7 +160,7 @@ Qualquer herói pode apertar o botão. A frequência começa em **`112 bpm`**.
 > "Cheese olha a luz vermelha do interfone por um tempo comprido. Depois olha para vocês. 'Vão me cobrar isso.' E aperta o botão. 'Brie. É o papai. Fecha o olho e conta queijo até o barulho passar, que a gente já vai.' Atrás do visor, a menina levanta o rosto e sorri pela primeira vez. Obedece: fecha os olhos, aperta o dinossauro e começa. 'Um...' No monitor, o número cai. 104. 97. 89."
 
 > [!quote] Para ler aos jogadores (Parte 2: o túnel)
-> "Do fundo escuro do túnel do trilho vem uma risada e o chiado de um planador. Um vulto de capuz laranja e máscara atravessa o salão antes de qualquer um virar o corpo. Um brilho em forma de morcego passa entre vocês e acerta Cheese no peito. A cadeira tomba. Ele cai atrás do console, onde o visor não alcança. O vulto paira um segundo sobre a mesa. 'Funcionário que fala dá prejuízo.' E some de volta no escuro."
+> "Do fundo escuro do túnel do trilho vem uma risada dobrada, metálica, e o chiado de um planador serrilhado. Um vulto escarlate cruza o salão antes de qualquer um virar o corpo. Um tentáculo de biomassa vermelha passa entre vocês e atravessa o peito de Cheese. A cadeira tomba. Ele cai atrás do console, onde o visor não alcança. O vulto paira um segundo sobre a mesa. 'Pais. Sempre precisam ter a última palavra.' E recua de volta para o escuro."
 
 > [!quote] Para ler aos jogadores (Parte 3: a contagem)
 > "Se alguém se ajoelha ao lado dele, Cheese só consegue dizer: 'Não deixa ela abrir o olho. A mãe apertou a mão. Conta pra ela.' A mão dele solta o seu braço. No alto-falante, a voz pequena continua: '...três. Papai? Já pode abrir?'"
@@ -167,23 +168,25 @@ Qualquer herói pode apertar o botão. A frequência começa em **`112 bpm`**.
 **Deixe o silêncio.** O grupo responde como quiser. Nenhuma resposta traz Cheese de volta.
 
 > [!info] Só para o Mestre — quem matou e por quê
-> É o **Duende Macabro (Roderick Kingsley)**, citado na [[DOC-RX-04 - Registro de Incidentes e Matriz de Vilões|matriz de vilões]]. Ele está por trás do consórcio CHARLIE, o contrato que só paga com o ativo vivo e produzindo. Os compradores não foram informados sobre a fonte; Kingsley descobriu sozinho e entrou pelas galerias de Astoria até o túnel do trilho. Um pai que começa a falar é risco para o investimento. Não toca no contêiner, porque a menina é a mercadoria. **Os jogadores não precisam saber disso** e não há combate contra ele nesta sessão.
+> É o **[[Duende Vermelho (Norman Osborn)|Duende Vermelho]]**. Ele recebeu de Krieger as coordenadas da ala às `22h58` e entrou pelas galerias de Astoria até o túnel do trilho. O que ele quer é [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|a escala da descarga]] (e-mail `G8`), e uma criança calma não descarrega. Cheese acaba de mostrar que sabe acalmá-la. Ele não leva a menina agora porque o contêiner está fechado: espera alguém abrir, e volta na [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]] (**Rota A**). Não há combate contra ele nesta estação.
 
 ---
 
 ## O lacre do C-04 (Operador da S-03)
 
-Acontece **logo depois da morte e antes de o grupo chegar à S-03**.
+Acontece **logo depois da morte e antes de o grupo chegar à [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|S-03]]**. O operador é o mesmo da console de lá: vê o vulto no salão, entra em pânico e vira a chave.
 
 > [!quote] Para ler aos jogadores
-> "Do outro lado do salão, na cabine blindada da Estação S-03, um operador que passou o combate inteiro agachado se levanta, vê o planador no monitor e arranca a tampa de uma alavanca vermelha. 'Intrusão na ala! Lacrando o C-04!' Os três selos do contêiner voltam a acender em vermelho, os pinos batem um a um e o trilho sob a estrutura começa a tremer."
+> "Do outro lado do salão, na console sul, o operador de jaleco cinza se levanta derrubando a cadeira, com os olhos no lugar onde o planador sumiu. Ele arranca a tampa acrílica e vira a chave. 'Lacrando! Lacrando o C-04!' Os três selos do contêiner voltam a acender em vermelho, os pinos batem um a um e o trilho sob a estrutura começa a tremer."
 
-* **Automático:** não há teste para impedir a alavanca. O Operador fica na cabine desde o início do combate e não pode ser alvo antes disso.
-* **Selos:** os três travam de novo. O selo desarmado remotamente na [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]] continua desarmado.
+* **Automático:** não há teste nem reação para impedir a chave.
+* **Selos:** os três travam. O selo desarmado remotamente na [[Sala E-05 - Central de CFTV, Servidores e Controle|Sala E-05]] continua desarmado.
 * **Visor e interfone:** seguem abertos até o contêiner cruzar o portão do túnel.
-* **Trilho (`2 rodadas`):** volte à contagem de rodadas. Para parar, `Logic TN 14` no console externo da [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|S-03]] ou `20` de dano nas travas hidráulicas (`Defesa 12`). Derrubar o Operador depois da alavanca não para o trilho. Se o trilho foi travado na `E-05`, o contêiner lacra e não se move.
+* **Trilho (`2 rodadas`):** volte à contagem de rodadas. Para parar, `Logic TN 14` no console da `S-03` ou `20` de dano nas travas hidráulicas (`Defesa 12`). Se o trilho foi travado na `E-05`, o contêiner lacra e não se move.
+* **O operador:** ainda pode ser acalmado (`Ego TN 12`) para responder às perguntas da estação. Matá-lo não desfaz o lacre.
 * **Brie:** o estrondo leva a frequência a `134 bpm`. **Selo 2 travado.**
-* **Se falharem nas 2 rodadas:** Gabriel Stacy (Kindred) trava o trilho com as bandagens no portão do túnel e o [[Ato 2 - O Impasse no Contêiner|Ato 2]] começa ali.
+* **Se o grupo já tinha passado pela S-03:** vale o que ficou combinado lá. Com o trilho travado, o contêiner não se move.
+* **Se falharem nas 2 rodadas:** Gabriel Stacy (Kindred) trava o trilho com as bandagens no portão do túnel.
 
 ---
 
@@ -223,6 +226,7 @@ A decisão de contar isso a Brie é do grupo.
 | Se Brie causou a doença da mãe | Sala de espera da clínica | `S02-C`, `S02-H` |
 | Os nomes de queijo e o dinossauro | [[Brie (Ser Nexus)]] | `S02-H` |
 | Por que a Roxxon quer a criança | `DOC-RX-05`, `DOC-RX-11`, `DOC-RX-13` | `DOC-RX-18` |
+| O que Norman quer com a descarga | [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)\|E-mail `G8`]] | Morte de Cheese: uma criança calma não descarrega |
 
 ---
 

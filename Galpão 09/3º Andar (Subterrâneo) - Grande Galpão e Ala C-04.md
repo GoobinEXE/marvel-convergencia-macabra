@@ -72,9 +72,10 @@ Cada estação e cada item deste pavimento abre em sua própria nota/aba para co
 - [ ] **Foco da estação:** Remove todas as tarjas da campanha — confirma **Norman Osborn** (encerrando a dúvida da `E-06` sobre Harry), **Gwen Stacy**, **Gabriel Stacy** e **Sarah Stacy** e a manipulação dos gêmeos por Osborn.
 
 #### [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]]
-- [ ] **Itens:** [[Console de Biotelemetria e Interfone de Brie (S-02)]].
+- [ ] **Itens:** [[Console de Biotelemetria e Interfone de Brie (S-02)]] e as peças `S02-A` a `S02-I` (lista na nota da estação).
 - [ ] **Handout:** [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]].
 - [ ] **Foco da estação:** Identifica sem censura o `Ativo NX-01` como **[[Brie (Ser Nexus)|Brie Fromage]]**, filha biológica de **[[Cheese (Pesquisador da Roxxon)|Cheese Fromage]]** (`Sala T-03`) e **Nǎilào Fromage** (`Leito UTI-404`, fatura da `Sala E-06`), detalhando a captura, a chantagem hospitalar, a infusão de `Composto G-IX` e o limiar do **Selo 2 (`≤ 105 bpm`)**.
+- [ ] **Cena:** [[Cheese (Pesquisador da Roxxon)|Cheese]] opera a mesa e responde ao grupo. O **Duende Vermelho** o mata em cena fixa e o Operador da S-03 lacra o C-04.
 
 #### [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]
 - [ ] **Itens:** [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] | [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)]] | [[Controle do Trilho Subterrâneo de Evacuação (S-03)]].
@@ -103,7 +104,7 @@ Cada estação e cada item deste pavimento abre em sua própria nota/aba para co
 
 * **Guarnição fixa no salão:** **2× Guardas Táticos da Roxxon** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) e **1× Operador Técnico** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]). Se o grupo abriu o alçapão sem alarme, age com **Surpresa / Edge na Rodada 1**.
 * **Reforços em Alarme Ativo:** Eventuais duplas de guardas que **não** tenham sido neutralizadas na [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]] ou na [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]] (além do Operador da `E-05`, se ativo) descem apenas caso o **Alarme Ativo** tenha sido disparado.
-* **Protocolo de Selagem Definitiva (`Rodada 2`):** Se os controles não foram travados na `Sala E-05`, o Operador aciona o trilho subterrâneo (`2 rodadas` para lacrar e evacuar o contêiner; cancelável com `Logic TN 14` na `Estação S-03`, `20` de dano nas travas hidráulicas `Defesa 12` ou abatendo o Operador).
+* **Lacre do C-04:** o Operador fica no console da `Estação S-03`. O contêiner sela (`2 rodadas`) se ele for assustado ou morto, ou depois da morte de Cheese na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]]. Abordado com calma antes disso, não sela. Cancelável no console (`Logic TN 14`) ou nas travas hidráulicas (`20` de dano, `Defesa 12`).
 
 ---
 

@@ -40,7 +40,7 @@ campanha: "[[Convergência Macabra]]"
 Se o Ato 1 passar de **2h15**, empurre a descida: um guarda rendido entrega o alçapão (`+2 Pistas`).
 
 > [!abstract] Codinome "Toca do Rato"
-> É como os **guardas e operadores da Roxxon** chamam o subsolo (alçapão da T-04 → corredor baixo → elevador → Ala C-04). Papéis oficiais nunca usam o apelido. Os jogadores podem ouvir "Toca" no rádio ou ver o rótulo do `CAM-SUB-04` antes de entender; o sentido fecha ao interrogar um guarda, assistir ao `CAM-SUB-04` ou chegar ao elevador (*"TOCA DO RATO ↓"*). Não vale Pista sozinho. A piada do queijo (Brie guardada na toca, Cheese proibido de descer) é só para você. Detalhes na [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|nota do andar]].
+> É como os **guardas e operadores da Roxxon** chamam o subsolo (alçapão da T-04 → corredor baixo → elevador → Ala C-04). Papéis oficiais nunca usam o apelido. Os jogadores podem ouvir "Toca" no rádio ou ver o rótulo do `CAM-SUB-04` antes de entender; o sentido fecha ao interrogar um guarda, assistir ao `CAM-SUB-04` ou chegar ao elevador (*"TOCA DO RATO ↓"*). Não vale Pista sozinho. A piada do queijo (Brie guardada na toca, Cheese, proibido de descer, só chamado para a mesa S-02 nesta noite) é só para você. Detalhes na [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|nota do andar]].
 
 ## 3. Handouts DOC-RX a entregar (Ato 1; os dois últimos no subsolo)
 | # | Doc | Onde se acha | Usado depois em |

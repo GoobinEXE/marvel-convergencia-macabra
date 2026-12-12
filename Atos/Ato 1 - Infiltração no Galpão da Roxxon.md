@@ -135,6 +135,7 @@ Marque os itens, encontros e descobertas diretamente durante a sessão para acom
 ##### Grande Galpão Subterrâneo / Câmara de Contenção C-04 ([[Ato 1 - Infiltração no Galpão da Roxxon#Cena 1.3 — A Descida e Invasão do 3º Andar Subterrâneo (Ala C-04)|Cena 1.3]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]], [[Ato 3 - Colapso Dimensional|Ato 3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])
 - [ ] **Inimigos e Fichas (Ato 1):** Guarnição restante no salão subterrâneo: **2× Guardas Táticos** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) e **1× Operador Técnico** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]), ou todos os 6 em Alarme Ativo.
 - [ ] **Personagens e Fichas (Descoberta e Atos Seguintes):**
+  - [ ] [[Cheese (Pesquisador da Roxxon)|Cheese]] na mesa da [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] (morre em cena fixa pelo **Duende Vermelho**).
   - [ ] [[Brie (Ser Nexus)]] ([[Brie (Ser Nexus)#Ficha / Mecânica em Jogo (d616)|Ficha Rank 1]] | [[Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg|Visual]]).
   - [ ] [[Kindred (Gabriel e Sarah Stacy)]] ([[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]]): formas base [[Gabriel Stacy (Forma Base)|Gabriel]] e [[Sarah Stacy (Forma Base)|Sarah]].
   - [ ] [[Duende Vermelho (Norman Osborn)]] ([[Duende Vermelho (Norman Osborn)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]] | [[duende_vermelho.webp|Visual]]).
@@ -254,7 +255,7 @@ O interior visível do Galpão 09 divide-se em **1º Andar (Térreo — `Salas T
    * Ao atingir **`3 / 3 Pistas`** (ou **`2 / 3`** se seguirem fisicamente o trilho/condensação até `T-04`, a tubulação `G-IX` ou o Ramal `B-00` de `82%` de energia), o grupo **triangula o piso da Sala T-04 e descobre o [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão secreto]]**, podendo preparar a descida sem alarme e com vantagem tática!
 2. **Estado de Alerta da Guarnição (`Silencioso` vs. `Alarme Ativo`):**
    * **Modo Silencioso (Padrão):** Os **6 [[Agentes da Roxxon]]** estão espalhados (2 Guardas patrulhando entre `T-01`, o corredor central e `T-06`; 1 Operador na Central de CFTV `E-05`; 2 Guardas + 1 Operador de plantão no 3º Andar Subterrâneo). Os heróis podem neutralizar patrulhas isoladas sem alertar o subsolo!
-   * **Alarme Ativo (Se houver tiroteio alto, explosão sem contenção ou falha crítica vista por câmeras/vigias que não sejam impedidos em 1 turno):** As luzes internas piscam em âmbar, os guardas restantes convergem para defender o acesso da `Sala T-04` e o grande salão subterrâneo, e o operador lá embaixo inicia o **Protocolo de Selagem Definitiva e Evacuação por Trilho Subterrâneo** (dando urgência imediata à descida!).
+   * **Alarme Ativo (Se houver tiroteio alto, explosão sem contenção ou falha crítica vista por câmeras/vigias que não sejam impedidos em 1 turno):** As luzes internas piscam em âmbar, os guardas restantes convergem para defender o acesso da `Sala T-04` e o grande salão subterrâneo, e o grupo perde a **Surpresa** lá embaixo. *(O lacre do contêiner tem gatilho próprio: a morte de Cheese na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]].)*
 
 ---
 
@@ -290,13 +291,16 @@ Assim que o grupo localiza e abre o **[[Alçapão Secreto e Acesso ao Subterrân
 #### Resumo Rápido de Combate (d616)
 1. **Guardas Táticos da Roxxon (Rank 2 — até 4×):** `Health 60` *(ou `30` para ritmo rápido)* | `Focus 30` | `Health DR 1` | `Melee Def 12`, `Agility Def 13`, `Vigilance Def 11`, `Ego Def 11` | **Rifle de Pulso:** `Agility +3` (alcance 10, dano `(dM × 2) + 3`) | **Bastão de Choque:** `Melee +2` (dano `(dM × 2) + 2`, *Stun* em Fantástico).
 2. **Operadores Técnicos (Rank 1 — até 2×):** `Health 30` | `Focus 30` | `Defesas 11/12` | **Pistola Pesada:** `Agility +2` (dano `dM + 2`) | **Descarga Elétrica na Grade Central** (`1/combate`, `Agility TN 14` ou `10` de dano elétrico em quem pisa ao lado dos cabos da sala-contêiner).
-   * **Protocolo de Selagem Definitiva (Rodada 2):** Se o combate entrar na Rodada 2 e os controles subterrâneos **não** tiverem sido travados na `Sala E-05`, o Operador aciona o **Protocolo de Selagem Definitiva e Evacuação pelo Trilho Subterrâneo** (`2 rodadas` para lacrar a grande sala-contêiner em blindagem absoluta e deslizar o módulo pelo túnel). Os heróis podem travar o comando no console (`Logic TN 14`), destruir os travamentos hidráulicos do trilho (`20` de dano em `Defesa 12`) ou derrubar o operador antes do fim da contagem.
+   * **Lacre do C-04:** o Operador fica no console da `Estação S-03`. Ele lacra o contêiner e aciona o **trilho subterrâneo** (`2 rodadas`) se for assustado ou morto, ou depois da morte de Cheese na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]]. Abordado com calma antes disso, não sela. Os heróis param o trilho no console (`Logic TN 14`) ou nas travas hidráulicas (`20` de dano em `Defesa 12`). Trilho travado antes na `Sala E-05` não se move.
 
 ---
 
 ## Cena 1.4 — A Descoberta no Visor e Matriz Anti-Descarrilamento
 
-Com o último agente da Roxxon neutralizado no grande galpão subterrâneo e a selagem travada, os jogadores finalmente podem se aproximar do grande contêiner central para ver **o que** a Roxxon escondeu ali:
+Com os guardas da Roxxon neutralizados no grande galpão subterrâneo, os jogadores finalmente podem se aproximar do grande contêiner central para ver **o que** a Roxxon escondeu ali:
+
+> [!warning] Depois desta cena
+> Conduza a [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] antes da S-03: [[Cheese (Pesquisador da Roxxon)|Cheese]] está operando a mesa, o **Duende Vermelho** o mata em cena fixa e o Operador da S-03 lacra o C-04.
 
 > [!quote] Para Ler aos Jogadores (A Revelação dentro da Grande Sala-Contêiner)
 > *"Com os guardas da Roxxon no chão, o silêncio amplo do grande salão subterrâneo deixa ouvir um choro baixinho e o zumbido dos cabos ligados ao imenso contêiner central. Quando vocês limpam a condensação fria do visor blindado lateral, não há nenhuma ogiva nem reator lá dentro.*

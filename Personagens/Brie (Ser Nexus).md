@@ -15,9 +15,12 @@ aparicoes:
 
 ## Perfil
 * **Nome completo:** **Brie Fromage** *(filha de [[Cheese (Pesquisador da Roxxon)|Cheese Fromage]] e **Nǎilào Fromage**; tradição da família em que o prenome remete a queijo em algum idioma — `Nǎilào` é queijo em chinês — e o sobrenome **Fromage** é "queijo" em francês)*.
-* **Idade:** Entre 5 e 7 anos.
+* **Idade:** 6 anos (a Roxxon a registra como 5 a 7).
 * **Personalidade:** Extremamente ingênua, não vê maldade no mundo e age de forma puramente infantil. Gosta muito de queijo (daí o trocadilho do nome).
 * **Poderes / Natureza:** Mutante **Ser Nexus**. Não abre portais por conta própria, mas atua como âncora energética e ponto focal da realidade local.
+* **Antes da captura:** relógios atrasavam e lâmpadas oscilavam quando chorava, desde os três anos e meio. O pai anotava e escondia.
+* **O que a acalma:** o dinossauro verde **Gorgonzola** e contar queijos de olhos fechados, brincadeira inventada pela mãe.
+* **Família:** Nǎilào está em coma por um aneurisma que começou em casa (Brie não causou). Cheese morre na [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] depois de falar com ela pela última vez.
 
 ## Como os Vilões a Exploram
 * **Roxxon Energy:** Mantém Brie em um contêiner de supressão bioenergética para drenar sua energia até o limite e construir um arsenal militar secreto (sob fachada pública de "energia limpa").
