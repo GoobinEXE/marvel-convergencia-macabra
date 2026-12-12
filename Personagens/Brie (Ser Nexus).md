@@ -14,6 +14,7 @@ aparicoes:
 # Brie (Ser Nexus)
 
 ## Perfil
+* **Nome completo:** **Brie Fromage** *(filha de [[Cheese (Pesquisador da Roxxon)|Cheese Fromage]] e **Nǎilào Fromage**; tradição da família em que o prenome remete a queijo em algum idioma — `Nǎilào` é queijo em chinês — e o sobrenome **Fromage** é "queijo" em francês)*.
 * **Idade:** Entre 5 e 7 anos.
 * **Personalidade:** Extremamente ingênua, não vê maldade no mundo e age de forma puramente infantil. Gosta muito de queijo (daí o trocadilho do nome).
 * **Poderes / Natureza:** Mutante **Ser Nexus**. Não abre portais por conta própria, mas atua como âncora energética e ponto focal da realidade local.

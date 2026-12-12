@@ -12,7 +12,7 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 
 **Documento Interno:** `RX-BIO-T03C-0423-ARAC02`  
 **Unidade Emissora:** Roxxon Energy Corporation — Divisão de Pesquisa Bioenergética Avançada (Unidade Astoria-09, Sala T-03, Estação 3C)  
-**Pesquisador Responsável:** Cheese  
+**Pesquisador Responsável:** Cheese Fromage  
 **Designação do Alvo:** `Sujeito ARAC-02` (*Vigilante Aracnídeo Secundário — variante de traje preto com malha vermelha, distinto do Vigilante Aracnídeo Primário de traje vermelho e azul*)  
 **Identidade Civil:** `DESCONHECIDA` (sem correspondência biométrica, registro de DNA utilizável ou padrão de voz isolado)  
 **Revisão:** 9.4 | **Índice de Resolução Científica:** `11%` (Observacional) / `0%` (Mecanístico)  
@@ -24,7 +24,7 @@ classificacao: RESTRITO — PRIORIDADE ALFA (NÍVEL ÔMEGA-4)
 
 > **ROXXON ENERGY CORPORATION — DIVISÃO DE PESQUISA BIOENERGÉTICA AVANÇADA**  
 > **Documento:** `DOC-RX-03` (`RX-BIO-T03C-0423-ARAC02` — Extrato Técnico, Rev. 9.4) | **Unidade:** Astoria-09, Sala T-03 (Estação 3C) | **Classificação:** `PRIORIDADE ALFA — ÔMEGA-4`  
-> **Pesquisador Responsável:** Cheese | **Alvo:** `Sujeito ARAC-02` (*Vigilante Aracnídeo Secundário — traje preto com malha vermelha*) | **Identidade Civil:** `DESCONHECIDA`
+> **Pesquisador Responsável:** Cheese Fromage | **Alvo:** `Sujeito ARAC-02` (*Vigilante Aracnídeo Secundário — traje preto com malha vermelha*) | **Identidade Civil:** `DESCONHECIDA`
 >
 > **DOSSIÊ DE ANOMALIA BIOELÉTRICA — SÍNTESE DE IMPASSE (`0%` RESOLUÇÃO MECANÍSTICA)**
 >

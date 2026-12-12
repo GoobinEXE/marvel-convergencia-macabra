@@ -25,7 +25,7 @@ documentos_relacionados:
 
 ## Perfil Narrativo e Segredo Central
 
-* **Nome:** Pesquisador **Cheese** *(prenome civil em aberto a critério do Mestre; o sobrenome dá origem ao trocadilho afetivo com o nome da filha, [[Brie (Ser Nexus)]])*.
+* **Nome:** Pesquisador **Cheese** *(sobrenome civil: **Fromage**; piada/tradição da família em que cada integrante tem o prenome ligado a queijo em um idioma e o sobrenome é **Fromage**, queijo em francês — sua esposa chama-se **Nǎilào Fromage**, "queijo" em chinês, e sua filha chama-se [[Brie (Ser Nexus)|Brie Fromage]])*.
 * **Cargo Oficial:** Pesquisador Sênior da Divisão de Pesquisa Bioenergética Avançada da Roxxon Energy — Unidade Astoria-09 (Sala T-03, Estação 3C — 1º Andar).
 * **Especialidade:** Bioeletromagnetismo aplicado, telemetria de alta energia e fisiologia de anomalias metahumanas.
 * **Aparência e Postura:** Homem na casa dos trinta e poucos anos, olhar cansado de quem passa as noites em sala de UTI, jaleco gasto da Roxxon e cadernos preenchidos com caligrafia nervosa e rasuras em vermelho. Fala pouco com colegas, evita contato visual com seguranças e carrega sempre o celular no modo silencioso para acompanhar alertas médicos da clínica.

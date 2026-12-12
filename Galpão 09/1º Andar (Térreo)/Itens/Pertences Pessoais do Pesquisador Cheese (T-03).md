@@ -28,7 +28,13 @@ No canto da estação de trabalho do **Pesquisador Cheese** ([[Sala T-03 - Labor
 3. **Cartinha manuscrita (dobrada dentro do caderno):** Escrita à mão com letra nervosa e várias marcas de hesitação no papel, sem menção direta a projetos ou ao subsolo:
 
 > [!quote] Bilhete encontrado na gaveta de Cheese
-> *"Eu faria qualquer coisa por você. Qualquer coisa mesmo. Dói demais estar fazendo isso aqui dentro, todos os dias, sabendo o preço que está sendo cobrado — mas eu prometo que isso vai acabar. Só aguenta firme mais um pouco."*
+> *"Minha querida Nǎilào,*
+>
+> *Eu faria qualquer coisa por você. Qualquer coisa mesmo. Dói demais estar fazendo isso aqui dentro, todos os dias, sabendo o preço que está sendo cobrado — mas eu prometo que isso vai acabar. Só aguenta firme mais um pouco.*
+>
+> *— Cheese"*
+
+* **Nota para o Mestre (Nome da Esposa e Tradição da Família):** **Nǎilào** significa *"queijo"* em chinês (mandarim) e é o nome da **esposa de Cheese** (em coma no hospital). Na família **Fromage** (*"queijo"* em francês), todos carregam nomes ligados a queijo em algum idioma: a esposa chama-se **Nǎilào Fromage** e a filha chama-se **Brie Fromage**. Na `Sala T-03`, os jogadores veem apenas o nome `Nǎilào` no bilhete, sem ainda saber o sobrenome nem ligar a foto da criança ao contêiner do subsolo.
 
 ---
 
