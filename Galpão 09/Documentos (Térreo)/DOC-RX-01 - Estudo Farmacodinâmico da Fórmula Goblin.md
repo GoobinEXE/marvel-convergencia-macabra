@@ -8,7 +8,7 @@ atos_impactados:
 localizacao: "[[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)]]"
 classificacao: RESTRITO — NÍVEL ÔMEGA-2
 ---
-
+![[Technical_report_about_bioenerge…_dddb1fb1.jpg]]
 # DOC-RX-01 — Estudo farmacodinâmico comparativo da Fórmula Goblin
 
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02 (1º Andar)]] → **DOC-RX-01** → [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|Próximo: DOC-RX-01B]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
