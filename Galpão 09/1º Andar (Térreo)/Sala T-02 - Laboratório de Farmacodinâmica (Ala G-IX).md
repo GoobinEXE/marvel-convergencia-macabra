@@ -16,13 +16,13 @@ proxima_sala: "[[Sala T-03 - Laboratório Principal de Bioenergia e Anomalias]]"
 
 ## Checklist rápido da sala (T-02)
 - [x] **Inimigos e Fichas:** Sala vazia à noite (setor diurno do **Dr. Karl Malus**; os 2× Guardas Táticos ficam estáticos na porta da [[Sala T-01 - Recepção Blindada, Doca e Eclusa|Sala T-01]]).
-- [ ] **Personagens e Referências:** **Norman Osborn** ([[Duende Vermelho (Norman Osborn)|Ficha Rank 5]]), **Roderick Kingsley** e prontuário censurado de **`████████ Stacy`** (nome próprio tarjado; sem menção a Duende Cinza).
+- [x] **Personagens e Referências:** **Norman Osborn** ([[Duende Vermelho (Norman Osborn)|Ficha Rank 5]]), **Roderick Kingsley** e prontuário censurado de **`████████ Stacy`** (nome próprio tarjado; sem menção a Duende Cinza).
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Bomba Dosadora e Ampolas (Composto G-IX)]]
   - [ ] [[Granada Química de Composto G-IX (T-02)]] *(1× unidade única — dispositivo de teste pressurizado pronto para arremesso)*
 - [ ] **Handouts na Sala:**
   - [x] [[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]] (sobre a bancada)
-  - [ ] [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] (gaveta clínica trancada, `Logic`/`Vigilance TN 14`)
+  - [x] [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] (gaveta clínica trancada, `Logic`/`Vigilance TN 14`)
 
 > [!quote] Para ler aos jogadores (entrando na Sala T-02)
 > "O ar desta sala cheira a solvente estéril e cobre ozonizado. Sobre duas bancadas centrais de aço inoxidável, centrífugas silenciosas e cromatógrafos emolduram estantes refrigeradas cheias de ampolas de vidro contendo um líquido verde-esmeralda translúcido. Nos monitores suspensos, modelos tridimensionais de moléculas orgânicas giram ao lado de gráficos cerebrais em vermelho vivo. Um arquivo impresso aberto sobre a mesa traz no topo a marca d'água: 'ANÁLISE COMPARATIVA — FÓRMULA DO DUENDE VERDE / PROIBIÇÃO ESTRITA DE SÍNTESE INTEGRAL'."
