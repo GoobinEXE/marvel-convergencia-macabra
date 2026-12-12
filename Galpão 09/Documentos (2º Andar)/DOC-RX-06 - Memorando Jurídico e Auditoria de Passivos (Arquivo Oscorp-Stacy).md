@@ -30,7 +30,7 @@ classificacao: CONFIDENCIAL — DEPARTAMENTO JURÍDICO E COMPLIANCE
 >
 > **1. Blindagem regulatória da Unidade Astoria-09:** A licença municipal `DOB-QNS-44910` registra o imóvel como depósito térreo vazio de módulos fotovoltaicos (*"Energia Limpa"*). As obras das três lajes blindadas foram faturadas via quatro empreiteiras subsidiárias (Delaware/Nova Jersey), e as compras de alta tensão destinadas ao **programa de armamento militar** permanecem fracionadas em dezessete centros de custo portuários. O laudo ambiental interno que indica aquecimento anômalo e risco de descarga secundária nos ramais de metrô sob Astoria foi arquivado como *"estudo preliminar descartado"*, sem notificação à cidade.
 >
-> **2. Auditoria de passivos históricos (`Evento Ponte` / `RX-EXEC-NY-0904-NX`):**
+> **2. Diligência preventiva de passivos (`Evento Ponte` / `RX-EXEC-NY-0904-NX`):** Diante do uso dos registros do Evento Ponte pela Diretoria de Projetos Estratégicos (Sala E-03), esta gerência solicitou e conduziu verificação padrão sobre prontuários civis e médicos do núcleo familiar de **Gwendolyne Stacy** e passivos antigos da **Oscorp**:
 >
 > | Anexo | Registro auditado | Recomendação jurídica |
 > | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ Em cumprimento às diretrizes de proteção societária para o trimestre atual, 
 
 ### 2. Diligência de risco corporativo: Arquivo histórico Oscorp e Espólio Stacy
 
-Por solicitação da Diretoria de Projetos Estratégicos (Sala E-03), que utilizou registros históricos do **Evento Ponte** na modelagem energética do relatório `RX-EXEC-NY-0904-NX` ([[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]]), esta gerência executou uma varredura legal de rotina sobre documentos antigos ligados à **Oscorp Industries** e ao espólio de **Gwendolyne Stacy**, visando medir eventual exposição judicial caso os arquivos da Roxxon sejam auditados externamente.
+Após tomar ciência do uso de registros históricos do **Evento Ponte** pela Diretoria de Projetos Estratégicos (Sala E-03) na modelagem energética do relatório `RX-EXEC-NY-0904-NX` ([[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01]]), esta gerência solicitou e executou verificação padrão de prontuários civis, médicos e documentos antigos ligados à **Oscorp Industries** e ao núcleo familiar de **Gwendolyne Stacy**, para descartar eventuais ocorrências secundárias de ressonância biológica ou exposição litigiosa caso os arquivos da Roxxon sejam auditados externamente.
 
 #### Resumo dos itens localizados em cartórios e bases privadas
 
