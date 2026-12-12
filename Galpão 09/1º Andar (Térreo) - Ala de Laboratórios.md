@@ -54,6 +54,8 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 
 ## Sala T-01 — Recepção blindada, doca de triagem e eclusa
 
+![[tabuleiro_galpao09_t01.jpg]]
+
 > [!quote] Para ler aos jogadores (cruzando o portão interno)
 > "Logo atrás do portão metálico da doca de Astoria, a aparência de galpão comum desaparece em poucos metros. Um piso de epóxi cinza impecável leva até uma parede de aço fosco com leitor biométrico, uma eclusa de descontaminação com jatos de ar seco e armários metálicos cheios de trajes de proteção química com o logotipo da Roxxon Energy. Ao lado da balança industrial, carrinhos vazios de transporte térmico ainda pingam condensação fria sobre o piso."
 
@@ -66,6 +68,8 @@ ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 ---
 
 ## Sala T-02 — Laboratório de farmacodinâmica (Estudo da Fórmula Goblin)
+
+![[tabuleiro_galpao09_t02.jpg]]
 
 > [!quote] Para ler aos jogadores (entrando na Sala T-02)
 > "O ar desta sala cheira a solvente estéril e cobre ozonizado. Sobre duas bancadas centrais de aço inoxidável, centrífugas silenciosas e cromatógrafos emolduram estantes refrigeradas cheias de ampolas de vidro contendo um líquido verde-esmeralda translúcido. Nos monitores suspensos, modelos tridimensionais de moléculas orgânicas giram ao lado de gráficos cerebrais em vermelho vivo. Um arquivo impresso aberto sobre a mesa traz no topo a marca d'água: 'ANÁLISE COMPARATIVA — FÓRMULA DO DUENDE VERDE / PROIBIÇÃO ESTRITA DE SÍNTESE INTEGRAL'."
@@ -87,6 +91,8 @@ O trabalho real da Roxxon nesta sala consiste em dissecar *por que* a fórmula o
 ---
 
 ## Sala T-03 — Laboratório principal de bioenergia e anomalias (Foco do térreo)
+
+![[tabuleiro_galpao09_t03.jpg]]
 
 Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visualmente em **três estações integradas** que compartilham o mesmo barramento de sensores, servidor local e painel de comparação científica.
 
@@ -137,6 +143,8 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
 
 ## Sala T-04 — Câmara criogênica de amostras forenses
 
+![[tabuleiro_galpao09_t04.jpg]]
+
 > [!quote] Para ler aos jogadores (abrindo a porta térmica)
 > "Uma nuvem baixa de vapor branco escapa pelo batente assim que a trava pneumática cede. A temperatura cai para dezoito graus negativos. Duas fileiras de gaveteiros metálicos numerados se estendem sob luz azulada fria, cada etiqueta identificando a data, o bairro de Nova York e o código do incidente em que a amostra foi recolhida clandestinamente."
 
@@ -156,6 +164,8 @@ Esta é a maior e mais bem equipada sala do 1º andar. O espaço divide-se visua
 
 ## Sala T-05 — Banco de provas balísticas, descarga e telemetria
 
+![[tabuleiro_galpao09_t05.jpg]]
+
 > [!quote] Para ler aos jogadores (inspecionando a Sala T-05)
 > "As paredes internas desta câmara são revestidas por malha grossa de cobre e placas acústicas escurecidas por fuligem. No centro do piso isolado por borracha industrial, dois manequins balísticos vestidos com coletes táticos da Roxxon apresentam marcas de queimadura em estrela no peito. Ao lado, um banco de capacitores de quatrocentos quilovolts permanece ligado em modo de espera, com cabos grossos conectados a um bloco derretido de gel sintético usado para simular biomassa Klyntar."
 
@@ -169,6 +179,8 @@ Nesta câmara de testes fechada, engenheiros da Roxxon tentaram reproduzir artif
 ---
 
 ## Sala T-06 — Núcleo de acesso vertical, sub-servidores e manutenção
+
+![[tabuleiro_galpao09_t06.jpg]]
 
 > [!quote] Para ler aos jogadores (chegando aos fundos do térreo)
 > "O corredor dos laboratórios termina em um saguão estreito de concreto bruto com três saídas verticais bem definidas: uma porta de aço cinza marcada como 'ESCADA A — NÍVEL 2+', as portas duplas amarelas de um elevador de carga industrial e uma grade alta de manutenção por onde passam dutos largos de ventilação e três barramentos elétricos espessos que vibram com carga pesada subindo para os andares superiores."
