@@ -120,3 +120,55 @@ Registro das histórias civis enviadas pelos jogadores antes da atribuição fin
 
 ## 5. Personagem 05 — *(Em aberto — envio futuro)*
 * **Status:** Em aberto
+
+---
+
+# Novos Heróis — Histórias Individuais Definidas
+
+Registro dos personagens vinculados ao conjunto de [[Oraculo_LimboOS_Novos_Herois|Novos Heróis (Rank 4)]].
+
+## Helena Hawke
+* **Status:** Registrada *(Novos Heróis)*
+* **Nome Civil:** Helena Hawke
+* **Origem / Nacionalidade:** Inglaterra
+* **Ocupação / Perfil Civil:** Estudante universitária de História da Arte (família de classe média)
+* **Vida Oculta:** Ladra de antiguidades e joias históricas raras
+* **Traços & Ganchos para Mesa:**
+  * Fascínio por antiguidades e joias históricas que evoluiu para obsessão e furtos de peças raras.
+  * Mantém rotina comum na universidade e precisa esconder a vida dupla da família, dos colegas e das autoridades.
+  * Olhar treinado para sistemas de alarme, galerias, cofres embutidos, lacres antigos e objetos valiosos fora de catálogo.
+
+### Resumo Enviado
+> Helena Hawke é uma jovem inglesa que cursa História da Arte na universidade. Ela vem de uma família de classe média e sempre foi fascinada por antiguidades e joias históricas. Depois de um certo tempo, esse interesse acabou se transformando em uma obsessão, o que fez com que ela acabasse se envolvendo em roubos de peças raras. Ela mantém uma rotina comum como estudante, enquanto tenta esconder de todo mundo sua vida como ladra de joias.
+
+---
+
+## Fernando Santos
+* **Status:** Registrado *(Novos Heróis)*
+* **Nome Civil:** Fernando Santos
+* **Idade:** 38 anos
+* **Origem / Nacionalidade:** Brasil
+* **Ocupação / Perfil Civil:** Fundador e CEO da **Santos Tecnologia Aplicada** (robótica, energia e IA)
+* **Família / Vínculos:** A família é sua prioridade máxima e também a fonte de sua maior culpa pelas madrugadas passadas no laboratório particular.
+* **Traços & Ganchos para Mesa:**
+  * Gênio técnico obcecado pelo trabalho, acostumado a varar noites sozinho desenvolvendo novas aplicações de energia, robótica e IA.
+  * Há alguns meses, sua empresa descobriu uma tecnologia de origem incerta capaz de transformar seus negócios; ele ainda desconhece que isso atraiu grupos perigosos.
+  * Gancho direto com infraestrutura energética, engenharia reversa, patentes roubadas e pressão corporativa da Roxxon.
+
+### Resumo Enviado
+> Fernando Santos, 38 anos, é fundador e CEO da Santos Tecnologia Aplicada, gigante brasileira de robótica, energia e IA. Gênio obcecado pelo trabalho, passa as madrugadas sozinho em seu laboratório particular criando novas aplicações. A família é o que tem de mais importante e a fonte de sua maior culpa: cada noite no laboratório é uma noite longe de casa. Há alguns meses, sua empresa descobriu uma tecnologia de origem incerta, capaz de mudar seus negócios da noite para o dia. Ele ainda não sabe que ela atraiu pessoas perigosas, nem que vai mudar muito mais do que a empresa.
+
+---
+
+## Augusto Volkov
+* **Status:** Registrado *(Novos Heróis — [[Heroi 03 - Genetica Alterada (Regeneracao e Elasticidade)|Herói 03: Bio-Regenerador & Linha de Frente Elástica]])*
+* **Nome Civil:** Augusto Volkov
+* **Origem / Passado:** Criado em um laboratório clandestino na Rússia como experimento de alteração genética
+* **Poderes / Natureza:** Elasticidade corporal (objetivo original do laboratório) + cura e regeneração celular (manifestação inconsciente do próprio metabolismo moldada pelo desejo de ajudar pessoas)
+* **Traços & Ganchos para Mesa:**
+  * Carrega memória direta de cativeiro científico, protocolos de teste e desumanização de cobaias.
+  * Desconfia de agências, uniformes e laboratórios fechados, mas entra em ação imediatamente quando percebe civis ou cobaias em risco.
+  * Postura protetora de linha de frente: absorve dano pelos aliados e prioriza salvar vidas.
+
+### Resumo Desenvolvido (Baseado no Envio do Jogador)
+> Augusto Volkov cresceu dentro de um laboratório clandestino na Rússia, criado desde cedo como cobaia de um programa desenhado para moldar um corpo de elasticidade extrema. Enquanto os cientistas o viam apenas como um protótipo de resistência e combate, ele se agarrou à ideia de que aquelas alterações deveriam servir para ajudar pessoas. Com o tempo, essa convicção alterou seu próprio metabolismo de forma inconsciente e deu origem a uma capacidade rara de cura e regeneração celular. Hoje, fora daquela instalação, tenta levar uma vida comum longe de jaulas e protocolos, sem perder a disposição de usar o próprio corpo para proteger quem não pode se defender.
