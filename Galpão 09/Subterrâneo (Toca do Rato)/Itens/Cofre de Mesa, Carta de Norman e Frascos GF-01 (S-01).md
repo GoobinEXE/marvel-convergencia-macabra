@@ -46,10 +46,10 @@ estacao: "[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]"
 1. **Laudo de Filiação Genética (`OSC-GEN-NO-PRV-07`) e Termo de Tutela:** Confirma **Gwendolyne Maxine Stacy** como mãe biológica e **Norman Virgil Osborn** como pai biológico (`99,98%`), com marcadores do **composto experimental `OZ`** herdados exclusivamente do pai (causa do envelhecimento acelerado). O termo concede guarda única a Norman na Europa sob **cláusula de sigilo paterno**.
 2. **Carta Manuscrita de Norman Osborn (tinta verde, papel timbrado da Oscorp):**
    > *"Arnaud, eles nunca vão me chamar de pai. Não quero isso no papel e não quero isso na boca deles. Digam que o Parker matou a mãe deles. Repitam até virar verdade. O ódio estabiliza melhor que qualquer soro, e quando o corpo deles não aguentar mais, o soro estará lá. Eu cuido disso. — N.O."*
-   * **Efeito no [[Ato 2 - O Impasse no Contêiner|Ato 2]]:** Mostrar a carta ou o laudo a Kindred dispara a **Fissura Entre Vilões sem teste** (1 vez no ato).
-   * **Efeito no [[Ato 3 - Colapso Dimensional|Ato 3]]:** Causa **ruptura automática** — Norman perde o **Edge de iniciativa** na rodada seguinte, o primeiro ataque de cada herói contra ele tem **Edge** e os gêmeos atacam o pai durante o turno inteiro.
-3. **3 Frascos Vazios (`OSC — GF-01 / RESERVA PESSOAL N.O.`):** Prova física de que a dose integral do Soro do Duende injetada por **Gabriel Stacy** ([[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]]) saiu da reserva clandestina de Norman. Jogar um frasco aos pés de Gabriel no Ato 3 concede **Edge** em testes de `Ego` para convencê-lo.
-4. **Chave de Latão `G7/G8`:** Destrava sem teste as gavetas lacradas `G7` e `G8`, revelando o e-mail em que Norman confirma saber que **Brie não reverte óbitos passados** (`R6`).
+   * **Efeito na [[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre|Cena 2.2 (Fim do Ato 2)]]:** Mostrar a carta ou o laudo ([[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy|OSC-GEN-NO-PRV-07]]) durante o confronto verbal já abala Sarah antes da iniciativa.
+   * **Efeito no [[Ato 3 - Colapso Dimensional|Ato 3]]:** Dispara **Ruptura Grau 2 automática (sem teste)**: Norman perde o **Edge de iniciativa**, o primeiro ataque de cada herói contra ele ganha **Edge** e os gêmeos atacam o pai durante um turno inteiro.
+3. **3 Frascos Vazios (`OSC — GF-01 / RESERVA PESSOAL N.O.`):** Prova física de que a dose integral do Soro do Duende injetada por **Gabriel Stacy** ([[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] / [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy|OSC-MED-STC-01]]) saiu da reserva clandestina de Norman. Jogar um frasco aos pés de Gabriel no Ato 3 concede **Edge** em testes de `Ego` para quebrar o condicionamento dele.
+4. **Chave de Latão `G7/G8`:** Destrava sem teste as gavetas lacradas `G7` e `G8`, revelando o e-mail em que Norman confirma saber que **Brie não reverte óbitos passados** (`R6`, gatilho da **Ruptura Grau 3**).
 
-## Handout completo vinculado
-* [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]
+## Handouts completos vinculados
+* [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)]] | [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy]] | [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy]]

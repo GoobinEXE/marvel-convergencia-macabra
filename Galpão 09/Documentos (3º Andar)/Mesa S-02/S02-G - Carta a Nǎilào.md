@@ -27,3 +27,9 @@ formato: carta inacabada
 > *A Rosa escreveu que você apertou a mão dela. Eu estava no elevador. Quis voltar e não voltei, porque a Brie estava chegando e alguém precisava estar aqui que soubesse o nome do bicho dela.*
 >
 > *Se você acordar e eu não estiver, não deixa ninguém te dizer que foi culpa dela. Nem sua. A culpa que existe é de quem cobra, e a minha parte, que assinou*
+
+---
+
+## Uso prático na mesa (Atos 2 e 3)
+* **Detalhe físico:** A última frase termina sem ponto final, com um risco torto de caneta na margem — sinal do instante exato em que os tiros ou passos na `Sala S-00` fizeram Cheese largar o caderno e correr para se esconder na [[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto|Sala S-04]].
+* **Impacto em [[Ato 3 - Colapso Dimensional|Ruptura Grau 3]]:** Mostrar esta carta a **Sarah Stacy** após a ruptura paterna (provando que um pai se destruiu tentando proteger a filha, o oposto exato de Norman Osborn) concede **Edge** no teste de `Ego` para fazê-la cessar ataques contra os heróis.

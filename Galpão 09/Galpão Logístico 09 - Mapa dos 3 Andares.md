@@ -79,9 +79,10 @@ status: 3-andares-concluidos
       ~2,90 m de altura, paredes esq/dir → Elevador Industrial)
                   │
 ┌─────────────────▼──────────────────────────────────────────────────────┐
-│  3º ANDAR (SUBTERRÂNEO) — GRANDE GALPÃO ABERTO MODERNO (ALA C-04)      │
-│  • Grande Contêiner (Sala-Contêiner) de Brie no centro                 │
-│  • Laboratórios e pontos de pesquisa espalhados pelo salão             │
+│  3º ANDAR (SUBTERRÂNEO / "TOCA DO RATO") — ALA C-04                    │
+│  • Sala S-00: Eclusa Tática, Armaria RX-FZ e Sargento Krow             │
+│  • Grande Contêiner (C-04) de Brie no centro + Estações S-01 a S-03    │
+│  • Sala S-04: Comportas Térmicas, Núcleo Mason, Fosso e Refúgio Cheese │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -136,7 +137,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **O que encontram:** Logs de **Rick Mason** sobre testes de replicação de poderes (heróis e vilões) e o relatório patético da tentativa fracassada de copiar o **Mjolnir do Thor**.
 
 #### [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]] ([[tabuleiro_galpao09_t06.jpg|Tabuleiro]])
-- [ ] **Presenças e Fichas:** **1× Guarda Tático matando serviço** (passivo, finge que não viu — easter egg de *Zelda*; [[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]] apenas se atacado).
+- [ ] **Presenças e Fichas:** **1× Guarda Tático matando serviço** no térreo (passivo — easter egg *Zelda*) e **Marcus Weber** no patamar superior da `Escada A` (luto dissociativo pela avó; inofensivo, tira a própria vida se barrado — [[Agentes da Roxxon#3. Guarda da Escada A em Luto Dissociativo — Marcus Weber (NPC Especial — Inofensivo)|Ficha]]).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (**Edge** na grade frouxa do shaft) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (leitura dos disjuntores).
 - [ ] **Módulos de Itens e Rotas:** [[Subestação Traseira e Dutos (T-06)]] | [[Painel de Telemetria de Carga (82% Superior)]] (`+1 Pista` — `82%` descendo sob o térreo); travas em `T-03` (`TN 14`), **Escada A** (`TN 14`), **Elevador Sul** (`TN 16`) e **Shaft de Dutos** (`TN 14`).
 
@@ -181,10 +182,14 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Inimigos e Fichas:** Sem guarda na passagem; acesso direto pelo [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão oculto no piso da Câmara Criogênica]].
 - [ ] **Geometria e Interativos:** Escada de mão vertical até patamar com parede cega à frente; atrás da escada abre-se um corredor reto de poucos passos (~`2,90 m` de altura, paredes lisas à esquerda e à direita, teto baixo onde pessoas altas precisam se abaixar) levando ao **elevador industrial** que desce ao grande galpão subterrâneo.
 
+#### [[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células]]
+- [ ] **Inimigos:** **1× Sargento Elias Krow** (Rank 2 Elite, colete `EXO-KIN` + Granada Sônica saqueável) + **2× Guardas Táticos** ([[Agentes da Roxxon]]).
+- [ ] **O que encontram:** Quadro do *Protocolo Toca (`22h40`)* explicando os poucos guardas lá em cima, racks de células militares `RX-FZ-001` e vidro balístico fumê dando visão prévia do salão.
+
 #### [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]
 - [ ] **Itens:** [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)]] | [[Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01)]] *(e [[Caixa Selada - Espólio Stacy (E-04)]] se o grupo entrou pelo Telhado / `E-01`)*.
-- [ ] **Handout:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]].
-- [ ] **O que encontram:** Confirmação sem censura de **Norman Osborn** (não Harry), **Gwen Stacy**, **Gabriel Stacy** e **Sarah Stacy** e a manipulação dos gêmeos por Osborn.
+- [ ] **Handouts:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]] | [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy|OSC-MED-STC-01]] | [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy|OSC-GEN-NO-PRV-07]].
+- [ ] **O que encontram:** Confirmação sem censura de **Norman Osborn** (`99,98%`, não Harry), **Gwen Stacy**, **Gabriel Stacy** e **Sarah Stacy** e o e-mail `G8`.
 
 #### [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]]
 - [ ] **Módulo de Item:** [[Console de Biotelemetria e Interfone de Brie (S-02)]].
@@ -197,8 +202,11 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **Handout:** [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|DOC-RX-19]].
 - [ ] **Ações táticas (`Logic TN 14`):** Corte emergencial de `G-IX` (`+1` pulso `+5 Focus` no Ato 3), trava do trilho de selagem (`2 rodadas`), log `Krieger → Osborn` e fallback do protocolo dos **3 selos**.
 
+#### [[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto]]
+- [ ] **Interações:** Comportas térmicas da Galeria B (**salva amigos de Vênus**, `+1 Karma`); engradado do **Núcleo de Estabilidade Térmica de Rick Mason** (eleva o Estabilizador no Ato 3 para `25` de dano / raio `4`); corpos de `2× Guardas` sufocados por Kindred no fosso do trilho; crachá e refúgio "onze metros" de [[Cheese (Pesquisador da Roxxon)|Cheese]].
+
 #### [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo]] ([[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|Nota do Pavimento]] → [[Ato 2 - O Impasse no Contêiner|Ato 2]], [[Ato 3 - Colapso Dimensional|Ato 3]] e [[Epílogo - A Incursão do Doutor Destino|Epílogo]])
-- [ ] **Inimigos e Fichas (Ato 1):** **2× Guardas Táticos** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) + **1× Operador Técnico** ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]), ou todos os 6 em Alarme Ativo.
+- [ ] **Inimigos e Fichas (Ato 1):** **2× Guardas Táticos** nas passarelas/salão + **1× Operador Técnico Sênior** na `Estação S-03` (mais `Sargento Elias Krow` + `2× Guardas` na `Sala S-00`; ver [[Agentes da Roxxon]]).
 - [ ] **Personagens e Fichas (Ato 1 → Epílogo):**
   - [ ] [[Brie (Ser Nexus)]] ([[Brie (Ser Nexus)#Ficha / Mecânica em Jogo (d616)|Ficha Rank 1]] | [[Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg|Visual]]).
   - [ ] [[Kindred (Gabriel e Sarah Stacy)]] ([[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]]): formas base [[Gabriel Stacy (Forma Base)|Gabriel]] e [[Sarah Stacy (Forma Base)|Sarah]].

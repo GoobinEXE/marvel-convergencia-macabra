@@ -1,31 +1,29 @@
 ---
-tags: [handout, documento-oscorp, documento-roxxon, galpao-09, subterraneo, estacao-s1, caso-stacy]
+tags: [handout, documento-oscorp, documento-roxxon, galpao-09, subterraneo, estacao-s01, caso-stacy]
+aliases: ["DOC-RX-16 (Subsolo)", "OSC-MED-STC-01"]
 campanha: "[[Convergência Macabra]]"
-ato_relacionado: "[[Ato 2 - O Impasse no Contêiner]]"
+ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
   - "[[Ato 2 - O Impasse no Contêiner]]"
   - "[[Ato 3 - Colapso Dimensional]]"
-localizacao: "[[Estação S1 - Arquivo Oscorp e Stacy]]"
-documento_relacionado: "[[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B - Relatório Clínico Censurado - Caso Gabriel ████████]]"
+localizacao: "[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]"
+documento_relacionado: "[[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy]]"
 classificacao: OSCORP — PRONTUÁRIO MÉDICO RESTRITO / ROXXON — LOTE OSC-STC
 ---
 
-# DOC-RX-16 — Prontuário Oscorp completo: Gabriel e Sarah Stacy
+# OSC-MED-STC-01 — Prontuário clínico Oscorp: Gabriel e Sarah Stacy
 
-**Navegação:** [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|Subterrâneo]] → [[Estação S1 - Arquivo Oscorp e Stacy|Estação S1]] → [[DOC-RX-15 - Dossiê de Filiação - Gabriel e Sarah Stacy|DOC-RX-15]] → **DOC-RX-16** *(versão sem tarja do [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]])*
+**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]] → [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy|OSC-GEN-NO-PRV-07]] → **OSC-MED-STC-01** *(versão original sem tarja do [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]])*
 
 **Documento Original:** `OSC-MED-STC-01` a `04` (Oscorp Industries — Clínica Particular Arnaud, prontuários consolidados)  
-**Registro de Entrada Roxxon:** Lote `OSC-STC`, gavetas `G1` a `G4`, Estação S1 (Ala C-04, Nível 3)  
+**Registro de Entrada Roxxon:** Lote `OSC-STC`, gavetas `G1` a `G4`, [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]]  
 **Sujeitos:** `Gabriel Stacy` (masculino) e `Sarah Stacy` (feminino), gêmeos  
 **Mãe registrada:** Gwendolyne Maxine Stacy (falecida) | **Pai registrado:** *campo riscado em todas as páginas*  
 **Status:** Prontuário encerrado por evasão dos sujeitos
 
-> [!warning]- Nota do Mestre (não entregar aos jogadores)
-> * **Onde está:** nas gavetas **G1 a G4** da [[Estação S1 - Arquivo Oscorp e Stacy|Estação S1]] (Camada 2, `Logic TN 14` para cruzar com o RX-01B). Cópia também no carrinho `OSC-STC`. É a revelação **R2** (e parte da **R3**).
-> * **Sem tarja:** documento do subsolo. Mostra por extenso o que o [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] escondeu: o sobrenome Stacy e a ligação com a Gwen.
-> * **O pai fica escondido de propósito:** este prontuário **não** diz que o pai é Norman. Diz só que a doença vem do pai e que o nome dele foi riscado. A confirmação está no [[DOC-RX-15 - Dossiê de Filiação - Gabriel e Sarah Stacy|DOC-RX-15]] (cofre, Camada 3). Assim as camadas não se atropelam.
-> * **O que vem do material:** envelhecimento acelerado, instabilidade dos telômeros, crises de dor, dose integral do Soro do Duende, fase aguda de 72 h, trauma craniano, amnésia, evasão ([[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]]); Gabriel como Duende Cinza e Sarah sem identidade de vilã ([[Kindred (Gabriel e Sarah Stacy)|Kindred]]); cabelo escuro de Gabriel e loiro de Sarah.
-> * **⚠️ Palpites:** idades, medidas, códigos de exame e a observação sobre a reação da Sarah às fotos.
+> [!info]- Nota do Mestre (não entregar aos jogadores)
+> * **Onde está:** nas gavetas **G1 a G4** da [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]] (Camada 2, `Logic TN 14` para cruzar com o `DOC-RX-01B`). Cópia de segurança no carrinho `OSC-STC`. É a revelação **R2** (e parte da **R3**).
+> * **Progressão de camadas:** este prontuário revela por extenso o sobrenome **Stacy** e a ligação com **Gwen Stacy**, mas mantém o nome do pai riscado. A confirmação definitiva da paternidade de **Norman Osborn** está no cofre de mesa ([[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy|OSC-GEN-NO-PRV-07]], Camada 3).
 
 ---
 
@@ -67,7 +65,7 @@ classificacao: OSCORP — PRONTUÁRIO MÉDICO RESTRITO / ROXXON — LOTE OSC-STC
 
 ---
 
-### 2. Evolução por fase (G1 e G2 — Gabriel / G3 e G4 — Sarah)
+### 2. Evolução por fase (`G1` e `G2` — Gabriel / `G3` e `G4` — Sarah)
 
 #### 2.1 Infância
 * **Gabriel:** crescimento muito acima da curva desde o primeiro ano. Aos 3 anos, ossos das mãos com idade aparente de 8. Cabelo escuro, traços fortes, "puxou o pai" *(o resto da frase foi riscado)*.
@@ -89,7 +87,7 @@ classificacao: OSCORP — PRONTUÁRIO MÉDICO RESTRITO / ROXXON — LOTE OSC-STC
 
 | Período | Corpo | Mente |
 | :--- | :--- | :--- |
-| 0 a 72 h | A degeneração para de repente. Força, velocidade e resistência à dor muito acima do normal. | Perde o controle dos impulsos. Paranoia, vozes, agressividade extrema. |
+| `0` a `72 h` | A degeneração para de repente. Força, velocidade e resistência à dor muito acima do normal. | Perde o controle dos impulsos. Paranoia, vozes, agressividade extrema. |
 | Depois | Trauma craniano e colapso parcial após confronto na cidade. | Amnésia grave, personalidade dividida. Assume o nome **"Duende Cinza"**. |
 
 * **Sarah:** não há registro de dose. Ela segue com a degeneração e acompanha o irmão.
@@ -102,6 +100,6 @@ classificacao: OSCORP — PRONTUÁRIO MÉDICO RESTRITO / ROXXON — LOTE OSC-STC
 
 ### 3. Comparação com o DOC-RX-01B *(anotação da Roxxon presa com clipe)*
 
-`NOTA INTERNA — DIVISÃO BIOENERGÉTICA — ESTAÇÃO S1`  
+`NOTA INTERNA — DIVISÃO BIOENERGÉTICA — ESTAÇÃO S-01`  
 `O ANEXO DOC-RX-01B (SALA T-02) FOI MONTADO A PARTIR DESTE PRONTUÁRIO, COM O SOBRENOME E A FILIAÇÃO REMOVIDOS POR ORDEM DO JURÍDICO (E-02).`  
 `FASES, DOSES E DESFECHO SÃO OS MESMOS. NÃO CRUZAR COM OS ANDARES SUPERIORES.`

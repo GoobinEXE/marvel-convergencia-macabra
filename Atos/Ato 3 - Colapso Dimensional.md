@@ -12,17 +12,16 @@ proximo: "[[Epílogo - A Incursão do Doutor Destino]]"
 **Navegação:** [[Ato 2 - O Impasse no Contêiner]] → **Ato 3** → [[Epílogo - A Incursão do Doutor Destino]]
 
 > [!info] Visão Geral para o Mestre
-> O Ato 3 é a **batalha final de até 4 rodadas**. Ele começa **no instante em que o combate com o [[Duende Vermelho (Norman Osborn)]] ou os [[Kindred (Gabriel e Sarah Stacy)]] começa**, logo depois da [[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre|abertura do cofre]]. A energia de [[Brie (Ser Nexus)]] entra em ressonância com a fenda escarlate, e o cenário colapsa em fragmentos de outros universos a cada rodada.
+> O Ato 3 é a **batalha final de até 4 rodadas** no núcleo do [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar Subterrâneo ("Toca do Rato")]]. Ele começa no instante em que o primeiro golpe (ou iniciativa) dispara após a [[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre, o Sacrifício de Cheese e o Confronto a Três Frentes|abertura do cofre]]. A descarga emocional de [[Brie (Ser Nexus)|Brie]] entra em ressonância direta com a fenda escarlate na `Banda R-616`, e o galpão moderno se fragmenta em sobreposições de outros universos a cada rodada.
 >
-> É aqui que **a mentira de Norman sobre salvar Gwen Stacy** pode cair e virar os Kindred contra ele.
+> O combate tem **dois objetivos simultâneos**: **(1) arrancar Brie das garras do [[Duende Vermelho (Norman Osborn)|Duende Vermelho]] e mantê-la viva** e **(2) quebrar a mentira de Norman sobre Gwen Stacy**, virando os dois [[Kindred (Gabriel e Sarah Stacy)|Kindred]] contra o próprio pai antes que a 4ª rodada feche a realidade.
 
 ---
 
-## Documentos, Fichas e Pistas Cronológicas do Ato 3
-Referências diretas das fichas e das provas recolhidas no Galpão 09 que entram em ação durante as 4 rodadas finais:
-1. **Aliada e Bônus Herdados:** [[Brie (Ser Nexus)]] + bônus da sabotagem da [[Bomba Dosadora e Ampolas (Composto G-IX)]] feita na [[Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX)|Sala T-02]] ([[DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin|DOC-RX-01]]) ou do corte das tubulações verdes nos selos do [[Ato 2 - O Impasse no Contêiner|Ato 2]].
-2. **Kindred Duplo e Provas para Expor a Mentira de Norman:** [[Kindred (Gabriel e Sarah Stacy)]] *(perfis individuais: [[Gabriel Stacy (Forma Base)]] e [[Sarah Stacy (Forma Base)]])* — documentos do Ato 1 que disparam a ruptura automática: [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]] *(Sala T-02)*, [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]] *(Sala E-02)*, [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] *(Sala E-03)* e a [[Caixa Selada - Espólio Stacy (E-04)]] da [[Sala E-04 - Arquivo Morto Físico e Auditoria|Sala E-04]].
-3. **Combate contra o Duende Vermelho:** [[Duende Vermelho (Norman Osborn)]] ([[duende_vermelho.webp|Referência visual]]) — vulnerabilidade sônica (`4–8 kHz`) explicada em [[DOC-RX-02 - Extração Bioenergética em Organismos Klyntar|DOC-RX-02]] *(Sala T-03)* e explorável com o [[Capacitor Sônico-Elétrico Portátil]] tirado da [[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria|Sala T-05]].
+## Documentos, Fichas e Recursos Cronológicos do Ato 3
+1. **Aliada e Bônus Herdados:** [[Brie (Ser Nexus)]] + bônus de corte do `Composto G-IX` (`Sala T-02`, `Estação S-03` ou selos do Ato 2 = `+1` pulso imediato de `+5 Focus` ao ser solta).
+2. **Kindred Duplo e Provas para os 3 Graus de Ruptura:** [[Kindred (Gabriel e Sarah Stacy)]] *(formas humanas: [[Gabriel Stacy (Forma Base)]] e [[Sarah Stacy (Forma Base)]])* — provas que escalam a ruptura: [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]], [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]], [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]], [[Caixa Selada - Espólio Stacy (E-04)]], [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]], [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy|OSC-MED-STC-01]], [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy|OSC-GEN-NO-PRV-07]] (`99,98%`), frascos `OSC — GF-01`, e-mail `G8` e as peças da família Fromage (`S02-G`, `S02-H`, `S02-I`).
+3. **Contramedidas contra o Duende Vermelho:** [[Duende Vermelho (Norman Osborn)]] ([[duende_vermelho.webp|Referência visual]]) — vulnerabilidade sônica (`4–8 kHz`) e fogo intenso (`DOC-RX-02`), explorável via [[Capacitor Sônico-Elétrico Portátil]] (`T-05`), **Granada de Contenção Sônica** (`Sala S-00`), **Tambores Voláteis** e **Núcleo do Estabilizador** (potencializado pelo componente de Rick Mason na `Sala S-04`).
 4. **Cenário e Trilha Sonora:** [[Galpão Logístico 09 - Mapa dos 3 Andares]] | [[Trilha Sonora - Convergência Macabra]] *(faixas do Ato 3 abaixo)*.
 
 ---
@@ -44,62 +43,138 @@ Referências diretas das fichas e das provas recolhidas no Galpão 09 que entram
 
 ---
 
-## Cena 3.1 — O Quarto em Colapso
+## Mapa Tático da Arena em Colapso (Distâncias `d616` — `1 espaço = 1,5 m`)
 
-> [!quote] Para Ler aos Jogadores (Abertura do Colapso)
-> *"No primeiro golpe, o choro da menina vira um pulso. Uma onda de luz azulada sai dela e atinge em cheio a fenda vermelha no teto. O concreto sob os pés estala como vidro. Paredes do subterrâneo se desfazem em estática, dando lugar a céus alaranjados, blocos de pedra flutuando e gravidade torta. A cama, o abajur e os desenhos do quarto sobem do chão e giram no ar. No alto, presa ao braço do Duende, Brie aperta o dinossauro de olhos fechados. Embaixo, as duas figuras enfaixadas avançam ao mesmo tempo."*
+```text
+  [ Sala S-00: Racks RX-FZ ] (7 esp. NO)          [ Passarela Norte — 6 m / 4 esp. altura ]
+                                                      ★ SARAH (Kindred) — 4 esp. do centro
+  [ Estação S-01 ] (6 esp. O)  ─── Engolida na Rodada 3!           [ Estação S-02 ] (6 esp. NE)
+        │
+        │        ★ GABRIEL (Kindred) — piso, 3 esp. à esquerda da porta
+        │                     ┌──────────────────────────────┐
+   [ Tambores ]               │   CÂMARA C-04 (Quarto Aberto)│               [ Passarela Leste ]
+   (4 esp. O)                 │   ▲ DUENDE VERMELHO + BRIE   │               (6 m / 4 esp. alt.)
+                              │     (no ar, 4 esp. de altura)│
+                              └──────────────┬───────────────┘
+                                  [ Heróis: 2–4 esp. da porta ]
+                                  [ Corpo de Cheese: lateral aço ]
 
-### Arrancar Brie das garras do Duende (`d616`)
-Três caminhos, o que vier primeiro: causar **`15+` de dano** num ataque ao tentáculo ou braço (`Defesa 15`); acertar um efeito sônico-elétrico, como o [[Capacitor Sônico-Elétrico Portátil]] (também anula o `Healing Factor` por 1 rodada); ou vencer um teste resistido de **`Melee`, `Agility` ou `Ego` `TN 16`**. Solta, ela corre para o herói mais próximo.
+  [ Estabilizador + Estação S-03 ] (5 esp. S)      [ Sala S-04: Comportas e Trilho ] (7 esp. SE)
+```
 
-### Personagens e Elementos Ativos na Cena
-* **[[Brie (Ser Nexus)]]** *(Rank 1 — não combatente)*
-  * **Pulso de Energia Nexus:** depois de solta, nas Rodadas 2 e 4 ela dá a um herói a até `3` espaços **Edge** no próximo ataque **ou** **`+5` de Focus**.
-  * **Bônus do `Composto G-IX`:** se o grupo cortou o bombeamento antes (na `T-02`, na `S-03` ou nos selos), ela concede **1 pulso extra de `+5` Focus** assim que for solta.
-  * **Protegendo Brie:** se um vilão tentar agarrá-la de novo (`Agility` / `Melee` contra `Defesa 11`), um herói a até `3` espaços pode gastar a **Reação** para interceptar.
-* **[[Kindred (Gabriel e Sarah Stacy)]] *(Rank 5 — Kindred Duplo)*:** [[Gabriel Stacy (Forma Base)|Gabriel]] e [[Sarah Stacy (Forma Base)|Sarah]] lutam juntos, **`60 Health` cada**, com iniciativa compartilhada. Gabriel vai no corpo a corpo com *Bandagens Espectrais*; Sarah usa *Visões de Culpa* e *Enxame de Centopeias*.
-* **[[Duende Vermelho (Norman Osborn)]] *(Rank 5 — `Health 150` | `Focus 90`)*:**
-  * **`Healing Factor (+5 Health/turno)`**, anulado na rodada seguinte se sofrer **fogo intenso** ou **dano sônico**.
-  * Usa **Bombas de Abóbora Simbiontes** e **Symbiote Tendrils** para separar os heróis de Brie.
-
-### Ruptura entre os vilões
-* **O gatilho:** o Duende usa bombas perto de Brie, ou um herói provoca Norman e fala com os gêmeos (`Ego TN 14`). Automático com o [[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]], o [[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]], o [[DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01|DOC-RX-05]] ou a [[Caixa Selada - Espólio Stacy (E-04)]].
-* **O efeito:** Norman ri e admite que **nunca pretendeu salvar Gwen Stacy**. Os gêmeos perdem a coordenação ou voltam um turno inteiro de ataques contra ele.
-* **Com a [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]]:** o próprio monólogo (*"Tolos!"*) já abre brecha.
-  * **Camada 2 (`R2`–`R4`):** o teste cai para `Ego TN 12`.
-  * **Camada 3 (`R5`: laudo, carta de Norman ou `DOC-RX-17`):** ruptura sem teste. Norman perde o **Edge de iniciativa**, o primeiro ataque de cada herói contra ele tem **Edge** e os dois Kindred atacam o pai no turno inteiro.
-  * **Frascos `OSC — GF-01`:** jogar um aos pés de Gabriel dá **Edge** em qualquer teste de `Ego` contra ele.
-  * **E-mail `G8` (`R6`):** depois da ruptura, Sarah (ou os dois) pode parar de atacar os heróis.
-
-### Itens e Elementos Interativos
-1. **Núcleo do Estabilizador da Roxxon:** um herói adjacente pode sobrecarregar a bobina (`Logic TN 14`, Ação Padrão): descarga sônico-elétrica em raio `3` (`20` de dano; **cancela o `Healing Factor` por 2 rodadas**).
-2. **Vigas e Escombros Flutuantes:** cobertura total (`Cover`) ou projéteis para quem tem `Mighty`, `Telekinesis` ou `Plasticity` (`+1` no multiplicador ao arremessar contra inimigos em voo).
-3. **Injetores Quebrados do Quarto:** poça volátil (`2` espaços). Faísca ou fogo detona: `15` de dano em área e dissipa as centopeias ali.
-4. **Passarelas e Tambores:** ver [[Passarelas Elevadas e Tambores Voláteis (C-04)]].
+| Zona da Arena | Distância do Centro (`C-04`) | Valor Tático |
+| :--- | :---: | :--- |
+| **Quarto-Contêiner Aberto (`C-04`)** | `0–2 espaços` | Cobertura lateral; injetores de `G-IX` rompidos formam poça volátil (`2` espaços). |
+| **Espaço Aéreo / Fenda Escarlate** | `4 espaços` acima (`6 m`) | Onde o **Duende Vermelho** inicia com Brie; alcance direto das passarelas ou de poderes/arremessos. |
+| **Passarelas Elevadas (Norte e Leste)** | `4 espaços` de altura | Terreno elevado com meia cobertura nas grades; escadas nos cantos NO (`S-00`) e SE (`S-03`). |
+| **Núcleo do Estabilizador (`S-03`)** | `5 espaços` sul | Descarga sônico-elétrica em área (`20` de dano raio `3`, ou **`25` raio `4`** com o núcleo da `Sala S-04`). |
+| **Estação `S-01` (Oeste)** | `6 espaços` oeste | Cobertura e última chance de pegar provas até o fim da **Rodada 2** (engolida pela fenda na Rodada 3). |
+| **Racks `RX-FZ` (`Sala S-00`)** | `7 espaços` noroeste | Podem ser detonados (`Defesa 11`, `10` de dano) para causar `15` de dano energético em raio `2`. |
 
 ---
 
-## Mecânica da Arena — Instabilidade de Mapa (`1d6` no Início de Cada Rodada)
+## Cena 3.1 — O Quarto em Colapso e o Resgate de Brie
 
-Role `1d6` no início das **Rodadas 1, 2, 3 e 4** (evite repetir o mesmo resultado duas vezes seguidas para variar o ritmo):
+> [!quote] Para Ler aos Jogadores (Abertura da Rodada 1)
+> "No primeiro golpe, o choro da menina vira um pulso. Uma onda de luz azulada sai dela e acerta em cheio a fenda vermelha no teto. Se havia bandagens ou metal prendendo vocês, tudo estala e se desfaz no impacto. O concreto sob os pés racha como vidro. Paredes do subterrâneo se desmancham em estática, abrindo rasgos para céus alaranjados, blocos de pedra flutuando e gravidade torta. A cama, o abajur de lua e os desenhos do quarto sobem do chão e giram devagar no ar. Lá no alto, presa ao braço do Duende Vermelho, Brie aperta o Gorgonzola de olhos fechados. Embaixo e na passarela, as duas figuras enfaixadas avançam ao mesmo tempo."
 
-| `1d6` | Realidade Sobreposta | Efeito Mecânico na Rodada |
+### 4 Rotas para Arrancar Brie do Duende Vermelho (`d616`)
+Qualquer uma das rotas abaixo funciona assim que cumprida:
+1. **Golpe focado no tentáculo ou braço (`Defesa 15`):** Causar **`15+` de dano** em um ataque direcionado faz a biomassa recuar e soltar a garota.
+2. **Choque sônico ou fogo intenso (Rota de Investigação):** Acertar o Duende com o [[Capacitor Sônico-Elétrico Portátil]] (`T-05`), a **Granada de Contenção Sônica** (`Sala S-00`), a sobrecarga do **Estabilizador** (`S-03`) ou um ataque elemental de fogo/som (`10+` de dano) faz o simbionte Carnificina guinchar, **larga Brie imediatamente** e **anula o `Healing Factor` por 1 rodada** (`2 rodadas` no Estabilizador).
+3. **Manobra de resgate resistida (`TN 16`):** Teste de `Melee`, `Agility`, `Telekinesis`, `Plasticity` ou `Phase Other` alcançando os `4 espaços` de altura.
+4. **Ruptura Grau 2 em diante:** Quando Gabriel e Sarah atacam Norman pelas costas, o impacto das bandagens no planador obriga Norman a soltar Brie para não cair; qualquer herói a até `4 espaços` pode usar uma **Reação gratuita** para ampará-la antes que toque o chão.
+
+* **Depois de solta:** Brie corre para o herói que falou com calma com ela (ou o mais próximo).
+  * **Pulso de Energia Nexus:** Nas **Rodadas 2 e 4**, Brie concede a um herói a até `3 espaços` **Edge** no próximo ataque **ou** **`+5` de Focus**.
+  * **Bônus do `Composto G-IX`:** Se cortaram o `G-IX` antes (`T-02`, `S-03` ou selos), ela dispara **1 pulso imediato de `+5` Focus** no instante em que é solta.
+  * **Interceptar nova tentativa de captura:** Se um vilão tentar agarrá-la (`Agility`/`Melee` vs `Defesa 11`), um herói a até `3 espaços` pode gastar a **Reação** para entrar na frente e bloquear o golpe.
+
+### Perfis Ativos na Arena
+* **[[Duende Vermelho (Norman Osborn)]] *(Rank 5 — `Health 150` | `Focus 90` | `Iniciativa +5` com Edge)*:** `Healing Factor (+5 Health/turno)` anulado na rodada seguinte por **fogo intenso** ou **dano sônico**. Usa *Bombas de Abóbora Simbiontes* (`(dM × 6) + 5`, área raio `2`) e *Symbiote Tendrils* para afastar heróis de Brie.
+* **[[Kindred (Gabriel e Sarah Stacy)]] *(Rank 5 — `60 Health` cada | `Focus 120` compartilhado)*:** Agem na mesma iniciativa. **Gabriel** pressiona o corpo a corpo no piso com *Bandagens Espectrais* (`(dM × 7) + 6`); **Sarah** usa *Visões de Culpa* e *Enxame de Centopeias* da passarela norte e troca de posição com o irmão via *Dualidade dos Gêmeos*.
+
+---
+
+## Cena 3.2 — Os 3 Graus da Ruptura (`Gabriel e Sarah` vs. `Norman Osborn`)
+
+O coração dramático do Ato 3 é derrubar a mentira de Norman em cena. Cada grau pode ser atingido diretamente se o grupo tiver a prova certa (não precisa passar pelos anteriores se já trouxer a prova do Grau 2!):
+
+### Grau 1 — Fissura e Dúvida
+* **Gatilho:** Norman detona uma bomba perto de Brie, ou um herói expõe contradições usando documentos tarjados (`DOC-RX-01B`, `DOC-RX-05`, `DOC-RX-06`, `Caixa E-04`), ou vence um teste de **`Ego TN 14`** (**`TN 12`** com provas da Camada 2 da `S-01` / `OSC-MED-STC-01`).
+* **Fala pronta para a mesa:**
+  > **Sarah (travando na passarela):** *"Para com as bombas, Norman! A garota está no meio! Você disse que precisava dela inteira para abrir a ponte!"*
+  > **Duende Vermelho (rindo sem baixar o planador):** *"Eu preciso que ela sangre energia, querida. O resto é barulho!"*
+* **Efeito mecânico:** A coordenação dos gêmeos quebra: Kindred **perde a reação *Dualidade dos Gêmeos*** até o fim do combate e **Sarah sofre *Trouble*** nos ataques contra heróis na rodada.
+
+### Grau 2 — Ruptura Sangrenta: A Verdade Paterna
+* **Gatilho (Automático, sem teste):** Apresentar ou gritar o conteúdo do **Laudo de Filiação `99,98%`** ([[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy|OSC-GEN-NO-PRV-07]]), da **Carta em Tinta Verde de Norman** (*"Eles nunca vão me chamar de pai... Digam que o Parker matou a mãe deles"*), de [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]] ou jogar os frascos **`OSC — GF-01`** aos pés de Gabriel (jogar um frasco também dá **Edge** em qualquer `Ego` contra ele).
+* **Fala pronta para a mesa:**
+  > "As bandagens nos rostos dos dois se rasgam com o tremor de fúria, revelando dois jovens pálidos de feições marcadas: o rapaz de cabelos escuros puxando aos traços dos Osborn, a moça loira idêntica às fotografias de Gwen Stacy.
+  > **Gabriel (voz quebrada entre ódio e choque):** *'Reserva pessoal N.O... Pai? Você escreveu isso pro Arnaud? Você nos jogou contra o Aranha sabendo que foi você na ponte?!'*
+  > **Duende Vermelho (o sorriso do Carnificina se rasga de orelha a orelha):** *'Demoraram tanto assim para juntar os cacos? Vocês nunca passaram do rascunho podre do meu sangue! Achei que o soro tivesse te deixado menos burro, Gabriel!'*"
+* **Efeito mecânico imediato:**
+  1. **Norman perde o Edge de iniciativa** e **todos os heróis ganham Edge** no primeiro ataque da rodada contra ele.
+  2. Se Norman ainda segurava Brie, o impacto das bandagens dos filhos o obriga a largá-la (Reação gratuita de um herói para segurá-la).
+  3. **Gabriel e Sarah voltam 1 turno inteiro de ataques máximos (`Discipline 2`, `(dM × 7) + 6` cada)** direto contra o Duende Vermelho!
+
+### Grau 3 — Despertar de Sarah (Cessar-Fogo Trágico)
+* **Gatilho:** Após o Grau 2, apresentar o **e-mail da Gaveta `G8`** (*"Meu cliente está ciente de que o fenômeno não reverte óbitos passados"*) **ou** vencer `Ego TN 14` (**Edge** usando a [[S02-G - Carta a Nǎilào|carta de Cheese]], o [[S02-I - Desenho da Brie|desenho de Brie]] ou protegendo a menina de um golpe).
+* **Fala pronta para a mesa:**
+  > "Sarah olha para Brie encolhida no chão, abraçada ao dinossauro verde de olhos fechados, contando baixinho no meio dos escombros. As centopeias ao redor das botas dela param de se mexer.
+  > **Sarah (baixando as mãos):** *'Ela não traz a mamãe de volta. Nunca trouxe. Ele fez com ela o que fez com a gente... Gabriel, chega! Solta os outros e derruba ele!'*"
+* **Efeito mecânico:** **Sarah cessa definitivamente todos os ataques contra os heróis.** Pelo resto da luta, ela usa suas *Bandagens Espectrais* para segurar o planador de Norman (impondo **Trouble** nos ataques dele) ou conter o surto cego de Gabriel até ambos se desfazerem em cinzas quando o vínculo infernal quebrar.
+
+---
+
+## Cena 3.3 — Relógio do Colapso (Rodadas 1 a 4) e Instabilidade `1d6`
+
+### Escalada Rodada a Rodada
+* **Rodada 1 — A Laje Rasga:** Foco em libertar Brie, sair da linha das bombas e explorar os preparos da Rodada 3 do Ato 2.
+* **Rodada 2 — Pulso Nexus e Fissura:** Primeiro pulso de apoio de Brie (`Edge` ou `+5 Focus`); janela ideal para detonar a **Ruptura Grau 2** e usar o **Estabilizador** ou os **Tambores Voláteis**.
+* **Rodada 3 — O Subsolo Descasca:** Na abertura da rodada, a realidade engole toda a **[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]]** (o que não foi recolhido de lá se perde no vazio). Pedaços de Astoria e de outros universos passam a orbitar a meia altura como pontes móveis.
+* **Rodada 4 — Saturação Crítica (`Banda R-616`):** Segundo pulso de Brie. As paredes da `Sala S-00` e da `Sala S-04` somem em estática vermelha; os gritos do simbionte se misturam ao estalo seco do ar ficando fino. Ao fim desta rodada (ou assim que os vilões caírem), o silêncio desce de uma vez e a tempestade fica verde, abrindo o [[Epílogo - A Incursão do Doutor Destino|Epílogo]].
+
+### Tabela de Instabilidade de Mapa (`1d6` no Início de Cada Rodada)
+Role `1d6` no início das **Rodadas 1 a 4** (evite repetir o mesmo resultado duas vezes seguidas):
+
+| `1d6` | Realidade Sobreposta | Narração Rápida e Efeito Mecânico (`d616`) |
 | :---: | :--- | :--- |
-| **1–2** | **Zona de Guerra / Realidade Sombria** | O piso racha sobre um abismo de energia escura e escombros em chamas. Quem correr ou fizer movimento terrestre faz teste de **`Agility TN 14`** para não cair *Prone* (ignorado por voo, teleporte, `Phase Walk` ou `Free Running`). |
-| **3–4** | **Dimensão Espelhada** | A gravidade gira 90° por 1 rodada; paredes viram piso e passarelas viram cobertura vertical. Ataques à distância sem linha de visão limpa sofrem **Trouble**, enquanto golpes corpo a corpo e arremessos ganham novos ângulos de queda. |
-| **5–6** | **Ruínas Místicas** | Energia arcana instável satura o ar: poderes de energia, fogo, telecinese, telepatia ou ilusão ganham **`+1` no multiplicador de dano** na rodada, enquanto pedras flutuantes criam cobertura móvel pelo mapa. |
+| **1–2** | **Zona de Guerra / Realidade Sombria** | *"O piso de concreto racha sobre um abismo de fumaça escura e vigas em chamas."* Quem correr ou fizer movimento terrestre testa **`Agility TN 14`** para não cair *Prone* (ignorado por voo, teleporte, `Phase Walk` ou `Free Running`). |
+| **3–4** | **Dimensão Espelhada** | *"O salão dobra em noventa graus como vidro caleidoscópico; paredes viram piso e passarelas viram penhascos."* Ataques à distância sem linha limpa sofrem **Trouble**; golpes corpo a corpo e arremessos ganham novos ângulos de queda (`+1` no dano de colisão). |
+| **5–6** | **Ruínas Místicas** | *"Runas douradas e pedras partidas de um santuário antigo flutuam entre os cabos da Roxxon."* Poderes de energia, fogo, telecinese, telepatia ou ilusão ganham **`+1` no multiplicador de dano** na rodada, e as pedras oferecem cobertura móvel. |
+
+### Interativos da Arena em Combate
+1. **Núcleo do Estabilizador (`Estação S-03`, Ação Padrão, `Logic TN 14`):** Descarga sônico-elétrica em **raio `3`** (`20` de dano) — ou **raio `4` e `25` de dano** se acoplaram o núcleo de Rick Mason na `Sala S-04` — **anulando o `Healing Factor` por `2 rodadas`**.
+2. **Tambores Voláteis (`Defesa 10`):** `20` de dano de fogo em **raio `2`** (`Agility TN 14` metade); **cancela o `Healing Factor` por `1 rodada`** e incinera centopeias na área.
+3. **Injetores Quebrados do Quarto (`C-04`):** Poça volátil de `2` espaços; faísca ou fogo detona causando `15` de dano em área e dissipa centopeias ali.
+4. **Racks `RX-FZ` (`Sala S-00`, `Defesa 11`, `10` de dano):** Se ainda intactos, explodem em `15` de dano energético em raio `2`.
+5. **Vigas e Escombros Flutuantes:** Cobertura total ou projéteis para `Mighty`, `Telekinesis` ou `Plasticity` (`+1` no multiplicador ao arremessar contra alvos em voo).
+
+---
+
+## Ganchos de Clímax por Personagem (Ambas as Mesas)
+
+| Personagem | Destaque Tático e Dramático no Ato 3 |
+| :--- | :--- |
+| **[[Histórias Individuais dos Jogadores#1. Liam Blake\|Liam Blake]]** | **Edge** para ler os ângulos impossíveis da *Dimensão Espelhada* e apostar tudo numa manobra de alto risco (como explodir os tambores ou arrancar Brie no ar). |
+| **[[Histórias Individuais dos Jogadores#2. Vênus\|Vênus]]** | Se fechou as comportas na `Sala S-04`, entra com `+1 Karma` extra; ganha **Edge** ao falar com Brie no caos (entende na pele o que é uma criança assustada sem lugar seguro). |
+| **[[Histórias Individuais dos Jogadores#3. Personagem 03 — Advogada (Nome a definir)\|Advogada]]** | **Edge** nos testes de `Ego` dos **Graus 1 a 3 da Ruptura**, desmontando a mentira de Norman diante de Gabriel e Sarah como um interrogatório de tribunal. |
+| **[[Histórias Individuais dos Jogadores#Helena Hawke\|Helena Hawke]]** | Mobilidade limpa nas passarelas de `6 m` e **Edge** para arrancar objetos de Norman (frascos, bombas) ou puxar Brie em manobra acrobática/fase. |
+| **[[Histórias Individuais dos Jogadores#Fernando Santos\|Fernando Santos]]** | **Edge** imediato para sobrecarregar o **Estabilizador** de Rick Mason e neutralizar o simbionte, enxergando no colapso da `Banda R-616` o perigo real da tecnologia descoberta no seu laboratório no Brasil. |
+| **[[Histórias Individuais dos Jogadores#Augusto Volkov\|Augusto Volkov]]** | Linha de frente para interceptar golpes de Norman contra Brie com sua Reação e **Edge** em `Ego` na **Ruptura Grau 3** ao confrontar Sarah e Gabriel como alguém que também foi tratado como experimento de laboratório. |
 
 ---
 
 ## Condições de Vitória e Fechamento (Sempre Conecta no Epílogo)
 
-* **Vitória Direta (Antes da Rodada 4):** Quando ambos os vilões caírem a `0 Health` (ou forem incapacitados/expulsos — no caso de Kindred, ao quebrar o vínculo infernal ou derrotá-los, ambos se desintegram em cinzas e bandagens; o Duende Vermelho é arremessado de volta pela fenda ou cai desacordado sem o simbionte responder), a energia ao redor de [[Brie (Ser Nexus)]] se acalma por um segundo de alívio — e o céu verde se rasga abrindo o [[Epílogo - A Incursão do Doutor Destino|Epílogo]].
-* **Fechamento pelo Relógio (Fim da Rodada 4):** Caso ainda reste algum vilão de pé ao final da **4ª rodada** enquanto os heróis mantiverem [[Brie (Ser Nexus)]] protegida, a saturação dimensional colapsa o núcleo do salão subterrâneo: um surto combinado de Brie repele os vilões sobreviventes para longe na explosão das lajes e a fenda verde de **Victor Von Doom** rasga o céu sobre todos, iniciando o [[Epílogo - A Incursão do Doutor Destino|Epílogo]].
+* **Vitória Direta (Antes da Rodada 4):** Quando os vilões ativos caírem a `0 Health` ou forem neutralizados (Kindred se desintegra em cinzas e bandagens quando o vínculo infernal cede; o Duende Vermelho é jogado para longe ou cai inconsciente com o simbionte calado), o ar ao redor de [[Brie (Ser Nexus)|Brie]] silencia por um segundo e o céu rasga em verde, abrindo o [[Epílogo - A Incursão do Doutor Destino|Epílogo]].
+* **Fechamento pelo Relógio (Fim da Rodada 4):** Se algum vilão seguir de pé ao fim da **4ª rodada** com Brie protegida pelos heróis, a sobrecarga na `Banda R-616` explode as lajes do salão em uma onda azulada que arremessa os vilões sobreviventes para fora do núcleo, dando lugar à fenda verde de **Victor Von Doom** no [[Epílogo - A Incursão do Doutor Destino|Epílogo]].
 
 ### Se os Jogadores Fizerem Isso... *(Contingências do Ato 3)*
-* **Se um vilão conseguir agarrar Brie durante a luta:** O vilão precisa gastar **1 rodada inteira** tentando arrastá-la até a fenda no teto (movimento reduzido à metade), dando janela clara para o grupo derrubá-lo, cortar os tentáculos ou usar poderes de resgate (`Phase Other`, `Extended Reach`, `Telekinesis`, `Blink`). Brie nunca é levada embora em um único turno sem reação do grupo.
-* **Se os jogadores tentarem fugir do galpão levando Brie no meio do combate:** Os arredores de Astoria fora das paredes destruídas já estão dobrados em espirais da Dimensão Espelhada e destroços flutuantes — não existe rua comum para fugir enquanto os vilões mantiverem pressão; derrotá-los ou aguentar até a 4ª rodada estabiliza a única saída (que vira a fenda final do Epílogo).
-* **Se um herói cair a `0 Health` no clímax:** Um colega pode estabilizá-lo com `First Aid` / `Healing Hands` / `On Your Feet`, ou [[Brie (Ser Nexus)]] corre até o herói caído e gasta seu pulso Nexus para colocá-lo de pé com `15 Health` antes do início da fuga do Epílogo.
+* **Se um vilão agarrar Brie novamente:** O vilão precisa gastar **1 rodada inteira** arrastando-a até a fenda no teto (movimento reduzido à metade), dando janela garantida para resgate (`Phase Other`, `Extended Reach`, `Telekinesis`, `Blink` ou dano sônico). Brie nunca é levada em um único turno sem chance de reação.
+* **Se tentarem fugir do galpão no meio do combate:** Astoria fora das paredes já está dobrada em espirais de concreto flutuante; derrotar os vilões ou resistir até a 4ª rodada estabiliza a única saída (a fenda azul do Epílogo).
+* **Se um herói cair a `0 Health`:** Um aliado pode estabilizá-lo com `First Aid`, `Healing Hands` ou `On Your Feet`, ou [[Brie (Ser Nexus)|Brie]] corre até ele e gasta seu pulso Nexus para colocá-lo de pé com `15 Health` antes da fuga do Epílogo.
 
 ---
 

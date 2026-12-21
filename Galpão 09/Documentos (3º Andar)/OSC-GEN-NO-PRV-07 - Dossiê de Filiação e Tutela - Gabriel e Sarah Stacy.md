@@ -1,30 +1,29 @@
 ---
-tags: [handout, documento-oscorp, documento-roxxon, galpao-09, subterraneo, estacao-s1, caso-stacy, norman-osborn]
+tags: [handout, documento-oscorp, documento-roxxon, galpao-09, subterraneo, estacao-s01, caso-stacy, norman-osborn]
+aliases: ["DOC-RX-15 (Subsolo)", "OSC-GEN-NO-PRV-07"]
 campanha: "[[Convergência Macabra]]"
-ato_relacionado: "[[Ato 2 - O Impasse no Contêiner]]"
+ato_relacionado: "[[Ato 1 - Infiltração no Galpão da Roxxon]]"
 atos_impactados:
   - "[[Ato 2 - O Impasse no Contêiner]]"
   - "[[Ato 3 - Colapso Dimensional]]"
-localizacao: "[[Estação S1 - Arquivo Oscorp e Stacy]]"
+localizacao: "[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]"
 classificacao: OSCORP — PESSOAL E CONFIDENCIAL (N.O.) / ROXXON — LOTE OSC-STC
 ---
 
-# DOC-RX-15 — Dossiê de filiação: Gabriel e Sarah Stacy
+# OSC-GEN-NO-PRV-07 — Dossiê de filiação e tutela: Gabriel e Sarah Stacy
 
-**Navegação:** [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|Subterrâneo]] → [[Estação S1 - Arquivo Oscorp e Stacy|Estação S1]] → **DOC-RX-15** → [[DOC-RX-16 - Prontuário Oscorp Completo - Gabriel e Sarah Stacy|Próximo: DOC-RX-16]] *(impacto em [[Ato 2 - O Impasse no Contêiner|Ato 2]] e [[Ato 3 - Colapso Dimensional|Ato 3]])*
+**Navegação:** [[3º Andar (Subterrâneo) - Grande Galpão e Ala C-04|3º Andar (Subterrâneo)]] → [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]] → **OSC-GEN-NO-PRV-07** → [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy|OSC-MED-STC-01]] *(consolidado em [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]])*
 
 **Documento Original:** `OSC-GEN-NO-PRV-07` (Oscorp Industries — Laboratório de Genética, arquivo pessoal de N. Osborn)  
-**Registro de Entrada Roxxon:** Lote `OSC-STC`, caixa de cofre, Estação S1 (Ala C-04, Nível 3)  
+**Registro de Entrada Roxxon:** Lote `OSC-STC`, cofre de mesa (`4936` = G-W-E-N), [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]]  
 **Sujeitos:** `Gabriel Stacy` e `Sarah Stacy` (gêmeos)  
-**Conteúdo:** Laudo de paternidade, termo de tutela e carta manuscrita anexada  
-**Status:** Original. Não digitalizado.
+**Conteúdo:** Laudo de paternidade (`99,98%`), termo de tutela e carta manuscrita anexada em tinta verde  
+**Status:** Original físico sem censura. Não digitalizado.
 
-> [!warning]- Nota do Mestre (não entregar aos jogadores)
-> * **Onde está:** dentro do **cofre de mesa** da [[Estação S1 - Arquivo Oscorp e Stacy|Estação S1]] (Camada 3, combinação `4936` = GWEN). É a revelação **R5**.
-> * **Sem tarja:** documento do subsolo. "Stacy" aparece por extenso, como combinado com o Marcelo.
-> * **O que vem do material:** Norman como manipulador dos gêmeos, o Soro do Duende tirado da reserva clandestina dele ([[DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy|DOC-RX-01B]]), a mentira de que o Homem-Aranha matou a mãe, o fundo de custódia do `ANX-03` ([[DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy)|DOC-RX-06]]), registros europeus ([[Caixa Selada - Espólio Stacy (E-04)|Caixa da E-04]]).
-> * **⚠️ Palpites:** códigos, o percentual `99,98%`, os marcadores genéticos, a cidade da clínica (Hautes-Alpes), o nome do médico (Dr. Lucien Arnaud) e o texto inteiro da carta.
-> * **Efeito:** ver a tabela de efeitos da [[Estação S1 - Arquivo Oscorp e Stacy#Efeitos na mesa (vínculos com os Atos 2 e 3)|Estação S1]]. Resumo: no Ato 2 dispara a Fissura Entre Vilões sem teste (1 vez); no Ato 3 é ruptura automática com Edge contra Norman.
+> [!info]- Nota do Mestre (não entregar aos jogadores)
+> * **Onde está:** dentro do [[Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01)|cofre de mesa]] da [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]] (Camada 3, combinação `4936` = GWEN). É a revelação **R5**.
+> * **Sem tarja:** documento original da Oscorp mantido no subsolo. Os nomes **Norman Virgil Osborn**, **Gwendolyne Maxine Stacy**, **Gabriel Stacy** e **Sarah Stacy** aparecem por extenso.
+> * **Efeito na mesa:** no confronto verbal da abertura do cofre ([[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre|Cena 2.2]]) ou no combate do [[Ato 3 - Colapso Dimensional|Ato 3]], apresentar este laudo ou a carta dispara automaticamente a **Ruptura Grau 2 (sem teste)**: Norman perde **Edge** de iniciativa, o primeiro ataque de cada herói contra ele ganha **Edge** e os dois Kindred voltam um turno inteiro de ataques contra o pai.
 
 ---
 
@@ -87,7 +86,7 @@ classificacao: OSCORP — PESSOAL E CONFIDENCIAL (N.O.) / ROXXON — LOTE OSC-ST
 
 * **Tutor único:** Norman V. Osborn, com poderes plenos sobre saúde, educação, residência e viagens dos menores.
 * **Residência:** propriedade particular nos Alpes franceses, com equipe própria (governanta, tutor escolar e o Dr. Arnaud).
-* **Custeio:** fundo fiduciário administrado por uma holding suíça da Oscorp, com repasses mensais até "o fim do tratamento".
+* **Custeio:** fundo fiduciário administrado por uma holding suíça da Oscorp (`ANX-03`), com repasses mensais até "o fim do tratamento".
 * **Cláusula 3 (sigilo de filiação):** as certidões civis dos menores registram apenas a mãe. **O nome do pai não deve constar em nenhum documento acessível aos menores nem lhes ser dito por qualquer membro da equipe.**
 * **Cláusula 5 (formação):** a equipe deve seguir "o roteiro de formação definido pelo tutor", incluindo **o relato oficial sobre a morte da mãe**.
 
@@ -117,5 +116,5 @@ classificacao: OSCORP — PESSOAL E CONFIDENCIAL (N.O.) / ROXXON — LOTE OSC-ST
 
 `LOTE OSC-STC — CAIXA DE COFRE — RECEBIDO NA ALA C-04 (NÍVEL 3)`  
 `ORIGEM: MASSA FALIDA OSCORP, VIA INTERMEDIÁRIO (VER G7)`  
-`DESTINO: ESTAÇÃO S1 — ARQUIVO DE REFERÊNCIA BIOLÓGICA (EVENTO PONTE)`  
+`DESTINO: ESTAÇÃO S-01 — ARQUIVO DE REFERÊNCIA BIOLÓGICA (EVENTO PONTE)`  
 `OBS.: NÃO DIGITALIZAR. NÃO CITAR EM PAPEL DOS ANDARES SUPERIORES. ORDEM DO JURÍDICO (E-02).`

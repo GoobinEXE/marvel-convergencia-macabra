@@ -35,3 +35,9 @@ formato: envelope lacrado
 > *Se você está lendo isso e eu não estou aí, eu queria estar. Come direito. Confia em quem se abaixa pra falar com você.*
 >
 > *Papai*
+
+---
+
+## Uso prático na mesa (Ato 2, Ato 3 e Epílogo)
+* **Nos 3 Selos ([[Ato 2 - O Impasse no Contêiner|Ato 2]]):** Citar o trecho *"confia em quem se abaixa pra falar com você"* ou a história do nome **Gorgonzola** reduz a frequência cardíaca de Brie em `-15 bpm` e concede **Edge** no teste de `Ego` do Selo 2.
+* **No [[Epílogo - A Incursão do Doutor Destino|Epílogo]]:** Se o grupo carregar este envelope através da última fenda, ele sobrevive ao colapso da Terra-616 e vira a única memória escrita que Brie mantém dos pais no novo universo.

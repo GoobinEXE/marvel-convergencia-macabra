@@ -89,20 +89,20 @@ Esta estação fecha todas as lacunas deixadas nos andares superiores sobre a fa
 - [ ] **R6 (`G7`–`G8`):** **Norman sabe que Brie não reverte a morte de Gwen** — toda promessa feita a Kindred é mentira.
 
 ### Impacto Mecânico (`d616`)
-| Prova obtida na Estação S-01 | Efeito no [[Ato 2 - O Impasse no Contêiner\|Ato 2]] | Efeito no [[Ato 3 - Colapso Dimensional\|Ato 3]] |
+| Prova obtida na Estação S-01 | Uso no Confronto Verbal ([[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre\|Fim do Ato 2]]) | Efeito no [[Ato 3 - Colapso Dimensional\|Ato 3]] |
 | :--- | :--- | :--- |
-| **Camada 2 (`R2`–`R4`)** | `Mind Reading` em Kindred ganha **Edge**; teste de **Fissura Entre Vilões** cai para **`Ego TN 12`** ao citar a mãe. | Conta como prova documental do caso Gabriel para a ruptura contra o Duende Vermelho. |
-| **Camada 3 (`R5` — Laudo / Carta / `DOC-RX-17`)** | Apresentar a carta ou o laudo a Kindred dispara a **Fissura Entre Vilões sem teste** (1 vez no ato). | **Ruptura automática:** Norman perde o **Edge de iniciativa** na rodada seguinte, o primeiro ataque de cada herói contra ele tem **Edge** e os gêmeos voltam o turno inteiro contra o pai. |
-| **Camada 3 (`R6` — E-mail `G8`)** | Prova que Norman usou os gêmeos sem intenção de ressuscitar Gwen. | Após a ruptura, **Sarah** (ou ambos os gêmeos, a critério do Mestre) pode cessar ataques contra os heróis pelo resto da cena. |
-| **Frascos `OSC — GF-01`** | Evidência física do soro de Norman. | Jogar um frasco aos pés de **Gabriel** concede **Edge** em testes de `Ego` para convencê-lo. |
+| **Camada 2 (`R2`–`R4` — [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy\|OSC-MED-STC-01]])** | Permite citar **Gwen Stacy** e o prontuário europeu na janela de fala da `Cena 2.2`, fazendo Sarah hesitar antes da iniciativa. | Reduz o teste de **Ruptura Grau 1** para **`Ego TN 12`** e concede **Edge** em `Mind Reading` sobre Kindred. |
+| **Camada 3 (`R5` — [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy\|OSC-GEN-NO-PRV-07]] / Carta / `DOC-RX-17`)** | Jogar o laudo `99,98%` ou a carta em tinta verde diante dos gêmeos já racha a aliança na transição para a iniciativa. | **Ruptura Grau 2 (automática, sem teste):** Norman perde o **Edge de iniciativa**, o primeiro ataque de cada herói contra ele tem **Edge** e os dois Kindred atacam o pai durante o turno inteiro. |
+| **Camada 3 (`R6` — E-mail `G8`)** | Expõe que Norman sabia que Brie não reverte óbitos passados. | Libera a **Ruptura Grau 3 (Despertar de Sarah):** após a ruptura paterna, **Sarah** cessa ataques contra os heróis e volta suas bandagens contra Norman ou contém o surto de Gabriel. |
+| **Frascos `OSC — GF-01`** | Evidência física do soro entregue por Norman a Gabriel. | Jogar um frasco aos pés de **Gabriel** concede **Edge** em testes de `Ego` para quebrar o condicionamento dele. |
 
 ### Janelas de Investigação e Reações
-* **Fim do Ato 1 (janela ideal):** após neutralizar a guarnição da Roxxon e antes de se aproximar do visor da `Câmara C-04`.
-* **Durante o Ato 2:** a bancada fornece **Cobertura**. Na primeira vez em que alguém abrir o cofre ou pronunciar o nome **Gwen** junto à `S-01`, **Sarah** hesita e não ataca quem estiver na estação no turno seguinte (Gabriel não hesita).
-* **Durante o Ato 3:** a bancada permanece intacta até o fim da **Rodada 2**; na abertura da **Rodada 3**, o colapso dimensional engole a estação e o que não foi recolhido se perde.
+* **Fim do Ato 1 (janela ideal):** Após neutralizar a guarnição da Roxxon (`Sala S-00` e salão) e antes de acionar os selos da `Câmara C-04`.
+* **Durante os 3 Selos (Ato 2):** A bancada permanece livre para consulta rápida (1 ação para recolher papéis abertos ou tentar o cofre `4936` antes da abertura do contêiner).
+* **Durante o Ato 3:** A bancada fornece **Cobertura** intacta até o fim da **Rodada 2**; na abertura da **Rodada 3**, o colapso dimensional engole a `Estação S-01` e tudo o que não foi recolhido se perde na fenda.
 
 ---
 
-## Handout e Conexões
-* **Handout consolidado:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)]].
-* **Estações adjacentes:** [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]], [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Estação S-03]] e [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]].
+## Handouts e Conexões
+* **Handouts vinculados:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)]] | [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy]] | [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy]].
+* **Salas e estações adjacentes:** [[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células|Sala S-00]], [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]], [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Estação S-03]] e [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]].

@@ -35,12 +35,15 @@ estacao_anterior: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-61
 
 ---
 
-## O salão quando o combate começa (Ato 3)
+## O salão quando o combate começa (Ato 3 — Distâncias `d616`)
 
-* **[[Duende Vermelho (Norman Osborn)]]** *(Rank 5 — `Health 150` | `Focus 90`)*: no planador junto à porta, com Brie no braço.
-* **[[Kindred (Gabriel e Sarah Stacy)]]** *(Rank 5 — `Health 120` | `Focus 120`)*: Gabriel no piso junto à porta, Sarah alternando entre o piso e as passarelas.
+* **Escala do mapa (`1 espaço = 1,5 m`):**
+  * **Centro (`Câmara C-04`):** A sala-contêiner aberta ocupa uma área de `4 × 4` espaços no meio do salão; o quarto infantil dentro dela oferece cobertura lateral, mas tem os injetores de `G-IX` expostos atrás do papel de parede.
+  * **[[Duende Vermelho (Norman Osborn)]]** *(Rank 5 — `Health 150` | `Focus 90`)*: paira no planador a **`4 espaços` (`6 m`) de altura** logo acima da porta aberta, segurando Brie contra o braço com tentáculos simbiontes.
+  * **[[Kindred (Gabriel e Sarah Stacy)]]** *(Rank 5 — `60 Health` cada, iniciativa compartilhada)*: **Gabriel** entra no piso a **`3 espaços`** à esquerda da porta (perto da `Estação S-01`); **Sarah** inicia na passarela elevada norte a **`4 espaços` (`6 m`) de altura** e `4 espaços` horizontais da porta.
+  * **Perímetro tático (`6` a `8 espaços` do centro):** [[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células|Sala S-00]] (noroeste, racks `RX-FZ-001`), [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]] (oeste — engolida pela fenda na Rodada 3), [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] (nordeste), [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Estação S-03]] (sul) e [[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto|Sala S-04]] (sudeste, comportas térmicas e núcleo de Rick Mason).
 * **Ambiente ([[Passarelas Elevadas e Tambores Voláteis (C-04)]]):** passarelas a `6 m` (terreno elevado), divisórias de aço (**Cobertura**) e tambores voláteis (`Defesa 10`, **`20` de dano** em raio `2`, `Agility TN 14` reduz à metade).
-* **Vantagens:** com a válvula `G-IX-04` fechada na `T-02`, na `S-03` ou nos selos, Brie concede **`+1` pulso extra de `+5 Focus`** no [[Ato 3 - Colapso Dimensional|Ato 3]].
+* **Vantagens acumuladas:** Com a válvula `G-IX-04` fechada na `T-02`, na `S-03` ou nos selos, Brie concede **`+1` pulso extra de `+5 Focus`** assim que for solta no [[Ato 3 - Colapso Dimensional|Ato 3]]. Com o núcleo de Rick Mason acoplado na `Sala S-04`, a sobrecarga do Estabilizador sobe para **`25` de dano** em raio `4`.
 
 ---
 
