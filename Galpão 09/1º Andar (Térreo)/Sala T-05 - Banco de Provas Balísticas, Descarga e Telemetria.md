@@ -25,7 +25,15 @@ proxima_sala: "[[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]]"
   - [ ] [[DOC-RX-10 - Projeto Martelo (Tentativa Fracassada de Replicação do Mjolnir)|DOC-RX-10]] *(tentativa patética e fracassada de replicar o Mjolnir do Thor)*
 
 > [!quote] Para ler aos jogadores (inspecionando a Sala T-05)
-> "As paredes internas desta câmara são revestidas por malha grossa de cobre e placas acústicas escurecidas por fuligem. No centro do piso isolado por borracha industrial, dois manequins balísticos vestidos com coletes táticos da Roxxon apresentam marcas de queimadura em estrela no peito. Ao lado, um banco de capacitores de quatrocentos quilovolts permanece ligado em modo de espera, com cabos grossos conectados a um bloco derretido de gel sintético usado para simular biomassa Klyntar."
+> "As paredes internas desta câmara são revestidas por malha grossa de cobre e placas acústicas escurecidas por fuligem. No centro do piso isolado por borracha industrial, dois manequins balísticos vestidos com coletes táticos da Roxxon apresentam marcas de queimadura em estrela no peito. Ao lado, um banco de capacitores de quatrocentos quilovolts permanece ligado em modo de espera, com cabos grossos conectados a um bloco derretido de gel sintético usado para simular biomassa Klyntar. No canto oeste, junto à parede da sala vizinha, duas manchas de argamassa nova cobrem crateras recentes no concreto, e um fio contínuo de ar gelado arrasta poeira de cobre por baixo do rodapé na direção da porta da Sala T-04."
+
+---
+
+## Rastro Físico rumo à Passagem Secreta (Percepção Passiva / `Vigilance TN 10`)
+
+* **Caixa de passagem `RETORNO B-00 / SUB-C04`:** Os cabos de aterramento do banco de `400 kV` não saem para a rua. Eles cruzam o rodapé oeste em uma caixa de aço marcada `RETORNO B-00 / SUB-C04 (ACESSO TÉCNICO ADJACENTE: T-04)`.
+* **Crateras cimentadas do *Projeto Martelo*:** O cimento fresco no canto oeste marca o ponto onde o bloco de `90 kg` (`DOC-RX-10`) perfurou o piso e expôs uma placa de chumbo sobre um grande vão oco sob a ala oeste (`+1 Pista de Localização`).
+* **Rascunho rasgado de Rick Mason (`Fernando Santos` / `Logic TN 12`):** Sobre a bancada há uma folha rabiscada do **Núcleo de Estabilidade Térmica** com a anotação *"levado sem autorização para baixo da T-04"*, preparando a descoberta do componente desmontado na [[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto|Sala S-04]] do subsolo.
 
 ---
 

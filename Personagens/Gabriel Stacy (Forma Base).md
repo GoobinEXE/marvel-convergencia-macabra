@@ -14,7 +14,7 @@ relacionado:
 
 ## Perfil
 * **Aparência e Personalidade:** Cabelos escuros (puxando aos traços dos Osborn), feições pesadas e postura agressiva, rancorosa e impulsiva. Tende a liderar os confrontos físicos diretos.
-* **Conceito e Legado:** Forma humana aprimorada de Gabriel Stacy antes da manifestação de [[Kindred (Gabriel e Sarah Stacy)]]. Carrega força, reflexos e metabolismo acelerado derivados do Soro do Duende (além da maldição genética de clone instável) e já assumiu anteriormente o manto do **Duende Cinza** (*Grey Goblin*).
+* **Conceito e Legado:** Forma humana aprimorada de Gabriel Stacy antes da manifestação de [[Kindred (Gabriel e Sarah Stacy)]]. Filho biológico de Gwendolyne Stacy e Norman Osborn (`99,98%` no laudo `OSC-GEN-NO-PRV-07`), herdou do pai os marcadores do **composto experimental `OZ`** (causa do envelhecimento somático acelerado e da degeneração telomérica). Manipulado por Norman, injetou dose integral do Soro do Duende (`OSC — GF-01`), assumiu o manto do **Duende Cinza** (*Grey Goblin*) e sofreu trauma craniano com amnésia antes de desaparecer com a irmã.
 * **Escala para PC:** Ficha pronta em **Rank 2** (nível urbano). Caso um jogador queira usá-lo como personagem jogável nesta mesa de **Rank 4**, adicione **+10 pontos** de atributo (teto 7), **+8 poderes** e **+2** no multiplicador base de dano.
 
 ---

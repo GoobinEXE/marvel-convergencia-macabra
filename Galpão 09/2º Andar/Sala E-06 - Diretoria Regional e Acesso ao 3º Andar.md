@@ -34,6 +34,11 @@ proxima_sala: "[[Sala T-04 - Câmara Criogênica de Amostras Forenses|Alçapão 
 * **Gaveta executiva de Simon Krieger (`Logic` ou `Vigilance TN 12` — 2 handouts adicionais):**
   * **[[DOC-RX-15 - Planta e Relatório de Apropriação Tecnológica (Rick Mason)|DOC-RX-15]]:** Planta e registro interno provando que **Simon Krieger** apropriou-se da patente de energia limpa de **Rick Mason** para redirecioná-la a armamentos na `Sala T-05`.
   * **[[DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI)|DOC-RX-16]]:** Fatura/boleto mensal de `US$ 184.500,00` da clínica neurológica privada referente ao suporte vital de **`N. Fromage` (Leito UTI-404)**, com carimbo de corte imediato caso o pesquisador da Estação 3C desobedeça à diretoria.
+* **Ganchos das duas mesas na Diretoria:**
+  * **Helena Hawke:** Identifica na hora a dobradiça oculta atrás do quadro geométrico (**Edge** no cofre).
+  * **Fernando Santos:** A leitura de `DOC-RX-15` (apropriação de patente de Rick Mason) e `DOC-RX-16` (chantagem hospitalar) atinge direto o temor pela própria empresa e pela família.
+  * **Vênus:** `DOC-RX-14` prova que o calor de `2,9 MW` despejado nas galerias de Astoria ameaça diretamente seus amigos nos túneis, abrindo o objetivo opcional de fechar as comportas na [[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto|Sala S-04]] do subsolo.
+  * **Uso prático ao descer para o 1º Andar:** Com o **Cartão Nível 3** recolhido aqui, o grupo destrava silenciosamente a `Escada A` (onde encontra o guarda **Marcus Weber** no patamar) e ativa automaticamente o pulso âmbar do leitor RFID sob a névoa da [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04]].
 
 ---
 

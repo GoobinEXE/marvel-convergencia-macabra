@@ -34,5 +34,5 @@ sala: "[[Sala E-04 - Arquivo Morto Físico e Auditoria]]"
 ---
 
 ## Notas para o Mestre (Neutro para qualquer grupo)
-* **Testes (`Vigilance` ou `Logic TN 12`, Edge para engenharia/arquitetura/investigação):** Torna automática a localização do alçapão na `Sala T-04`.
-* **Envelopes anexos na mesma estante:** Comprovantes de propina municipal e fraude regulatória servem como prova material completa contra a Roxxon em qualquer mesa.
+* **Testes (`Vigilance` ou `Logic TN 12`, **Edge** para `Liam Blake`, `Helena Hawke` ou engenharia/arquitetura/investigação):** Torna automática a localização do [[Alçapão Secreto e Acesso ao Subterrâneo (T-04)|alçapão na Sala T-04]] e revela o desenho da antecâmara blindada ([[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células|Sala S-00]]) e do túnel do trilho ([[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto|Sala S-04]]) antes da descida, garantindo **Edge** em qualquer plano de emboscada ou infiltração no 3º andar.
+* **Envelopes anexos na mesma estante:** Comprovantes de propina municipal e fraude regulatória entregam prova material completa contra a Roxxon (**Advogada** e [[Abigail Brand]]).

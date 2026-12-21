@@ -32,3 +32,31 @@ classificacao: ARQUIVADO — FRACASSO CRÍTICO (ENCERRADO)
 > * **Teste C — Simulação de "Retorno / Arremesso Magnético":** Ao inverter a polaridade das bobinas, o bloco de `90 kg` ricocheteou sem controle, **abriu duas crateras no concreto da Sala T-05**, arrancou parte do revestimento de cobre e entortou a porta de serviço.
 >
 > **3. Parecer final (Rick Mason):** *"Recomendação técnica: encerrar imediatamente. Magia asgardiana não é um eletroímã com fio de cobre. Sugiro não anexar este relatório às apresentações da diretoria por pura preservação de dignidade corporativa."*
+
+---
+
+## Documento integral (Dossiê arquivado e laudo de danos estruturais)
+
+### 1. Origem da ordem executiva
+
+O **Projeto Martelo** nasceu de um memorando enviado pela Sede de Manhattan após uma apresentação para investidores de defesa privada. Um vice-presidente da Roxxon propôs criar um "dispositivo de dissuasão portátil padrão Asgard" capaz de bloquear o uso por terceiros (imitando o encantamento de dignidade do **Mjolnir**) e projetar descargas atmosféricas controladas. **Simon Krieger** aprovou `US$ 1,4 milhão` em orçamento emergencial e jogou o protótipo no colo de **Rick Mason** na [[Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria|Sala T-05]].
+
+### 2. Registro instrumental dos três testes
+
+| Teste | Sistema acoplado | Duração antes da falha | Dano material na `Sala T-05` |
+| :--- | :--- | :---: | :--- |
+| **Teste A ("Dignidade")** | Eletroímã de piso `18 T` + leitor biométrico no cabo de tungstênio (`90 kg`) | `12 segundos` | Chapa de aço do centro fundida ao protótipo; sensor biométrico travou o próprio operador. Resolvido quando um estagiário de manutenção puxou o plugue da tomada. |
+| **Teste B ("Raio Asgardiano")** | Descarga direta de `400 kV` do banco de capacitores pelo cabo isolado | `0,8 segundo` | Isolamento evaporado, dois disjuntores da subestação de Astoria desarmados e manequim balístico partido ao meio. |
+| **Teste C ("Retorno Magnético")** | Inversão rápida de polaridade nas bobinas laterais de cobre | `2,1 segundos` | Bloco de `90 kg` ricocheteou sem trajetória, arrancou a malha de cobre da parede oeste, entortou a porta de serviço e **abriu duas crateras profundas no piso de concreto perto da divisória com a `Sala T-04`**. |
+
+### 3. Achado acidental nas crateras do piso (Pista física da passagem secreta)
+
+Ao fotografar as duas crateras abertas pelo bloco de tungstênio no canto oeste da `Sala T-05` para o seguro interno, **Rick Mason** registrou um detalhe arquitetônico que a Diretoria mandou cimentar na mesma noite:
+
+> **Anexo de Vistoria `T05-EST-09` (Rick Mason):** *"A cratera mais próxima da parede da Câmara Criogênica (`T-04`) atravessou 22 centímetros de concreto e expôs uma placa contínua de chumbo maciço sobre um vão oco. Pela ressonância metálica quando o martelo bateu ali, não há terra compactada debaixo da ala oeste do térreo — existe um grande volume vazio escavado abaixo da fundação, exatamente sob a `Sala T-04`. Às 20h, uma equipe de obras da Diretoria chegou sem aviso, me tirou da sala e selou a rachadura com argamassa nova."*
+
+* **Pista prática na sala (`Vigilance TN 10` ou automático se olharem o piso):** O remendo de cimento mais claro ainda está visível no canto oeste da `Sala T-05`, acompanhando os conduítes que atravessam a parede em direção à `Sala T-04` (`+1 Pista de Localização`).
+
+### 4. Despacho final da Diretoria Regional
+
+A última página traz apenas um carimbo vermelho de **Simon Krieger**: *"ARQUIVAR NA T-05. NUNCA CITAR O VÃO ESTRUTURAL EM RELATÓRIO DE MANUTENÇÃO. REDIRECIONAR ORÇAMENTO RESTANTE PARA O RAMAL B-00."*

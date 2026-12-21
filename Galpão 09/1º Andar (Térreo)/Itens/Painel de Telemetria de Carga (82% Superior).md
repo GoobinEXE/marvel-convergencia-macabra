@@ -32,5 +32,6 @@ sala: "[[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]]"
 ---
 
 ## Notas para o Mestre (Neutro para qualquer grupo)
-* **Análise estrutural/elétrica (`Logic TN 12`, Edge para engenharia/investigação):** Confirma pelo traçado dos disjuntores que a operação pesada do complexo não fica no 2º andar, e sim abaixo do piso da ala oeste (`Sala T-04`).
-* **Acessos controlados a partir da `T-06`:** Porta para `Sala T-03` (`Logic TN 14`), **Escada A** (`Logic TN 14`, crachá ou `Phase Self`), **Elevador de Carga Sul** (`Logic TN 16`, alerta na `E-05` salvo blecaute na `T-05`) e **Shaft de Dutos** (`Agility TN 14`, Edge para `Sneaky`/`Free Running`/`Wallcrawling`).
+* **Análise estrutural e elétrica (`Logic TN 12`, **Edge** para `Liam Blake`, `Fernando Santos` ou engenharia/investigação):** Confirma pelo traçado dos disjuntores e pela calha quente aparafusada no piso que a operação pesada do complexo não fica no 2º andar, e sim abaixo do piso da ala oeste (`Sala T-04`), puxando `82%` de toda a subestação.
+* **Conexão com o subsolo:** Os valores `T-00 (11%)`, `E-00 (7%)` e `B-00 (82%)` batem diretamente com o [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] e com [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|DOC-RX-19]] na `Estação S-03`.
+* **Acessos controlados a partir da `T-06`:** Porta para `Sala T-03` (`Logic TN 14`), **Escada A** (`Logic TN 14`, crachá ou `Phase Self`; patamar superior ocupado pelo guarda **Marcus Weber**), **Elevador de Carga Sul** (`Logic TN 16`, alerta na `E-05` salvo blecaute na `T-05`) e **Shaft de Dutos** (`Agility TN 14`, **Edge** para `Vênus`, `Sneaky`, `Free Running` ou `Wallcrawling`).

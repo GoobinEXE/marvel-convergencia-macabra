@@ -14,7 +14,7 @@ relacionado:
 
 ## Perfil
 * **Aparência e Personalidade:** Cabelos loiros (lembrando muito Gwen Stacy), postura silenciosa, fria e calculista. Foca em manipulação emocional, observação e ataques cirúrgicos em vez de confronto bruto.
-* **Conceito e Legado:** Forma humana aprimorada de Sarah Stacy antes da manifestação de [[Kindred (Gabriel e Sarah Stacy)]]. Diferente do irmão, nunca assumiu identidade prévia de supervilã, mas compartilha os reflexos do Soro do Duende e a mesma instabilidade genética de clone.
+* **Conceito e Legado:** Forma humana aprimorada de Sarah Stacy antes da manifestação de [[Kindred (Gabriel e Sarah Stacy)]]. Filha biológica de Gwendolyne Stacy e Norman Osborn (`99,98%` no laudo `OSC-GEN-NO-PRV-07`), herdou do pai os marcadores do **composto experimental `OZ`** (aceleração metabólica e degeneração telomérica), mas diferente do irmão **nunca injetou o Soro do Duende** nem assumiu identidade prévia de supervilã. Sua agilidade e precisão derivam do metabolismo acelerado herdado de `OZ` combinado ao treinamento rígido recebido na Europa sob custódia da Oscorp.
 * **Escala para PC:** Ficha pronta em **Rank 2** (nível urbano). Caso um jogador queira usá-la como personagem jogável nesta mesa de **Rank 4**, adicione **+10 pontos** de atributo (teto 7), **+8 poderes** e **+2** no multiplicador base de dano.
 
 ---
