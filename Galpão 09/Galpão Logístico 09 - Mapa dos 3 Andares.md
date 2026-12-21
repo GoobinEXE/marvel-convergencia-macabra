@@ -137,7 +137,7 @@ Use as caixas abaixo para selecionar e acompanhar tudo o que o grupo encontra, c
 - [ ] **O que encontram:** Logs de **Rick Mason** sobre testes de replicação de poderes (heróis e vilões) e o relatório patético da tentativa fracassada de copiar o **Mjolnir do Thor**.
 
 #### [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]] ([[tabuleiro_galpao09_t06.jpg|Tabuleiro]])
-- [ ] **Presenças e Fichas:** **1× Guarda Tático matando serviço** no térreo (passivo — easter egg *Zelda*) e **Marcus Weber** no patamar superior da `Escada A` (luto dissociativo pela avó; inofensivo, tira a própria vida se barrado — [[Agentes da Roxxon#3. Guarda da Escada A em Luto Dissociativo — Marcus Weber (NPC Especial — Inofensivo)|Ficha]]).
+- [ ] **Presenças e Fichas:** **1× Guarda Tático matando serviço** no térreo (passivo, easter egg *Zelda*) e **Marcus Weber** no patamar superior da `Escada A` (luto dissociativo pela avó; inofensivo, tira a própria vida se barrado; ver [[Agentes da Roxxon]]).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (**Edge** na grade frouxa do shaft) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (leitura dos disjuntores).
 - [ ] **Módulos de Itens e Rotas:** [[Subestação Traseira e Dutos (T-06)]] | [[Painel de Telemetria de Carga (82% Superior)]] (`+1 Pista` — `82%` descendo sob o térreo); travas em `T-03` (`TN 14`), **Escada A** (`TN 14`), **Elevador Sul** (`TN 16`) e **Shaft de Dutos** (`TN 14`).
 

@@ -83,7 +83,7 @@ Marque os itens, encontros e descobertas diretamente durante a sessão para acom
 - [ ] **O que encontram (Documentos e Pistas):** Registros de oscilografia comprovando o fracasso dos pulsos industriais em replicar a bioeletricidade do Vigilante Secundário.
 
 ##### [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção]] ([[tabuleiro_galpao09_t06.jpg|Tabuleiro]])
-- [ ] **Presenças e Fichas:** **1× Guarda Tático passivo** matando serviço no térreo (easter egg *Zelda*) e **Marcus Weber** no patamar superior da `Escada A` (luto dissociativo pela avó; inofensivo, tira a própria vida se impedido de sair — [[Agentes da Roxxon#3. Guarda da Escada A em Luto Dissociativo — Marcus Weber (NPC Especial — Inofensivo)|Ficha e Regra]]).
+- [ ] **Presenças e Fichas:** **1× Guarda Tático passivo** matando serviço no térreo (easter egg *Zelda*) e **Marcus Weber** no patamar superior da `Escada A` (luto dissociativo pela avó; inofensivo, tira a própria vida se impedido de sair; ver [[Agentes da Roxxon]]).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (**Edge** na grade frouxa do shaft de ventilação), [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (leitura dos disjuntores e dimensionamento estrutural) e [[Histórias Individuais dos Jogadores#Fernando Santos|Fernando Santos]] (**Edge** imediato na leitura da subestação e do desvio de `82%` no Ramal `B-00`).
 - [ ] **Itens e Interativos:** [[Painel de Telemetria de Carga (82% Superior)]], **Escada A** (`Logic TN 14`), **Elevador de Carga Sul** (`Logic TN 16`) e **Shaft de Dutos** (`Agility TN 12`, [[Galpão Logístico 09 - Mapa dos 3 Andares#Circulação vertical entre os 3 andares|rotas entre 1º e 2º andares]]).
 - [ ] **O que encontram (Documentos e Pistas):** Leitura de consumo apontando `18%` no térreo/2º andar e **`82%` descendo pelo Ramal `B-00` para o 3º andar subterrâneo** (`+1 Pista de Localização`), além da vibração sub-grave no concreto e da calha quente apontando para a `Sala T-04` (trilha sensorial para quem desce do 2º andar).
@@ -248,7 +248,7 @@ Marque os itens, encontros e descobertas diretamente durante a sessão para acom
 ## Cena 1.2 — Mapeamento e Investigação dos Andares Superficiais
 
 ### Mecânica Visível para o Mestre: Rastreador de Mapeamento (`0 / 3 Pistas`) e Alerta
-O interior visível do Galpão 09 divide-se em **1º Andar (Térreo — `Salas T-01 a T-06`)** e **2º Andar (Corporativo — `Salas E-01 a E-06`)**, escondendo abaixo do piso da Câmara Criogênica (`Sala T-04`) o acesso único ao **3º Andar (Subterrâneo — Grande Galpão Aberto Moderno / Ala C-04)**.
+O interior visível do Galpão 09 divide-se em **1º Andar (Térreo: `Salas T-01 a T-06`)** e **2º Andar (Corporativo: `Salas E-01 a E-06`)**, escondendo abaixo do piso da Câmara Criogênica (`Sala T-04`) o acesso único ao **3º Andar (Subterrâneo: Grande Galpão Aberto Moderno / Ala C-04)**.
 
 1. **Progresso de Mapeamento (`0 / 3 Pistas de Localização`):**
    * Os jogadores escolhem livremente quais salas explorar, dividir-se ou avançar juntos.

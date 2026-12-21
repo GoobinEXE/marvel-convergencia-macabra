@@ -1,0 +1,213 @@
+C:\Users\marce\MARVEL\.agents\global-GEMINI.md
+C:\Users\marce\MARVEL\.agents\skills\anti-chatbotese\SKILL.md
+C:\Users\marce\MARVEL\.agents\skills\humanizer-pt-br\README.md
+C:\Users\marce\MARVEL\.agents\skills\humanizer-pt-br\SKILL.md
+C:\Users\marce\MARVEL\Arquivo (versões anteriores)\ARQUIVO - Ato 2 com combate (12-12).md
+C:\Users\marce\MARVEL\Arquivo (versões anteriores)\ARQUIVO - C-04 com Rotas A e B (12-12).md
+C:\Users\marce\MARVEL\Arquivo (versões anteriores)\ARQUIVO - S-02 com Cheese na mesa (12-12).md
+C:\Users\marce\MARVEL\Atos\Ato 0 - Prólogo da S.W.O.R.D..md
+C:\Users\marce\MARVEL\Atos\Ato 1 - Infiltração no Galpão da Roxxon.md
+C:\Users\marce\MARVEL\Atos\Ato 2 - O Impasse no Contêiner.md
+C:\Users\marce\MARVEL\Atos\Ato 3 - Colapso Dimensional.md
+C:\Users\marce\MARVEL\Atos\Epílogo - A Incursão do Doutor Destino.md
+C:\Users\marce\MARVEL\Convergência Macabra.md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo) - Ala de Laboratórios.md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Alçapão Secreto e Acesso ao Subterrâneo (T-04).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Banco de Capacitores 400 kV (Blecaute Térreo).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Bomba Dosadora e Ampolas (Composto G-IX).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Capacitor Sônico-Elétrico Portátil.md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Cilindros Klyntar e Anéis Ultrassônicos (6,5 kHz).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Diretório de Locais - Computador da Recepção (T-01).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Equipamentos da Doca e Eclusa Biométrica (T-01).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Escala de Cientistas do Setor - Computador da Recepção (T-01).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Evidências Bioelétricas (Sujeito ARAC-02).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Granada Química de Composto G-IX (T-02).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Legenda de Codinomes Klyntar (T-03).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Lotes Forenses Criogênicos (-18 °C).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Manifestos de Carga e Triagem (T-01).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Painel de Telemetria de Carga (82% Superior).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Pertences Pessoais do Pesquisador Cheese (T-03).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Subestação Traseira e Dutos (T-06).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Itens\Válvula de Nitrogênio Líquido (T-04).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Sala T-01 - Recepção Blindada, Doca e Eclusa.md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Sala T-02 - Laboratório de Farmacodinâmica (Ala G-IX).md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Sala T-03 - Laboratório Principal de Bioenergia e Anomalias.md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Sala T-04 - Câmara Criogênica de Amostras Forenses.md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Sala T-05 - Banco de Provas Balísticas, Descarga e Telemetria.md
+C:\Users\marce\MARVEL\Galpão 09\1º Andar (Térreo)\Sala T-06 - Núcleo de Acesso Vertical e Manutenção.md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar - Área Corporativa e Burocracia.md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Caixa Selada - Espólio Stacy (E-04).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Claraboias e Entrada pelo Telhado (E-01).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Console e Tela Panorâmica de Ressonância Nexus (E-03).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Contratos de Fachada e Planilhas (Projeto Fonte-Zero).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Manual dos 3 Selos e Console CFTV (E-05).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Memorando de Dissipação Térmica (Túneis de Astoria).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Mesa e Agenda de Sandi Brandenburg (E-01).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Plantas Clandestinas do Galpão 09 (Astoria-09).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Itens\Tablet de Registro e Circular Nível 3 (E-01).md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Sala E-01 - Recepção Executiva e Hall Energia Limpa.md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Sala E-02 - Departamento Jurídico, Compliance e Contabilidade.md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus.md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Sala E-04 - Arquivo Morto Físico e Auditoria.md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Sala E-05 - Central de CFTV, Servidores e Controle.md
+C:\Users\marce\MARVEL\Galpão 09\2º Andar\Sala E-06 - Diretoria Regional e Acesso ao 3º Andar.md
+C:\Users\marce\MARVEL\Galpão 09\3º Andar (Subterrâneo) - Grande Galpão e Ala C-04.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (2º Andar)\DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (2º Andar)\DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy).md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (2º Andar)\DOC-RX-11 - Dossiê Conceitual - Seres Nexus, Pontos Nexus e Eventos Canônicos.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (2º Andar)\DOC-RX-12 - Relatório de Falha de Segurança - Evasão do Carnificina.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (2º Andar)\DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06).md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (2º Andar)\DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria).md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (2º Andar)\DOC-RX-15 - Planta e Relatório de Apropriação Tecnológica (Rick Mason).md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (2º Andar)\DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI).md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura).md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\Mesa S-02\S02-A - Ordem de Convocação Noturna.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\Mesa S-02\S02-B - Folha de Plantão do Interfone.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\Mesa S-02\S02-C - Laudo Neurológico da Mãe.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\Mesa S-02\S02-D - Celular e Bilhete da Mãe.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\Mesa S-02\S02-E - Cartão de Krieger e Declaração.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\Mesa S-02\S02-F - Caderno de Cheese.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\Mesa S-02\S02-G - Carta a Nǎilào.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\Mesa S-02\S02-H - Carta para Brie.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\Mesa S-02\S02-I - Desenho da Brie.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (3º Andar)\OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (Térreo)\DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (Térreo)\DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (Térreo)\DOC-RX-02 - Extração Bioenergética em Organismos Klyntar.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (Térreo)\DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (Térreo)\DOC-RX-04 - Registro de Incidentes e Matriz de Vilões.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (Térreo)\DOC-RX-07 - Inventário Criogênico - Super Soldado e Precursores Goblin.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (Térreo)\DOC-RX-08 - Dossiê de Engenharia Reversa - Projeto Aracnídeo.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (Térreo)\DOC-RX-09 - Logs de Ensaios de Replicação de Poderes.md
+C:\Users\marce\MARVEL\Galpão 09\Documentos (Térreo)\DOC-RX-10 - Projeto Martelo (Tentativa Fracassada de Replicação do Mjolnir).md
+C:\Users\marce\MARVEL\Galpão 09\Galpão Logístico 09 - Mapa dos 3 Andares.md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04.md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo.md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04.md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Itens\Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Itens\Console de Biotelemetria e Interfone de Brie (S-02).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Itens\Controle do Trilho Subterrâneo de Evacuação (S-03).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Itens\Grande Sala-Contêiner e os 3 Selos Luminosos (C-04).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Itens\Painel de Carga Ramal B-00 e Válvula G-IX (S-03).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Itens\Passarelas Elevadas e Tambores Voláteis (C-04).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Itens\Terminal de Arquivo Mestre Oscorp-Stacy (S-01).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Itens\Terminal de Telemetria Banda R-616 e Log de Krieger (S-03).md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células.md
+C:\Users\marce\MARVEL\Galpão 09\Subterrâneo (Toca do Rato)\Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto.md
+C:\Users\marce\MARVEL\Personagens\Abigail Brand.md
+C:\Users\marce\MARVEL\Personagens\Agentes da Roxxon.md
+C:\Users\marce\MARVEL\Personagens\Brie (Ser Nexus).md
+C:\Users\marce\MARVEL\Personagens\Cheese (Pesquisador da Roxxon).md
+C:\Users\marce\MARVEL\Personagens\Doutor Destino (Victor Von Doom).md
+C:\Users\marce\MARVEL\Personagens\Duende Vermelho (Norman Osborn).md
+C:\Users\marce\MARVEL\Personagens\Gabriel Stacy (Forma Base).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Guia de Criação de Personagens (Rank 4 - d616).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Histórias Individuais dos Jogadores.md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Jogador 01 - Mutante (Melee).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Jogador 02 - Mutante (Agility - Tiro).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Jogador 03 - Mutante (Ego - Ilusão e Telepatia).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Jogador 04 - Genética Alterada (Logic - Tática e Telecinese).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Jogador 05 - Genética Alterada (Vigilance - Sentidos e Reflexos).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Novos Herois\Heroi 01 - Mutante (Elemental - Fogo).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Novos Herois\Heroi 02 - Mutante (Fase e Laminas).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Novos Herois\Heroi 03 - Genetica Alterada (Regeneracao e Elasticidade).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Novos Herois\Heroi 04 - Humano sem Poderes (Vigilante Tatico).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Oraculo_LimboOS_Novos_Herois.md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Plano Técnico - Sistema de Despertar de Poderes (JS para Limbo OS).md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Sistema de Seleção e Desempate (Sorteio Narrativo).md
+C:\Users\marce\MARVEL\Personagens\Kindred (Gabriel e Sarah Stacy).md
+C:\Users\marce\MARVEL\Personagens\Nǎilào Fromage (Mãe da Brie).md
+C:\Users\marce\MARVEL\Personagens\Sarah Stacy (Forma Base).md
+C:\Users\marce\MARVEL\README.md
+C:\Users\marce\MARVEL\Resumo do Mestre (1 página).md
+C:\Users\marce\MARVEL\Trilha Sonora - Convergência Macabra.md
+C:\Users\marce\MARVEL\docs\index.html
+C:\Users\marce\MARVEL\state\respostas\README.md
+C:\Users\marce\MARVEL\state\status-board.md
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Heroi 01 - Mutante (Elemental - Fogo).pdf
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Heroi 02 - Mutante (Fase e Laminas).pdf
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Heroi 03 - Genetica Alterada (Regeneracao e Elasticidade).pdf
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Heroi 04 - Humano sem Poderes (Vigilante Tatico).pdf
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Jogador 01 - Mutante (Melee).pdf
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Jogador 02 - Mutante (Agility - Tiro).pdf
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Jogador 03 - Mutante (Ego - Ilusão e Telepatia).pdf
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Jogador 04 - Genética Alterada (Logic - Tática e Telecinese).pdf
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Jogador 05 - Genética Alterada (Vigilance - Sentidos e Reflexos).pdf
+C:\Users\marce\MARVEL\Personagens\Jogadores\Fichas PDF\Todas as Fichas (Impressão).pdf
+C:\Users\marce\MARVEL\Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg
+C:\Users\marce\MARVEL\Imagens\Handouts\h_agenda.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_arac-02.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_bilhete-nailao.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_carta-norman.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_cartao-n3.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_console-e03.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_diretorio.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-01.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-01b.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-02.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-03.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-04.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-05.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-06.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-07.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-08.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-09.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-10.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-11.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-12.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-13.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-14.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-15.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-16.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-17.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-18.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_doc-rx-19.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_escala.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_espolio.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_fotos-cheese.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_legenda-klyntar.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_lotes.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_manifestos.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_manual-selos.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_monitor-s02.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_painel-t06.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_planilhas.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_plantas.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_post-it.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_s02a.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_s02b.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_s02c.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_s02e.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_s02f.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_s02g.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_s02h.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_sub-15.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_sub-16.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_tablet-e01.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_telemetria-s03.png
+C:\Users\marce\MARVEL\Imagens\Handouts\h_terminal-s01.png
+C:\Users\marce\MARVEL\Imagens\convite_sword.jpg
+C:\Users\marce\MARVEL\Imagens\doutor_destino.webp
+C:\Users\marce\MARVEL\Imagens\duende_vermelho.webp
+C:\Users\marce\MARVEL\Imagens\logo_sword.png
+C:\Users\marce\MARVEL\Imagens\mapa_roxxon_ny.jpg
+C:\Users\marce\MARVEL\Imagens\personagem_03_advogada.jpg
+C:\Users\marce\MARVEL\Imagens\s02_cartao_krieger.svg
+C:\Users\marce\MARVEL\Imagens\s02_celular_cheese.svg
+C:\Users\marce\MARVEL\Imagens\s02_desenho_brie.svg
+C:\Users\marce\MARVEL\Imagens\tabuleiro_galpao09_andar1.jpg
+C:\Users\marce\MARVEL\Imagens\tabuleiro_galpao09_t01.jpg
+C:\Users\marce\MARVEL\Imagens\tabuleiro_galpao09_t02.jpg
+C:\Users\marce\MARVEL\Imagens\tabuleiro_galpao09_t03.jpg
+C:\Users\marce\MARVEL\Imagens\tabuleiro_galpao09_t04.jpg
+C:\Users\marce\MARVEL\Imagens\tabuleiro_galpao09_t05.jpg
+C:\Users\marce\MARVEL\Imagens\tabuleiro_galpao09_t06.jpg
+C:\Users\marce\MARVEL\Imagens\venus.jpg
+C:\Users\marce\MARVEL\Industrial_warehouse_at_night_d6dc3c50_2K.jpg
+C:\Users\marce\MARVEL\Technical_report_about_bioenerge…_dddb1fb1.jpg

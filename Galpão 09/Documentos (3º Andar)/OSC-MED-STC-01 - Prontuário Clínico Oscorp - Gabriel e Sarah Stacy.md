@@ -34,7 +34,7 @@ classificacao: OSCORP — PRONTUÁRIO MÉDICO RESTRITO / ROXXON — LOTE OSC-STC
 > [!abstract]- Texto do resumo (fonte da imagem)
 > **OSCORP INDUSTRIES — CLÍNICA PARTICULAR ARNAUD (HAUTES-ALPES)**  
 > **Documento:** `OSC-MED-STC-01/04` | **Classificação:** `PRONTUÁRIO MÉDICO RESTRITO`  
-> *Carimbo posterior em vermelho:* `ROXXON — LOTE OSC-STC — ESTAÇÃO S1 — NÃO DIGITALIZAR`
+> *Carimbo posterior em vermelho:* `ROXXON | LOTE OSC-STC | ESTAÇÃO S1 | NÃO DIGITALIZAR`
 >
 > **SUJEITOS:** **Gabriel Stacy** e **Sarah Stacy**, gêmeos. **Mãe:** Gwendolyne M. Stacy (falecida). **Pai:** ~~████████████~~ *(riscado à mão em todas as páginas)*
 >

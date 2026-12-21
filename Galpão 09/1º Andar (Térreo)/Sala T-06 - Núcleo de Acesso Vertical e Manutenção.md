@@ -15,7 +15,7 @@ proxima_sala: "[[Sala E-01 - Recepção Executiva e Hall Energia Limpa]]"
 ![[tabuleiro_galpao09_t06.jpg]]
 
 ## Checklist rápido da sala (T-06)
-- [ ] **Presenças (Easter Egg — Passivo):** **1× Guarda Tático da Roxxon matando serviço** encostado na Escada A ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]], mas **passivo** — referência ao guarda entediado de *The Legend of Zelda: Ocarina of Time*).
+- [ ] **Presenças (Easter Egg, Passivo):** **1× Guarda Tático da Roxxon matando serviço** encostado na Escada A ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (Unidade Padrão — Rank 2)|Ficha Rank 2]], mas **passivo**, referência ao guarda entediado de *The Legend of Zelda: Ocarina of Time*).
 - [ ] **Personagens e Ganchos:** [[Histórias Individuais dos Jogadores#2. Vênus|Vênus]] (**Edge** nas presilhas frouxas da grade) e [[Histórias Individuais dos Jogadores#1. Liam Blake|Liam Blake]] (leitura dos disjuntores e dimensionamento dos dutos).
 - [ ] **Módulos de Itens na Sala:**
   - [ ] [[Subestação Traseira e Dutos (T-06)]] *(entrada furtiva pelos fundos, poças energizadas, exaustor e travas de saída)*

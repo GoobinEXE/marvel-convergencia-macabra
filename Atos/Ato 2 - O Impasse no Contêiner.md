@@ -127,7 +127,7 @@ Nenhum dos vilões pode ser atacado antes da abertura, mas o salão moderno de L
 Leia **O que há dentro** e, antes que alguém dê dois passos para dentro do quarto, continue:
 
 > [!quote] Para ler aos jogadores (a chegada dos três)
-> "A linha vermelha no teto rasga de ponta a ponta num estouro seco. Pedaços de concreto chovem pelo salão enquanto o Duende Vermelho mergulha pela fenda num planador serrilhado, girando duas bombas de abóbora vivas entre os dedos. No mesmo instante, um de cada lado da porta aberta, duas figuras idênticas enfaixadas sob mantos escuros já estão paradas ali — uma no piso perto da Estação S-01, a outra agachada na passarela seis metros acima — como se estivessem esperando desde o começo. 'Obrigado', ri o Duende, com a voz dobrada pelo simbionte. 'Pouparam o meu trabalho.'"
+> "A linha vermelha no teto rasga de ponta a ponta num estouro seco. Pedaços de concreto chovem pelo salão enquanto o Duende Vermelho desce em rasante pela fenda num planador serrilhado, girando duas bombas de abóbora vivas entre os dedos. No mesmo instante, um de cada lado da porta aberta, duas figuras idênticas enfaixadas sob mantos escuros já estão paradas ali — uma no piso perto da Estação S-01, a outra agachada na passarela seis metros acima — como se estivessem esperando desde o começo. 'Obrigado', ri o Duende, com a voz dobrada pelo simbionte. 'Pouparam o meu trabalho.'"
 
 ### Entrada B — ninguém abriu em 3 rodadas
 
@@ -149,7 +149,7 @@ Leia **O que há dentro** e, antes que alguém dê dois passos para dentro do qu
 
 > [!quote] Para ler aos jogadores
 > "Vindo da direção da Sala S-04, um homem magro de camisa amarrotada sai correndo pelo salão sem olhar para armas nem para o teto. 'Brie! É o papai! Fecha o olho e conta, filha, não olha pra cima!'
-> Ele não chega à porta. O planador do Duende Vermelho rasga o ar em mergulho baixo, as garras vermelhas atravessam o peito dele e o arremessam contra a lateral de aço do contêiner. No segundo seguinte, sem perder velocidade, o Duende mergulha pela porta aberta, arranca a menina do tapete com um tentáculo simbionte e sobe quatro espaços no ar com ela presa contra o braço. Os dois enfaixados fecham o cerco entre vocês e o planador."
+> Ele não chega à porta. O planador do Duende Vermelho rasga o ar em rasante baixo, as garras vermelhas atravessam o peito dele e o arremessam contra a lateral de aço do contêiner. No segundo seguinte, sem perder velocidade, o Duende avança pela porta aberta, arranca a menina do tapete com um tentáculo simbionte e sobe quatro espaços no ar com ela presa contra o braço. Os dois enfaixados fecham o cerco entre vocês e o planador."
 
 *Quem alcançar [[Cheese (Pesquisador da Roxxon)|Cheese]] caído (ou ouvi-lo no rádio interno da sala antes de a vida se apagar) escuta num fio de voz, segurando o braço do herói mais próximo:* *"Não deixa ela abrir o olho... a mãe apertou a mão dela às dez e meia... conta pra ela. Por favor..."*
 

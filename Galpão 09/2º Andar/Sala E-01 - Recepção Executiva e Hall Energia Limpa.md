@@ -39,5 +39,5 @@ proxima_sala: "[[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade]
 ---
 
 ## Conexões desta sala
-* **Acesso vertical:** Escada A *(no patamar superior, junto ao ramal telefônico cabeado, encontra-se o guarda **Marcus Weber** em luto dissociativo — ver [[Agentes da Roxxon#3. Guarda da Escada A em Luto Dissociativo — Marcus Weber (NPC Especial — Inofensivo)|Ficha e Regra Fixa]])* e Elevador de Carga Sul vindos da [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção|Sala T-06]].
+* **Acesso vertical:** Escada A *(no patamar superior, junto ao ramal telefônico cabeado, encontra-se o guarda **Marcus Weber** em luto dissociativo; ver [[Agentes da Roxxon]])* e Elevador de Carga Sul vindos da [[Sala T-06 - Núcleo de Acesso Vertical e Manutenção|Sala T-06]].
 * **Salas adjacentes:** [[Sala E-02 - Departamento Jurídico, Compliance e Contabilidade|Sala E-02]] e [[Sala E-03 - Sala de Reuniões Executiva e Arquivo Nexus|Sala E-03]].
