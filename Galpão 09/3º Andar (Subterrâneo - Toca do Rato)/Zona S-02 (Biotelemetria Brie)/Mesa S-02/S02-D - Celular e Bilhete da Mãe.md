@@ -45,9 +45,9 @@ formato: mensagens de celular (imagem) e bilhete manuscrito
 Papel de bloco com um ímã em forma de queijo ainda grudado, gasto de tanto ser dobrado:
 
 > [!abstract]- Texto do resumo (fonte da imagem)
-> *"Amor, traz queijo na volta. O dela, o de casca vermelha, senão ela faz greve.*
-> *E fala pra Brie que, se o barulho da rua incomodar, é só fechar o olho e contar queijo que a mamãe já chega.*
-> *Já tô chegando. — Nǎi"*
+> *"Amor, volta casa trazer queijo. Queijo dela, casca vermelha, senão ela fazer greve.*
+> *Falar para Brie: rua barulho incomodar, olho fechar, contar queijo, mamãe logo chegar.*
+> *Logo chegar casa. — Nǎi"*
 
 **Na mesa:** se um herói **ler o bilhete para Brie pelo alto-falante do contêiner** (ou se abaixar e disser a ela o que a mãe escreveu), ela vai para baixo de `105 bpm` **sem teste**, uma única vez. Vale como carta na manga para o **Selo 2** no [[Ato 2 - O Impasse no Contêiner|Ato 2]].
 
