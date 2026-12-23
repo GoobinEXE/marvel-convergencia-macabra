@@ -228,7 +228,8 @@ def markdown(linhas: list[str]) -> str:
 BASE = """
 *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 html,body{margin:0;padding:0}
-@page{size:A4;margin:8mm}
+@page{size:A4;margin:6mm}
+@media print{#pag{width:100%;padding:0} .folha{box-shadow:none;padding:24px 30px;font-size:14.2px;line-height:1.38} p{margin:0 0 8px} li{margin-bottom:4px}}
 #pag{width:900px;padding:34px;position:relative}
 .folha{position:relative;padding:40px 46px;font-size:17px;line-height:1.5;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 p{margin:0 0 12px} h3{font-size:18px;margin:16px 0 8px}

@@ -21,8 +21,6 @@ estacao: "[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]"
 > **OSCORP — CORRESPONDÊNCIA PESSOAL**
 >
 > *"Arnaud, eles nunca vão me chamar de pai. Não quero isso no papel e não quero isso na boca deles. Digam que o Parker matou a mãe deles. Repitam até virar verdade. O ódio estabiliza melhor que qualquer soro, e quando o corpo deles não aguentar mais, o soro estará lá. Eu cuido disso. — N.O."*
->
-> Laudo de filiação: Gwendolyne Maxine Stacy, mãe; Norman Virgil Osborn, pai (99,98%). Frascos vazios OSC — GF-01, da reserva pessoal de N.O.
 
 ---
 

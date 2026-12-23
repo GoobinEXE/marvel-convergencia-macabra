@@ -30,7 +30,7 @@ classificacao: ULTRASSECRETO — ARQUIVO INTEGRAL SEM CENSURA (ESTAÇÃO S-01)
 
 > [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — ARQUIVO INTEGRAL DE CORRELAÇÃO HISTÓRICA (ALA C-04)**  
-> **Protocolo:** `RX-SUB-S01-0001-FULL` | **Status:** `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`  
+> **Protocolo:** `RX-SUB-S01-0001-FULL` (`RX-SEC-22`) | **Status:** `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE` | **Unidade:** `ASTORIA-09`  
 > **Assunto:** Consolidação Nominal: **Norman Osborn**, **Gwendolyne Stacy**, **Gabriel Stacy** e **Sarah Stacy**
 >
 > **1. Identificação do contato externo:**  
@@ -41,13 +41,11 @@ classificacao: ULTRASSECRETO — ARQUIVO INTEGRAL SEM CENSURA (ESTAÇÃO S-01)
 > * **Norman Virgil Osborn (Pai biológico — `99,98%`):** Laudo genético da Oscorp confirma paternidade biológica de ambos os gêmeos e presença de marcadores do **composto experimental `OZ`** herdados exclusivamente do pai (causa do envelhecimento acelerado e da instabilidade telomérica). O termo de tutela concedeu guarda única a Norman na Europa (Clínica Dr. Lucien Arnaud, custeada por holding suíça ligada ao fundo `ANX-03`) sob **cláusula expressa de sigilo paterno**.
 > * **Gabriel Stacy e Sarah Stacy (Filhos gêmeos):** Condicionados desde a infância por ordem escrita de Norman contra o Homem-Aranha. **Gabriel Stacy** participou como voluntário de um único ensaio com dose integral do Soro do Duende proveniente da reserva pessoal de Norman (`OSC — GF-01`), atuando brevemente como **Duende Cinza** antes de sofrer colapso psiquiátrico e amnésia (`DOC-RX-01B`). **Sarah Stacy** não tem registro de exposição ao soro e desapareceu junto ao irmão.
 >
-> **3. Anexo físico do cofre (`N.O.` → Dr. Lucien Arnaud):**  
-> Carta manuscrita original em tinta verde sobre papel timbrado da Oscorp mantida em anexo separado (ver handout manuscrito `h_carta-norman.png` / `carta-norman.pdf`).
+> **3. Registro físico do cofre (Laudo e Frascos):**  
+> Laudo de filiação: **Gwendolyne Maxine Stacy** (mãe) e **Norman Virgil Osborn** (pai, `99,98%`). Frascos vazios `OSC — GF-01` (`3` unidades), da reserva pessoal de `N.O.`
 >
 > **4. Alerta de risco e correspondência recente (`Gaveta G8` — usuário `GUEST-OSB`):**  
 > Em e-mail trocado há três dias com a Diretoria Regional, o representante jurídico de **Norman Osborn** declarou: *"Meu cliente está ciente de que o fenômeno não reverte óbitos passados. Ele não tem interesse em reversão. O interesse é a escala da descarga."* Caso **Gabriel Stacy** e **Sarah Stacy** tenham sobrevivido ou obtido meios anômalos de retorno, ambos possuem motivação direta contra **Norman Osborn** e contra qualquer corporação que explore a assinatura Nexus ligada à morte de **Gwen Stacy**.
->
-> `ARQUIVO MESTRE DO SUBSOLO | SEM CENSURA | UNIDADE ASTORIA-09 | PROTOCOLO RX-SEC-22`
 
 ---
 
