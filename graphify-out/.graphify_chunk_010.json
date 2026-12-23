@@ -1,0 +1,367 @@
+{
+  "nodes": [
+    {
+      "id": "state_status_board_doc",
+      "label": "Painel de Controle — Despertar de Poderes (Convergência Macabra)",
+      "file_type": "document",
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L1-L31",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "_origin": "semantic"
+    },
+    {
+      "id": "state_status_board_sessao_despertar",
+      "label": "Sessão Batch Despertar de Poderes v5 (f78894d8-f98d-4a7e-83ee-a8c9d6954315, 0/5 pendentes)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L3-L8",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "_origin": "semantic",
+      "rationale": "Metadados da sessão ativa em modo batch, versão v5, convergência não concluída, 0/5 respostas e última atualização 2026-11-21T23:36:10.656Z."
+    },
+    {
+      "id": "state_status_board_sistema_pontuacao_desempate",
+      "label": "Sistema de Pontuação Determinístico (4 Casas Decimais) e Desempate por 5 Palavras",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L6",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "_origin": "semantic",
+      "rationale": "Regra de atribuição por pontuação determinística com 4 casas decimais e desempate por quantidade e ordem da 1ª à 5ª escolha dentre 15 palavras."
+    },
+    {
+      "id": "state_status_board_privacidade_sha256",
+      "label": "Proteção de Códigos Individuais por Hash SHA-256",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L7, L28",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "_origin": "semantic",
+      "rationale": "Os 5 códigos individuais das vagas são protegidos por hash SHA-256 e não listados publicamente."
+    },
+    {
+      "id": "state_status_board_vagas_e_formularios",
+      "label": "Vagas #1 a #5 e Status dos Formulários de Resposta (Todas PENDENTE)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L10-L18",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "_origin": "semantic",
+      "rationale": "Tabela de controle das 5 vagas aguardando preenchimento de jogador, nome civil, formulário de resposta, ficha atribuída, pontuação e palavras."
+    },
+    {
+      "id": "state_status_board_pool_fichas",
+      "label": "Pool de 5 Fichas Restantes Sem Repetição (melee, agility, ego, logic, vigilance)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L20-L25",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "_origin": "semantic",
+      "rationale": "Lista das 5 fichas livres no pool: Jogador 01 (melee), Jogador 02 (agility), Jogador 03 (ego), Jogador 04 (logic) e Jogador 05 (vigilance)."
+    },
+    {
+      "id": "state_status_board_log_auditoria",
+      "label": "Log de Auditoria de Sessão (SESSION_INIT e 3x SESSION_RESET)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L27-L31",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "_origin": "semantic",
+      "rationale": "Registro dos últimos eventos em 2026-11-21: criação da sessão batch com 5 vagas SHA-256 e três reinicializações preservando os códigos das vagas."
+    }
+  ],
+  "edges": [
+    {
+      "source": "state_status_board_doc",
+      "target": "state_status_board_sessao_despertar",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L3-L8",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_doc",
+      "target": "state_status_board_sistema_pontuacao_desempate",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_doc",
+      "target": "state_status_board_privacidade_sha256",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_doc",
+      "target": "state_status_board_vagas_e_formularios",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L10-L18",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_doc",
+      "target": "state_status_board_pool_fichas",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L20-L25",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_doc",
+      "target": "state_status_board_log_auditoria",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L27-L31",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_vagas_e_formularios",
+      "target": "state_status_board_sistema_pontuacao_desempate",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_vagas_e_formularios",
+      "target": "state_status_board_pool_fichas",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L5-L25",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_log_auditoria",
+      "target": "state_status_board_sessao_despertar",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L28-L31",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_log_auditoria",
+      "target": "state_status_board_privacidade_sha256",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_pool_fichas",
+      "target": "personagens_jogadores_jogador_01_mutante_melee_jogador_01",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_pool_fichas",
+      "target": "personagens_jogadores_jogador_02_mutante_agility_tiro_jogador_02",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_pool_fichas",
+      "target": "personagens_jogadores_jogador_03_mutante_ego_ilusao_e_telepatia_jogador_03",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_pool_fichas",
+      "target": "personagens_jogadores_jogador_04_genetica_alterada_logic_tatica_e_telecinese_jogador_04",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_pool_fichas",
+      "target": "personagens_jogadores_jogador_05_genetica_alterada_vigilance_sentidos_e_reflexos_jogador_05",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_sessao_despertar",
+      "target": "readme_sistema_despertar_limbo_os",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L1-L8",
+      "weight": 0.95,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_vagas_e_formularios",
+      "target": "state_respostas_readme_doc",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L10-L18",
+      "weight": 0.95,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_sistema_pontuacao_desempate",
+      "target": "personagens_jogadores_sistema_e_criação_sistema_de_seleção_e_desempate_sorteio_narrativo_doc",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L6",
+      "weight": 0.95,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_doc",
+      "target": "personagens_jogadores_sistema_e_criação_plano_técnico_sistema_de_despertar_de_poderes_js_para_limbo_os_doc",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L1-L8",
+      "weight": 0.85,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_doc",
+      "target": "convergencia_macabra_doc",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L1",
+      "weight": 0.85,
+      "_origin": "semantic"
+    },
+    {
+      "source": "state_status_board_doc",
+      "target": "readme_doc",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md",
+      "source_location": "L1-L8",
+      "weight": 0.85,
+      "_origin": "semantic"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "state_status_board_despertar_controle_he",
+      "label": "Painel de Estado do Sistema Despertar de Poderes (Sessão Batch v5)",
+      "nodes": [
+        "state_status_board_doc",
+        "state_status_board_sessao_despertar",
+        "state_status_board_sistema_pontuacao_desempate",
+        "state_status_board_privacidade_sha256",
+        "state_status_board_vagas_e_formularios",
+        "state_status_board_pool_fichas",
+        "state_status_board_log_auditoria"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md"
+    },
+    {
+      "id": "state_status_board_pool_cinco_fichas_he",
+      "label": "Pool de 5 Fichas Sem Repetição (melee, agility, ego, logic, vigilance)",
+      "nodes": [
+        "state_status_board_pool_fichas",
+        "personagens_jogadores_jogador_01_mutante_melee_jogador_01",
+        "personagens_jogadores_jogador_02_mutante_agility_tiro_jogador_02",
+        "personagens_jogadores_jogador_03_mutante_ego_ilusao_e_telepatia_jogador_03",
+        "personagens_jogadores_jogador_04_genetica_alterada_logic_tatica_e_telecinese_jogador_04",
+        "personagens_jogadores_jogador_05_genetica_alterada_vigilance_sentidos_e_reflexos_jogador_05"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\marce\\MARVEL\\state\\status-board.md"
+    }
+  ],
+  "coverage": {
+    "C:\\Users\\marce\\MARVEL\\state\\status-board.md": 31
+  },
+  "input_tokens": 56895,
+  "output_tokens": 11072
+}
