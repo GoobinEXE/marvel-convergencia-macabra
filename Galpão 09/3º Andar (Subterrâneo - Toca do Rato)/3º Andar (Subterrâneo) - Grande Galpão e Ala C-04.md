@@ -24,6 +24,20 @@ atos_no_local:
 >
 > **Guia rápido do Mestre (não mostrar aos jogadores):** [[Guia do Mestre — Travas, Válvulas e Manobras (Não Mostrar)]] reúne todas as manobras, testes, falas prontas e checklist ao vivo das travas, válvulas e pinos pneumáticos.
 
+## Relógio ao Vivo do Subsolo (`1 Turno = 5 min` — marcar `[x]` no Obsidian)
+- [ ] **T1 (`01h35`)** — Ronda `S-01` | Passarelas Oeste
+- [ ] **T2 (`01h40`)** — Ronda trânsito | Passarelas Leste
+- [ ] **T3 (`01h45`)** — Ronda `S-02` | `S-04` checa rádio
+- [ ] **T4 (`01h50`)** — Ronda `S-03` | **`75%` + microfissuras**
+- [ ] **T5 (`01h55`)** — Ronda `S-01` | Passarelas Oeste
+- [ ] **T6 (`02h00`)** — Ronda trânsito | **`S-04` alerta amarelo se viva**
+- [ ] **T7 (`02h05`)** — Ronda `S-02` | Passarelas Oeste
+- [ ] **T8 (`02h10`)** — Ronda `S-03` | **Reforço `S-04` se ativa**
+- [ ] **T9 (`02h15`)** — Ronda `S-01` | `S-04` checa rádio
+- [ ] **T10 (`02h20`)** — Ronda trânsito | Passarelas Leste
+- [ ] **T11 (`02h25`)** — Ronda `S-02` | Últimos `5` min
+- [ ] **T12 (`02h30`)** — **TEMPO FINAL (Selagem em `3` rodadas)**
+
 ---
 
 ## Visão Panorâmica do 3º Andar (Para Ler aos Jogadores no Observatório `S-00`)
@@ -152,5 +166,5 @@ Todas as perguntas abertas desde o Ato 0 e pelos andares superiores encontram re
 
 ---
 
-## Presságios antes da abertura do cofre (Ato 2)
-Depois que a guarnição da Roxxon cai, nenhum dos três vilões aparece em pessoa antes de o cofre abrir: apenas centopeias escorrendo pelas frestas, luzes LED piscando, o cheiro frio vindo do fosso da `Sala S-04` e duas vozes de lados opostos do salão (uma feminina baixa e triste, outra áspera e impaciente). Ao tocar nos selos da `Câmara C-04`, inicie o [[Ato 2 - O Impasse no Contêiner|Ato 2]].
+## Presságios e Encontro Parcial antes da abertura do cofre (Ato 2)
+Enquanto o grupo explora o salão, o **Duende Vermelho** ainda não aparece até a abertura da `Câmara C-04`. Na `Zona S-04`, porém, ao examinar os corpos dos `2` guardas no fosso, **um único Kindred (`Gabriel`)** surge brevemente das sombras e se **dispersa em centopeias** ao ser pressionado (`30` de dano), preparando a revelação dupla dos dois Kindred e a chegada do Duende Vermelho quando os selos da `Câmara C-04` abrirem no [[Ato 2 - O Impasse no Contêiner|Ato 2]].

@@ -16,7 +16,7 @@ handout_img: "[[h_osb-knd-00.png]]"
 > **REF:** `OSB-KND-00` | **CORRELAÇÃO:** `LOTE OSC-STC` / `BANDA R-616`
 > 
 > **REGISTRO DE CAMPO (N. OSBORN — ANOTAÇÃO PRIVADA):**
-> * Os sujeitos gêmeos carregam o código `OZ` e o rastro espectral do Evento Ponte. O tratamento em Paris não conteve a degradação somática, apenas abriu o vetor para simbiose fúngica dupla.
+> * Os sujeitos gêmeos carregam o código `OZ` e o rastro espectral do Evento Ponte. O tratamento em Paris não conteve a degradação somática, apenas abriu o vetor para simbiose fúngica dupla: mesmo sem exposição ao soro `GF-01`, **Sarah Stacy** herdou os mesmos marcadores `OZ` e respondeu primeiro à simbiose como segundo hospedeiro ativo.
 > * **Protocolo de contato:** Gabriel e Sarah operam sob a premissa de que a descarga do `Ativo NX-01` na `Banda R-616` pode restaurar Gwendolyne Stacy. **Manter a premissa intacta.** A emissão Nexus não reverte óbitos; ela amplifica a ruptura local para alimentar a carga do meu equipamento.
 > * **Anomalia de drenagem:** Acima de `70%` de carga contínua, surgem assinaturas orgânicas e artrópodes na cota inferior do fosso de trilho (`S-04`) antes da abertura física da câmara.
 > 

@@ -27,6 +27,58 @@ atos_relacionados:
 
 ---
 
+## Relógio do Subsolo: Tempo, Pesquisa e Rotação dos Guardas
+
+| Bloco Temporal | Valor / Escala | Regra de Mesa |
+| :--- | :--- | :--- |
+| **1. Tempo Final** | **`02h30`** *(extração às `02h45`)* | Limite máximo antes da selagem definitiva (`12` turnos se chegarem às `01h30`; `18` turnos se chegarem às `01h00`). |
+| **2. Tempo de Patrulha** | **Ciclo de `4` Turnos (`20 min`)** | Ronda `S-01 ↔ S-02` (`1` turno por etapa), passarelas `6 m` a cada `2` turnos (`10 min`) e checagem de rádio da `S-04` a cada `3` turnos (`15 min`). |
+| **3. Tempo de Pesquisa** | **`1` Turno (`5 min`) por ação** | Leitura à vista = `0` min; investigar `1` camada (`G1–G4`, terminal, cofre), conversar com NPC, operar válvula ou combater = `1` turno (`5 min`). |
+| **4. Tempo de Selamento** | **`3` Rodadas** *(trilho em `2` rodadas)* | Quando a selagem dispara (às `02h30` ou pelo homem-morto), o relógio muda para **rodadas de combate**: `2` rodadas no trilho e `3` rodadas nos `3` selos antes da `Cena 2.2`. |
+
+### 1. Horário de Chegada e Turnos de Exploração (`1 Turno = 5 min`)
+Defina o horário assim que as portas do elevador abrirem na `Sala S-00`:
+* **Chegada rápida (`01h00`):** se o grupo veio direto pelo 1º Andar → **`18` Turnos de Exploração** (`90` min) até a selagem reprogramada das **`02h30`**.
+* **Chegada padrão (`01h30`):** se o grupo veio pelo Telhado / 2º Andar e investigou várias salas → **`12` Turnos de Exploração** (`60` min) até **`02h30`**.
+
+**Quanto tempo cada ação consome:**
+* **Ação Rápida (`0` turnos):** ler um post-it, olhar pelo visor da `C-04`, recolher papéis soltos à vista.
+* **Ação de Pesquisa ou Engenharia (`1` turno = `5 min`):** vasculhar uma camada (`G1–G4`, terminal `OSCSTC`, cofre `4936`), conversar com `Clara Lin` ou `Arthur Pendelton`, cruzar o salão em furtividade, operar comportas térmicas ou instalar o núcleo de Rick Mason.
+* **Combate ou Arrombamento Barulhento (`1` turno = `5 min`):** resolve a cena inteira e consome `1` turno no relógio.
+
+**Rastreador de Turnos (marcar `[x]` ao vivo no Obsidian):**
+- [ ] **Chegada `01h00` (opcional, se entraram rápido pelo Térreo):** `01h05` / `01h10` / `01h15` / `01h20` / `01h25` / `01h30`
+- [ ] **T1 (`01h35`):** Ronda `S-01` | Passarelas foco Oeste
+- [ ] **T2 (`01h40`):** Ronda em trânsito norte | Passarelas foco Leste
+- [ ] **T3 (`01h45`):** Ronda `S-02` | `S-04` checa rádio do fosso
+- [ ] **T4 (`01h50`):** Ronda borda `S-03` | **Marco: `75%` de carga + microfissuras**
+- [ ] **T5 (`01h55`):** Ronda `S-01` | Passarelas foco Oeste
+- [ ] **T6 (`02h00`):** Ronda em trânsito | **`S-04` desce ao fosso e entra em alerta amarelo se viva**
+- [ ] **T7 (`02h05`):** Ronda `S-02` | Passarelas foco Oeste
+- [ ] **T8 (`02h10`):** Ronda borda `S-03` | **Marco: reforço enviado para `S-04` se ativa**
+- [ ] **T9 (`02h15`):** Ronda `S-01` | `S-04` checa rádio
+- [ ] **T10 (`02h20`):** Ronda em trânsito | Passarelas foco Leste
+- [ ] **T11 (`02h25`):** Ronda `S-02` | Últimos `5` minutos antes da selagem
+- [ ] **T12 (`02h30` — TEMPO FINAL):** **Selagem reprogramada dispara (`3` rodadas nos selos / `2` no trilho)**
+
+### 2. Rotação Completa dos Guardas (`Ciclo de 4 Turnos`)
+* **Patrulha de Piso (`J. Dunn` e `C. Kessler`):**
+  * **Turno 1 (`T1, T5, T9`):** Na **`Zona S-01`** (conferem a bancada de `Clara Lin` e os tambores).
+  * **Turno 2 (`T2, T6, T10`):** Em trânsito pelo corredor norte entre `S-01` e `S-02`.
+  * **Turno 3 (`T3, T7, T11`):** Na **`Zona S-02`** (olham os monitores e o café frio; se virem gavetas abertas ou papéis faltando, chamam `S-00` no rádio).
+  * **Turno 4 (`T4, T8, T12`):** Passam pela borda leste olhando para a **`Zona S-03`** e retornam a `S-01`.
+* **Passarelas Elevadas (`6 m` — `L. Grant`, `K. Bauer` e `P. Costa`):**
+  * Alternam o foco da varredura a cada **2 turnos** (Turnos ímpares: foco em `S-01`/`S-03`; Turnos pares: foco em `S-02`/`S-04`), deixando sempre **pontos cegos** sob a passarela oposta e atrás das bancadas.
+* **Ronda da `Zona S-04` (`H. Nolan` e `B. Silva`):**
+  * Vigiam a plataforma das comportas. A cada **3 turnos (`T3, T6, T9`)**, tentam contato de rádio com `E. Morales` e `G. Pike`. Se ninguém os neutralizar antes de **`T6`**, descem até a borda do fosso, veem os corpos/centopeias e colocam o rádio em **alerta amarelo**.
+
+### 3. Marcos do Relógio até `02h30`
+* **Em `01h50` (`T4`):** a carga do `Ramal B-00` passa de **`75%`**; microfissuras azuis piscam no teto do salão.
+* **Em `02h10` (`T8`):** se `S-04` ainda estiver ativa, `H. Nolan` envia `J. Dunn` para reforçar o fosso, quebrando a ronda `S-01/S-02`.
+* **Em `02h30` (`T12`):** prazo da selagem reprogramada vence; se a `C-04` ainda não foi aberta, dispara o travamento automático (`Ato 2`).
+
+---
+
 ## Detalhamento Passo a Passo (Como Narrar e Resolver)
 
 ### 1. Trava de Homem-Morto e Porta Eletromagnética (`Zona S-03` — Arthur Pendelton)
