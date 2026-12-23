@@ -32,8 +32,10 @@ A3 = "Galpão 09/Documentos (3º Andar)/"
 SUB = "Galpão 09/Documentos (Subterrâneo)/"
 I1 = "Galpão 09/1º Andar (Térreo)/Itens/"
 I2 = "Galpão 09/2º Andar/Itens/"
-IS = "Galpão 09/Subterrâneo (Toca do Rato)/Itens/"
-M = A3 + "Mesa S-02/"
+S00 = A3 + "Sala S-00/"
+M1 = A3 + "Zona S-01/Mesa S-01/"
+M2 = A3 + "Zona S-02/Mesa S-02/"
+M3 = A3 + "Zona S-03/Mesa S-03/"
 
 RESUMO = r"(Versão resumida|Resumo d)"
 HANDOUT = r"Handout (digital|para|físico)"
@@ -58,15 +60,15 @@ HANDOUTS = {
     "doc-rx-14": (A2 + "DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria).md", RESUMO, "roxxon", "CONFIDENCIAL"),
     "doc-rx-15": (A2 + "DOC-RX-15 - Planta e Relatório de Apropriação Tecnológica (Rick Mason).md", RESUMO, "roxxon", "NÃO CIRCULAR"),
     "doc-rx-16": (A2 + "DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI).md", RESUMO, "clinica", "CONDICIONAL"),
-    "doc-rx-17": (A3 + "DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura).md", RESUMO, "roxxon", "SEM CENSURA"),
-    "doc-rx-18": (A3 + "DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md", RESUMO, "roxxon", "ULTRASSECRETO"),
-    "doc-rx-19": (A3 + "DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04.md", RESUMO, "roxxon", "SEM CENSURA"),
-    "sub-15": (A3 + "OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "PESSOAL"),
-    "sub-16": (A3 + "OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "RESTRITO"),
-    "toc-ops-2240": (A3 + "TOC-OPS-2240 - Ordem Tática da Guarnição da Toca.md", RESUMO, "tatico", "PROTOCOLO TOCA"),
-    "osb-knd-00": (A3 + "OSB-KND-00 - Registro Clandestino Norman e Anomalia Kindred.md", RESUMO, "arquivo-negro", "ACESSO GUEST-OSB"),
-    "nx-01-black": (A3 + "NX-01-BLACK - Dossiê Black-Site Brie e Ressonância Nexus.md", RESUMO, "nexus-black", "NÍVEL ÔMEGA-3"),
-    "sub-eng-b00": (A3 + "SUB-ENG-B00 - Esquemático de Carga Ramal B-00 e Alerta Térmico.md", RESUMO, "blueprint", "RAMAL B-00 / 2,9 MW"),
+    "doc-rx-17": (M1 + "DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura).md", RESUMO, "roxxon", "SEM CENSURA"),
+    "doc-rx-18": (M2 + "DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md", RESUMO, "roxxon", "ULTRASSECRETO"),
+    "doc-rx-19": (M3 + "DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04.md", RESUMO, "roxxon", "SEM CENSURA"),
+    "sub-15": (M1 + "OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "PESSOAL"),
+    "sub-16": (M1 + "OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "RESTRITO"),
+    "toc-ops-2240": (S00 + "TOC-OPS-2240 - Ordem Tática da Guarnição da Toca.md", RESUMO, "tatico", "PROTOCOLO TOCA"),
+    "osb-knd-00": (M1 + "OSB-KND-00 - Registro Clandestino Norman e Anomalia Kindred.md", RESUMO, "arquivo-negro", "ACESSO GUEST-OSB"),
+    "nx-01-black": (M2 + "NX-01-BLACK - Dossiê Black-Site Brie e Ressonância Nexus.md", RESUMO, "nexus-black", "NÍVEL ÔMEGA-3"),
+    "sub-eng-b00": (M3 + "SUB-ENG-B00 - Esquemático de Carga Ramal B-00 e Alerta Térmico.md", RESUMO, "blueprint", "RAMAL B-00 / 2,9 MW"),
 
     "manifestos": (I1 + "Manifestos de Carga e Triagem (T-01).md", HANDOUT, "prancheta", ""),
     "arac-02": (I1 + "Evidências Bioelétricas (Sujeito ARAC-02).md", HANDOUT, "terminal", "ESTAÇÃO 3C — telemetria"),
@@ -86,20 +88,20 @@ HANDOUTS = {
     "espolio": (I2 + "Caixa Selada - Espólio Stacy (E-04).md", MESA, "arquivo", "ESPÓLIO STACY — ENCERRADO"),
     "cartao-n3": (I2 + "Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06).md", MESA, "cartao", ""),
 
-    "terminal-s01": (IS + "Terminal de Arquivo Mestre Oscorp-Stacy (S-01).md", r"O que aparece", "terminal", "ESTAÇÃO S-01 — arquivo mestre"),
-    "carta-norman": (IS + "Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01).md", MESA, "carta-verde", "OSCORP"),
-    "monitor-s02": (IS + "Console de Biotelemetria e Interfone de Brie (S-02).md", r"O que aparece", "terminal", "ESTAÇÃO S-02 — biotelemetria"),
-    "telemetria-s03": (IS + "Terminal de Telemetria Banda R-616 e Log de Krieger (S-03).md", r"O que aparece", "terminal", "ESTAÇÃO S-03 — banda R-616"),
+    "terminal-s01": (M1 + "Terminal de Arquivo Mestre Oscorp-Stacy (S-01).md", r"O que aparece", "terminal", "ESTAÇÃO S-01 — arquivo mestre"),
+    "carta-norman": (M1 + "Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01).md", MESA, "carta-verde", "OSCORP"),
+    "monitor-s02": (M2 + "Console de Biotelemetria e Interfone de Brie (S-02).md", r"O que aparece", "terminal", "ESTAÇÃO S-02 — biotelemetria"),
+    "telemetria-s03": (M3 + "Terminal de Telemetria Banda R-616 e Log de Krieger (S-03).md", r"O que aparece", "terminal", "ESTAÇÃO S-03 — banda R-616"),
 
     "post-it": ("Galpão 09/Subterrâneo (Toca do Rato)/Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md", r"Peças da mesa", "postit", ""),
-    "s02a": (M + "S02-A - Ordem de Convocação Noturna.md", MESA, "roxxon", "ENTREGA EM MÃOS"),
-    "s02b": (M + "S02-B - Folha de Plantão do Interfone.md", MESA, "folha", ""),
-    "s02c": (M + "S02-C - Laudo Neurológico da Mãe.md", MESA, "clinica", "RESTRITO"),
-    "s02e": (M + "S02-E - Cartão de Krieger e Declaração.md", MESA, "caderno", ""),
-    "s02f": (M + "S02-F - Caderno de Cheese.md", MESA, "caderno", ""),
-    "s02g": (M + "S02-G - Carta a Nǎilào.md", MESA, "carta", ""),
-    "s02h": (M + "S02-H - Carta para Brie.md", MESA, "carta", ""),
-    "bilhete-nailao": (M + "S02-D - Celular e Bilhete da Mãe.md", r"Bilhete da geladeira", "bilhete", ""),
+    "s02a": (M2 + "S02-A - Ordem de Convocação Noturna.md", MESA, "roxxon", "ENTREGA EM MÃOS"),
+    "s02b": (M2 + "S02-B - Folha de Plantão do Interfone.md", MESA, "folha", ""),
+    "s02c": (M2 + "S02-C - Laudo Neurológico da Mãe.md", MESA, "clinica", "RESTRITO"),
+    "s02e": (M2 + "S02-E - Cartão de Krieger e Declaração.md", MESA, "caderno", ""),
+    "s02f": (M2 + "S02-F - Caderno de Cheese.md", MESA, "caderno", ""),
+    "s02g": (M2 + "S02-G - Carta a Nǎilào.md", MESA, "carta", ""),
+    "s02h": (M2 + "S02-H - Carta para Brie.md", MESA, "carta", ""),
+    "bilhete-nailao": (M2 + "S02-D - Celular e Bilhete da Mãe.md", r"Bilhete da geladeira", "bilhete", ""),
 }
 
 
