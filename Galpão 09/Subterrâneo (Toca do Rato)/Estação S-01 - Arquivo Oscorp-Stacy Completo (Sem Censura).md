@@ -15,19 +15,19 @@ proxima_estacao: "[[Estação S-02 - Prontuário Biométrico de Brie Fromage (At
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|Subterrâneo (Toca do Rato)]] → **Estação S-01** → [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Próxima: Estação S-02]]
 
 > [!info] Resumo para o Mestre
-> * **Posição:** bancada em U à esquerda da [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]], próxima aos tambores voláteis do perímetro.
-> * **Função oficial na Roxxon:** *"Arquivo de Referência Biológica (Evento Ponte)"* — dossiê adquirido da massa falida da Oscorp e mantido fora dos andares superiores para verificar se os filhos de **Gwen Stacy** carregavam alguma assinatura na `Banda R-616` comparável ao `Ativo NX-01`.
+> * **Posição e planta aberta:** Zona aberta delimitada por **faixas amarelas e cinza pintadas no piso** à esquerda da [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]], sem paredes fechadas ao redor além de divisórias baixas de vidro e tambores voláteis no perímetro.
+> * **Função oficial na Roxxon:** *"Centro de Pesquisa Oscorp-Stacy (Evento Ponte)"* — dossiê adquirido da massa falida da Oscorp e mantido fora dos andares superiores para verificar se os filhos de **Gwen Stacy** carregavam alguma assinatura na `Banda R-616` comparável ao `Ativo NX-01`.
 > * **Regra de descensura:** sem tarjas. Todos os nomes e parentescos aparecem por extenso: **Norman Virgil Osborn**, **Gwendolyne "Gwen" Maxine Stacy**, **Gabriel Stacy** e **Sarah Stacy**.
 > * **Regra modular (entrada pelo Telhado / `Sala E-01`):** a [[Caixa Selada - Espólio Stacy (E-04)]] está fisicamente sobre esta bancada junto ao terminal.
 
 ## Checklist rápido da estação (S-01)
-- [ ] **Presenças:** sem guarda fixo na bancada; durante o [[Ato 2 - O Impasse no Contêiner|Ato 2]], **Gabriel** surge próximo à lateral desta estação na revelação dupla dos [[Kindred (Gabriel e Sarah Stacy)|Kindred]].
-- [ ] **Itens na Estação:** [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)]] | [[Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01)]].
-- [ ] **Handout da Estação:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]].
+- [ ] **Presenças:** **`1× Analista de Arquivo`** (civil desarmado organizando pastas nas gavetas; rende-se com `Ego TN 10` se abordado em silêncio) + **patrulha rotativa de `2× Guardas de Piso`** que cruza a faixa amarela a cada `2` turnos vinda da `Zona S-02`. Durante o [[Ato 2 - O Impasse no Contêiner|Ato 2]], **Gabriel** surge próximo à lateral desta zona na revelação dupla dos [[Kindred (Gabriel e Sarah Stacy)|Kindred]].
+- [ ] **Itens na Zona:** [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)]] | [[Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01)]].
+- [ ] **Handouts da Zona:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]] | [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy|OSC-MED-STC-01]] | [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy|OSC-GEN-NO-PRV-07]] | [[OSB-KND-00 - Registro Clandestino Norman e Anomalia Kindred|OSB-KND-00]].
 - [ ] **Revelações:** `R1` (bancada Oscorp/Gwen) → `R2` (`Gabriel ████████` = Gabriel Stacy) → `R3` (Gwen é a mãe) → `R4` (condicionamento + acesso `GUEST-OSB`) → `R5` (**Norman Osborn é o pai biológico**) → `R6` (**Norman sabe que Brie não traz Gwen de volta**).
 
 > [!quote] Para ler aos jogadores (aproximando-se da Estação S-01)
-> "À esquerda do contêiner, quase sob sua sombra, uma bancada de aço escovado em forma de U sustenta um terminal ligado de brilho azulado e dois gaveteiros metálicos de quatro gavetas cada. Sobre o tampo repousa um cofre pequeno de mesa com teclado numérico apagado. Na parede atrás, um painel de cortiça concentra recortes, fotografias e fios vermelhos ligando datas e locais; ao lado, um carrinho metálico empilha caixas de arquivo lacradas."
+> "À esquerda do contêiner, uma faixa amarela larga pintada no concreto delimita a área aberta de pesquisa sem paredes altas. Sob a luz fria do teto, uma bancada de aço escovado em forma de U sustenta um terminal ligado de brilho azulado e dois gaveteiros metálicos de quatro gavetas cada. Sobre o tampo repousa um cofre pequeno de mesa com teclado numérico apagado. Uma divisória baixa de vidro separa a bancada de um painel de cortiça cheio de recortes, fotografias e fios vermelhos ligando datas e locais; ao lado, um carrinho metálico empilha caixas de arquivo lacradas."
 
 ---
 
@@ -71,7 +71,7 @@ Esta estação fecha todas as lacunas deixadas nos andares superiores sobre a fa
 
 ### Camada 3 — Cofre de Mesa e Gavetas `G7`–`G8`
 * **Cofre de mesa ([[Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01)]]):** teclado telefônico com combinação **`4936` (`G-W-E-N`)** — automático com o bilhete da `G6` (ou `Logic TN 12` para associar às letras; `Logic TN 18` sem pista; arrombar exige `Defesa 14` / `20` de dano e quebra um frasco manchando a assinatura da carta).
-  * **Conteúdo:** laudo de filiação genética (**Norman Osborn** e **Gwen Stacy**, `99,98%`), termo de tutela com cláusula de sigilo paterno, **carta manuscrita de Norman** em tinta verde ao Dr. Arnaud, **3 frascos vazios `OSC — GF-01 / RESERVA PESSOAL N.O.`** e a **chave de latão `G7/G8`**.
+  * **Conteúdo:** laudo de filiação genética (**Norman Osborn** e **Gwen Stacy**, `99,98%`), termo de tutela com cláusula de sigilo paterno, **carta manuscrita de Norman** em tinta verde ao Dr. Arnaud, **3 frascos vazios `OSC — GF-01 / RESERVA PESSOAL N.O.`**, o registro negro [[OSB-KND-00 - Registro Clandestino Norman e Anomalia Kindred|OSB-KND-00]] e a **chave de latão `G7/G8`**.
 * **Gavetas `G7` e `G8` (lacre jurídico amarelo):** abrem automaticamente com a chave do cofre (`Agility TN 16` na gazua ou `Melee TN 14` forçando).
   * **`G7`:** contrato de aquisição do lote `OSC-STC` via escritório intermediário representando um ex-diretor da Oscorp, com Cláusula 4 proibindo revelar a filiação paterna aos sujeitos.
   * **`G8`:** e-mails recentes do representante de Norman (`GUEST-OSB`) com Simon Krieger. Frase final: *"Meu cliente está ciente de que o fenômeno não reverte óbitos passados. Ele não tem interesse em reversão. O interesse é a escala da descarga."* (`Logic TN 14` ou automático se cruzado com `DOC-RX-05` / `DOC-RX-13`.)
@@ -104,5 +104,5 @@ Esta estação fecha todas as lacunas deixadas nos andares superiores sobre a fa
 ---
 
 ## Handouts e Conexões
-* **Handouts vinculados:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)]] | [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy]] | [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy]].
+* **Handouts vinculados:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)]] | [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy]] | [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy]] | [[OSB-KND-00 - Registro Clandestino Norman e Anomalia Kindred]].
 * **Salas e estações adjacentes:** [[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células|Sala S-00]], [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]], [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Estação S-03]] e [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]].

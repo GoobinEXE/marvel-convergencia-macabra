@@ -17,7 +17,8 @@ proxima_estacao: "[[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo]
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|Subterrâneo (Toca do Rato)]] → [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Estação S-02]] → **Estação S-03** → [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Próxima: Câmara C-04]]
 
 > [!info] Resumo para o Mestre
-> * **Posição:** extremidade sul do salão subterrâneo, onde os barramentos do `Ramal B-00` (`82%`) e a linha verde `G-IX-04` convergem para a [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]], ao lado do trilho de evacuação.
+> * **Posição e planta aberta (Faixa Laranja):** Zona aberta na extremidade sul do salão, delimitada por **faixas laranja de alta tensão pintadas no piso**, onde os barramentos do `Ramal B-00` (`82%`) e a linha verde `G-IX-04` convergem para a [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]], sob cobertura de `3× Guardas` na passarela elevada (`6 m`).
+> * **Mecânica exclusiva:** Dilema social e moral com o Operador sob gatilho de homem-morto + operação de engenharia sob pressão com o esquemático [[SUB-ENG-B00 - Esquemático de Carga Ramal B-00 e Alerta Térmico|SUB-ENG-B00]].
 > * **Presença crítica:** **1× Operador Técnico da Roxxon** de plantão na console ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]). Ele usa uma **pulseira biométrica com gatilho de homem-morto** ligada ao **Protocolo de Selagem da Câmara C-04**.
 > * **Regra central da estação:** a forma como o grupo aborda o operário/cientista define se o cofre (`Câmara C-04`) é trancado. **Se ele se assustar ou for abordado com hostilidade, ele tranca a `Câmara C-04` e se mata logo em seguida** — ele não sabe como destrancar o bloqueio. **Matá-lo também sela a `C-04` automaticamente (homem-morto).** Assim que o cofre trava, os jogadores precisam tentar **romper os 3 selos** na [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]]. Se abordado de forma saudável e pacífica, ele não tranca o cofre, continua vivo e entrega **todas as respostas** sobre engenharia, telemetria, 3 selos e convergências multiversais.
 > * **O cofre abre de qualquer jeito:** trancado ou não, ele se abre nesta noite ([[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre|Cena 2.2]]).
@@ -25,7 +26,7 @@ proxima_estacao: "[[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo]
 ## Checklist rápido da estação (S-03)
 - [ ] **Presença:** **1× Operador Técnico da Roxxon** de plantão ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]] — **vivo e calmo = cooperação total; morto ou em pânico = selagem imediata da C-04**).
 - [ ] **Itens na Estação:** [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] | [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)]] | [[Controle do Trilho Subterrâneo de Evacuação (S-03)]].
-- [ ] **Handout da Estação:** [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|DOC-RX-19]].
+- [ ] **Handouts da Zona:** [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|DOC-RX-19]] | [[SUB-ENG-B00 - Esquemático de Carga Ramal B-00 e Alerta Térmico|SUB-ENG-B00]] *(diagrama de válvulas e dissipação no painel principal)*.
 - [ ] **Ações táticas:** corte da linha `G-IX-04` (`+1` pulso `+5 Focus` no Ato 3), trava do trilho subterrâneo, leitura do log `S. Krieger → Norman Osborn` e protocolo dos **3 selos** (fallback da `Sala E-05`).
 
 > [!quote] Para ler aos jogadores (aproximando-se da Estação S-03)

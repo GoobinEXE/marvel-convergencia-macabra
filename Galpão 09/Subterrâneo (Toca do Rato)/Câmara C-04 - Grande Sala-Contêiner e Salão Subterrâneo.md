@@ -17,11 +17,11 @@ estacao_anterior: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-61
 
 > [!info] Resumo para o Mestre
 > * **O cofre abre de qualquer jeito.** Se o grupo abre os selos, o [[Duende Vermelho (Norman Osborn)|Duende Vermelho]] e os [[Kindred (Gabriel e Sarah Stacy)|Kindred]] surgem na hora. Se ninguém consegue em `3 rodadas`, o Duende isola o grupo e os Kindred abrem. Cena incontestável.
-> * **Dentro:** um contêiner gigante montado como **quarto de criança**.
-> * **Combate:** começou com os vilões, é [[Ato 3 - Colapso Dimensional|Ato 3]].
+> * **Dentro:** um contêiner blindado de alta tecnologia por fora cujo interior foi montado como um **verdadeiro quarto infantil acolhedor** (colchão simples no chão, cobertor de estrelas, desenhos em giz de cera, o dinossauro Gorgonzola e aparência mínima de laboratório — apenas respiros discretos e tubulações ocultas atrás do papel de parede).
+> * **Combate:** começou com os vilões, é [[Ato 3 - Colapso Dimensional|Ato 3]], seguido pelo confronto final contra [[Doutor Destino (Victor Von Doom)|Doutor Destino]] no [[Epílogo - A Incursão do Doutor Destino|Epílogo]].
 
 ## Checklist rápido da câmara (C-04)
-- [ ] **Guarnição inicial (Ato 1):** **2× Guardas Táticos da Roxxon** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (4× Unidades — Rank 2)|Ficha Rank 2]]) + **1× Operador Técnico** na `S-03` ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]). *Surpresa / Edge na Rodada 1 se o alçapão da `T-04` foi aberto sem alarme.*
+- [ ] **Guarnição no salão aberto (Ato 1):** **2× Guardas de Patrulha de Piso** (`S-01 ↔ S-02`) + **3× Guardas de Passarela (`6 m`)** ([[Agentes da Roxxon#1. Guarda Tático da Roxxon (Unidade Padrão — Rank 2)|Ficha Rank 2]]) + **1× Operador Técnico Sênior** na `S-03` ([[Agentes da Roxxon#2. Operador Técnico & Segurança do Galpão (2× Unidades — Rank 1)|Ficha Rank 1]]). *Surpresa / Edge na Rodada 1 se o alçapão da `T-04` foi aberto sem alarme.*
 - [ ] **Itens na Câmara:** [[Grande Sala-Contêiner e os 3 Selos Luminosos (C-04)]] | [[Passarelas Elevadas e Tambores Voláteis (C-04)]].
 - [ ] **Antes da abertura:** nenhum vilão em pessoa, só presságios.
 - [ ] **Selos:** [[Ato 2 - O Impasse no Contêiner#Cena 2.1 — Os Três Selos|Cena 2.1]].
@@ -52,7 +52,7 @@ estacao_anterior: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-61
 * **[[Cheese (Pesquisador da Roxxon)]]:** [[Cheese (Pesquisador da Roxxon)#Ficha Mecânica (Rank 1 — Civil / Cientista — d616)|Ficha Rank 1]]
 * **[[Kindred (Gabriel e Sarah Stacy)]]:** [[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]] | [[Gabriel Stacy (Forma Base)|Gabriel]] | [[Sarah Stacy (Forma Base)|Sarah]]
 * **[[Duende Vermelho (Norman Osborn)]]:** [[Duende Vermelho (Norman Osborn)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]] | [[duende_vermelho.webp|Visual]]
-* **[[Doutor Destino (Victor Von Doom)]]:** [[Doutor Destino (Victor Von Doom)#Ficha / Referência Operacional (d616)|Ficha Rank 6]] | [[doutor_destino.webp|Visual]]
+* **[[Doutor Destino (Victor Von Doom)]]:** [[Doutor Destino (Victor Von Doom)#Ficha Pronta para Combate Final (d616 — Rank 5)|Ficha Rank 5 (Combate Final)]] | [[doutor_destino.webp|Visual]]
 
 ---
 

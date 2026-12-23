@@ -27,9 +27,9 @@ A segurança do **Galpão Logístico 09 (Astoria)** foi redistribuída na noite 
 | **1º Andar — `Sala T-06` (Acesso Vertical)** | `1× Guarda Tático` (Passivo — Easter Egg *Zelda*) | Matando serviço perto da Escada A; finge que não viu nada. |
 | **Transição `1º ↔ 2º` — Patamar da `Escada A`** | **`1× Guarda em Luto Dissociativo (Marcus Weber)`** | Inofensivo; acabou de saber da morte da avó pelo ramal interno. |
 | **2º Andar — `Sala E-05` (CFTV)** | `1× Operador Técnico` (Rank 1) | Vigia os 12 monitores na cabine de vidro. |
-| **3º Andar — `Sala S-00` (Eclusa e Armaria)** | **`1× Chefe de Guarnição (Sargento Elias Krow)`** + `2× Guardas Táticos` | Posto avançado na saída do elevador `"TOCA DO RATO ↓"`. |
-| **3º Andar — Salão Principal / `Câmara C-04`** | `2× Guardas Táticos` (passarelas `6 m` e piso) + `1× Operador Técnico Sênior` (`Estação S-03`) | O Operador usa pulseira biométrica de homem-morto ligada à selagem da `C-04`. |
-| **3º Andar — `Sala S-04` (Fosso do Trilho)** | `2× Guardas Táticos` (**já mortos**) | Sufocados em silêncio por Kindred minutos antes, cobertos por bandagens secas e centopeias. |
+| **3º Andar — `Sala S-00` (Eclusa e Armaria)** | **`1× Chefe de Guarnição (Sargento Elias Krow)`** + `4× Guardas Táticos` | Posto avançado na saída do elevador `"TOCA DO RATO ↓"`; `2` no console da porta e `2` cobrindo os racks `RX-FZ-001`. |
+| **3º Andar — Salão Aberto (`S-01`, `S-02`, `S-03` e Passarelas)** | `2× Guardas de Patrulha de Piso` + `3× Guardas de Passarela (6 m)` + `1× Analista de Arquivo` (`S-01`) + `1× Operador Técnico Sênior` (`S-03`) | Patrulha de piso circula entre `S-01` e `S-02` a cada 2 turnos; passarelas dão cobertura elevada sobre `C-04`. O Operador usa pulseira biométrica de homem-morto. |
+| **3º Andar — `Zona S-04` (Subestação e Fosso do Trilho)** | `2× Guardas de Ronda` (vivos, nível das válvulas) + `2× Guardas Táticos` (**já mortos**) | Os `2` vivos vigiam as comportas térmicas; os `2` no fosso inferior foram sufocados em silêncio por Kindred minutos antes, cobertos por bandagens secas e centopeias. |
 
 *Regra de reforço em Alarme Ativo:* Quaisquer guardas ativos deixados para trás na `Sala T-01` ou na `Sala T-04` só descem ao 3º Andar caso o **Alarme Ativo** dispare antes de serem neutralizados.
 
@@ -61,7 +61,7 @@ A segurança do **Galpão Logístico 09 (Astoria)** foi redistribuída na noite 
   * **Se os heróis o impedirem de ir embora de qualquer forma (bloquearem a saída, agarrarem, amarrarem, intimidarem ou puxarem combate):** Sem sentido de autopreservação e incapaz de suportar perder o velório/despedida da avó, Marcus saca a pistola lateral e **tira a própria vida no mesmo instante** (sem rolagem de iniciativa e sem jamais apontar a arma para os jogadores). Salvo intervenção instantânea de desarme/poder antes do bloqueio físico, o disparo ecoa pela caixa de concreto da escada (`1º Barulho Alto` perceptível pela cabine `E-05` e pela `Sala T-06`).
 
 ### 4. Chefe de Guarnição da Toca — Sargento Elias Krow (Rank 2 Elite / Rank 3 — `Sala S-00`)
-* **Função:** Comandante do pelotão recolhido ao 3º Andar Subterrâneo pelo *Protocolo Toca (`22h40`)*. Fica postado na [[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células|Sala S-00]] junto aos racks de armamento `RX-FZ-001`.
+* **Função:** Comandante do pelotão recolhido ao 3º Andar Subterrâneo pelo *Protocolo Toca (`22h40`)*. Fica postado na [[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células|Sala S-00]] junto aos racks de armamento `RX-FZ-001`, coordenando `4` guardas na eclusa e os turnos das passarelas (`TOC-OPS-2240`).
 * **Atributos:** `Melee 3` (Def 13) | `Agility 4` (Def 14) | `Resilience 3` (Def 13) | `Vigilance 2` (Def 12) | `Ego 2` (Def 12) | `Logic 2` (Def 12).
 * **Health:** `90` | **Focus:** `60` | **Health DR:** `2` *(colete pesado experimental da `Sala T-05`)* | **Iniciativa:** `+2` (*Edge*) | **Multiplicador:** `×3`.
 * **Falha de protótipo (Payoff de [[DOC-RX-09 - Logs de Ensaios de Replicação de Poderes|DOC-RX-09]]):** O colete pesado de Krow usa a mesma blindagem do *Teste 03 (`EXO-KIN`)* de Rick Mason. Após sofrer `2` acertos pesados (ou qualquer golpe com **Sucesso Fantástico** ou dano elétrico/térmico), a blindagem sofre ruptura térmica e perde o `Health DR 2` pelo resto do combate.

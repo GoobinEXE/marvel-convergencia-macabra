@@ -17,9 +17,10 @@ proxima_estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Ato 1]] → [[Subterrâneo (Toca do Rato) - Grande Galpão e Ala C-04|Subterrâneo (Toca do Rato)]] → [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]] → **Estação S-02** → [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Próxima: Estação S-03]]
 
 > [!info] Resumo para o Mestre
-> * **A mesa está vazia.** Ninguém para interrogar, nenhuma cena fixa, nenhum inimigo.
-> * **Tudo se pega sem teste.** As peças estão à vista, na gaveta aberta ou no jaleco que ficou na cadeira.
-> * **Cheese saiu daqui quando os tiros começaram** e está escondido entre as bancadas. Ele só aparece na abertura do cofre ([[Ato 2 - O Impasse no Contêiner#Cena 2.2 — O Cofre se Abre|Cena 2.2]]).
+> * **Planta aberta (Faixa Ciano):** Zona aberta no quadrante nordeste delimitada por **faixas ciano pintadas no piso**, sem paredes fechadas, sob **linha de visão da passarela elevada (`6 m`)** e cruzada a cada `2` turnos pela patrulha de `2× Guardas de Piso` (`S-01 ↔ S-02`).
+> * **A mesa está vazia.** Ninguém da equipe médica para interrogar; Cheese fugiu para o refúgio da `Zona S-04` quando os tiros começaram.
+> * **Tudo se pega sem teste.** As peças citadas (`DOC-RX-18` e `S02-A` a `S02-I`) estão à vista, na gaveta aberta ou no jaleco que ficou na cadeira — além do dossiê inédito [[NX-01-BLACK - Dossiê Black-Site Brie e Ressonância Nexus|NX-01-BLACK]] preso ao console.
+> * **Mecânica exclusiva:** Dedução forense sem combate fixo + **uso do interfone / alto-falante da `C-04`** para acalmar Brie em tempo real (`≤ 105 bpm`) antes da patrulha retornar.
 
 ## Checklist rápido da estação (S-02)
 - [ ] **1. Chegada:** mesa vazia, cadeira empurrada para trás, jaleco no encosto.
@@ -60,6 +61,7 @@ proxima_estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616
 | [[S02-G - Carta a Nǎilào\|S02-G Carta à mãe]] | Carta inacabada | Dentro do caderno | O que ele fazia "aqui dentro" |
 | [[S02-H - Carta para Brie\|S02-H Carta para Brie]] | Envelope | Bolso interno do jaleco | O que ele queria que ela soubesse |
 | **Post-it** | Bilhete colado | No monitor do meio | Como abrir sem machucar |
+| [[NX-01-BLACK - Dossiê Black-Site Brie e Ressonância Nexus\|NX-01-BLACK]] | Dossiê Black-Site | Prancheta biométrica lateral | Por que montaram um quarto infantil dentro da `C-04` e limites do `Ativo NX-01` |
 
 > [!quote] Post-it no monitor (letra de Cheese)
 > *"Energia primeiro. Depois o coração. Depois os pinos. Fora de ordem, a carga volta nela. Se ela assustar: Gorgonzola. Contar queijo."*

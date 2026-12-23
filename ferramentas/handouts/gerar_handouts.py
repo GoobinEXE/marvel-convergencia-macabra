@@ -21,6 +21,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 SAIDA = RAIZ / "Imagens" / "Handouts"
+SAIDA_PDF = RAIZ / "Galpão 09" / "Handouts PDF"
 BUILD = Path(__file__).resolve().parent / ".build"
 FONTE_MAO = Path(__file__).resolve().parent / "fontes" / "Caveat[wght].ttf"
 ESCALA = 1.5
@@ -60,8 +61,12 @@ HANDOUTS = {
     "doc-rx-17": (A3 + "DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura).md", RESUMO, "roxxon", "SEM CENSURA"),
     "doc-rx-18": (A3 + "DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md", RESUMO, "roxxon", "ULTRASSECRETO"),
     "doc-rx-19": (A3 + "DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04.md", RESUMO, "roxxon", "SEM CENSURA"),
-    "sub-15": (SUB + "DOC-RX-15 - Dossiê de Filiação - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "PESSOAL"),
-    "sub-16": (SUB + "DOC-RX-16 - Prontuário Oscorp Completo - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "RESTRITO"),
+    "sub-15": (A3 + "OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "PESSOAL"),
+    "sub-16": (A3 + "OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy.md", RESUMO, "oscorp", "RESTRITO"),
+    "toc-ops-2240": (A3 + "TOC-OPS-2240 - Ordem Tática da Guarnição da Toca.md", RESUMO, "tatico", "PROTOCOLO TOCA"),
+    "osb-knd-00": (A3 + "OSB-KND-00 - Registro Clandestino Norman e Anomalia Kindred.md", RESUMO, "arquivo-negro", "ACESSO GUEST-OSB"),
+    "nx-01-black": (A3 + "NX-01-BLACK - Dossiê Black-Site Brie e Ressonância Nexus.md", RESUMO, "nexus-black", "NÍVEL ÔMEGA-3"),
+    "sub-eng-b00": (A3 + "SUB-ENG-B00 - Esquemático de Carga Ramal B-00 e Alerta Térmico.md", RESUMO, "blueprint", "RAMAL B-00 / 2,9 MW"),
 
     "manifestos": (I1 + "Manifestos de Carga e Triagem (T-01).md", HANDOUT, "prancheta", ""),
     "arac-02": (I1 + "Evidências Bioelétricas (Sujeito ARAC-02).md", HANDOUT, "terminal", "ESTAÇÃO 3C — telemetria"),
@@ -207,8 +212,9 @@ def markdown(linhas: list[str]) -> str:
 
 # ---------------------------------------------------------------- modelos
 BASE = """
-*{box-sizing:border-box}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 html,body{margin:0;padding:0}
+@page{size:A4;margin:8mm}
 #pag{width:900px;padding:34px;position:relative}
 .folha{position:relative;padding:40px 46px;font-size:17px;line-height:1.5;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 p{margin:0 0 12px} h3{font-size:18px;margin:16px 0 8px}
@@ -263,6 +269,19 @@ CSS = {
              ".pola:first-child{transform:rotate(-2.5deg)}.pola:last-child{transform:rotate(2deg)}.papel{background:#f6efdd;padding:36px 46px;box-shadow:0 8px 18px rgba(0,0,0,.4)}",
     "cartao": "body{background:#2b2d30} .folha{background:transparent;box-shadow:none;padding:0}.cartao{margin:0 auto 24px;width:620px;display:block}"
               ".verso{width:620px;margin:0 auto;background:#f4f4f1;color:#222;border-radius:14px;padding:22px 30px;font:16px 'Liberation Sans',sans-serif}",
+    "tatico": "body{background:#1b1f1c} .folha{background:#252a26;color:#e4e8df;font-family:'DejaVu Sans Mono','Liberation Mono',monospace;font-size:15px;padding-top:0;border:2px solid #5c6b57}"
+              ".marca-tat{margin:0 -46px 24px;padding:14px 46px;background:#3a4437;border-bottom:4px solid #c9a227;color:#f5e6a3;letter-spacing:3px}.marca-tat b{font-size:21px}.marca-tat small{display:block;font-size:11px;opacity:.85;margin-top:2px}"
+              "strong{color:#f5e6a3} code{background:#171b18;color:#c8e6c9} thead th{background:#3a4437;color:#f5e6a3}",
+    "arquivo-negro": "body{background:#160d0d} .folha{background:#1f1616;color:#e8ded8;font-family:'Liberation Serif','Nimbus Roman',serif;font-size:17px;padding-top:0;border:1px solid #6b2424}"
+                     ".marca-neg{margin:0 -46px 24px;padding:16px 46px;background:#381212;border-bottom:3px solid #b3261e;color:#f2c6c2;font-family:'Liberation Sans',sans-serif}.marca-neg b{font-size:22px;letter-spacing:5px}.marca-neg small{display:block;font-size:11px;letter-spacing:3px;opacity:.85}"
+                     "strong{color:#ff8a80} code{background:#331515;color:#ffd8d6} blockquote{border-left-color:#b3261e;background:rgba(179,38,30,.08);padding:10px 16px}",
+    "nexus-black": "body{background:#091118} .folha{background:#0f1c26;color:#d6edf8;font-family:'Liberation Sans','DejaVu Sans',sans-serif;font-size:16px;padding-top:0;border:1px solid #26738e}"
+                   ".marca-nx{margin:0 -46px 24px;padding:16px 46px;background:linear-gradient(90deg,#0b3b4e,#135872);border-bottom:3px solid #38d6f5;color:#e0f9ff}.marca-nx b{font-size:22px;letter-spacing:4px}.marca-nx small{display:block;font-size:11px;letter-spacing:3px;color:#7ee8ff}"
+                   "strong{color:#5ce1ff} code{background:#173142;color:#aaf0ff} thead th{background:#124459;color:#aaf0ff}",
+    "blueprint": "body{background:#081b2e} .folha{background:#0d2b47;color:#e3f1ff;font-family:'DejaVu Sans Mono','Liberation Mono',monospace;font-size:15px;padding-top:0;border:2px solid #7ab8f5;"
+                 "background-image:linear-gradient(rgba(122,184,245,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(122,184,245,.08) 1px,transparent 1px);background-size:22px 22px}"
+                 ".marca-bp{margin:0 -46px 24px;padding:14px 46px;background:#081e33;border-bottom:3px dashed #ff9f43;color:#ffd099}.marca-bp b{font-size:20px;letter-spacing:3px}.marca-bp small{display:block;font-size:11px;letter-spacing:2px;color:#9cc9f7}"
+                 "strong{color:#ffbe76} code{background:rgba(255,255,255,.14);color:#fff}",
 }
 
 MARCA = {
@@ -368,18 +387,34 @@ def pagina(estilo, linhas, rotulo):
         corpo = f"<div class='papel mao'>{corpo}</div>"
     if estilo == "cartao":
         antes, corpo = svg_cartao(), f"<div class='verso'>{corpo}</div>"
+    if estilo == "tatico":
+        antes = f"<div class='marca-tat'><b>OPERAÇÕES ESPECIAIS · TOCA DO RATO</b><small>{html.escape(rotulo)}</small></div>"
+    if estilo == "arquivo-negro":
+        antes = f"<div class='marca-neg'><b>ARQUIVO NEGRO · OSCORP / KINDRED</b><small>{html.escape(rotulo)}</small></div>"
+    if estilo == "nexus-black":
+        antes = f"<div class='marca-nx'><b>BLACK-SITE ASTORIA · ATIVO NX-01</b><small>{html.escape(rotulo)}</small></div>"
+    if estilo == "blueprint":
+        antes = f"<div class='marca-bp'><b>ENGENHARIA SUBTERRÂNEA · ASTORIA-09</b><small>{html.escape(rotulo)}</small></div>"
     return (f"<!doctype html><html lang='pt-BR'><meta charset='utf-8'><style>{fonte_mao()}{BASE}{CSS[estilo]}</style>"
             f"<body><div id='pag'><div class='folha'>{antes}{corpo}</div></div>{JITTER}</body></html>")
 
 
 # ---------------------------------------------------------------- render
 def navegador():
-    for nome in ("chromium", "chromium-browser", "google-chrome"):
+    for nome in ("chromium", "chromium-browser", "google-chrome", "chrome", "msedge"):
         if caminho := shutil.which(nome):
             return [caminho]
+    for win_path in (
+        r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+        r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+        r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+        r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+    ):
+        if Path(win_path).exists():
+            return [win_path]
     if shutil.which("flatpak"):
         return ["flatpak", "run", f"--filesystem={BUILD}", f"--filesystem={SAIDA}", "com.google.Chrome"]
-    sys.exit("Nenhum Chrome ou Chromium encontrado.")
+    sys.exit("Nenhum Chrome, Edge ou Chromium encontrado.")
 
 
 def gerar(chave):
@@ -402,7 +437,11 @@ def gerar(chave):
                    capture_output=True, timeout=120)
     if not png.exists():
         raise RuntimeError("o navegador não gravou a imagem")
-    return f"{chave}: {largura}x{altura.group(1)}"
+    pdf = SAIDA_PDF / f"{chave}.pdf"
+    pdf.unlink(missing_ok=True)
+    subprocess.run(base + ["--virtual-time-budget=3000", "--print-to-pdf-no-header", f"--print-to-pdf={pdf}", arquivo.as_uri()],
+                   capture_output=True, timeout=120)
+    return f"{chave}: {largura}x{altura.group(1)} (+pdf)"
 
 
 def main():
@@ -410,6 +449,7 @@ def main():
     if desconhecidas := [c for c in chaves if c not in HANDOUTS]:
         sys.exit(f"chaves desconhecidas: {desconhecidas}")
     SAIDA.mkdir(parents=True, exist_ok=True)
+    SAIDA_PDF.mkdir(parents=True, exist_ok=True)
     BUILD.mkdir(exist_ok=True)
 
     def tentar(chave):

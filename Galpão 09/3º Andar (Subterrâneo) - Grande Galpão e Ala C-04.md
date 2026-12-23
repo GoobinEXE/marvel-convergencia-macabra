@@ -16,7 +16,7 @@ atos_no_local:
 **Navegação:** [[Ato 1 - Infiltração no Galpão da Roxxon#Roteiro Cronológico do Galpão 09 (Salas, Handouts e Recursos)|Voltar ao Ato 1]] → [[Galpão Logístico 09 - Mapa dos 3 Andares|Mapa dos 3 Andares]] → [[Sala T-04 - Câmara Criogênica de Amostras Forenses|Sala T-04 (Alçapão)]] → **3º Andar (Subterrâneo)** → [[Ato 2 - O Impasse no Contêiner|Ato 2]]
 
 > [!info] Resumo para o Mestre
-> Abaixo do térreo e do 2º andar corporativo, o **3º Andar (Subterrâneo)** — apelidado no rádio pelos guardas da Roxxon de **"Toca do Rato"** (pela entrada estreita sob a `Sala T-04`, pelo corredor baixo de `2,90 m` e pela ironia com o sobrenome da família de [[Brie (Ser Nexus)|Brie]] e [[Cheese (Pesquisador da Roxxon)|Cheese]]) — abriga a verdadeira instalação secreta da Roxxon em Astoria: um **grande galpão subterrâneo aberto, muito amplo e visivelmente mais moderno** que os pavimentos acima do solo, flanqueado por duas câmaras técnicas fechadas (**[[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células|Sala S-00]]** na chegada do elevador e **[[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto|Sala S-04]]** no fundo sudeste).
+> Abaixo do térreo e do 2º andar corporativo, o **3º Andar (Subterrâneo)** — apelidado no rádio pelos guardas da Roxxon de **"Toca do Rato"** (pela entrada estreita sob a `Sala T-04`, pelo corredor baixo de `2,90 m` e pela ironia com o sobrenome da família de [[Brie (Ser Nexus)|Brie]] e [[Cheese (Pesquisador da Roxxon)|Cheese]]) — abriga a verdadeira instalação secreta da Roxxon em Astoria: um **grande galpão subterrâneo moderno, amplo e aberto**, com **6 áreas no total** (`5` setores periféricos e `1` sala central). Quase não há paredes internas de alvenaria: os centros de pesquisa (`S-01`, `S-02` e `S-03`) funcionam em planta aberta demarcados por **faixas pintadas no piso** e divisórias baixas, flanqueados pela eclusa fechada (**[[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células|Sala S-00]]**) e pelo fosso gradeado (**[[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto|Sala S-04]]**), todos convergindo para a **[[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo|Câmara C-04]]** no centro.
 >
 > **Regra de descensura total:** Aqui no subsolo **nada é censurado**. Todos os arquivos das estações exibem os nomes por extenso (**Norman Osborn**, **Gwen Stacy**, **Gabriel Stacy**, **Sarah Stacy**, **Brie Fromage**, **Cheese Fromage**, **Nǎilào Fromage**, **Rick Mason**, **Simon Krieger** e **Dario Agger**).
 >
@@ -38,31 +38,35 @@ atos_no_local:
                                         [ Elevador Industrial "TOCA DO RATO ↓" ]
                                                         │
 ┌───────────────────────────────────────────────────────▼───────────────────────┐
-│  SALA S-00: ECLUSA TÁTICA, GUARITA DA TOCA E ARMARIA (RX-FZ-001)              │
-│  • Sargento Elias Krow + 2× Guardas Táticos | Quadro "Protocolo Toca 22h40"   │
-│  • Parede de vidro balístico fumê + porta dupla eletromagnética               │
-└───────────────────────────────────────┬───────────────────────────────────────┘
-                                        ▼
+│  1. SALA S-00: OBSERVATÓRIO ELEVADO, GUARITA DA TOCA E ARMARIA (RX-FZ-001)    │
+│  • Visão panorâmica de todo o galpão + computadores + 2 portas laterais (↓)   │
+│  • Sargento Elias Krow + 4× Guardas Táticos | Ordem Tática TOC-OPS-2240       │
+└──────────────┬─────────────────────────────────────────────────┬──────────────┘
+       (Escada Esq. ↓)                                   (Escada Dir. ↓)
+               ▼                                                 ▼
 ┌───────────────────────────────────────────────────────────────────────────────┐
-│  GRANDE GALPÃO SUBTERRÂNEO MODERNO — ALA C-04                                 │
+│  GRANDE GALPÃO SUBTERRÂNEO MODERNO (PLANTA ABERTA POR FAIXAS NO PISO)         │
+│  Patrulha ativa: 2× Guardas de Piso (S-01 ↔ S-02) + 3× Guardas Passarela (6m) │
 │                                                                               │
-│  [ ESTAÇÃO S-01: Arquivo Oscorp-Stacy ]     [ ESTAÇÃO S-02: Biotelemetria     │
-│    Sem Censura (DOC-RX-17 + OSC-*)    ]       Brie (DOC-RX-18 + S02-A..I) ]   │
+│  [ 2. ZONA S-01 (Faixa Amarela) ]       [ 3. ZONA S-02 (Faixa Ciano) ]        │
+│    Centro Oscorp-Stacy (Sem Censura)      Centro Biotelemetria Brie (NX-01)   │
+│    DOC-RX-17, OSC-*, OSB-KND-00           DOC-RX-18, S02-A..I, NX-01-BLACK    │
+│    (1× Analista de Arquivo)               (Linha de visão da passarela 6 m)   │
 │                                                                               │
 │                     ┌───────────────────────────────────┐                     │
-│   [ Tambores        │   CÂMARA C-04 — SALA-CONTÊINER    │     [ Passarelas    │
-│     Voláteis ]      │   DE SUPRESSÃO BIOENERGÉTICA      │       Elevadas      │
-│                     │   • 3 Selos Luminosos (fechado)   │       (6 m) ]       │
-│                     │   • Visor Blindado: Brie (NX-01)  │     (2× Guardas)    │
+│   [ Tambores        │ 6. CÂMARA C-04 (CENTRAL)          │     [ Passarelas    │
+│     Voláteis ]      │ • Contêiner blindado / 3 Selos    │       Elevadas      │
+│                     │ • Interior: quarto infantil       │       (6 m) ]       │
+│                     │   acolhedor com Brie (NX-01)      │     (3× Guardas)    │
 │                     └───────────────────────────────────┘                     │
 │                                                                               │
-│  [ ESTAÇÃO S-03: Carga 82%, Telemetria R-616 e Controle C-04 (DOC-RX-19) ]    │
-│    (1× Operador Técnico Sênior com pulseira de homem-morto)                   │
+│  [ 4. ZONA S-03 (Faixa Laranja): Carga 82%, R-616 e Controle C-04 ]           │
+│    DOC-RX-19, SUB-ENG-B00 | 1× Operador Técnico (botão homem-morto)           │
 └───────────────────────────────────────┬───────────────────────────────────────┘
                                         ▼
 ┌───────────────────────────────────────────────────────────────────────────────┐
-│  SALA S-04: SUBESTAÇÃO TÉRMICA, FOSSO DO TRILHO E REFÚGIO OCULTO              │
-│  • Comportas 2,9 MW (Galeria B — Astoria) | Núcleo Térmico de Rick Mason      │
+│  5. ZONA S-04: SUBESTAÇÃO TÉRMICA, FOSSO DO TRILHO E REFÚGIO (SEMIABERTA)     │
+│  • 2× Guardas vivos nas comportas 2,9 MW (Galeria B) + Núcleo Rick Mason      │
 │  • 2× Guardas mortos por Kindred no fosso | Esconderijo de Cheese ("11 m")    │
 └───────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -73,9 +77,9 @@ atos_no_local:
 
 Conforme a **`Ordem Regional 22h40 — Protocolo Toca`** (presa na parede da `Sala S-00` e registrada nos logs da `Sala E-05`), a Roxxon manteve efetivo mínimo nos andares superiores para preservar a fachada civil em Astoria e recolheu o pelotão noturno para o 3º Andar após a chegada da carga às `22h20`:
 
-* **Na chegada (`Sala S-00`):** **`1× Sargento Elias Krow`** (Rank 2 Elite, colete experimental `EXO-KIN` vulnerável a sobrecarga térmica + Granada Sônica saqueável) e **`2× Guardas Táticos`** ([[Agentes da Roxxon]]). A parede de vidro fumê isola a eclusa do grande salão, permitindo emboscada silenciosa, blefe com Cartão Nível 3 ou sabotagem dos racks `RX-FZ-001`.
-* **No grande salão (`C-04` e passarelas de `6 m`):** **`2× Guardas Táticos`** em ronda e **`1× Operador Técnico Sênior`** na `Estação S-03` com **pulseira de homem-morto** (morrer ou entrar em pânico tranca a `C-04`; abordagem calma evita a selagem e entrega todas as respostas).
-* **No fosso do trilho (`Sala S-04`):** **`2× Guardas Táticos` já mortos em silêncio** por Kindred às `22h50` (sufocados por bandagens, cobertos por centopeias), fechando a conta do pelotão e avisando o grupo de que a terceira força já entrou no subsolo.
+* **Na chegada (`Sala S-00`):** **`1× Sargento Elias Krow`** (Rank 2 Elite, colete experimental `EXO-KIN` vulnerável a sobrecarga térmica + Granada Sônica saqueável) e **`4× Guardas Táticos`** ([[Agentes da Roxxon]]). A parede de vidro fumê isola a eclusa do grande salão, permitindo emboscada silenciosa, blefe com Cartão Nível 3 ou sabotagem dos racks `RX-FZ-001`.
+* **No grande salão (`Zonas S-01`, `S-02`, `S-03` e passarelas de `6 m`):** **`2× Guardas Táticos` em patrulha de piso** (circulando entre `S-01` e `S-02` a cada 2 turnos), **`3× Guardas Táticos` nas passarelas elevadas (`6 m`)** com cobertura sobre `C-04`, **`1× Analista de Arquivo`** na `Zona S-01` e **`1× Operador Técnico Sênior`** na `Zona S-03` com **pulseira de homem-morto** (morrer ou entrar em pânico tranca a `C-04`; abordagem calma evita a selagem e entrega todas as respostas).
+* **No fosso do trilho (`Zona S-04`):** **`2× Guardas Táticos` vivos** vigiando as comportas superiores e **`2× Guardas Táticos` já mortos em silêncio** por Kindred às `22h50` no fosso inferior (sufocados por bandagens, cobertos por centopeias), fechando a conta de `14` efetivos no subsolo e avisando o grupo de que a terceira força já entrou.
 * **Reforços em Alarme Ativo:** Guardas não abatidos na `T-01` ou na `T-04` (e o operador da `E-05`, se ativo) descem apenas caso o **Alarme Ativo** tenha sido disparado antes da abertura do alçapão.
 
 ---
@@ -83,31 +87,33 @@ Conforme a **`Ordem Regional 22h40 — Protocolo Toca`** (presa na parede da `Sa
 ## Salas, Estações e Módulos do 3º Andar
 
 ### 1. [[Sala S-00 - Eclusa Tática, Guarita da Toca e Armaria de Células]]
-- [ ] **Inimigos:** `1× Sargento Elias Krow` + `2× Guardas Táticos`.
-- [ ] **Pistas e recompensas:** Quadro do *Protocolo Toca (`22h40`)*, racks de células militares `RX-FZ-001` (Contratos `ALFA`/`BRAVO`), console de abertura silenciosa para o salão e **Granada Sônica de Contenção** saqueável.
+- [ ] **Inimigos:** `1× Sargento Elias Krow` + `4× Guardas Táticos`.
+- [ ] **Pistas e recompensas:** Quadro da *Ordem Tática da Toca (`TOC-OPS-2240`)*, racks de células militares `RX-FZ-001` (Contratos `ALFA`/`BRAVO`), console de abertura silenciosa para o salão e **Granada Sônica de Contenção** saqueável.
+- [ ] **Mecânica exclusiva:** Furtividade na descida, blefe de crachá Nível 3, sabotagem em cadeia dos racks `RX-FZ-001` ou combate confinado atrás do vidro balístico.
 
-### 2. [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]
+### 2. [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Zona S-01 — Centro de Pesquisa Oscorp-Stacy (Faixa Amarela)]]
+- [ ] **Presenças:** `1× Analista de Arquivo` (civil amedrontado) + patrulha rotativa de `2× Guardas de Piso` (a cada 2 turnos entre `S-01` e `S-02`).
 - [ ] **Itens:** [[Terminal de Arquivo Mestre Oscorp-Stacy (S-01)]] | [[Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01)]] *(e [[Caixa Selada - Espólio Stacy (E-04)]] se a mesa entrou pelo Telhado / `E-01`)*.
-- [ ] **Handouts:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]] | [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy|OSC-MED-STC-01]] *(gavetas G1–G4)* | [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy|OSC-GEN-NO-PRV-07]] *(cofre `4936`)*.
-- [ ] **Foco:** Fecha sem tarjas a paternidade de **Norman Osborn** (`99,98%`), a maternidade de **Gwen Stacy**, o condicionamento de **Gabriel** e **Sarah** e o e-mail `G8` provando que Norman sabe que Brie não reverte óbitos.
+- [ ] **Handouts:** [[DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura)|DOC-RX-17]] | [[OSC-MED-STC-01 - Prontuário Clínico Oscorp - Gabriel e Sarah Stacy|OSC-MED-STC-01]] *(gavetas G1–G4)* | [[OSC-GEN-NO-PRV-07 - Dossiê de Filiação e Tutela - Gabriel e Sarah Stacy|OSC-GEN-NO-PRV-07]] *(cofre `4936`)* | [[OSB-KND-00 - Registro Clandestino Norman e Anomalia Kindred|OSB-KND-00]] *(novo arquivo negro)*.
+- [ ] **Foco e mecânica:** Investigação e quebra de código em 3 camadas (`4936`) sob janela de patrulha, fechando sem tarjas a paternidade de **Norman Osborn** (`99,98%`), a maternidade de **Gwen Stacy**, o e-mail `G8` e os **3 Graus da Ruptura**.
 
-### 3. [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)]]
+### 3. [[Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|Zona S-02 — Centro de Biotelemetria e Pesquisa Nexus (Faixa Ciano)]]
 - [ ] **Itens e peças (mesa vazia, tudo sem teste):** [[Console de Biotelemetria e Interfone de Brie (S-02)]], post-it no monitor e peças `S02-A` a `S02-I`.
-- [ ] **Handout:** [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]].
-- [ ] **Foco:** Identifica **Brie Fromage**, o coma de **Nǎilào** (`UTI-404`), a convocação de **Cheese** (`22h05`), o limiar do **Selo 2 (`≤ 105 bpm`)** e as ferramentas para acalmar a menina (Gorgonzola, contagem de queijos, bilhete da mãe).
+- [ ] **Handouts:** [[DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01)|DOC-RX-18]] | [[NX-01-BLACK - Dossiê Black-Site Brie e Ressonância Nexus|NX-01-BLACK]] *(prancheta biométrica lateral)*.
+- [ ] **Foco e mecânica:** Dedução forense e comunicação pelo alto-falante/interfone sob janela de patrulha; identifica **Brie Fromage**, o coma de **Nǎilào** (`UTI-404`), a convocação de **Cheese** (`22h05`), o limiar do **Selo 2 (`≤ 105 bpm`)**, o motivo do quarto infantil e as ferramentas para acalmar a menina (Gorgonzola, contagem de queijos, bilhete da mãe).
 
-### 4. [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04]]
-- [ ] **Presença crítica:** `1× Operador Técnico Sênior` com pulseira de homem-morto (`Ego TN 12` pacífico = cooperação total; pânico ou morte = selagem da `C-04`).
+### 4. [[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|Zona S-03 — Engenharia Ramal B-00 e Controle Banda R-616 (Faixa Laranja)]]
+- [ ] **Presença crítica:** `1× Operador Técnico Sênior` com pulseira de homem-morto (`Ego TN 12` pacífico = cooperação total; pânico ou morte = selagem da `C-04`) sob cobertura de `3× Guardas` nas passarelas (`6 m`).
 - [ ] **Itens:** [[Painel de Carga Ramal B-00 e Válvula G-IX (S-03)]] | [[Terminal de Telemetria Banda R-616 e Log de Krieger (S-03)]] | [[Controle do Trilho Subterrâneo de Evacuação (S-03)]].
-- [ ] **Handout:** [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|DOC-RX-19]].
-- [ ] **Foco:** Corte da válvula `G-IX-04` (`+5 Focus` no Ato 3), trava do trilho, log `S. Krieger → Norman Osborn` (`22h58`), protocolo dos **3 selos** e física da `Banda R-616` / Convergência.
+- [ ] **Handouts:** [[DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04|DOC-RX-19]] | [[SUB-ENG-B00 - Esquemático de Carga Ramal B-00 e Alerta Térmico|SUB-ENG-B00]] *(diagrama no painel principal)*.
+- [ ] **Foco e mecânica:** Dilema social/moral + engenharia sob pressão: corte da válvula `G-IX-04` (`+5 Focus` no Ato 3), trava do trilho, log `S. Krieger → Norman Osborn` (`22h58`), protocolo dos **3 selos** e física da `Banda R-616` / Convergência.
 
-### 5. [[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto]]
-- [ ] **Interações:** Comportas térmicas de `2,9 MW` da Galeria B (**salva amigos de Vênus**, `+1 Karma`); engradado do **Núcleo de Estabilidade Térmica de Rick Mason** (potencializa o Estabilizador no Ato 3 para `25` de dano / raio `4`); corpos dos `2× Guardas` mortos por Kindred; crachá e esconderijo opcional de **Cheese** ("onze metros").
+### 5. [[Sala S-04 - Subestação de Dissipação Térmica, Fosso do Trilho e Refúgio Oculto|Zona S-04 — Subestação Térmica, Fosso do Trilho e Refúgio Oculto]]
+- [ ] **Guarnição e interações:** `2× Guardas Táticos` vivos nas comportas superiores; comportas térmicas de `2,9 MW` da Galeria B (**salva amigos de Vênus**, `+1 Karma`); engradado do **Núcleo de Estabilidade Térmica de Rick Mason** (potencializa o Estabilizador no Ato 3 para `25` de dano / raio `4`); corpos dos `2× Guardas` mortos por Kindred com presságios no fosso; crachá e esconderijo opcional de **Cheese** ("onze metros").
 
 ### 6. [[Câmara C-04 - Grande Sala-Contêiner e Salão Subterrâneo]]
 - [ ] **Itens:** [[Grande Sala-Contêiner e os 3 Selos Luminosos (C-04)]] | [[Passarelas Elevadas e Tambores Voláteis (C-04)]].
-- [ ] **Transição:** Olhar pelo visor revela uma criança com um dinossauro verde; tocar no painel dos 3 selos inicia o [[Ato 2 - O Impasse no Contêiner|Ato 2]].
+- [ ] **Transição:** Olhar pelo visor revela uma criança com um dinossauro verde dentro de um **quarto infantil acolhedor** montado no contêiner blindado; tocar no painel dos 3 selos inicia o [[Ato 2 - O Impasse no Contêiner|Ato 2]] (seguido pelo [[Ato 3 - Colapso Dimensional|Ato 3]] e pelo combate final contra [[Doutor Destino (Victor Von Doom)|Doutor Destino]] no [[Epílogo - A Incursão do Doutor Destino|Epílogo]]).
 
 ---
 

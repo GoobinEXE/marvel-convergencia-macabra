@@ -1,0 +1,1616 @@
+{
+  ".agents/skills/anti-chatbotese/references/wp_aisigns_live.json": {
+    "mtime": 1797877361.9368403,
+    "seen": 1797970449.8987718,
+    "ast_hash": "5ada4376412e2b63ecffe65e9e998400",
+    "semantic_hash": "5ada4376412e2b63ecffe65e9e998400"
+  },
+  ".agents/skills/anti-chatbotese/scripts/audit_anti_chatbotese.py": {
+    "mtime": 1797877361.9378443,
+    "seen": 1797970449.8987718,
+    "ast_hash": "4bb7032c95bc8009c4e849716a8079a9",
+    "semantic_hash": "4bb7032c95bc8009c4e849716a8079a9"
+  },
+  ".github/ISSUE_TEMPLATE/despertar.yml": {
+    "mtime": 1797877361.940349,
+    "seen": 1797970449.8987718,
+    "ast_hash": "282762fd60f6f2af07aa53c153a141a8",
+    "semantic_hash": "282762fd60f6f2af07aa53c153a141a8"
+  },
+  ".github/workflows/awakening-ci.yml": {
+    "mtime": 1797877361.9408486,
+    "seen": 1797970449.8987718,
+    "ast_hash": "0bc67fdbdc258657702d9789051d600a",
+    "semantic_hash": "0bc67fdbdc258657702d9789051d600a"
+  },
+  ".github/workflows/awakening-converge.yml": {
+    "mtime": 1797877361.9413493,
+    "seen": 1797970449.8987718,
+    "ast_hash": "e9a9d4e9ed21a631cacf32b2a2f8e5f2",
+    "semantic_hash": "e9a9d4e9ed21a631cacf32b2a2f8e5f2"
+  },
+  ".github/workflows/awakening-init.yml": {
+    "mtime": 1797877361.941849,
+    "seen": 1797970449.8987718,
+    "ast_hash": "94d6810863dfaa159729b919ea9fd073",
+    "semantic_hash": "94d6810863dfaa159729b919ea9fd073"
+  },
+  ".github/workflows/awakening-issue.yml": {
+    "mtime": 1797877361.941849,
+    "seen": 1797970449.8987718,
+    "ast_hash": "e78e39d225929354631bb0a77a2b8329",
+    "semantic_hash": "e78e39d225929354631bb0a77a2b8329"
+  },
+  ".github/workflows/awakening-reset.yml": {
+    "mtime": 1797877361.942348,
+    "seen": 1797970449.8987718,
+    "ast_hash": "f3a9323fe8628f15463383f05304ac89",
+    "semantic_hash": "f3a9323fe8628f15463383f05304ac89"
+  },
+  ".github/workflows/awakening-submit.yml": {
+    "mtime": 1797877361.942849,
+    "seen": 1797970449.8987718,
+    "ast_hash": "a681852f213585076d59ab2bd1b11002",
+    "semantic_hash": "a681852f213585076d59ab2bd1b11002"
+  },
+  "awakening-engine/cli/converge-session.mjs": {
+    "mtime": 1797877362.26378,
+    "seen": 1797970449.8987718,
+    "ast_hash": "d84c9569b10b02d9e24efdad8d84f75d",
+    "semantic_hash": "d84c9569b10b02d9e24efdad8d84f75d"
+  },
+  "awakening-engine/cli/init-session.mjs": {
+    "mtime": 1797877362.2642808,
+    "seen": 1797970449.8987718,
+    "ast_hash": "da78cd80f1749181c2cfccc2e3efeb86",
+    "semantic_hash": "da78cd80f1749181c2cfccc2e3efeb86"
+  },
+  "awakening-engine/cli/reset-session.mjs": {
+    "mtime": 1797877362.2647817,
+    "seen": 1797970449.8987718,
+    "ast_hash": "4b26b84ea9320723968ce53071f06a93",
+    "semantic_hash": "4b26b84ea9320723968ce53071f06a93"
+  },
+  "awakening-engine/cli/stateIO.mjs": {
+    "mtime": 1797877362.2656093,
+    "seen": 1797970449.8987718,
+    "ast_hash": "49e0d6ea45234610f87daa202df0952d",
+    "semantic_hash": "49e0d6ea45234610f87daa202df0952d"
+  },
+  "awakening-engine/cli/submit-slot.mjs": {
+    "mtime": 1797877362.2661138,
+    "seen": 1797970449.8987718,
+    "ast_hash": "d7c61b9072a5aa05910d3cae8e49be56",
+    "semantic_hash": "d7c61b9072a5aa05910d3cae8e49be56"
+  },
+  "awakening-engine/data/archetypes.js": {
+    "mtime": 1797877362.2666135,
+    "seen": 1797970449.8987718,
+    "ast_hash": "c862b34fabceeb5225553a6a857ca9a4",
+    "semantic_hash": "c862b34fabceeb5225553a6a857ca9a4"
+  },
+  "awakening-engine/data/quizConfig.js": {
+    "mtime": 1797877362.2666135,
+    "seen": 1797970449.8987718,
+    "ast_hash": "1935876c0571f475e062c2b79e3f1249",
+    "semantic_hash": "1935876c0571f475e062c2b79e3f1249"
+  },
+  "awakening-engine/engine/allocator.js": {
+    "mtime": 1797877362.267619,
+    "seen": 1797970449.8987718,
+    "ast_hash": "58837fe19213ec381c5a2438545d73ad",
+    "semantic_hash": "58837fe19213ec381c5a2438545d73ad"
+  },
+  "awakening-engine/engine/boardRenderer.js": {
+    "mtime": 1797877362.2681253,
+    "seen": 1797970449.8987718,
+    "ast_hash": "49c023bcf1f44dc911a7cf62671574ab",
+    "semantic_hash": "49c023bcf1f44dc911a7cf62671574ab"
+  },
+  "awakening-engine/engine/prng.js": {
+    "mtime": 1797877362.2691236,
+    "seen": 1797970449.8987718,
+    "ast_hash": "2b8d9c6396fff185768d1233554a0f58",
+    "semantic_hash": "2b8d9c6396fff185768d1233554a0f58"
+  },
+  "awakening-engine/engine/scoring.js": {
+    "mtime": 1797877362.2691236,
+    "seen": 1797970449.8987718,
+    "ast_hash": "59944a335c40f0fa3048f01965046717",
+    "semantic_hash": "59944a335c40f0fa3048f01965046717"
+  },
+  "awakening-engine/package.json": {
+    "mtime": 1797877362.2696245,
+    "seen": 1797970449.8987718,
+    "ast_hash": "bc4cb1574291d2eab2e8ce42d5a922ec",
+    "semantic_hash": "bc4cb1574291d2eab2e8ce42d5a922ec"
+  },
+  "awakening-engine/tests/awakening.test.mjs": {
+    "mtime": 1797877362.270624,
+    "seen": 1797970449.8987718,
+    "ast_hash": "6acc8b9246250e750e2b0386f874a8b1",
+    "semantic_hash": "6acc8b9246250e750e2b0386f874a8b1"
+  },
+  "docs/public-state.json": {
+    "mtime": 1797877362.2721252,
+    "seen": 1797970449.8987718,
+    "ast_hash": "dfc7167d01d2127a841b81592a353e6a",
+    "semantic_hash": "dfc7167d01d2127a841b81592a353e6a"
+  },
+  "ferramentas/handouts/gerar_handouts.py": {
+    "mtime": 1797999447.5070076,
+    "seen": 1797999701.203906,
+    "ast_hash": "800e7933e6d0cecef63461a146f488d4",
+    "semantic_hash": "800e7933e6d0cecef63461a146f488d4"
+  },
+  "state/public-state.json": {
+    "mtime": 1797877362.2766235,
+    "seen": 1797970449.8987718,
+    "ast_hash": "dfc7167d01d2127a841b81592a353e6a",
+    "semantic_hash": "dfc7167d01d2127a841b81592a353e6a"
+  },
+  "state/session.json": {
+    "mtime": 1797877362.2776272,
+    "seen": 1797970449.8987718,
+    "ast_hash": "8f3b8a6d232a1329211c46d3b7c20e99",
+    "semantic_hash": "8f3b8a6d232a1329211c46d3b7c20e99"
+  },
+  ".agents/global-GEMINI.md": {
+    "mtime": 1797877361.93584,
+    "seen": 1797970449.8987718,
+    "ast_hash": "91453dc68d37f326cb9dbdf3e12d946c",
+    "semantic_hash": "91453dc68d37f326cb9dbdf3e12d946c"
+  },
+  ".agents/skills/anti-chatbotese/SKILL.md": {
+    "mtime": 1797877361.936341,
+    "seen": 1797970449.8987718,
+    "ast_hash": "c869935d3c02ab50aa6bbfbe8a5b5830",
+    "semantic_hash": "c869935d3c02ab50aa6bbfbe8a5b5830"
+  },
+  ".agents/skills/humanizer-pt-br/README.md": {
+    "mtime": 1797877361.9388533,
+    "seen": 1797970449.8987718,
+    "ast_hash": "e23ae0f4727d5f660d717c0158adce65",
+    "semantic_hash": "e23ae0f4727d5f660d717c0158adce65"
+  },
+  ".agents/skills/humanizer-pt-br/SKILL.md": {
+    "mtime": 1797877361.9393523,
+    "seen": 1797970449.8987718,
+    "ast_hash": "3c4df7a007235de0fc9beee6bb3cf1b3",
+    "semantic_hash": "3c4df7a007235de0fc9beee6bb3cf1b3"
+  },
+  "Arquivo (vers\u00f5es anteriores)/ARQUIVO - Ato 2 com combate (12-12).md": {
+    "mtime": 1797877361.943848,
+    "seen": 1797970449.8987718,
+    "ast_hash": "b059a4a7f78ced66c7efa076040de4ae",
+    "semantic_hash": "b059a4a7f78ced66c7efa076040de4ae"
+  },
+  "Arquivo (vers\u00f5es anteriores)/ARQUIVO - C-04 com Rotas A e B (12-12).md": {
+    "mtime": 1797877361.9443512,
+    "seen": 1797970449.8987718,
+    "ast_hash": "cccfc604d269ea34adb7ea10f2b2004b",
+    "semantic_hash": "cccfc604d269ea34adb7ea10f2b2004b"
+  },
+  "Arquivo (vers\u00f5es anteriores)/ARQUIVO - S-02 com Cheese na mesa (12-12).md": {
+    "mtime": 1797877361.9448497,
+    "seen": 1797970449.8987718,
+    "ast_hash": "09e3ca20002f2be675cf87818f0d0536",
+    "semantic_hash": "09e3ca20002f2be675cf87818f0d0536"
+  },
+  "Atos/Ato 0 - Pr\u00f3logo da S.W.O.R.D..md": {
+    "mtime": 1797877361.9458487,
+    "seen": 1797970449.8987718,
+    "ast_hash": "f24de8e363d409f11fd2e5232ea5909d",
+    "semantic_hash": "f24de8e363d409f11fd2e5232ea5909d"
+  },
+  "Atos/Ato 1 - Infiltra\u00e7\u00e3o no Galp\u00e3o da Roxxon.md": {
+    "mtime": 1797881937.6641722,
+    "seen": 1797970449.8987718,
+    "ast_hash": "474d512f1b3ca92c0ec976e08151f3a4",
+    "semantic_hash": "474d512f1b3ca92c0ec976e08151f3a4"
+  },
+  "Atos/Ato 2 - O Impasse no Cont\u00eainer.md": {
+    "mtime": 1797881937.7550302,
+    "seen": 1797970449.8987718,
+    "ast_hash": "f3e07f4daf9c7573e92ac2314fc1461c",
+    "semantic_hash": "f3e07f4daf9c7573e92ac2314fc1461c"
+  },
+  "Atos/Ato 3 - Colapso Dimensional.md": {
+    "mtime": 1797881796.9811983,
+    "seen": 1797970449.8987718,
+    "ast_hash": "bcce1f8d3575c17cf7493ff8adda4d45",
+    "semantic_hash": "bcce1f8d3575c17cf7493ff8adda4d45"
+  },
+  "Atos/Ep\u00edlogo - A Incurs\u00e3o do Doutor Destino.md": {
+    "mtime": 1797999407.1825306,
+    "seen": 1797999701.203906,
+    "ast_hash": "f5ce9d56a4d265ad4bc5dabcbc0e112d",
+    "semantic_hash": "f5ce9d56a4d265ad4bc5dabcbc0e112d"
+  },
+  "Converg\u00eancia Macabra.md": {
+    "mtime": 1797881853.7703824,
+    "seen": 1797970449.8987718,
+    "ast_hash": "66302deaf08a614f014aeb9d8c489906",
+    "semantic_hash": "66302deaf08a614f014aeb9d8c489906"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo) - Ala de Laborat\u00f3rios.md": {
+    "mtime": 1797881507.6889625,
+    "seen": 1797970449.8987718,
+    "ast_hash": "8174c8fb378992ecac943fafc3137510",
+    "semantic_hash": "8174c8fb378992ecac943fafc3137510"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Al\u00e7ap\u00e3o Secreto e Acesso ao Subterr\u00e2neo (T-04).md": {
+    "mtime": 1797881508.1600342,
+    "seen": 1797970449.8987718,
+    "ast_hash": "c4fcff2569cba87765c05f984c8059db",
+    "semantic_hash": "c4fcff2569cba87765c05f984c8059db"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Banco de Capacitores 400 kV (Blecaute T\u00e9rreo).md": {
+    "mtime": 1797881936.900457,
+    "seen": 1797970449.8987718,
+    "ast_hash": "e609b5d2dd2edda4de8775f2cedd823b",
+    "semantic_hash": "e609b5d2dd2edda4de8775f2cedd823b"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Bomba Dosadora e Ampolas (Composto G-IX).md": {
+    "mtime": 1797877361.951357,
+    "seen": 1797970449.8987718,
+    "ast_hash": "f5856d7a9139afb92907fe17292d908d",
+    "semantic_hash": "f5856d7a9139afb92907fe17292d908d"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Capacitor S\u00f4nico-El\u00e9trico Port\u00e1til.md": {
+    "mtime": 1797881546.510459,
+    "seen": 1797970449.8987718,
+    "ast_hash": "5b839826091f6790252912983291bb4e",
+    "semantic_hash": "5b839826091f6790252912983291bb4e"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Cilindros Klyntar e An\u00e9is Ultrass\u00f4nicos (6,5 kHz).md": {
+    "mtime": 1797877361.9523563,
+    "seen": 1797970449.8987718,
+    "ast_hash": "9202108ca2140619eb9f4aadd242e508",
+    "semantic_hash": "9202108ca2140619eb9f4aadd242e508"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Diret\u00f3rio de Locais - Computador da Recep\u00e7\u00e3o (T-01).md": {
+    "mtime": 1797877361.9528556,
+    "seen": 1797970449.8987718,
+    "ast_hash": "38358317c466ce9bcd143cf16353524b",
+    "semantic_hash": "38358317c466ce9bcd143cf16353524b"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Equipamentos da Doca e Eclusa Biom\u00e9trica (T-01).md": {
+    "mtime": 1797877361.9533553,
+    "seen": 1797970449.8987718,
+    "ast_hash": "9bd897b6aca0dd879c7fc46c3f8ac5f2",
+    "semantic_hash": "9bd897b6aca0dd879c7fc46c3f8ac5f2"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Escala de Cientistas do Setor - Computador da Recep\u00e7\u00e3o (T-01).md": {
+    "mtime": 1797877361.9538555,
+    "seen": 1797970449.8987718,
+    "ast_hash": "cd14f9555e59e34e125aaf98c5544cc4",
+    "semantic_hash": "cd14f9555e59e34e125aaf98c5544cc4"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Evid\u00eancias Bioel\u00e9tricas (Sujeito ARAC-02).md": {
+    "mtime": 1797877361.9543557,
+    "seen": 1797970449.8987718,
+    "ast_hash": "781dfc72d5ed088452269fefd177ee82",
+    "semantic_hash": "781dfc72d5ed088452269fefd177ee82"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Granada Qu\u00edmica de Composto G-IX (T-02).md": {
+    "mtime": 1797877361.9543557,
+    "seen": 1797970449.8987718,
+    "ast_hash": "f6444367924cbfff6fd7af5227920f66",
+    "semantic_hash": "f6444367924cbfff6fd7af5227920f66"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Legenda de Codinomes Klyntar (T-03).md": {
+    "mtime": 1797877361.9548569,
+    "seen": 1797970449.8987718,
+    "ast_hash": "ac9bd31335fd20c3ce3c7d30fdbfc1b1",
+    "semantic_hash": "ac9bd31335fd20c3ce3c7d30fdbfc1b1"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Lotes Forenses Criog\u00eanicos (-18 \u00b0C).md": {
+    "mtime": 1797877361.9548569,
+    "seen": 1797970449.8987718,
+    "ast_hash": "db6edacb3c45202268f7673a62aa0ab5",
+    "semantic_hash": "db6edacb3c45202268f7673a62aa0ab5"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Manifestos de Carga e Triagem (T-01).md": {
+    "mtime": 1797877361.9553561,
+    "seen": 1797970449.8987718,
+    "ast_hash": "ffff86b3bc23c3d5c01de6429cc4a3e0",
+    "semantic_hash": "ffff86b3bc23c3d5c01de6429cc4a3e0"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Painel de Telemetria de Carga (82% Superior).md": {
+    "mtime": 1797881546.786115,
+    "seen": 1797970449.8987718,
+    "ast_hash": "c96f11a42ec44eb156681087380cef8b",
+    "semantic_hash": "c96f11a42ec44eb156681087380cef8b"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Pertences Pessoais do Pesquisador Cheese (T-03).md": {
+    "mtime": 1797877361.9563563,
+    "seen": 1797970449.8987718,
+    "ast_hash": "d07ce89d63f2596365bb681a8d6c7ffa",
+    "semantic_hash": "d07ce89d63f2596365bb681a8d6c7ffa"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/Subesta\u00e7\u00e3o Traseira e Dutos (T-06).md": {
+    "mtime": 1797877361.956856,
+    "seen": 1797970449.8987718,
+    "ast_hash": "87e283ac028f5b2f90c0bd68039a5fb4",
+    "semantic_hash": "87e283ac028f5b2f90c0bd68039a5fb4"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Itens/V\u00e1lvula de Nitrog\u00eanio L\u00edquido (T-04).md": {
+    "mtime": 1797881546.6944504,
+    "seen": 1797970449.8987718,
+    "ast_hash": "5ea147278efbc1d9263a4f74fda783d7",
+    "semantic_hash": "5ea147278efbc1d9263a4f74fda783d7"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Sala T-01 - Recep\u00e7\u00e3o Blindada, Doca e Eclusa.md": {
+    "mtime": 1797877361.956856,
+    "seen": 1797970449.8987718,
+    "ast_hash": "752e402dddc8c026371b8444e9a339ee",
+    "semantic_hash": "752e402dddc8c026371b8444e9a339ee"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Sala T-02 - Laborat\u00f3rio de Farmacodin\u00e2mica (Ala G-IX).md": {
+    "mtime": 1797881507.9750957,
+    "seen": 1797970449.8987718,
+    "ast_hash": "8093469982ca8f5143dfa20972bd01bf",
+    "semantic_hash": "8093469982ca8f5143dfa20972bd01bf"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Sala T-03 - Laborat\u00f3rio Principal de Bioenergia e Anomalias.md": {
+    "mtime": 1797877361.958366,
+    "seen": 1797970449.8987718,
+    "ast_hash": "8a68ada9faa81523fa2b470d46da998f",
+    "semantic_hash": "8a68ada9faa81523fa2b470d46da998f"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Sala T-04 - C\u00e2mara Criog\u00eanica de Amostras Forenses.md": {
+    "mtime": 1797881508.0617943,
+    "seen": 1797970449.8987718,
+    "ast_hash": "91f33a0a7f89c0c7b2edc3d6d78eb201",
+    "semantic_hash": "91f33a0a7f89c0c7b2edc3d6d78eb201"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Sala T-05 - Banco de Provas Bal\u00edsticas, Descarga e Telemetria.md": {
+    "mtime": 1797881507.8863463,
+    "seen": 1797970449.8987718,
+    "ast_hash": "c7f9547bd20429c0ec8d44596f9f7cff",
+    "semantic_hash": "c7f9547bd20429c0ec8d44596f9f7cff"
+  },
+  "Galp\u00e3o 09/1\u00ba Andar (T\u00e9rreo)/Sala T-06 - N\u00facleo de Acesso Vertical e Manuten\u00e7\u00e3o.md": {
+    "mtime": 1797881936.8127496,
+    "seen": 1797970449.8987718,
+    "ast_hash": "6f8fef5ce367d10a7e35572fa05419ba",
+    "semantic_hash": "6f8fef5ce367d10a7e35572fa05419ba"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar - \u00c1rea Corporativa e Burocracia.md": {
+    "mtime": 1797881936.9936104,
+    "seen": 1797970449.8987718,
+    "ast_hash": "4c0f77d682783a752ae3f5adb73b80ea",
+    "semantic_hash": "4c0f77d682783a752ae3f5adb73b80ea"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Caixa Selada - Esp\u00f3lio Stacy (E-04).md": {
+    "mtime": 1797877361.961365,
+    "seen": 1797970449.8987718,
+    "ast_hash": "ac78c9847ea3fc5399d82d7afb0adb42",
+    "semantic_hash": "ac78c9847ea3fc5399d82d7afb0adb42"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Cart\u00e3o de Acesso N\u00edvel 3 e Contratos Militares (Cofre E-06).md": {
+    "mtime": 1797881546.9593017,
+    "seen": 1797970449.8987718,
+    "ast_hash": "1f63a82c6223a436c327ca2fb5c909ca",
+    "semantic_hash": "1f63a82c6223a436c327ca2fb5c909ca"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Claraboias e Entrada pelo Telhado (E-01).md": {
+    "mtime": 1797877361.961867,
+    "seen": 1797970449.8987718,
+    "ast_hash": "00f5a0afe78ca55be6ef384d5969c6e1",
+    "semantic_hash": "00f5a0afe78ca55be6ef384d5969c6e1"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Console e Tela Panor\u00e2mica de Resson\u00e2ncia Nexus (E-03).md": {
+    "mtime": 1797877361.9623642,
+    "seen": 1797970449.8987718,
+    "ast_hash": "b6b85d078b536cd5c4e189639ba22de8",
+    "semantic_hash": "b6b85d078b536cd5c4e189639ba22de8"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Contratos de Fachada e Planilhas (Projeto Fonte-Zero).md": {
+    "mtime": 1797877361.9628654,
+    "seen": 1797970449.8987718,
+    "ast_hash": "b04e7276e22f9fe301ee3a587db05223",
+    "semantic_hash": "b04e7276e22f9fe301ee3a587db05223"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Manual dos 3 Selos e Console CFTV (E-05).md": {
+    "mtime": 1797877361.9628654,
+    "seen": 1797970449.8987718,
+    "ast_hash": "beb6e309759fb430b48566b61ec20221",
+    "semantic_hash": "beb6e309759fb430b48566b61ec20221"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Memorando de Dissipa\u00e7\u00e3o T\u00e9rmica (T\u00faneis de Astoria).md": {
+    "mtime": 1797881547.0521488,
+    "seen": 1797970449.8987718,
+    "ast_hash": "636fde847aaa1845a6eb5621b188cdb9",
+    "semantic_hash": "636fde847aaa1845a6eb5621b188cdb9"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Mesa e Agenda de Sandi Brandenburg (E-01).md": {
+    "mtime": 1797877361.963865,
+    "seen": 1797970449.8987718,
+    "ast_hash": "e2dd3e2a985ae200ce730b3e081eb08b",
+    "semantic_hash": "e2dd3e2a985ae200ce730b3e081eb08b"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Plantas Clandestinas do Galp\u00e3o 09 (Astoria-09).md": {
+    "mtime": 1797881546.870907,
+    "seen": 1797970449.8987718,
+    "ast_hash": "8c5c55060e48aa5906a7ae3bf18f7e23",
+    "semantic_hash": "8c5c55060e48aa5906a7ae3bf18f7e23"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Itens/Tablet de Registro e Circular N\u00edvel 3 (E-01).md": {
+    "mtime": 1797877361.9643652,
+    "seen": 1797970449.8987718,
+    "ast_hash": "6657b7493d82d79a25d52787269ee7a6",
+    "semantic_hash": "6657b7493d82d79a25d52787269ee7a6"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Sala E-01 - Recep\u00e7\u00e3o Executiva e Hall Energia Limpa.md": {
+    "mtime": 1797881937.0893576,
+    "seen": 1797970449.8987718,
+    "ast_hash": "bee6f3d409ea7b5f906a9892f5a8dc73",
+    "semantic_hash": "bee6f3d409ea7b5f906a9892f5a8dc73"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Sala E-02 - Departamento Jur\u00eddico, Compliance e Contabilidade.md": {
+    "mtime": 1797877361.9653642,
+    "seen": 1797970449.8987718,
+    "ast_hash": "23abd3732c40ef9f3e75b03a4d0734aa",
+    "semantic_hash": "23abd3732c40ef9f3e75b03a4d0734aa"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Sala E-03 - Sala de Reuni\u00f5es Executiva e Arquivo Nexus.md": {
+    "mtime": 1797877361.9658642,
+    "seen": 1797970449.8987718,
+    "ast_hash": "e12364bf724f1da8582758ca68062e29",
+    "semantic_hash": "e12364bf724f1da8582758ca68062e29"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Sala E-04 - Arquivo Morto F\u00edsico e Auditoria.md": {
+    "mtime": 1797881937.2410777,
+    "seen": 1797970449.8987718,
+    "ast_hash": "b98186c54a8a6062b5c52688bafaf09b",
+    "semantic_hash": "b98186c54a8a6062b5c52688bafaf09b"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Sala E-05 - Central de CFTV, Servidores e Controle.md": {
+    "mtime": 1797881937.3412766,
+    "seen": 1797970449.8987718,
+    "ast_hash": "c5bdbe3e67f06788345163abf755bab9",
+    "semantic_hash": "c5bdbe3e67f06788345163abf755bab9"
+  },
+  "Galp\u00e3o 09/2\u00ba Andar/Sala E-06 - Diretoria Regional e Acesso ao 3\u00ba Andar.md": {
+    "mtime": 1797881508.4976194,
+    "seen": 1797970449.8987718,
+    "ast_hash": "6f057d46dc9bd24f724e75b4e11ed06f",
+    "semantic_hash": "6f057d46dc9bd24f724e75b4e11ed06f"
+  },
+  "Galp\u00e3o 09/3\u00ba Andar (Subterr\u00e2neo) - Grande Galp\u00e3o e Ala C-04.md": {
+    "mtime": 1797999419.9611309,
+    "seen": 1797999701.203906,
+    "ast_hash": "db74a0c605a1e71fa1f2161ad45b96d9",
+    "semantic_hash": "db74a0c605a1e71fa1f2161ad45b96d9"
+  },
+  "Galp\u00e3o 09/Documentos (2\u00ba Andar)/DOC-RX-05 - Estudo de Resson\u00e2ncia Nexus - Evento Ponte vs. Ativo NX-01.md": {
+    "mtime": 1797877361.9684525,
+    "seen": 1797970449.8987718,
+    "ast_hash": "2112eb0eb3845b70f13bff63166c424b",
+    "semantic_hash": "2112eb0eb3845b70f13bff63166c424b"
+  },
+  "Galp\u00e3o 09/Documentos (2\u00ba Andar)/DOC-RX-06 - Memorando Jur\u00eddico e Auditoria de Passivos (Arquivo Oscorp-Stacy).md": {
+    "mtime": 1797877361.9689562,
+    "seen": 1797970449.8987718,
+    "ast_hash": "d12e41aa1f1e3775a7523dd3d82e62d9",
+    "semantic_hash": "d12e41aa1f1e3775a7523dd3d82e62d9"
+  },
+  "Galp\u00e3o 09/Documentos (2\u00ba Andar)/DOC-RX-11 - Dossi\u00ea Conceitual - Seres Nexus, Pontos Nexus e Eventos Can\u00f4nicos.md": {
+    "mtime": 1797877361.969458,
+    "seen": 1797970449.8987718,
+    "ast_hash": "f9fad5e9d73a987c0a085d4b31102c7b",
+    "semantic_hash": "f9fad5e9d73a987c0a085d4b31102c7b"
+  },
+  "Galp\u00e3o 09/Documentos (2\u00ba Andar)/DOC-RX-12 - Relat\u00f3rio de Falha de Seguran\u00e7a - Evas\u00e3o do Carnificina.md": {
+    "mtime": 1797877361.9699574,
+    "seen": 1797970449.8987718,
+    "ast_hash": "a15d034622d52e526ad2761accc71fc2",
+    "semantic_hash": "a15d034622d52e526ad2761accc71fc2"
+  },
+  "Galp\u00e3o 09/Documentos (2\u00ba Andar)/DOC-RX-13 - Contratos Militares e Relat\u00f3rio Executivo (Cofre E-06).md": {
+    "mtime": 1797877361.9704561,
+    "seen": 1797970449.8987718,
+    "ast_hash": "a126ac193222c31ad8e0e6ccfc4ca309",
+    "semantic_hash": "a126ac193222c31ad8e0e6ccfc4ca309"
+  },
+  "Galp\u00e3o 09/Documentos (2\u00ba Andar)/DOC-RX-14 - Memorando de Dissipa\u00e7\u00e3o T\u00e9rmica (T\u00faneis de Astoria).md": {
+    "mtime": 1797877361.970958,
+    "seen": 1797970449.8987718,
+    "ast_hash": "39d31eea20e58ddf221e3a62cce0f82e",
+    "semantic_hash": "39d31eea20e58ddf221e3a62cce0f82e"
+  },
+  "Galp\u00e3o 09/Documentos (2\u00ba Andar)/DOC-RX-15 - Planta e Relat\u00f3rio de Apropria\u00e7\u00e3o Tecnol\u00f3gica (Rick Mason).md": {
+    "mtime": 1797877361.9714575,
+    "seen": 1797970449.8987718,
+    "ast_hash": "9cbb9f3b7ee02f6014498dda65714f34",
+    "semantic_hash": "9cbb9f3b7ee02f6014498dda65714f34"
+  },
+  "Galp\u00e3o 09/Documentos (2\u00ba Andar)/DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI).md": {
+    "mtime": 1797877361.9714575,
+    "seen": 1797970449.8987718,
+    "ast_hash": "2cf6754d499bfff0917999fe86e9f722",
+    "semantic_hash": "2cf6754d499bfff0917999fe86e9f722"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura).md": {
+    "mtime": 1797877361.9724574,
+    "seen": 1797970449.8987718,
+    "ast_hash": "3711595b78a5bea62673bfbfeb399e01",
+    "semantic_hash": "3711595b78a5bea62673bfbfeb399e01"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/DOC-RX-18 - Prontu\u00e1rio Biom\u00e9trico de Brie Fromage (Ativo NX-01).md": {
+    "mtime": 1797877361.972951,
+    "seen": 1797970449.8987718,
+    "ast_hash": "7c4f532d7fecc87450ea31d68fbe132a",
+    "semantic_hash": "7c4f532d7fecc87450ea31d68fbe132a"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04.md": {
+    "mtime": 1797877361.9734714,
+    "seen": 1797970449.8987718,
+    "ast_hash": "954ed9872370a5390490c013a384de02",
+    "semantic_hash": "954ed9872370a5390490c013a384de02"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/Mesa S-02/S02-A - Ordem de Convoca\u00e7\u00e3o Noturna.md": {
+    "mtime": 1797877361.9739752,
+    "seen": 1797970449.8987718,
+    "ast_hash": "961a802f7c386cd5497be682bf529eeb",
+    "semantic_hash": "961a802f7c386cd5497be682bf529eeb"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/Mesa S-02/S02-B - Folha de Plant\u00e3o do Interfone.md": {
+    "mtime": 1797877361.974476,
+    "seen": 1797970449.8987718,
+    "ast_hash": "f93cbfb73d0fb91abffc73542b08b1f3",
+    "semantic_hash": "f93cbfb73d0fb91abffc73542b08b1f3"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/Mesa S-02/S02-C - Laudo Neurol\u00f3gico da M\u00e3e.md": {
+    "mtime": 1797877361.9749773,
+    "seen": 1797970449.8987718,
+    "ast_hash": "3b00fe4dbd6160d93f336f3c2740f70e",
+    "semantic_hash": "3b00fe4dbd6160d93f336f3c2740f70e"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/Mesa S-02/S02-D - Celular e Bilhete da M\u00e3e.md": {
+    "mtime": 1797877361.9754753,
+    "seen": 1797970449.8987718,
+    "ast_hash": "9e7ca403b4c3f484a8eaa21a4be75652",
+    "semantic_hash": "9e7ca403b4c3f484a8eaa21a4be75652"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/Mesa S-02/S02-E - Cart\u00e3o de Krieger e Declara\u00e7\u00e3o.md": {
+    "mtime": 1797877361.9754753,
+    "seen": 1797970449.8987718,
+    "ast_hash": "92c99c98c4334aa315f9bc097e2ecac8",
+    "semantic_hash": "92c99c98c4334aa315f9bc097e2ecac8"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/Mesa S-02/S02-F - Caderno de Cheese.md": {
+    "mtime": 1797877361.975976,
+    "seen": 1797970449.8987718,
+    "ast_hash": "e92cf1b50c17e0b44ba85975493f0108",
+    "semantic_hash": "e92cf1b50c17e0b44ba85975493f0108"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/Mesa S-02/S02-G - Carta a N\u01ceil\u00e0o.md": {
+    "mtime": 1797881693.766957,
+    "seen": 1797970449.8987718,
+    "ast_hash": "6358b22bc8568575035fb7ac4a8227c2",
+    "semantic_hash": "6358b22bc8568575035fb7ac4a8227c2"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/Mesa S-02/S02-H - Carta para Brie.md": {
+    "mtime": 1797881693.8661516,
+    "seen": 1797970449.8987718,
+    "ast_hash": "22c4e946fc700ec1b0a413b53a3756b9",
+    "semantic_hash": "22c4e946fc700ec1b0a413b53a3756b9"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/Mesa S-02/S02-I - Desenho da Brie.md": {
+    "mtime": 1797881693.9624019,
+    "seen": 1797970449.8987718,
+    "ast_hash": "fd2f0eef7357bdd09433f190d8ae02ab",
+    "semantic_hash": "fd2f0eef7357bdd09433f190d8ae02ab"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/OSC-GEN-NO-PRV-07 - Dossi\u00ea de Filia\u00e7\u00e3o e Tutela - Gabriel e Sarah Stacy.md": {
+    "mtime": 1797881937.4645011,
+    "seen": 1797970449.8987718,
+    "ast_hash": "b9c7c7ea621e36beec0d50c9ff2689ca",
+    "semantic_hash": "b9c7c7ea621e36beec0d50c9ff2689ca"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/OSC-MED-STC-01 - Prontu\u00e1rio Cl\u00ednico Oscorp - Gabriel e Sarah Stacy.md": {
+    "mtime": 1797881937.5630257,
+    "seen": 1797970449.8987718,
+    "ast_hash": "e499ca87024fafe6d2119f1c8380a210",
+    "semantic_hash": "e499ca87024fafe6d2119f1c8380a210"
+  },
+  "Galp\u00e3o 09/Documentos (T\u00e9rreo)/DOC-RX-01 - Estudo Farmacodin\u00e2mico da F\u00f3rmula Goblin.md": {
+    "mtime": 1797877361.9789853,
+    "seen": 1797970449.8987718,
+    "ast_hash": "93228af1d4b22a763bfbe4b50fca6073",
+    "semantic_hash": "93228af1d4b22a763bfbe4b50fca6073"
+  },
+  "Galp\u00e3o 09/Documentos (T\u00e9rreo)/DOC-RX-01B - Relat\u00f3rio Cl\u00ednico Censurado - Caso Stacy.md": {
+    "mtime": 1797877361.9794858,
+    "seen": 1797970449.8987718,
+    "ast_hash": "fbebf336593770d51358f0e1561892ab",
+    "semantic_hash": "fbebf336593770d51358f0e1561892ab"
+  },
+  "Galp\u00e3o 09/Documentos (T\u00e9rreo)/DOC-RX-02 - Extra\u00e7\u00e3o Bioenerg\u00e9tica em Organismos Klyntar.md": {
+    "mtime": 1797877361.9799862,
+    "seen": 1797970449.8987718,
+    "ast_hash": "704ffcdd76f4117a8105b03f256ba967",
+    "semantic_hash": "704ffcdd76f4117a8105b03f256ba967"
+  },
+  "Galp\u00e3o 09/Documentos (T\u00e9rreo)/DOC-RX-03 - Dossi\u00ea Bioel\u00e9trico - Vigilante Aracn\u00eddeo Secund\u00e1rio.md": {
+    "mtime": 1797877361.9804864,
+    "seen": 1797970449.8987718,
+    "ast_hash": "06d5e2cda71668925eb3c00ad026e431",
+    "semantic_hash": "06d5e2cda71668925eb3c00ad026e431"
+  },
+  "Galp\u00e3o 09/Documentos (T\u00e9rreo)/DOC-RX-04 - Registro de Incidentes e Matriz de Vil\u00f5es.md": {
+    "mtime": 1797877361.9804864,
+    "seen": 1797970449.8992715,
+    "ast_hash": "b74713861251bddc1c82d37a53bc4d0a",
+    "semantic_hash": "b74713861251bddc1c82d37a53bc4d0a"
+  },
+  "Galp\u00e3o 09/Documentos (T\u00e9rreo)/DOC-RX-07 - Invent\u00e1rio Criog\u00eanico - Super Soldado e Precursores Goblin.md": {
+    "mtime": 1797881455.7634413,
+    "seen": 1797970449.8992715,
+    "ast_hash": "e51b6033e2ed73b2996794e8f85317c7",
+    "semantic_hash": "e51b6033e2ed73b2996794e8f85317c7"
+  },
+  "Galp\u00e3o 09/Documentos (T\u00e9rreo)/DOC-RX-08 - Dossi\u00ea de Engenharia Reversa - Projeto Aracn\u00eddeo.md": {
+    "mtime": 1797881455.844788,
+    "seen": 1797970449.8992715,
+    "ast_hash": "d9a3b9c341a27508bcaff596de3476c2",
+    "semantic_hash": "d9a3b9c341a27508bcaff596de3476c2"
+  },
+  "Galp\u00e3o 09/Documentos (T\u00e9rreo)/DOC-RX-09 - Logs de Ensaios de Replica\u00e7\u00e3o de Poderes.md": {
+    "mtime": 1797881455.931947,
+    "seen": 1797970449.8992715,
+    "ast_hash": "fe1c0679a654e1c17d9dc48a0cda9dec",
+    "semantic_hash": "fe1c0679a654e1c17d9dc48a0cda9dec"
+  },
+  "Galp\u00e3o 09/Documentos (T\u00e9rreo)/DOC-RX-10 - Projeto Martelo (Tentativa Fracassada de Replica\u00e7\u00e3o do Mjolnir).md": {
+    "mtime": 1797881456.0310526,
+    "seen": 1797970449.8992715,
+    "ast_hash": "eebf2a4792cc8cc35dd0ff9673700714",
+    "semantic_hash": "eebf2a4792cc8cc35dd0ff9673700714"
+  },
+  "Galp\u00e3o 09/Galp\u00e3o Log\u00edstico 09 - Mapa dos 3 Andares.md": {
+    "mtime": 1797881937.8472013,
+    "seen": 1797970449.8992715,
+    "ast_hash": "8e3f3135a0d44fb0c845d737d468557d",
+    "semantic_hash": "8e3f3135a0d44fb0c845d737d468557d"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato) - Grande Galp\u00e3o e Ala C-04.md": {
+    "mtime": 1797881693.1772342,
+    "seen": 1797970449.8992715,
+    "ast_hash": "fe4ed91ac67d26ab4a96f6b30c421ab3",
+    "semantic_hash": "fe4ed91ac67d26ab4a96f6b30c421ab3"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/C\u00e2mara C-04 - Grande Sala-Cont\u00eainer e Sal\u00e3o Subterr\u00e2neo.md": {
+    "mtime": 1797999390.6960235,
+    "seen": 1797999701.203906,
+    "ast_hash": "0930ae948c64465213d7aacd018c534f",
+    "semantic_hash": "0930ae948c64465213d7aacd018c534f"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Esta\u00e7\u00e3o S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura).md": {
+    "mtime": 1797999357.2760928,
+    "seen": 1797999701.203906,
+    "ast_hash": "4e1a64b7b544c9f9bfcc363b57e1e71f",
+    "semantic_hash": "4e1a64b7b544c9f9bfcc363b57e1e71f"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Esta\u00e7\u00e3o S-02 - Prontu\u00e1rio Biom\u00e9trico de Brie Fromage (Ativo NX-01).md": {
+    "mtime": 1797999390.393882,
+    "seen": 1797999701.203906,
+    "ast_hash": "749aeb1232764d05d988b0e2f1dc40fc",
+    "semantic_hash": "749aeb1232764d05d988b0e2f1dc40fc"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Esta\u00e7\u00e3o S-03 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04.md": {
+    "mtime": 1797999390.4979787,
+    "seen": 1797999701.203906,
+    "ast_hash": "d480cce51c196777fd67b4b18047d8e3",
+    "semantic_hash": "d480cce51c196777fd67b4b18047d8e3"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Itens/Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01).md": {
+    "mtime": 1797881693.4292767,
+    "seen": 1797970449.8992715,
+    "ast_hash": "5f2d6748d7b11ef1fc95f7b3cc9162fa",
+    "semantic_hash": "5f2d6748d7b11ef1fc95f7b3cc9162fa"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Itens/Console de Biotelemetria e Interfone de Brie (S-02).md": {
+    "mtime": 1797877361.9864976,
+    "seen": 1797970449.8992715,
+    "ast_hash": "7c5a241de79d6d396e92b2ae63346304",
+    "semantic_hash": "7c5a241de79d6d396e92b2ae63346304"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Itens/Controle do Trilho Subterr\u00e2neo de Evacua\u00e7\u00e3o (S-03).md": {
+    "mtime": 1797877361.9875014,
+    "seen": 1797970449.8992715,
+    "ast_hash": "6999e10931ee925ef20a5f8b3c692012",
+    "semantic_hash": "6999e10931ee925ef20a5f8b3c692012"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Itens/Grande Sala-Cont\u00eainer e os 3 Selos Luminosos (C-04).md": {
+    "mtime": 1797877361.988008,
+    "seen": 1797970449.8992715,
+    "ast_hash": "1ba89fb52f4e177dc5ef85f6a5288479",
+    "semantic_hash": "1ba89fb52f4e177dc5ef85f6a5288479"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Itens/Painel de Carga Ramal B-00 e V\u00e1lvula G-IX (S-03).md": {
+    "mtime": 1797877361.9885118,
+    "seen": 1797970449.8992715,
+    "ast_hash": "e75e0269e109ce2070b23f736cc9689e",
+    "semantic_hash": "e75e0269e109ce2070b23f736cc9689e"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Itens/Passarelas Elevadas e Tambores Vol\u00e1teis (C-04).md": {
+    "mtime": 1797881693.6710818,
+    "seen": 1797970449.8992715,
+    "ast_hash": "c414619c879628159d8264bd6800238e",
+    "semantic_hash": "c414619c879628159d8264bd6800238e"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Itens/Terminal de Arquivo Mestre Oscorp-Stacy (S-01).md": {
+    "mtime": 1797877361.9890065,
+    "seen": 1797970449.8992715,
+    "ast_hash": "7d4e92e49fb55c38634de350036e4798",
+    "semantic_hash": "7d4e92e49fb55c38634de350036e4798"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Itens/Terminal de Telemetria Banda R-616 e Log de Krieger (S-03).md": {
+    "mtime": 1797877361.9895067,
+    "seen": 1797970449.8992715,
+    "ast_hash": "2f439ee11ab0e30daf44b15cb1205150",
+    "semantic_hash": "2f439ee11ab0e30daf44b15cb1205150"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Sala S-00 - Eclusa T\u00e1tica, Guarita da Toca e Armaria de C\u00e9lulas.md": {
+    "mtime": 1797999357.187461,
+    "seen": 1797999701.203906,
+    "ast_hash": "dd38201243bb50e9153d6d69ecd5d483",
+    "semantic_hash": "dd38201243bb50e9153d6d69ecd5d483"
+  },
+  "Galp\u00e3o 09/Subterr\u00e2neo (Toca do Rato)/Sala S-04 - Subesta\u00e7\u00e3o de Dissipa\u00e7\u00e3o T\u00e9rmica, Fosso do Trilho e Ref\u00fagio Oculto.md": {
+    "mtime": 1797999390.595027,
+    "seen": 1797999701.203906,
+    "ast_hash": "40c257c437c8e6bef85e2da9021b3ac2",
+    "semantic_hash": "40c257c437c8e6bef85e2da9021b3ac2"
+  },
+  "Personagens/Abigail Brand.md": {
+    "mtime": 1797877362.149132,
+    "seen": 1797970449.8992715,
+    "ast_hash": "eb22701e8e324f560ba23aa43340f81d",
+    "semantic_hash": "eb22701e8e324f560ba23aa43340f81d"
+  },
+  "Personagens/Agentes da Roxxon.md": {
+    "mtime": 1797999357.0042696,
+    "seen": 1797999701.203906,
+    "ast_hash": "b3cf71a5a4b848ca96feb97e74f747ff",
+    "semantic_hash": "b3cf71a5a4b848ca96feb97e74f747ff"
+  },
+  "Personagens/Brie (Ser Nexus).md": {
+    "mtime": 1797877362.150136,
+    "seen": 1797970449.8992715,
+    "ast_hash": "ffecc1e47e9d73650671e2570d881495",
+    "semantic_hash": "ffecc1e47e9d73650671e2570d881495"
+  },
+  "Personagens/Cheese (Pesquisador da Roxxon).md": {
+    "mtime": 1797877362.151141,
+    "seen": 1797970449.8992715,
+    "ast_hash": "fc2d1f0e9ad3d04c5de46cd03d03a3ae",
+    "semantic_hash": "fc2d1f0e9ad3d04c5de46cd03d03a3ae"
+  },
+  "Personagens/Doutor Destino (Victor Von Doom).md": {
+    "mtime": 1797999419.881397,
+    "seen": 1797999701.203906,
+    "ast_hash": "e9fbdd2390a2b26bbca30548eefa1a1e",
+    "semantic_hash": "e9fbdd2390a2b26bbca30548eefa1a1e"
+  },
+  "Personagens/Duende Vermelho (Norman Osborn).md": {
+    "mtime": 1797877362.1516418,
+    "seen": 1797970449.8992715,
+    "ast_hash": "849a4256c1c1b261fb667e52b0d8c45e",
+    "semantic_hash": "849a4256c1c1b261fb667e52b0d8c45e"
+  },
+  "Personagens/Gabriel Stacy (Forma Base).md": {
+    "mtime": 1797881402.367605,
+    "seen": 1797970449.8992715,
+    "ast_hash": "e6035d54df25bb73c34b998eb848fc9a",
+    "semantic_hash": "e6035d54df25bb73c34b998eb848fc9a"
+  },
+  "Personagens/Jogadores/Guia de Cria\u00e7\u00e3o de Personagens (Rank 4 - d616).md": {
+    "mtime": 1797877362.2462697,
+    "seen": 1797970449.8992715,
+    "ast_hash": "6ab4e5e6de95fac9033a29e18a31034e",
+    "semantic_hash": "6ab4e5e6de95fac9033a29e18a31034e"
+  },
+  "Personagens/Jogadores/Hist\u00f3rias Individuais dos Jogadores.md": {
+    "mtime": 1797877362.2477825,
+    "seen": 1797970449.8992715,
+    "ast_hash": "8dffdca96b1784ccd134653273e15705",
+    "semantic_hash": "8dffdca96b1784ccd134653273e15705"
+  },
+  "Personagens/Jogadores/Jogador 01 - Mutante (Melee).md": {
+    "mtime": 1797877362.2482812,
+    "seen": 1797970449.8992715,
+    "ast_hash": "40a65cbfc828f0b09ccc174939a53523",
+    "semantic_hash": "40a65cbfc828f0b09ccc174939a53523"
+  },
+  "Personagens/Jogadores/Jogador 02 - Mutante (Agility - Tiro).md": {
+    "mtime": 1797877362.2487836,
+    "seen": 1797970449.8992715,
+    "ast_hash": "f458312628a90d15fd3a1e49ae8e26aa",
+    "semantic_hash": "f458312628a90d15fd3a1e49ae8e26aa"
+  },
+  "Personagens/Jogadores/Jogador 03 - Mutante (Ego - Ilus\u00e3o e Telepatia).md": {
+    "mtime": 1797877362.2496617,
+    "seen": 1797970449.8992715,
+    "ast_hash": "0d5313f20ad5bb4df66955849181adb9",
+    "semantic_hash": "0d5313f20ad5bb4df66955849181adb9"
+  },
+  "Personagens/Jogadores/Jogador 04 - Gen\u00e9tica Alterada (Logic - T\u00e1tica e Telecinese).md": {
+    "mtime": 1797877362.2501664,
+    "seen": 1797970449.8992715,
+    "ast_hash": "9e303dd1e97c07c9e487c5cdc2a909d1",
+    "semantic_hash": "9e303dd1e97c07c9e487c5cdc2a909d1"
+  },
+  "Personagens/Jogadores/Jogador 05 - Gen\u00e9tica Alterada (Vigilance - Sentidos e Reflexos).md": {
+    "mtime": 1797877362.2506685,
+    "seen": 1797970449.8992715,
+    "ast_hash": "37f30db53c638d460ab66d87f2ba795f",
+    "semantic_hash": "37f30db53c638d460ab66d87f2ba795f"
+  },
+  "Personagens/Jogadores/Novos Herois/Heroi 01 - Mutante (Elemental - Fogo).md": {
+    "mtime": 1797877362.2516658,
+    "seen": 1797970449.8992715,
+    "ast_hash": "423966198c07e4b36ea399ee2ede439f",
+    "semantic_hash": "423966198c07e4b36ea399ee2ede439f"
+  },
+  "Personagens/Jogadores/Novos Herois/Heroi 02 - Mutante (Fase e Laminas).md": {
+    "mtime": 1797877362.252166,
+    "seen": 1797970449.8992715,
+    "ast_hash": "294fd31c11b0ca312b5da865670e9ef0",
+    "semantic_hash": "294fd31c11b0ca312b5da865670e9ef0"
+  },
+  "Personagens/Jogadores/Novos Herois/Heroi 03 - Genetica Alterada (Regeneracao e Elasticidade).md": {
+    "mtime": 1797877362.252666,
+    "seen": 1797970449.8992715,
+    "ast_hash": "2fc4a971a85f3eebd9b9084417027df2",
+    "semantic_hash": "2fc4a971a85f3eebd9b9084417027df2"
+  },
+  "Personagens/Jogadores/Novos Herois/Heroi 04 - Humano sem Poderes (Vigilante Tatico).md": {
+    "mtime": 1797877362.2531679,
+    "seen": 1797970449.8992715,
+    "ast_hash": "1e4dc6d97b5bf95c41cf29958a7fbf6b",
+    "semantic_hash": "1e4dc6d97b5bf95c41cf29958a7fbf6b"
+  },
+  "Personagens/Jogadores/Oraculo_LimboOS_Novos_Herois.md": {
+    "mtime": 1797877362.2537656,
+    "seen": 1797970449.8992715,
+    "ast_hash": "0bc8438e338be4abd8a73d34a40b703e",
+    "semantic_hash": "0bc8438e338be4abd8a73d34a40b703e"
+  },
+  "Personagens/Jogadores/Plano T\u00e9cnico - Sistema de Despertar de Poderes (JS para Limbo OS).md": {
+    "mtime": 1797877362.25427,
+    "seen": 1797970449.8992715,
+    "ast_hash": "1536e6886e7f73037ec45e53d0747d34",
+    "semantic_hash": "1536e6886e7f73037ec45e53d0747d34"
+  },
+  "Personagens/Jogadores/Sistema de Sele\u00e7\u00e3o e Desempate (Sorteio Narrativo).md": {
+    "mtime": 1797877362.2547693,
+    "seen": 1797970449.8992715,
+    "ast_hash": "6ed13cae40402bc3e110fdbbca0cef3e",
+    "semantic_hash": "6ed13cae40402bc3e110fdbbca0cef3e"
+  },
+  "Personagens/Kindred (Gabriel e Sarah Stacy).md": {
+    "mtime": 1797877362.2547693,
+    "seen": 1797970449.8992715,
+    "ast_hash": "d0beaad455a5432c4297a37d14ffc863",
+    "semantic_hash": "d0beaad455a5432c4297a37d14ffc863"
+  },
+  "Personagens/N\u01ceil\u00e0o Fromage (M\u00e3e da Brie).md": {
+    "mtime": 1797877362.2552698,
+    "seen": 1797970449.8992715,
+    "ast_hash": "0e6c67af24e3ef338be0f0e6120c003b",
+    "semantic_hash": "0e6c67af24e3ef338be0f0e6120c003b"
+  },
+  "Personagens/Sarah Stacy (Forma Base).md": {
+    "mtime": 1797881402.4583037,
+    "seen": 1797970449.8992715,
+    "ast_hash": "4ab470cd58d1027495a38fb4e12bee6e",
+    "semantic_hash": "4ab470cd58d1027495a38fb4e12bee6e"
+  },
+  "README.md": {
+    "mtime": 1797878310.838014,
+    "seen": 1797970449.8992715,
+    "ast_hash": "53e36652df30ef438b8b52ca50cdfb1d",
+    "semantic_hash": "53e36652df30ef438b8b52ca50cdfb1d"
+  },
+  "Resumo do Mestre (1 p\u00e1gina).md": {
+    "mtime": 1797881853.8640082,
+    "seen": 1797970449.8992715,
+    "ast_hash": "4661adad9785d7ce7e8388ade128812f",
+    "semantic_hash": "4661adad9785d7ce7e8388ade128812f"
+  },
+  "Trilha Sonora - Converg\u00eancia Macabra.md": {
+    "mtime": 1797877362.2627804,
+    "seen": 1797970449.8992715,
+    "ast_hash": "e74503500aa160e6608e8fba4193d743",
+    "semantic_hash": "e74503500aa160e6608e8fba4193d743"
+  },
+  "docs/index.html": {
+    "mtime": 1797877362.2716238,
+    "seen": 1797970449.8992715,
+    "ast_hash": "72b6148ce87d5e61c28eac762ec55c64",
+    "semantic_hash": "72b6148ce87d5e61c28eac762ec55c64"
+  },
+  "state/respostas/README.md": {
+    "mtime": 1797877362.2776272,
+    "seen": 1797970449.8992715,
+    "ast_hash": "cf0af73f8ef65a569a5c00fdc1914543",
+    "semantic_hash": "cf0af73f8ef65a569a5c00fdc1914543"
+  },
+  "state/status-board.md": {
+    "mtime": 1797877362.2781312,
+    "seen": 1797970449.8992715,
+    "ast_hash": "afba13aa48347e5fdf2652448092172c",
+    "semantic_hash": "afba13aa48347e5fdf2652448092172c"
+  },
+  "Personagens/Jogadores/Fichas PDF/Heroi 01 - Mutante (Elemental - Fogo).pdf": {
+    "mtime": 1797877362.16565,
+    "seen": 1797970449.8992715,
+    "ast_hash": "72fc9c78d394f2e27213e774dbb7e4f5",
+    "semantic_hash": "72fc9c78d394f2e27213e774dbb7e4f5"
+  },
+  "Personagens/Jogadores/Fichas PDF/Heroi 02 - Mutante (Fase e Laminas).pdf": {
+    "mtime": 1797877362.1741579,
+    "seen": 1797970449.8992715,
+    "ast_hash": "1ca78628c685ad2deb289e9513451359",
+    "semantic_hash": "1ca78628c685ad2deb289e9513451359"
+  },
+  "Personagens/Jogadores/Fichas PDF/Heroi 03 - Genetica Alterada (Regeneracao e Elasticidade).pdf": {
+    "mtime": 1797877362.1826804,
+    "seen": 1797970449.8992715,
+    "ast_hash": "55ae665a46a7df4fbed9834516a566c2",
+    "semantic_hash": "55ae665a46a7df4fbed9834516a566c2"
+  },
+  "Personagens/Jogadores/Fichas PDF/Heroi 04 - Humano sem Poderes (Vigilante Tatico).pdf": {
+    "mtime": 1797877362.1907082,
+    "seen": 1797970449.8992715,
+    "ast_hash": "8291807e4f47cffaf449371bf8c550b6",
+    "semantic_hash": "8291807e4f47cffaf449371bf8c550b6"
+  },
+  "Personagens/Jogadores/Fichas PDF/Jogador 01 - Mutante (Melee).pdf": {
+    "mtime": 1797877362.1992142,
+    "seen": 1797970449.8992715,
+    "ast_hash": "d3f4dc01e1a8e2cd3b8f10f1df1384ea",
+    "semantic_hash": "d3f4dc01e1a8e2cd3b8f10f1df1384ea"
+  },
+  "Personagens/Jogadores/Fichas PDF/Jogador 02 - Mutante (Agility - Tiro).pdf": {
+    "mtime": 1797877362.2067163,
+    "seen": 1797970449.8992715,
+    "ast_hash": "6d2e26d1d15aa4849b6469c58731f6d6",
+    "semantic_hash": "6d2e26d1d15aa4849b6469c58731f6d6"
+  },
+  "Personagens/Jogadores/Fichas PDF/Jogador 03 - Mutante (Ego - Ilus\u00e3o e Telepatia).pdf": {
+    "mtime": 1797877362.2162368,
+    "seen": 1797970449.8992715,
+    "ast_hash": "f0925cbb4856e9472c3feafbe6f9e457",
+    "semantic_hash": "f0925cbb4856e9472c3feafbe6f9e457"
+  },
+  "Personagens/Jogadores/Fichas PDF/Jogador 04 - Gen\u00e9tica Alterada (Logic - T\u00e1tica e Telecinese).pdf": {
+    "mtime": 1797877362.2257495,
+    "seen": 1797970449.8992715,
+    "ast_hash": "3e2ddd65d3b7de13411c023265a815a2",
+    "semantic_hash": "3e2ddd65d3b7de13411c023265a815a2"
+  },
+  "Personagens/Jogadores/Fichas PDF/Jogador 05 - Gen\u00e9tica Alterada (Vigilance - Sentidos e Reflexos).pdf": {
+    "mtime": 1797877362.234762,
+    "seen": 1797970449.8992715,
+    "ast_hash": "8ea44676bf571a2657b7230701676abc",
+    "semantic_hash": "8ea44676bf571a2657b7230701676abc"
+  },
+  "Personagens/Jogadores/Fichas PDF/Todas as Fichas (Impress\u00e3o).pdf": {
+    "mtime": 1797877362.2462697,
+    "seen": 1797970449.8992715,
+    "ast_hash": "981cf6a93ede8bc4c999a08f2483f1b2",
+    "semantic_hash": "981cf6a93ede8bc4c999a08f2483f1b2"
+  },
+  "Girl_hugging_plush_dinosaur_toy_c1de35e7.jpg": {
+    "mtime": 1797877361.9955113,
+    "seen": 1797970449.8992715,
+    "ast_hash": "ddd1ec8b90d9b47fda0258f1275f4789",
+    "semantic_hash": "ddd1ec8b90d9b47fda0258f1275f4789"
+  },
+  "Imagens/Handouts/h_agenda.png": {
+    "mtime": 1797877361.9965115,
+    "seen": 1797970449.8992715,
+    "ast_hash": "c72bb98b4e33872661417893ec8c1b96",
+    "semantic_hash": "c72bb98b4e33872661417893ec8c1b96"
+  },
+  "Imagens/Handouts/h_arac-02.png": {
+    "mtime": 1797877361.9985204,
+    "seen": 1797970449.8992715,
+    "ast_hash": "687511c17e9ed38cc1312f1d17ceaf1e",
+    "semantic_hash": "687511c17e9ed38cc1312f1d17ceaf1e"
+  },
+  "Imagens/Handouts/h_bilhete-nailao.png": {
+    "mtime": 1797999463.0504048,
+    "seen": 1797999701.203906,
+    "ast_hash": "fa76c0f7281c7924f2d436d1afbb4847",
+    "semantic_hash": "fa76c0f7281c7924f2d436d1afbb4847"
+  },
+  "Imagens/Handouts/h_carta-norman.png": {
+    "mtime": 1797999456.3313162,
+    "seen": 1797999701.203906,
+    "ast_hash": "aa0020cb99930dff2d21052bc9fadde6",
+    "semantic_hash": "aa0020cb99930dff2d21052bc9fadde6"
+  },
+  "Imagens/Handouts/h_cartao-n3.png": {
+    "mtime": 1797877362.0016632,
+    "seen": 1797970449.8992715,
+    "ast_hash": "6c2bb1730d719fec6c143114cf9d2dc7",
+    "semantic_hash": "6c2bb1730d719fec6c143114cf9d2dc7"
+  },
+  "Imagens/Handouts/h_console-e03.png": {
+    "mtime": 1797877362.0026639,
+    "seen": 1797970449.8992715,
+    "ast_hash": "7c9a847241486cb9af3f8dfbe0dfd2ad",
+    "semantic_hash": "7c9a847241486cb9af3f8dfbe0dfd2ad"
+  },
+  "Imagens/Handouts/h_diretorio.png": {
+    "mtime": 1797877362.0041635,
+    "seen": 1797970449.8992715,
+    "ast_hash": "0affdf9073ebb3b84c1edc8752505a80",
+    "semantic_hash": "0affdf9073ebb3b84c1edc8752505a80"
+  },
+  "Imagens/Handouts/h_doc-rx-01.png": {
+    "mtime": 1797877362.006662,
+    "seen": 1797970449.8992715,
+    "ast_hash": "35c865d83cfaa5ae8973734635294dfe",
+    "semantic_hash": "35c865d83cfaa5ae8973734635294dfe"
+  },
+  "Imagens/Handouts/h_doc-rx-01b.png": {
+    "mtime": 1797877362.0086706,
+    "seen": 1797970449.8992715,
+    "ast_hash": "fe3f29711c55c3aec3a09295e67577ed",
+    "semantic_hash": "fe3f29711c55c3aec3a09295e67577ed"
+  },
+  "Imagens/Handouts/h_doc-rx-02.png": {
+    "mtime": 1797877362.011174,
+    "seen": 1797970449.8992715,
+    "ast_hash": "25a18bdc8740e58b5899fa94cec00d3b",
+    "semantic_hash": "25a18bdc8740e58b5899fa94cec00d3b"
+  },
+  "Imagens/Handouts/h_doc-rx-03.png": {
+    "mtime": 1797877362.0136743,
+    "seen": 1797970449.8992715,
+    "ast_hash": "72167f1c6b6585853c60e8e2d49f291c",
+    "semantic_hash": "72167f1c6b6585853c60e8e2d49f291c"
+  },
+  "Imagens/Handouts/h_doc-rx-04.png": {
+    "mtime": 1797877362.0166736,
+    "seen": 1797970449.8992715,
+    "ast_hash": "5a8f7fd9da0bfa61c8b3cfd340b8042e",
+    "semantic_hash": "5a8f7fd9da0bfa61c8b3cfd340b8042e"
+  },
+  "Imagens/Handouts/h_doc-rx-05.png": {
+    "mtime": 1797877362.020185,
+    "seen": 1797970449.8992715,
+    "ast_hash": "fe75a8a5bf47362402e12f54b2cf3e1e",
+    "semantic_hash": "fe75a8a5bf47362402e12f54b2cf3e1e"
+  },
+  "Imagens/Handouts/h_doc-rx-06.png": {
+    "mtime": 1797877362.0231838,
+    "seen": 1797970449.8992715,
+    "ast_hash": "238f8e6eba52b11be68e31ce7fb8383d",
+    "semantic_hash": "238f8e6eba52b11be68e31ce7fb8383d"
+  },
+  "Imagens/Handouts/h_doc-rx-07.png": {
+    "mtime": 1797877362.0251865,
+    "seen": 1797970449.8992715,
+    "ast_hash": "bae4fe8ecb35ff96ab697f60941a471a",
+    "semantic_hash": "bae4fe8ecb35ff96ab697f60941a471a"
+  },
+  "Imagens/Handouts/h_doc-rx-08.png": {
+    "mtime": 1797877362.0266867,
+    "seen": 1797970449.8992715,
+    "ast_hash": "0f74eee0d7b2481aac1f636b2f837e05",
+    "semantic_hash": "0f74eee0d7b2481aac1f636b2f837e05"
+  },
+  "Imagens/Handouts/h_doc-rx-09.png": {
+    "mtime": 1797877362.028696,
+    "seen": 1797970449.8992715,
+    "ast_hash": "3f3ac515513b360f7e913cd58ae37758",
+    "semantic_hash": "3f3ac515513b360f7e913cd58ae37758"
+  },
+  "Imagens/Handouts/h_doc-rx-10.png": {
+    "mtime": 1797877362.0306993,
+    "seen": 1797970449.8992715,
+    "ast_hash": "20a713710ad6044b54e7e0c520bd03ec",
+    "semantic_hash": "20a713710ad6044b54e7e0c520bd03ec"
+  },
+  "Imagens/Handouts/h_doc-rx-11.png": {
+    "mtime": 1797877362.032705,
+    "seen": 1797970449.8992715,
+    "ast_hash": "e04bdc312079b65909cbd2d38f27bcf7",
+    "semantic_hash": "e04bdc312079b65909cbd2d38f27bcf7"
+  },
+  "Imagens/Handouts/h_doc-rx-12.png": {
+    "mtime": 1797877362.034205,
+    "seen": 1797970449.8992715,
+    "ast_hash": "2125219ee42928e1eca09960eae20302",
+    "semantic_hash": "2125219ee42928e1eca09960eae20302"
+  },
+  "Imagens/Handouts/h_doc-rx-13.png": {
+    "mtime": 1797877362.0362046,
+    "seen": 1797970449.8992715,
+    "ast_hash": "d3bb8ce287f523c0a92a1c0afdbee64c",
+    "semantic_hash": "d3bb8ce287f523c0a92a1c0afdbee64c"
+  },
+  "Imagens/Handouts/h_doc-rx-14.png": {
+    "mtime": 1797877362.0384343,
+    "seen": 1797970449.8992715,
+    "ast_hash": "7557040469024e67e31f163726d6cb11",
+    "semantic_hash": "7557040469024e67e31f163726d6cb11"
+  },
+  "Imagens/Handouts/h_doc-rx-15.png": {
+    "mtime": 1797877362.040441,
+    "seen": 1797970449.8992715,
+    "ast_hash": "b0d89913d6e5fd20f8829ad564df9af5",
+    "semantic_hash": "b0d89913d6e5fd20f8829ad564df9af5"
+  },
+  "Imagens/Handouts/h_doc-rx-16.png": {
+    "mtime": 1797877362.0419376,
+    "seen": 1797970449.8992715,
+    "ast_hash": "a067d381afe1bd97e621b37e22f4fa05",
+    "semantic_hash": "a067d381afe1bd97e621b37e22f4fa05"
+  },
+  "Imagens/Handouts/h_doc-rx-17.png": {
+    "mtime": 1797999454.2632978,
+    "seen": 1797999701.203906,
+    "ast_hash": "5a5c8a681b3a8abaaf5637398fc65909",
+    "semantic_hash": "5a5c8a681b3a8abaaf5637398fc65909"
+  },
+  "Imagens/Handouts/h_doc-rx-18.png": {
+    "mtime": 1797999454.1160429,
+    "seen": 1797999701.203906,
+    "ast_hash": "2d88f8c3b2fb9a04f6e00c1ce8ab4c76",
+    "semantic_hash": "2d88f8c3b2fb9a04f6e00c1ce8ab4c76"
+  },
+  "Imagens/Handouts/h_doc-rx-19.png": {
+    "mtime": 1797999454.186165,
+    "seen": 1797999701.203906,
+    "ast_hash": "56f4ab49905e67b0a8b9f1e2d242002c",
+    "semantic_hash": "56f4ab49905e67b0a8b9f1e2d242002c"
+  },
+  "Imagens/Handouts/h_escala.png": {
+    "mtime": 1797877362.0499485,
+    "seen": 1797970449.8992715,
+    "ast_hash": "2080d15f41b93888db54b8deb5074ed4",
+    "semantic_hash": "2080d15f41b93888db54b8deb5074ed4"
+  },
+  "Imagens/Handouts/h_espolio.png": {
+    "mtime": 1797877362.0504491,
+    "seen": 1797970449.8992715,
+    "ast_hash": "eef6098f60021676ff5f770250a95ffa",
+    "semantic_hash": "eef6098f60021676ff5f770250a95ffa"
+  },
+  "Imagens/Handouts/h_fotos-cheese.png": {
+    "mtime": 1797877362.0523915,
+    "seen": 1797970449.8992715,
+    "ast_hash": "a28c9279800b4caba57597461df9c367",
+    "semantic_hash": "a28c9279800b4caba57597461df9c367"
+  },
+  "Imagens/Handouts/h_legenda-klyntar.png": {
+    "mtime": 1797877362.0533955,
+    "seen": 1797970449.8992715,
+    "ast_hash": "c16d9975040fdf097ae95e2f567febe3",
+    "semantic_hash": "c16d9975040fdf097ae95e2f567febe3"
+  },
+  "Imagens/Handouts/h_lotes.png": {
+    "mtime": 1797877362.0543954,
+    "seen": 1797970449.8992715,
+    "ast_hash": "abec02330f91c2e39b0346866ffa0a09",
+    "semantic_hash": "abec02330f91c2e39b0346866ffa0a09"
+  },
+  "Imagens/Handouts/h_manifestos.png": {
+    "mtime": 1797877362.0558953,
+    "seen": 1797970449.8992715,
+    "ast_hash": "96dff3dca35983970c44ba4447f76216",
+    "semantic_hash": "96dff3dca35983970c44ba4447f76216"
+  },
+  "Imagens/Handouts/h_manual-selos.png": {
+    "mtime": 1797877362.0573993,
+    "seen": 1797970449.8992715,
+    "ast_hash": "cae55af65b48fb363347b9c8d57e9015",
+    "semantic_hash": "cae55af65b48fb363347b9c8d57e9015"
+  },
+  "Imagens/Handouts/h_monitor-s02.png": {
+    "mtime": 1797999456.6425521,
+    "seen": 1797999701.203906,
+    "ast_hash": "06f753614e0abac5c65c001cf3ad601b",
+    "semantic_hash": "06f753614e0abac5c65c001cf3ad601b"
+  },
+  "Imagens/Handouts/h_painel-t06.png": {
+    "mtime": 1797877362.0594032,
+    "seen": 1797970449.8992715,
+    "ast_hash": "22743314aacf70e81e1cc6b2dc00ac12",
+    "semantic_hash": "22743314aacf70e81e1cc6b2dc00ac12"
+  },
+  "Imagens/Handouts/h_planilhas.png": {
+    "mtime": 1797877362.0604038,
+    "seen": 1797970449.8992715,
+    "ast_hash": "9218c5dbb49c7e6091b97bc59349b0fb",
+    "semantic_hash": "9218c5dbb49c7e6091b97bc59349b0fb"
+  },
+  "Imagens/Handouts/h_plantas.png": {
+    "mtime": 1797877362.0619035,
+    "seen": 1797970449.8992715,
+    "ast_hash": "068441fccc57aa14461060285c780a56",
+    "semantic_hash": "068441fccc57aa14461060285c780a56"
+  },
+  "Imagens/Handouts/h_post-it.png": {
+    "mtime": 1797999458.4525776,
+    "seen": 1797999701.203906,
+    "ast_hash": "1666cb729b5593a9ee5a9d91df2d8b18",
+    "semantic_hash": "1666cb729b5593a9ee5a9d91df2d8b18"
+  },
+  "Imagens/Handouts/h_s02a.png": {
+    "mtime": 1797999458.631414,
+    "seen": 1797999701.203906,
+    "ast_hash": "9e9370d78c14cd417e1cb0a528e638ae",
+    "semantic_hash": "9e9370d78c14cd417e1cb0a528e638ae"
+  },
+  "Imagens/Handouts/h_s02b.png": {
+    "mtime": 1797999459.1798103,
+    "seen": 1797999701.203906,
+    "ast_hash": "c41f0770bb778ed4549edce4b742d017",
+    "semantic_hash": "c41f0770bb778ed4549edce4b742d017"
+  },
+  "Imagens/Handouts/h_s02c.png": {
+    "mtime": 1797999460.548795,
+    "seen": 1797999701.203906,
+    "ast_hash": "d1b934cd58083ad5be462e96e4a793e9",
+    "semantic_hash": "d1b934cd58083ad5be462e96e4a793e9"
+  },
+  "Imagens/Handouts/h_s02e.png": {
+    "mtime": 1797999460.7822063,
+    "seen": 1797999701.203906,
+    "ast_hash": "0b3d060990f9de2ac02137e164990636",
+    "semantic_hash": "0b3d060990f9de2ac02137e164990636"
+  },
+  "Imagens/Handouts/h_s02f.png": {
+    "mtime": 1797999461.2233193,
+    "seen": 1797999701.203906,
+    "ast_hash": "b404f862259ed985a57499df5f3f8b5d",
+    "semantic_hash": "b404f862259ed985a57499df5f3f8b5d"
+  },
+  "Imagens/Handouts/h_s02g.png": {
+    "mtime": 1797999461.5600321,
+    "seen": 1797999701.203906,
+    "ast_hash": "b470fb079773def6f5daf1b450f6a83d",
+    "semantic_hash": "b470fb079773def6f5daf1b450f6a83d"
+  },
+  "Imagens/Handouts/h_s02h.png": {
+    "mtime": 1797999463.0073204,
+    "seen": 1797999701.203906,
+    "ast_hash": "4b50f312622253d7923f37bc6516d748",
+    "semantic_hash": "4b50f312622253d7923f37bc6516d748"
+  },
+  "Imagens/Handouts/h_sub-15.png": {
+    "mtime": 1797999454.1345801,
+    "seen": 1797999701.203906,
+    "ast_hash": "1d53af5d56009aa0c21681538902ac83",
+    "semantic_hash": "1d53af5d56009aa0c21681538902ac83"
+  },
+  "Imagens/Handouts/h_sub-16.png": {
+    "mtime": 1797999456.3042762,
+    "seen": 1797999701.203906,
+    "ast_hash": "97a8089abde8279eaa57625e12310270",
+    "semantic_hash": "97a8089abde8279eaa57625e12310270"
+  },
+  "Imagens/Handouts/h_tablet-e01.png": {
+    "mtime": 1797877362.0785475,
+    "seen": 1797970449.8992715,
+    "ast_hash": "40741c604056679620a468d3208f31af",
+    "semantic_hash": "40741c604056679620a468d3208f31af"
+  },
+  "Imagens/Handouts/h_telemetria-s03.png": {
+    "mtime": 1797999458.5106995,
+    "seen": 1797999701.203906,
+    "ast_hash": "72fc48d3578ed2889a0ac4f415ded493",
+    "semantic_hash": "72fc48d3578ed2889a0ac4f415ded493"
+  },
+  "Imagens/Handouts/h_terminal-s01.png": {
+    "mtime": 1797999456.2917378,
+    "seen": 1797999701.203906,
+    "ast_hash": "ef15bf8b454b3bb1af80eaee26a8c870",
+    "semantic_hash": "ef15bf8b454b3bb1af80eaee26a8c870"
+  },
+  "Imagens/convite_sword.jpg": {
+    "mtime": 1797877362.0920656,
+    "seen": 1797970449.8992715,
+    "ast_hash": "be7126fcaebaced08b6649a37b3254f2",
+    "semantic_hash": "be7126fcaebaced08b6649a37b3254f2"
+  },
+  "Imagens/doutor_destino.webp": {
+    "mtime": 1797877362.0930657,
+    "seen": 1797970449.8992715,
+    "ast_hash": "4997588c95167d2c58fba8733b8c4a53",
+    "semantic_hash": "4997588c95167d2c58fba8733b8c4a53"
+  },
+  "Imagens/duende_vermelho.webp": {
+    "mtime": 1797877362.0940647,
+    "seen": 1797970449.8992715,
+    "ast_hash": "44d3777d3d0d3e8f296cebb0940b7aa3",
+    "semantic_hash": "44d3777d3d0d3e8f296cebb0940b7aa3"
+  },
+  "Imagens/logo_sword.png": {
+    "mtime": 1797877362.096065,
+    "seen": 1797970449.8992715,
+    "ast_hash": "9692dc8c30d3651397eae298a5c1fd98",
+    "semantic_hash": "9692dc8c30d3651397eae298a5c1fd98"
+  },
+  "Imagens/mapa_roxxon_ny.jpg": {
+    "mtime": 1797877362.1015773,
+    "seen": 1797970449.8992715,
+    "ast_hash": "3f0e79f27d8c6dbe511b607a66ed9010",
+    "semantic_hash": "3f0e79f27d8c6dbe511b607a66ed9010"
+  },
+  "Imagens/personagem_03_advogada.jpg": {
+    "mtime": 1797877362.1025784,
+    "seen": 1797970449.8992715,
+    "ast_hash": "2354a10c4bdaf9f45a05a0c544016743",
+    "semantic_hash": "2354a10c4bdaf9f45a05a0c544016743"
+  },
+  "Imagens/s02_cartao_krieger.svg": {
+    "mtime": 1797877362.1050766,
+    "seen": 1797970449.8992715,
+    "ast_hash": "04fc98fc8c34f019e772c18a1e7961d0",
+    "semantic_hash": "04fc98fc8c34f019e772c18a1e7961d0"
+  },
+  "Imagens/s02_celular_cheese.svg": {
+    "mtime": 1797877362.1055772,
+    "seen": 1797970449.8992715,
+    "ast_hash": "6938fdb68767fb3824b9197f4d71d6da",
+    "semantic_hash": "6938fdb68767fb3824b9197f4d71d6da"
+  },
+  "Imagens/s02_desenho_brie.svg": {
+    "mtime": 1797877362.1060817,
+    "seen": 1797970449.8992715,
+    "ast_hash": "a242d9117fc1264f9151d0653712ce45",
+    "semantic_hash": "a242d9117fc1264f9151d0653712ce45"
+  },
+  "Imagens/tabuleiro_galpao09_andar1.jpg": {
+    "mtime": 1797877362.1085882,
+    "seen": 1797970449.8992715,
+    "ast_hash": "8aec5e0333c4a89f0946bb7b75df7e0b",
+    "semantic_hash": "8aec5e0333c4a89f0946bb7b75df7e0b"
+  },
+  "Imagens/tabuleiro_galpao09_t01.jpg": {
+    "mtime": 1797877362.1120863,
+    "seen": 1797970449.8992715,
+    "ast_hash": "cb4e209ef44752df2c2cf3dc64bb2ad5",
+    "semantic_hash": "cb4e209ef44752df2c2cf3dc64bb2ad5"
+  },
+  "Imagens/tabuleiro_galpao09_t02.jpg": {
+    "mtime": 1797877362.1155858,
+    "seen": 1797970449.8992715,
+    "ast_hash": "b1ef12983943e166e8f8c1ce0b4f5846",
+    "semantic_hash": "b1ef12983943e166e8f8c1ce0b4f5846"
+  },
+  "Imagens/tabuleiro_galpao09_t03.jpg": {
+    "mtime": 1797877362.119097,
+    "seen": 1797970449.8992715,
+    "ast_hash": "e52868bc2593869340a8d94656a341dc",
+    "semantic_hash": "e52868bc2593869340a8d94656a341dc"
+  },
+  "Imagens/tabuleiro_galpao09_t04.jpg": {
+    "mtime": 1797877362.123098,
+    "seen": 1797970449.8992715,
+    "ast_hash": "e460561400f1dce8843f40b6b65bd459",
+    "semantic_hash": "e460561400f1dce8843f40b6b65bd459"
+  },
+  "Imagens/tabuleiro_galpao09_t05.jpg": {
+    "mtime": 1797877362.1265984,
+    "seen": 1797970449.8992715,
+    "ast_hash": "e866a7038a978848b4d1b0b7c8d7d0fc",
+    "semantic_hash": "e866a7038a978848b4d1b0b7c8d7d0fc"
+  },
+  "Imagens/tabuleiro_galpao09_t06.jpg": {
+    "mtime": 1797877362.1296105,
+    "seen": 1797970449.8992715,
+    "ast_hash": "2b5cfb74fc9f9fe76b0d4c7c9f8f0ace",
+    "semantic_hash": "2b5cfb74fc9f9fe76b0d4c7c9f8f0ace"
+  },
+  "Imagens/venus.jpg": {
+    "mtime": 1797877362.1326127,
+    "seen": 1797970449.8992715,
+    "ast_hash": "888e4ba6546b2ab1ac327db082af8ef0",
+    "semantic_hash": "888e4ba6546b2ab1ac327db082af8ef0"
+  },
+  "Industrial_warehouse_at_night_d6dc3c50_2K.jpg": {
+    "mtime": 1797877362.1481328,
+    "seen": 1797970449.8992715,
+    "ast_hash": "b464f7f716fa36bdf2807740adf32203",
+    "semantic_hash": "b464f7f716fa36bdf2807740adf32203"
+  },
+  "Technical_report_about_bioenerge\u2026_dddb1fb1.jpg": {
+    "mtime": 1797877362.2622802,
+    "seen": 1797970449.8992715,
+    "ast_hash": "c026889dfaeefb607e894524d13000f9",
+    "semantic_hash": "c026889dfaeefb607e894524d13000f9"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/NX-01-BLACK - Dossi\u00ea Black-Site Brie e Resson\u00e2ncia Nexus.md": {
+    "mtime": 1797999447.3062842,
+    "seen": 1797999701.203906,
+    "ast_hash": "2869355f36e0f9791ef7841d99d7687f",
+    "semantic_hash": "2869355f36e0f9791ef7841d99d7687f"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/OSB-KND-00 - Registro Clandestino Norman e Anomalia Kindred.md": {
+    "mtime": 1797999447.2202213,
+    "seen": 1797999701.203906,
+    "ast_hash": "931138d7831953b490fa2b5e5b9120a1",
+    "semantic_hash": "931138d7831953b490fa2b5e5b9120a1"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/SUB-ENG-B00 - Esquem\u00e1tico de Carga Ramal B-00 e Alerta T\u00e9rmico.md": {
+    "mtime": 1797999447.4104345,
+    "seen": 1797999701.203906,
+    "ast_hash": "6f5a38f173aa2014b1dc6617e945bca6",
+    "semantic_hash": "6f5a38f173aa2014b1dc6617e945bca6"
+  },
+  "Galp\u00e3o 09/Documentos (3\u00ba Andar)/TOC-OPS-2240 - Ordem T\u00e1tica da Guarni\u00e7\u00e3o da Toca.md": {
+    "mtime": 1797999447.1306658,
+    "seen": 1797999701.203906,
+    "ast_hash": "75424b4935ce891d6b2b8fd6af493e1a",
+    "semantic_hash": "75424b4935ce891d6b2b8fd6af493e1a"
+  },
+  "Galp\u00e3o 09/Handouts PDF/bilhete-nailao.pdf": {
+    "mtime": 1797999463.895741,
+    "seen": 1797999701.203906,
+    "ast_hash": "32fdc742f8eebc118bfa9efeff6d6b79",
+    "semantic_hash": "32fdc742f8eebc118bfa9efeff6d6b79"
+  },
+  "Galp\u00e3o 09/Handouts PDF/carta-norman.pdf": {
+    "mtime": 1797999456.9879472,
+    "seen": 1797999701.203906,
+    "ast_hash": "e3739e28aee986a66d40a06261f9ceb1",
+    "semantic_hash": "e3739e28aee986a66d40a06261f9ceb1"
+  },
+  "Galp\u00e3o 09/Handouts PDF/doc-rx-17.pdf": {
+    "mtime": 1797999455.025443,
+    "seen": 1797999701.203906,
+    "ast_hash": "a73ed761a49d1c44d837b82992cc68b0",
+    "semantic_hash": "a73ed761a49d1c44d837b82992cc68b0"
+  },
+  "Galp\u00e3o 09/Handouts PDF/doc-rx-18.pdf": {
+    "mtime": 1797999454.8055282,
+    "seen": 1797999701.203906,
+    "ast_hash": "88cc053fbfdd7271ab9ea4e588e0746b",
+    "semantic_hash": "88cc053fbfdd7271ab9ea4e588e0746b"
+  },
+  "Galp\u00e3o 09/Handouts PDF/doc-rx-19.pdf": {
+    "mtime": 1797999454.9072142,
+    "seen": 1797999701.203906,
+    "ast_hash": "38d5c0a5e6f7563be09b4a463726534f",
+    "semantic_hash": "38d5c0a5e6f7563be09b4a463726534f"
+  },
+  "Galp\u00e3o 09/Handouts PDF/monitor-s02.pdf": {
+    "mtime": 1797999457.402386,
+    "seen": 1797999701.203906,
+    "ast_hash": "d9ebb791eb526ad34816b5f25b48787c",
+    "semantic_hash": "d9ebb791eb526ad34816b5f25b48787c"
+  },
+  "Galp\u00e3o 09/Handouts PDF/nx-01-black.pdf": {
+    "mtime": 1797999466.03225,
+    "seen": 1797999701.203906,
+    "ast_hash": "5fc533cf67bff2619c5e1e777f529782",
+    "semantic_hash": "5fc533cf67bff2619c5e1e777f529782"
+  },
+  "Galp\u00e3o 09/Handouts PDF/osb-knd-00.pdf": {
+    "mtime": 1797999464.8971028,
+    "seen": 1797999701.203906,
+    "ast_hash": "dbe5fd6911475fc8cc812e3d9f4b7c2a",
+    "semantic_hash": "dbe5fd6911475fc8cc812e3d9f4b7c2a"
+  },
+  "Galp\u00e3o 09/Handouts PDF/post-it.pdf": {
+    "mtime": 1797999459.1312363,
+    "seen": 1797999701.203906,
+    "ast_hash": "2e911304f0c1b3a30fbc667fbef531d9",
+    "semantic_hash": "2e911304f0c1b3a30fbc667fbef531d9"
+  },
+  "Galp\u00e3o 09/Handouts PDF/s02a.pdf": {
+    "mtime": 1797999459.411383,
+    "seen": 1797999701.203906,
+    "ast_hash": "758b060a283fb17e34ec7d435da526b2",
+    "semantic_hash": "758b060a283fb17e34ec7d435da526b2"
+  },
+  "Galp\u00e3o 09/Handouts PDF/s02b.pdf": {
+    "mtime": 1797999459.9508677,
+    "seen": 1797999701.203906,
+    "ast_hash": "7072bfaf73107c0fd6aee96b08df5932",
+    "semantic_hash": "7072bfaf73107c0fd6aee96b08df5932"
+  },
+  "Galp\u00e3o 09/Handouts PDF/s02c.pdf": {
+    "mtime": 1797999461.3731937,
+    "seen": 1797999701.203906,
+    "ast_hash": "c37d241adb852f6197078e7d46cf550c",
+    "semantic_hash": "c37d241adb852f6197078e7d46cf550c"
+  },
+  "Galp\u00e3o 09/Handouts PDF/s02e.pdf": {
+    "mtime": 1797999461.5906062,
+    "seen": 1797999701.203906,
+    "ast_hash": "62dac207e73fdfbbb2ffba6b67d85804",
+    "semantic_hash": "62dac207e73fdfbbb2ffba6b67d85804"
+  },
+  "Galp\u00e3o 09/Handouts PDF/s02f.pdf": {
+    "mtime": 1797999462.247185,
+    "seen": 1797999701.203906,
+    "ast_hash": "07841d95d5de511b416b62d41ca5c43d",
+    "semantic_hash": "07841d95d5de511b416b62d41ca5c43d"
+  },
+  "Galp\u00e3o 09/Handouts PDF/s02g.pdf": {
+    "mtime": 1797999462.4316647,
+    "seen": 1797999701.203906,
+    "ast_hash": "6559080c294495a45daf7d9ec587d76a",
+    "semantic_hash": "6559080c294495a45daf7d9ec587d76a"
+  },
+  "Galp\u00e3o 09/Handouts PDF/s02h.pdf": {
+    "mtime": 1797999463.9453428,
+    "seen": 1797999701.203906,
+    "ast_hash": "7ef2008d67e7dfe159b92975a208f0d1",
+    "semantic_hash": "7ef2008d67e7dfe159b92975a208f0d1"
+  },
+  "Galp\u00e3o 09/Handouts PDF/sub-15.pdf": {
+    "mtime": 1797999454.8515825,
+    "seen": 1797999701.203906,
+    "ast_hash": "33e09e5ddb69daaeab8ccc867b62184e",
+    "semantic_hash": "33e09e5ddb69daaeab8ccc867b62184e"
+  },
+  "Galp\u00e3o 09/Handouts PDF/sub-16.pdf": {
+    "mtime": 1797999457.063596,
+    "seen": 1797999701.203906,
+    "ast_hash": "5b6927c772d74d62b775c22397524e22",
+    "semantic_hash": "5b6927c772d74d62b775c22397524e22"
+  },
+  "Galp\u00e3o 09/Handouts PDF/sub-eng-b00.pdf": {
+    "mtime": 1797999466.1252394,
+    "seen": 1797999701.203906,
+    "ast_hash": "096ec376492273dd472b2fc89363638f",
+    "semantic_hash": "096ec376492273dd472b2fc89363638f"
+  },
+  "Galp\u00e3o 09/Handouts PDF/telemetria-s03.pdf": {
+    "mtime": 1797999459.2230916,
+    "seen": 1797999701.203906,
+    "ast_hash": "7faac1098dda5c2aaeef431f74e26852",
+    "semantic_hash": "7faac1098dda5c2aaeef431f74e26852"
+  },
+  "Galp\u00e3o 09/Handouts PDF/terminal-s01.pdf": {
+    "mtime": 1797999456.985947,
+    "seen": 1797999701.203906,
+    "ast_hash": "cd84ae113a3630129d93e9ecaaacbfb1",
+    "semantic_hash": "cd84ae113a3630129d93e9ecaaacbfb1"
+  },
+  "Galp\u00e3o 09/Handouts PDF/toc-ops-2240.pdf": {
+    "mtime": 1797999464.834006,
+    "seen": 1797999701.203906,
+    "ast_hash": "c4b1406e34056ab769519914ead12cbd",
+    "semantic_hash": "c4b1406e34056ab769519914ead12cbd"
+  },
+  "Imagens/Handouts/h_nx-01-black.png": {
+    "mtime": 1797999465.4227908,
+    "seen": 1797999701.203906,
+    "ast_hash": "30a94878052ab52425ec830d1b1f83c7",
+    "semantic_hash": "30a94878052ab52425ec830d1b1f83c7"
+  },
+  "Imagens/Handouts/h_osb-knd-00.png": {
+    "mtime": 1797999464.0370028,
+    "seen": 1797999701.203906,
+    "ast_hash": "f80e68bb9065523fe78dc14465b3ca1d",
+    "semantic_hash": "f80e68bb9065523fe78dc14465b3ca1d"
+  },
+  "Imagens/Handouts/h_sub-eng-b00.png": {
+    "mtime": 1797999465.491478,
+    "seen": 1797999701.203906,
+    "ast_hash": "a080438eb71371903f8c24dd8e659986",
+    "semantic_hash": "a080438eb71371903f8c24dd8e659986"
+  },
+  "Imagens/Handouts/h_toc-ops-2240.png": {
+    "mtime": 1797999463.9693873,
+    "seen": 1797999701.203906,
+    "ast_hash": "425bbb8b3259afea7534796d5091952c",
+    "semantic_hash": "425bbb8b3259afea7534796d5091952c"
+  }
+}

@@ -11,7 +11,12 @@ anterior: "[[Ato 3 - Colapso Dimensional]]"
 **Navegação:** [[Ato 3 - Colapso Dimensional]] → **Epílogo (Fechamento)**
 
 > [!info] Visão Geral para o Mestre
-> Cena de fechamento cinematográfico (10 a 15 minutos finais da one-shot). [[Doutor Destino (Victor Von Doom)]] **não é um combate vencível** — ele surge em **Rank 6 (Cosmic)** para executar o colapso irreversível daquele universo (explicando, em retrospecto, por que os Vingadores nunca puderam atender ao chamado de Nova York nesta noite). O papel dos heróis aqui é **sobreviver à onda de antimatéria em 2 rodadas** e atravessar a última fenda levando [[Brie (Ser Nexus)]] em segurança.
+> Clímax final da one-shot em duas partes: **1. Combate Final contra [[Doutor Destino (Victor Von Doom)]]** (**Rank 5**, vencível — os heróis têm um breve fôlego/pulso de Brie antes da iniciativa se tiverem solto a menina) e **2. A Fuga Final em 2 Rodadas** após a retirada de Destino, atravessando a última fenda com [[Brie (Ser Nexus)]] enquanto a reação de antimatéria consome o universo original.
+
+---
+
+## Recuperação Pré-Luta (Fôlego de Brie)
+Antes de Destino descer pelo portal verde, o campo dourado de [[Brie (Ser Nexus)]] estabiliza brevemente os heróis sobreviventes do Ato 3: cada jogador recupera **`+25 Health`** e **`+20 Focus`** (ou **`+35 Health` / `+30 Focus`** se a válvula `G-IX-04` foi fechada no galpão).
 
 ---
 
@@ -38,8 +43,8 @@ Materiais de encerramento na ordem das duas cenas finais:
 ## Cena 4.1 — O Fim do Universo e a Fuga sem Retorno
 * **Personagens na Cena:**
   * [[Brie (Ser Nexus)]]
-  * [[Doutor Destino (Victor Von Doom)]] *(Rank 6 — aparece apenas aqui para selar a Incursão)*
-* **Itens da Cena:** Nenhum item recuperável (o cenário inteiro desintegra em 2 rodadas; apenas o que os personagens já carregam no corpo atravessa o portal).
+  * [[Doutor Destino (Victor Von Doom)]] *(Rank 5 — combate final da campanha; ver [[Doutor Destino (Victor Von Doom)#Ficha Pronta para Combate Final (d616 — Rank 5)|Ficha de Combate]])*
+* **Itens da Cena:** Nenhum item recuperável no cenário após o fim da luta (apenas o que os personagens já carregam no corpo atravessa o portal).
 
 > [!quote] Para Ler aos Jogadores (Aparição de Victor Von Doom)
 > "A batalha acaba, e o silêncio cai de uma vez.
@@ -48,14 +53,21 @@ Materiais de encerramento na ordem das duas cenas finais:
 >
 > Então a tempestade vermelha fica verde.
 >
-> Um círculo perfeito se abre no alto, sem trovão, como uma porta que sempre esteve ali. Dele desce Victor Von Doom, o Doutor Destino: armadura de ferro, capuz e manto verde. Não parece voar: apenas decide onde vai ficar, e o ar obedece. Os olhos atrás da máscara passam pelos escombros, pelas máquinas da Roxxon, por vocês, e não param em nada. Param na fenda. Depois, na menina.
+> Um círculo perfeito se abre no alto, sem trovão, como uma porta que sempre esteve ali. Dele desce Victor Von Doom, o Doutor Destino: armadura de ferro, capuz e manto verde. Três pilares de runas esmeraldas acendem ao redor dele no ar, zumbindo em sintonia com a fissura. Os olhos atrás da máscara passam pelos escombros, pelas máquinas da Roxxon, por vocês, e param na menina.
 >
-> Os rádios continuam mudos. Mesmo assim, a voz chega nítida, dentro da cabeça de vocês:
+> Os rádios continuam mudos. Mesmo assim, a voz chega nítida:
 >
-> 'Vocês lutaram bem por um mundo que já tinha acabado. Quem poderia impedir isto já tentou. Esta criança era o que segurava tudo no lugar, e vocês viram o que fizeram com ela. Uma realidade cuja âncora já cedeu não merece sobreviver à convergência. Não é ódio. É aritmética.'"
+> 'Vocês lutaram bem por um mundo que já tinha acabado. Quem poderia impedir isto já caiu. Esta criança é a âncora que cedeu. Entreguem o Ativo NX-01 para que a convergência seja encerrada nos meus termos — ou caiam junto com esta realidade.'"
 
-> [!quote] Para Ler aos Jogadores (A Destruição)
-> "Destino ergue a manopla direita. Runas giram em volta da palma e se encaixam na fissura como uma chave. Brie fecha os olhos. 'Um queijo...'
+### Combate Final — Victor Von Doom (`d616` — Rank 5)
+Role **Iniciativa** normalmente (`Doom +4 com Edge`).
+* **Arena e 3 Pilares Rúnicos:** Os `3 Pilares Rúnicos` flutuam a `3 espaços` de altura em torno de Destino (`Defesa 14`, `20` de dano cada). Enquanto houver pelo menos `1` pilar ativo, Destino recupera **`10 Focus`** no início do turno dele. Derrubar um pilar reduz imediatamente o `Health DR` de Destino em `1` (mínimo `0` se todos caírem).
+* **Tática de Destino:** Na Rodada 1, abre com **Pulso de Antimatéria** para testar o grupo e usa **Escudo Rúnico** contra o ataque mais forte. Nas rodadas seguintes, alterna **Rajada Mística-Tecnológica** contra quem estiver protegendo Brie e **Punho Reforçado** em quem fechar distância.
+* **Papel de Brie na Luta:** Se um herói usar sua ação de movimento perto de Brie para acalmá-la (`"Contar queijo"` / `Ego TN 12`), o campo dourado dela anula a reação de **Escudo Rúnico** de Destino até o próximo turno.
+* **Fim do Combate (Vitória dos Heróis):** Quando Destino chega a **`0 Health`** (ou quando os `3 Pilares` caem e o grupo aguenta `3` rodadas protegendo Brie), a armadura faisca e racha no peito. Destino recua um passo no ar, encara o grupo em silêncio e desaparece por uma dobra verde antes da detonação total: *"Vocês ganharam minutos contra o inevitável. A reação já começou."* — e então a onda branca de antimatéria dispara!
+
+> [!quote] Para Ler aos Jogadores (A Destruição após a Queda de Destino)
+> "Com a armadura rachada, Destino recua pela fenda esmeralda, deixando para trás apenas o eco metálico da última runa quebrada. O silêncio dura meio segundo. Brie fecha os olhos. 'Um queijo...'
 >
 > O quarto vai primeiro. As estrelas do edredom apagam uma a uma. Os desenhos perdem a cor, depois o traço, depois o papel. Os bichos de pano e as xicarazinhas de plástico viram farelo branco. O relógio atrasado dá um tique e não dá o outro. O céu azul pintado na janela descasca, e por trás dele não há aço: há branco. 'Dois queijos...'
 >
@@ -85,10 +97,10 @@ Materiais de encerramento na ordem das duas cenas finais:
 * **Rodada 2 — Salto Pela Última Fenda (`TN 16`):** A onda de antimatéria engole o restante do galpão. Quem carrega [[Brie (Ser Nexus)]] faz o teste final com **Edge** concedido pelo campo instintivo dela; aliados que já tenham chegado à borda podem usar a ação para dar **Edge** a quem ainda estiver atrás.
 * **Regra *Fail-Forward* na Fuga (Sem Morte Injusta no Epílogo):** Se algum personagem falhar na rolagem da Rodada 1 ou 2, ele **não morre instantaneamente**. Em vez disso, escolhe (ou narra) um custo dramático: gastar **`1` Karma** para reverter a queda, sofrer **`15` de dano** pelos estilhaços dimensionais enquanto um colega (ou um puxão elástico/telecinético/de fase) o arrasta no último segundo pela borda do portal, ou perder um equipamento secundário no colapso.
 
-### Se os Jogadores Fizerem Isso... *(Contingências contra Doutor Destino)*
-* **Se alguém atacar Doutor Destino ou tentar interromper a manopla:** Um campo de força rúnico esmeralda bloqueia completamente qualquer golpe, disparo ou poder mental sem nem deslocar a capa dele, devolvendo uma onda de choque que empurra o atacante `5` espaços na direção da fenda de fuga (deixando claro na ficção que o poder ali é cósmico e a única escolha é salvar Brie).
+### Se os Jogadores Fizerem Isso... *(Contingências após a Retirada de Destino)*
+* **Se alguém tentar perseguir Destino pelo portal esmeralda antes de ele fechar:** Uma descarga residual da armadura repele o atacante (`10` de dano energético, `Agility TN 14` evita) na direção da fenda azul de Brie, deixando claro que o único caminho aberto para salvar a menina é a fenda azul.
 * **Se alguém tentar acionar o rádio da S.W.O.R.D. / chamar Abigail Brand:** O comunicador — mudo desde a entrada no prédio — continua em silêncio absoluto enquanto a própria fenda confirma que já não há sinal de Manhattan fora do colapso.
-* **Se alguém usar telepatia (`Mind Reading`) ou `Precognition` em Destino:** A mente blindada de Victor Von Doom bloqueia a invasão com um eco metálico frio (*"Vingadores caídos em outra frente... o tempo acabou"*), reforçando o peso de escala multiversal sem travar a fuga.
+* **Se alguém usar telepatia (`Mind Reading`) ou `Precognition` durante a fuga:** O eco da luta contra Victor Von Doom ainda ressoa na fenda (*"Vingadores caídos em outra frente... o tempo acabou"*), reforçando o peso da fuga sem travar a ação.
 
 ---
 
