@@ -64,7 +64,7 @@ proxima_estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616
 | [[NX-01-BLACK - Dossiê Black-Site Brie e Ressonância Nexus\|NX-01-BLACK]] | Dossiê Black-Site | Prancheta biométrica lateral | Por que montaram um quarto infantil dentro da `C-04` e limites do `Ativo NX-01` |
 
 > [!quote] Post-it no monitor (letra de Cheese)
-> *"Energia primeiro. Depois o coração. Depois os pinos. Fora de ordem, a carga volta nela. Se ela assustar: Gorgonzola. Contar queijo."*
+> *"1º energia, 2º coração (≤105), 3º os pinos — nunca fora de ordem, senão a carga volta nela! Se ela assustar: fala do Gorgonzola, pede pra contar queijo."*
 
 ![[h_post-it.png]]
 

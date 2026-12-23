@@ -380,6 +380,8 @@ def pagina(estilo, linhas, rotulo):
         antes = MARCA[estilo]
     if estilo in ("roxxon", "clinica", "oscorp") and rotulo:
         antes += f"<div class='carimbo'>{rotulo}</div>"
+    if estilo == "clinica":
+        corpo = corpo.replace("<p><em>Senhor Fromage:", "<p class='mao' style='font-size:25px;margin-top:14px;transform:rotate(-0.7deg)'><em>Senhor Fromage:")
     if estilo == "terminal":
         antes = f"<div class='barra'>ROXXON · {html.escape(rotulo)}</div>"
     if estilo == "intranet":

@@ -35,7 +35,7 @@ formato: laudo médico
 >
 > **Cobertura.** Sem pagamento autorizado, o regime privado se encerra em 24 horas. A suspensão do suporte avançado leva ao óbito em poucas horas.
 >
-> *Anotação à mão, da médica, na margem: "Senhor Fromage: não posso lhe entregar a cópia que pediu. Recebi ordem. Guarde esta via e não diga que fui eu. — H.O."*
+> *Senhor Fromage: não posso lhe entregar a cópia que pediu. Recebi ordem. Guarde esta via e não diga que fui eu. — H.O.*
 
 ---
 
