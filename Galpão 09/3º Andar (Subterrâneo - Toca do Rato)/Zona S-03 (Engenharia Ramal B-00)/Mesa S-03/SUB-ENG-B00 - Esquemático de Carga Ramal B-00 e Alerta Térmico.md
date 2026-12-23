@@ -17,8 +17,9 @@ handout_img: "[[h_sub-eng-b00.png]]"
 > 
 > **CIRCUITO DE ALIMENTAÇÃO (`SETOR S-03` → `CÂMARA C-04`):**
 > * `T-00` (`11%`) + `E-00` (`7%`) + **`B-00` (`82%`)** → Barramento C-04 sem desarme automático.
+> * **Malha de Supressão Elétrica (`Selo 1`):** Grade de eletrodos e bobinas ao redor do casco da `C-04` que drena a emissão Nexus para os bancos de carga; enquanto estiver energizada, abrir os selos seguintes devolve a descarga sobre a câmara e sobre quem tocou no painel.
 > * **Válvula `G-IX-04`:** Linha verde pressurizada de injeção adrenérgica. Fechamento manual interrompe o fluxo para a `C-04`.
-> * **Trava de Homem-Morto:** Pulseira biométrica do Operador `A. Pendelton` aciona selagem de emergência em caso de queda de pulso ou disparo manual.
+> * **Trava de Homem-Morto e Interligação de Portas:** Pulseira biométrica do Operador `A. Pendelton` está interligada diretamente aos **3 selos** e à **trava eletromagnética da porta da `Câmara C-04`**; queda de pulso ou disparo manual bloqueia a porta e aciona os selos em regime de emergência.
 > 
 > **DISSIPAÇÃO TÉRMICA E ESTABILIZADOR (`SETOR S-04`):**
 > * **Comporta Galeria B (Astoria):** Despejando `46,8 °C` nos dutos externos (projeção `52 °C` na janela reprogramada das **`02h30`**). Válvula de desvio disponível para o **Poço Seco Interno**.
