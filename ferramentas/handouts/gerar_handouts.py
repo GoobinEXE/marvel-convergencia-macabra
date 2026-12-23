@@ -27,11 +27,22 @@ FONTE_MAO = Path(__file__).resolve().parent / "fontes" / "Caveat[wght].ttf"
 ESCALA = 1.5
 
 T = "Galpão 09/Documentos (Térreo)/"
+T1 = T + "Sala T-01/"
+T2 = T + "Sala T-02/"
+T3A = T + "Sala T-03/Estação 3A/"
+T3B = T + "Sala T-03/Estação 3B/"
+T3C = T + "Sala T-03/Estação 3C/"
+T4 = T + "Sala T-04/"
+T5 = T + "Sala T-05/"
+T6 = T + "Sala T-06/"
 A2 = "Galpão 09/Documentos (2º Andar)/"
+E1 = A2 + "Sala E-01/"
+E2 = A2 + "Sala E-02/"
+E3 = A2 + "Sala E-03/"
+E4 = A2 + "Sala E-04/"
+E5 = A2 + "Sala E-05/"
+E6 = A2 + "Sala E-06/"
 A3 = "Galpão 09/Documentos (3º Andar)/"
-SUB = "Galpão 09/Documentos (Subterrâneo)/"
-I1 = "Galpão 09/1º Andar (Térreo)/Itens/"
-I2 = "Galpão 09/2º Andar/Itens/"
 S00 = A3 + "Sala S-00/"
 M1 = A3 + "Zona S-01/Mesa S-01/"
 M2 = A3 + "Zona S-02/Mesa S-02/"
@@ -43,23 +54,23 @@ MESA = r"Versão resumida"
 
 # chave: (nota, seção, estilo, texto do carimbo/título da janela)
 HANDOUTS = {
-    "doc-rx-01": (T + "DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin.md", RESUMO, "roxxon", "RESTRITO"),
-    "doc-rx-01b": (T + "DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy.md", RESUMO, "roxxon", "CENSURADO"),
-    "doc-rx-02": (T + "DOC-RX-02 - Extração Bioenergética em Organismos Klyntar.md", RESUMO, "roxxon", "RESTRITO"),
-    "doc-rx-03": (T + "DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário.md", RESUMO, "roxxon", "PRIORIDADE ALFA"),
-    "doc-rx-04": (T + "DOC-RX-04 - Registro de Incidentes e Matriz de Vilões.md", RESUMO, "roxxon", "RESTRITO"),
-    "doc-rx-05": (A2 + "DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01.md", RESUMO, "roxxon", "ÔMEGA-4"),
-    "doc-rx-06": (A2 + "DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy).md", RESUMO, "roxxon", "CONFIDENCIAL"),
-    "doc-rx-07": (T + "DOC-RX-07 - Inventário Criogênico - Super Soldado e Precursores Goblin.md", RESUMO, "roxxon", "USO MILITAR"),
-    "doc-rx-08": (T + "DOC-RX-08 - Dossiê de Engenharia Reversa - Projeto Aracnídeo.md", RESUMO, "roxxon", "RESTRITO"),
-    "doc-rx-09": (T + "DOC-RX-09 - Logs de Ensaios de Replicação de Poderes.md", RESUMO, "roxxon", "RESTRITO"),
-    "doc-rx-10": (T + "DOC-RX-10 - Projeto Martelo (Tentativa Fracassada de Replicação do Mjolnir).md", RESUMO, "roxxon", "CANCELADO"),
-    "doc-rx-11": (A2 + "DOC-RX-11 - Dossiê Conceitual - Seres Nexus, Pontos Nexus e Eventos Canônicos.md", RESUMO, "roxxon", "FONTE-ZERO"),
-    "doc-rx-12": (A2 + "DOC-RX-12 - Relatório de Falha de Segurança - Evasão do Carnificina.md", RESUMO, "roxxon", "SIGILO INTERNO"),
-    "doc-rx-13": (A2 + "DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06).md", RESUMO, "roxxon", "NÃO DIGITALIZAR"),
-    "doc-rx-14": (A2 + "DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria).md", RESUMO, "roxxon", "CONFIDENCIAL"),
-    "doc-rx-15": (A2 + "DOC-RX-15 - Planta e Relatório de Apropriação Tecnológica (Rick Mason).md", RESUMO, "roxxon", "NÃO CIRCULAR"),
-    "doc-rx-16": (A2 + "DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI).md", RESUMO, "clinica", "CONDICIONAL"),
+    "doc-rx-01": (T2 + "DOC-RX-01 - Estudo Farmacodinâmico da Fórmula Goblin.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-01b": (T2 + "DOC-RX-01B - Relatório Clínico Censurado - Caso Stacy.md", RESUMO, "roxxon", "CENSURADO"),
+    "doc-rx-02": (T3A + "DOC-RX-02 - Extração Bioenergética em Organismos Klyntar.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-03": (T3C + "DOC-RX-03 - Dossiê Bioelétrico - Vigilante Aracnídeo Secundário.md", RESUMO, "roxxon", "PRIORIDADE ALFA"),
+    "doc-rx-04": (T3B + "DOC-RX-04 - Registro de Incidentes e Matriz de Vilões.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-05": (E3 + "DOC-RX-05 - Estudo de Ressonância Nexus - Evento Ponte vs. Ativo NX-01.md", RESUMO, "roxxon", "ÔMEGA-4"),
+    "doc-rx-06": (E2 + "DOC-RX-06 - Memorando Jurídico e Auditoria de Passivos (Arquivo Oscorp-Stacy).md", RESUMO, "roxxon", "CONFIDENCIAL"),
+    "doc-rx-07": (T4 + "DOC-RX-07 - Inventário Criogênico - Super Soldado e Precursores Goblin.md", RESUMO, "roxxon", "USO MILITAR"),
+    "doc-rx-08": (T4 + "DOC-RX-08 - Dossiê de Engenharia Reversa - Projeto Aracnídeo.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-09": (T5 + "DOC-RX-09 - Logs de Ensaios de Replicação de Poderes.md", RESUMO, "roxxon", "RESTRITO"),
+    "doc-rx-10": (T5 + "DOC-RX-10 - Projeto Martelo (Tentativa Fracassada de Replicação do Mjolnir).md", RESUMO, "roxxon", "CANCELADO"),
+    "doc-rx-11": (E2 + "DOC-RX-11 - Dossiê Conceitual - Seres Nexus, Pontos Nexus e Eventos Canônicos.md", RESUMO, "roxxon", "FONTE-ZERO"),
+    "doc-rx-12": (E5 + "DOC-RX-12 - Relatório de Falha de Segurança - Evasão do Carnificina.md", RESUMO, "roxxon", "SIGILO INTERNO"),
+    "doc-rx-13": (E6 + "DOC-RX-13 - Contratos Militares e Relatório Executivo (Cofre E-06).md", RESUMO, "roxxon", "NÃO DIGITALIZAR"),
+    "doc-rx-14": (E6 + "DOC-RX-14 - Memorando de Dissipação Térmica (Túneis de Astoria).md", RESUMO, "roxxon", "CONFIDENCIAL"),
+    "doc-rx-15": (E6 + "DOC-RX-15 - Planta e Relatório de Apropriação Tecnológica (Rick Mason).md", RESUMO, "roxxon", "NÃO CIRCULAR"),
+    "doc-rx-16": (E6 + "DOC-RX-16 - Fatura Hospitalar e Ordem de Custeio Condicional (UTI).md", RESUMO, "clinica", "CONDICIONAL"),
     "doc-rx-17": (M1 + "DOC-RX-17 - Arquivo Oscorp-Stacy Completo (Sem Censura).md", RESUMO, "roxxon", "SEM CENSURA"),
     "doc-rx-18": (M2 + "DOC-RX-18 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md", RESUMO, "roxxon", "ULTRASSECRETO"),
     "doc-rx-19": (M3 + "DOC-RX-19 - Engenharia de Carga, Telemetria Banda R-616 e Controle C-04.md", RESUMO, "roxxon", "SEM CENSURA"),
@@ -70,23 +81,23 @@ HANDOUTS = {
     "nx-01-black": (M2 + "NX-01-BLACK - Dossiê Black-Site Brie e Ressonância Nexus.md", RESUMO, "nexus-black", "NÍVEL ÔMEGA-3"),
     "sub-eng-b00": (M3 + "SUB-ENG-B00 - Esquemático de Carga Ramal B-00 e Alerta Térmico.md", RESUMO, "blueprint", "RAMAL B-00 / 2,9 MW"),
 
-    "manifestos": (I1 + "Manifestos de Carga e Triagem (T-01).md", HANDOUT, "prancheta", ""),
-    "arac-02": (I1 + "Evidências Bioelétricas (Sujeito ARAC-02).md", HANDOUT, "terminal", "ESTAÇÃO 3C — telemetria"),
-    "lotes": (I1 + "Lotes Forenses Criogênicos (-18 °C).md", HANDOUT, "terminal", "SALA T-04 — inventário"),
-    "painel-t06": (I1 + "Painel de Telemetria de Carga (82% Superior).md", HANDOUT, "terminal", "SALA T-06 — painel elétrico"),
-    "escala": (I1 + "Escala de Cientistas do Setor - Computador da Recepção (T-01).md", HANDOUT, "intranet", "ponto-cientifico"),
-    "diretorio": (I1 + "Diretório de Locais - Computador da Recepção (T-01).md", MESA, "intranet", "diretorio"),
-    "legenda-klyntar": (I1 + "Legenda de Codinomes Klyntar (T-03).md", MESA, "terminal", "ESTAÇÃO 3A — codinomes"),
-    "fotos-cheese": (I1 + "Pertences Pessoais do Pesquisador Cheese (T-03).md", MESA, "fotos", ""),
+    "manifestos": (T1 + "Manifestos de Carga e Triagem (T-01).md", HANDOUT, "prancheta", ""),
+    "arac-02": (T3C + "Evidências Bioelétricas (Sujeito ARAC-02).md", HANDOUT, "terminal", "ESTAÇÃO 3C — telemetria"),
+    "lotes": (T4 + "Lotes Forenses Criogênicos (-18 °C).md", HANDOUT, "terminal", "SALA T-04 — inventário"),
+    "painel-t06": (T6 + "Painel de Telemetria de Carga (82% Superior).md", HANDOUT, "terminal", "SALA T-06 — painel elétrico"),
+    "escala": (T1 + "Escala de Cientistas do Setor - Computador da Recepção (T-01).md", HANDOUT, "intranet", "ponto-cientifico"),
+    "diretorio": (T1 + "Diretório de Locais - Computador da Recepção (T-01).md", MESA, "intranet", "diretorio"),
+    "legenda-klyntar": (T3A + "Legenda de Codinomes Klyntar (T-03).md", MESA, "terminal", "ESTAÇÃO 3A — codinomes"),
+    "fotos-cheese": (T3C + "Pertences Pessoais do Pesquisador Cheese (T-03).md", MESA, "fotos", ""),
 
-    "tablet-e01": (I2 + "Tablet de Registro e Circular Nível 3 (E-01).md", HANDOUT, "intranet", "visitantes"),
-    "planilhas": (I2 + "Contratos de Fachada e Planilhas (Projeto Fonte-Zero).md", HANDOUT, "intranet", "PROJETO_FONTE_ZERO_CONSOLIDADO.xlsx"),
-    "console-e03": (I2 + "Console e Tela Panorâmica de Ressonância Nexus (E-03).md", HANDOUT, "terminal", "SALA E-03 — ressonância"),
-    "plantas": (I2 + "Plantas Clandestinas do Galpão 09 (Astoria-09).md", HANDOUT, "planta", ""),
-    "agenda": (I2 + "Mesa e Agenda de Sandi Brandenburg (E-01).md", HANDOUT, "intranet", "agenda"),
-    "manual-selos": (I2 + "Manual dos 3 Selos e Console CFTV (E-05).md", MESA, "roxxon", "CONTENÇÃO"),
-    "espolio": (I2 + "Caixa Selada - Espólio Stacy (E-04).md", MESA, "arquivo", "ESPÓLIO STACY — ENCERRADO"),
-    "cartao-n3": (I2 + "Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06).md", MESA, "cartao", ""),
+    "tablet-e01": (E1 + "Tablet de Registro e Circular Nível 3 (E-01).md", HANDOUT, "intranet", "visitantes"),
+    "planilhas": (E2 + "Contratos de Fachada e Planilhas (Projeto Fonte-Zero).md", HANDOUT, "intranet", "PROJETO_FONTE_ZERO_CONSOLIDADO.xlsx"),
+    "console-e03": (E3 + "Console e Tela Panorâmica de Ressonância Nexus (E-03).md", HANDOUT, "terminal", "SALA E-03 — ressonância"),
+    "plantas": (E4 + "Plantas Clandestinas do Galpão 09 (Astoria-09).md", HANDOUT, "planta", ""),
+    "agenda": (E1 + "Mesa e Agenda de Sandi Brandenburg (E-01).md", HANDOUT, "intranet", "agenda"),
+    "manual-selos": (E5 + "Manual dos 3 Selos e Console CFTV (E-05).md", MESA, "roxxon", "CONTENÇÃO"),
+    "espolio": (E4 + "Caixa Selada - Espólio Stacy (E-04).md", MESA, "arquivo", "ESPÓLIO STACY — ENCERRADO"),
+    "cartao-n3": (E6 + "Cartão de Acesso Nível 3 e Contratos Militares (Cofre E-06).md", MESA, "cartao", ""),
 
     "terminal-s01": (M1 + "Terminal de Arquivo Mestre Oscorp-Stacy (S-01).md", r"O que aparece", "terminal", "ESTAÇÃO S-01 — arquivo mestre"),
     "carta-norman": (M1 + "Cofre de Mesa, Carta de Norman e Frascos GF-01 (S-01).md", MESA, "carta-verde", "OSCORP"),
@@ -419,6 +430,32 @@ def navegador():
     sys.exit("Nenhum Chrome, Edge ou Chromium encontrado.")
 
 
+PDF_SUBPASTAS = {
+    "toc-ops-2240": "Sala S-00/TOC-OPS-2240 - Ordem Tática da Guarnição da Toca.pdf",
+    "doc-rx-17": "Zona S-01 (Mesa S-01)/DOC-RX-17 - Arquivo Oscorp-Stacy Completo.pdf",
+    "sub-15": "Zona S-01 (Mesa S-01)/OSC-GEN-NO-PRV-07 - Filiação e Tutela Stacy.pdf",
+    "sub-16": "Zona S-01 (Mesa S-01)/OSC-MED-STC-01 - Prontuário Clínico Stacy.pdf",
+    "osb-knd-00": "Zona S-01 (Mesa S-01)/OSB-KND-00 - Registro Clandestino Norman e Kindred.pdf",
+    "carta-norman": "Zona S-01 (Mesa S-01)/Carta Manuscrita de Norman Osborn.pdf",
+    "terminal-s01": "Zona S-01 (Mesa S-01)/Terminal S-01 - Arquivo Mestre Oscorp-Stacy.pdf",
+    "doc-rx-18": "Zona S-02 (Mesa S-02)/DOC-RX-18 - Prontuário Biométrico de Brie (NX-01).pdf",
+    "nx-01-black": "Zona S-02 (Mesa S-02)/NX-01-BLACK - Dossiê Black-Site Brie.pdf",
+    "monitor-s02": "Zona S-02 (Mesa S-02)/Monitor S-02 - Biotelemetria de Brie.pdf",
+    "post-it": "Zona S-02 (Mesa S-02)/Post-it do Monitor (Ordem dos Selos e Queijo).pdf",
+    "s02a": "Zona S-02 (Mesa S-02)/S02-A - Ordem de Convocação Noturna.pdf",
+    "s02b": "Zona S-02 (Mesa S-02)/S02-B - Folha de Plantão do Interfone.pdf",
+    "s02c": "Zona S-02 (Mesa S-02)/S02-C - Laudo Neurológico da Mãe (UTI-404).pdf",
+    "bilhete-nailao": "Zona S-02 (Mesa S-02)/S02-D - Bilhete da Geladeira (Nǎilào).pdf",
+    "s02e": "Zona S-02 (Mesa S-02)/S02-E - Cartão de Krieger e Declaração.pdf",
+    "s02f": "Zona S-02 (Mesa S-02)/S02-F - Caderno de Cheese.pdf",
+    "s02g": "Zona S-02 (Mesa S-02)/S02-G - Carta a Nǎilào.pdf",
+    "s02h": "Zona S-02 (Mesa S-02)/S02-H - Carta para Brie.pdf",
+    "doc-rx-19": "Zona S-03 (Mesa S-03)/DOC-RX-19 - Engenharia de Carga e Banda R-616.pdf",
+    "sub-eng-b00": "Zona S-03 (Mesa S-03)/SUB-ENG-B00 - Esquemático Ramal B-00 e Alerta Térmico.pdf",
+    "telemetria-s03": "Zona S-03 (Mesa S-03)/Terminal S-03 - Telemetria Banda R-616 e Log Krieger.pdf",
+}
+
+
 def gerar(chave):
     nota, secao, estilo, rotulo = HANDOUTS[chave]
     fonte = pagina(estilo, bloco_da_secao(RAIZ / nota, secao), rotulo)
@@ -439,7 +476,8 @@ def gerar(chave):
                    capture_output=True, timeout=120)
     if not png.exists():
         raise RuntimeError("o navegador não gravou a imagem")
-    pdf = SAIDA_PDF / f"{chave}.pdf"
+    pdf = SAIDA_PDF / PDF_SUBPASTAS.get(chave, f"{chave}.pdf")
+    pdf.parent.mkdir(parents=True, exist_ok=True)
     pdf.unlink(missing_ok=True)
     subprocess.run(base + ["--virtual-time-budget=3000", "--print-to-pdf-no-header", f"--print-to-pdf={pdf}", arquivo.as_uri()],
                    capture_output=True, timeout=120)
