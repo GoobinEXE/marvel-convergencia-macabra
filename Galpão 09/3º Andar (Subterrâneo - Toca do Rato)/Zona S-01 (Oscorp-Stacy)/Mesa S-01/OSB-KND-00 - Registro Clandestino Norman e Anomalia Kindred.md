@@ -21,7 +21,7 @@ handout_img: "[[h_osb-knd-00.png]]"
 > * **Anomalia de drenagem:** Acima de `70%` de carga contínua, surgem assinaturas orgânicas e artrópodes na cota inferior do fosso de trilho (`S-04`) antes da abertura física da câmara.
 > 
 > **LOG DE INCIDENTE OSCORP-SEC (CÓPIA ANEXA — ARQUIVO LEGADO):**
-> * **Alerta `OSC-NET-904`:** Detectada intrusão externa no cofre digital frio da Oscorp Industries com cópia não autorizada das pastas `OSC-STC` e `REF_BIO_STC`. Rastreio de saída aponta para nó industrial em Astoria (rede **Roxxon Energy**); a Oscorp desconhece e não autoriza a operação em curso.
+> * **Alerta `OSC-NET-904`:** Detectada intrusão externa no cofre digital frio da Oscorp Industries com cópia não autorizada das pastas `OSC-STC` e `REF_BIO_STC` (acesso indexado no terminal local pela sigla do lote sem hífen). Rastreio de saída aponta para nó industrial em Astoria (rede **Roxxon Energy**); a Oscorp desconhece e não autoriza a operação em curso.
 
 ## Documento integral
 Pasta escura com folhas soltas e anotações em tinta vermelha guardada no fundo do cofre `4936` da `Zona S-01`. Conecta diretamente a herança genética `OZ`, o trato falso feito por Norman Osborn com os **Kindred** e a presença prévia de centopeias e bandagens no fosso da `Zona S-04`.
