@@ -11,7 +11,7 @@ anterior: "[[Ato 3 - Colapso Dimensional]]"
 **Navegação:** [[Ato 3 - Colapso Dimensional]] → **Epílogo (Fechamento)**
 
 > [!info] Visão Geral para o Mestre
-> Clímax final da one-shot em duas partes: **1. Combate Final contra [[Doutor Destino (Victor Von Doom)]]** (**Rank 5**, vencível — os heróis têm um breve fôlego/pulso de Brie antes da iniciativa se tiverem solto a menina) e **2. A Fuga Final em 2 Rodadas** após a retirada de Destino, atravessando a última fenda com [[Brie (Ser Nexus)]] enquanto a reação de antimatéria consome o universo original.
+> Clímax final da one-shot em duas partes: **1. Combate Final Invencível contra [[Doutor Destino (Victor Von Doom)]]** (**Rank 6 — *Cosmic***, feito para o grupo ser superado sem morrer) e **2. Captura para o *Battleworld* (ou Fuga pela Última Fenda)**. Destino **não mata os heróis**: quem cai em combate é selado em estase rúnica e levado como peça de coleção para o **Battleworld** que ele está construindo com os fragmentos das realidades destruídas.
 
 ---
 
@@ -43,7 +43,7 @@ Materiais de encerramento na ordem das duas cenas finais:
 ## Cena 4.1 — O Fim do Universo e a Fuga sem Retorno
 * **Personagens na Cena:**
   * [[Brie (Ser Nexus)]]
-  * [[Doutor Destino (Victor Von Doom)]] *(Rank 5 — combate final da campanha; ver [[Doutor Destino (Victor Von Doom)#Ficha Pronta para Combate Final (d616 — Rank 5)|Ficha de Combate]])*
+  * [[Doutor Destino (Victor Von Doom)]] *(Rank 6 Cosmic — combate final invencível da campanha; ver [[Doutor Destino (Victor Von Doom)#Ficha Pronta para Combate Final (d616 — Rank 6 *Cosmic*)|Ficha de Combate]])*
 * **Itens da Cena:** Nenhum item recuperável no cenário após o fim da luta (apenas o que os personagens já carregam no corpo atravessa o portal).
 
 > [!quote] Para Ler aos Jogadores (Aparição de Victor Von Doom)
@@ -59,15 +59,18 @@ Materiais de encerramento na ordem das duas cenas finais:
 >
 > 'Vocês lutaram bem por um mundo que já tinha acabado. Quem poderia impedir isto já caiu. Esta criança é a âncora que cedeu. Entreguem o Ativo NX-01 para que a convergência seja encerrada nos meus termos — ou caiam junto com esta realidade.'"
 
-### Combate Final — Victor Von Doom (`d616` — Rank 5)
-Role **Iniciativa** normalmente (`Doom +4 com Edge`).
-* **Arena e 3 Pilares Rúnicos:** Os `3 Pilares Rúnicos` flutuam a `3 espaços` de altura em torno de Destino (`Defesa 14`, `20` de dano cada). Enquanto houver pelo menos `1` pilar ativo, Destino recupera **`10 Focus`** no início do turno dele. Derrubar um pilar reduz imediatamente o `Health DR` de Destino em `1` (mínimo `0` se todos caírem).
-* **Tática de Destino:** Na Rodada 1, abre com **Pulso de Antimatéria** para testar o grupo e usa **Escudo Rúnico** contra o ataque mais forte. Nas rodadas seguintes, alterna **Rajada Mística-Tecnológica** contra quem estiver protegendo Brie e **Punho Reforçado** em quem fechar distância.
-* **Papel de Brie na Luta:** Se um herói usar sua ação de movimento perto de Brie para acalmá-la (`"Contar queijo"` / `Ego TN 12`), o campo dourado dela anula a reação de **Escudo Rúnico** de Destino até o próximo turno.
-* **Fim do Combate (Vitória dos Heróis):** Quando Destino chega a **`0 Health`** (ou quando os `3 Pilares` caem e o grupo aguenta `3` rodadas protegendo Brie), a armadura faisca e racha no peito. Destino recua um passo no ar, encara o grupo em silêncio e desaparece por uma dobra verde antes da detonação total: *"Vocês ganharam minutos contra o inevitável. A reação já começou."* — e então a onda branca de antimatéria dispara!
+### Combate Final — Victor Von Doom (`d616` — Rank 6 *Cosmic* / Captura para o Battleworld)
+Role **Iniciativa** normalmente (`Doom +6 com Edge`). A ideia desta luta é os heróis enfrentarem um adversário muito acima do seu limite e **serem superados sem morrer**:
+* **Superioridade absoluta (`Defesas 15–19`, `Health/Focus 240`, `DR 4`):** Na Rodada 1, Destino abre com **Pulso de Antimatéria** (`35` de dano em raio `5`, `Resilience TN 18`) e usa **Escudo Rúnico Absoluto** para anular o ataque mais perigoso do grupo sem esforço.
+* **Captura em Estase Rúnica (Rodada 2 em diante):** Todo herói reduzido a **`0 Health`** (ou imobilizado pelo **Pulso** / **Punho Cósmico**) **não morre** — runas esmeraldas envolvem seu corpo instantaneamente em uma esfera de estase translúcida, preservando-o intacto.
+* **Dois caminhos no encerramento:**
+  * **Captura Total (Desfecho Battleworld):** Quando os heróis caem (ou ficam cercados), Destino ergue a manopla, recolhe as esferas de estase e declara que peças tão raras pertencem à sua coleção no **Battleworld** que está forjando com os restos das incursões.
+  * **Fuga Parcial com Brie:** Se alguém ainda de pé proteger [[Brie (Ser Nexus)]] até ela abrir a fenda azul, quem atravessar escapa à deriva no Multiverso (enquanto os heróis capturados em estase seguem direto para a coleção de Destino no **Battleworld**).
 
-> [!quote] Para Ler aos Jogadores (A Destruição após a Queda de Destino)
-> "Com a armadura rachada, Destino recua pela fenda esmeralda, deixando para trás apenas o eco metálico da última runa quebrada. O silêncio dura meio segundo. Brie fecha os olhos. 'Um queijo...'
+> [!quote] Para Ler aos Jogadores (A Destruição e a Coleção do Battleworld)
+> "Vocês acertam o que têm, mas a armadura de ferro e as runas verdes mal recuam um centímetro. Conforme cada um vai cedendo ao impacto, em vez de desferir o golpe final, Destino fecha a mão esquerda: anéis de luz esmeralda envolvem os corpos caídos em cápsulas silenciosas de estase, suspendendo-os no ar sem matá-los.
+>
+> 'Mentes e poderes assim não se desperdiçam na poeira de um mundo morto', diz ele, encaixando as runas da manopla direita na fissura do teto como uma chave. 'Vocês servirão melhor na minha coleção, quando o Battleworld estiver de pé.' Brie fecha os olhos. 'Um queijo...'
 >
 > O quarto vai primeiro. As estrelas do edredom apagam uma a uma. Os desenhos perdem a cor, depois o traço, depois o papel. Os bichos de pano e as xicarazinhas de plástico viram farelo branco. O relógio atrasado dá um tique e não dá o outro. O céu azul pintado na janela descasca, e por trás dele não há aço: há branco. 'Dois queijos...'
 >

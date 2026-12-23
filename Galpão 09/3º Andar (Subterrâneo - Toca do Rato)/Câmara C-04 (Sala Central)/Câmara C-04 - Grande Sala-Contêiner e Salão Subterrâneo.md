@@ -52,7 +52,7 @@ estacao_anterior: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-61
 * **[[Cheese (Pesquisador da Roxxon)]]:** [[Cheese (Pesquisador da Roxxon)#Ficha Mecânica (Rank 1 — Civil / Cientista — d616)|Ficha Rank 1]]
 * **[[Kindred (Gabriel e Sarah Stacy)]]:** [[Kindred (Gabriel e Sarah Stacy)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]] | [[Gabriel Stacy (Forma Base)|Gabriel]] | [[Sarah Stacy (Forma Base)|Sarah]]
 * **[[Duende Vermelho (Norman Osborn)]]:** [[Duende Vermelho (Norman Osborn)#Ficha Homebrew Pronta para Combate (d616 — Rank 5)|Ficha Rank 5]] | [[duende_vermelho.webp|Visual]]
-* **[[Doutor Destino (Victor Von Doom)]]:** [[Doutor Destino (Victor Von Doom)#Ficha Pronta para Combate Final (d616 — Rank 5)|Ficha Rank 5 (Combate Final)]] | [[doutor_destino.webp|Visual]]
+* **[[Doutor Destino (Victor Von Doom)]]:** [[Doutor Destino (Victor Von Doom)#Ficha Pronta para Combate Final (d616 — Rank 6 *Cosmic*)|Ficha Rank 6 (*Cosmic*)]] | [[doutor_destino.webp|Visual]]
 
 ---
 
