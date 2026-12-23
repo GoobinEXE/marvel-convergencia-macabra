@@ -21,32 +21,33 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
 SAIDA = RAIZ / "Imagens" / "Handouts"
-SAIDA_PDF = RAIZ / "Galpão 09" / "Handouts PDF"
+SAIDA_PDF = RAIZ / "Galpão 09" / "3º Andar (Subterrâneo - Toca do Rato)"
 BUILD = Path(__file__).resolve().parent / ".build"
 FONTE_MAO = Path(__file__).resolve().parent / "fontes" / "Caveat[wght].ttf"
 ESCALA = 1.5
 
-T = "Galpão 09/Documentos (Térreo)/"
-T1 = T + "Sala T-01/"
-T2 = T + "Sala T-02/"
-T3A = T + "Sala T-03/Estação 3A/"
-T3B = T + "Sala T-03/Estação 3B/"
-T3C = T + "Sala T-03/Estação 3C/"
-T4 = T + "Sala T-04/"
-T5 = T + "Sala T-05/"
-T6 = T + "Sala T-06/"
-A2 = "Galpão 09/Documentos (2º Andar)/"
-E1 = A2 + "Sala E-01/"
-E2 = A2 + "Sala E-02/"
-E3 = A2 + "Sala E-03/"
-E4 = A2 + "Sala E-04/"
-E5 = A2 + "Sala E-05/"
-E6 = A2 + "Sala E-06/"
-A3 = "Galpão 09/Documentos (3º Andar)/"
-S00 = A3 + "Sala S-00/"
-M1 = A3 + "Zona S-01/Mesa S-01/"
-M2 = A3 + "Zona S-02/Mesa S-02/"
-M3 = A3 + "Zona S-03/Mesa S-03/"
+T = "Galpão 09/1º Andar (Térreo)/"
+T1 = T + "Sala T-01 (Recepção e Doca)/"
+T2 = T + "Sala T-02 (Farmacodinâmica G-IX)/"
+T3A = T + "Sala T-03 (Bioenergia e Anomalias)/Estação 3A/"
+T3B = T + "Sala T-03 (Bioenergia e Anomalias)/Estação 3B/"
+T3C = T + "Sala T-03 (Bioenergia e Anomalias)/Estação 3C/"
+T4 = T + "Sala T-04 (Câmara Criogênica)/"
+T5 = T + "Sala T-05 (Banco de Provas)/"
+T6 = T + "Sala T-06 (Acesso Vertical)/"
+A2 = "Galpão 09/2º Andar (Corporativo)/"
+E1 = A2 + "Sala E-01 (Recepção Executiva)/"
+E2 = A2 + "Sala E-02 (Jurídico e Compliance)/"
+E3 = A2 + "Sala E-03 (Reuniões e Nexus)/"
+E4 = A2 + "Sala E-04 (Arquivo Morto)/"
+E5 = A2 + "Sala E-05 (CFTV e Servidores)/"
+E6 = A2 + "Sala E-06 (Diretoria Regional)/"
+A3 = "Galpão 09/3º Andar (Subterrâneo - Toca do Rato)/"
+S00 = A3 + "Sala S-00 (Observatório e Armaria)/"
+S02 = A3 + "Zona S-02 (Biotelemetria Brie)/"
+M1 = A3 + "Zona S-01 (Oscorp-Stacy)/Mesa S-01/"
+M2 = S02 + "Mesa S-02/"
+M3 = A3 + "Zona S-03 (Engenharia Ramal B-00)/Mesa S-03/"
 
 RESUMO = r"(Versão resumida|Resumo d)"
 HANDOUT = r"Handout (digital|para|físico)"
@@ -104,7 +105,7 @@ HANDOUTS = {
     "monitor-s02": (M2 + "Console de Biotelemetria e Interfone de Brie (S-02).md", r"O que aparece", "terminal", "ESTAÇÃO S-02 — biotelemetria"),
     "telemetria-s03": (M3 + "Terminal de Telemetria Banda R-616 e Log de Krieger (S-03).md", r"O que aparece", "terminal", "ESTAÇÃO S-03 — banda R-616"),
 
-    "post-it": ("Galpão 09/Subterrâneo (Toca do Rato)/Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md", r"Peças da mesa", "postit", ""),
+    "post-it": (S02 + "Estação S-02 - Prontuário Biométrico de Brie Fromage (Ativo NX-01).md", r"Peças da mesa", "postit", ""),
     "s02a": (M2 + "S02-A - Ordem de Convocação Noturna.md", MESA, "roxxon", "ENTREGA EM MÃOS"),
     "s02b": (M2 + "S02-B - Folha de Plantão do Interfone.md", MESA, "folha", ""),
     "s02c": (M2 + "S02-C - Laudo Neurológico da Mãe.md", MESA, "clinica", "RESTRITO"),
@@ -431,29 +432,37 @@ def navegador():
 
 
 PDF_SUBPASTAS = {
-    "toc-ops-2240": "Sala S-00/TOC-OPS-2240 - Ordem Tática da Guarnição da Toca.pdf",
-    "doc-rx-17": "Zona S-01 (Mesa S-01)/DOC-RX-17 - Arquivo Oscorp-Stacy Completo.pdf",
-    "sub-15": "Zona S-01 (Mesa S-01)/OSC-GEN-NO-PRV-07 - Filiação e Tutela Stacy.pdf",
-    "sub-16": "Zona S-01 (Mesa S-01)/OSC-MED-STC-01 - Prontuário Clínico Stacy.pdf",
-    "osb-knd-00": "Zona S-01 (Mesa S-01)/OSB-KND-00 - Registro Clandestino Norman e Kindred.pdf",
-    "carta-norman": "Zona S-01 (Mesa S-01)/Carta Manuscrita de Norman Osborn.pdf",
-    "terminal-s01": "Zona S-01 (Mesa S-01)/Terminal S-01 - Arquivo Mestre Oscorp-Stacy.pdf",
-    "doc-rx-18": "Zona S-02 (Mesa S-02)/DOC-RX-18 - Prontuário Biométrico de Brie (NX-01).pdf",
-    "nx-01-black": "Zona S-02 (Mesa S-02)/NX-01-BLACK - Dossiê Black-Site Brie.pdf",
-    "monitor-s02": "Zona S-02 (Mesa S-02)/Monitor S-02 - Biotelemetria de Brie.pdf",
-    "post-it": "Zona S-02 (Mesa S-02)/Post-it do Monitor (Ordem dos Selos e Queijo).pdf",
-    "s02a": "Zona S-02 (Mesa S-02)/S02-A - Ordem de Convocação Noturna.pdf",
-    "s02b": "Zona S-02 (Mesa S-02)/S02-B - Folha de Plantão do Interfone.pdf",
-    "s02c": "Zona S-02 (Mesa S-02)/S02-C - Laudo Neurológico da Mãe (UTI-404).pdf",
-    "bilhete-nailao": "Zona S-02 (Mesa S-02)/S02-D - Bilhete da Geladeira (Nǎilào).pdf",
-    "s02e": "Zona S-02 (Mesa S-02)/S02-E - Cartão de Krieger e Declaração.pdf",
-    "s02f": "Zona S-02 (Mesa S-02)/S02-F - Caderno de Cheese.pdf",
-    "s02g": "Zona S-02 (Mesa S-02)/S02-G - Carta a Nǎilào.pdf",
-    "s02h": "Zona S-02 (Mesa S-02)/S02-H - Carta para Brie.pdf",
-    "doc-rx-19": "Zona S-03 (Mesa S-03)/DOC-RX-19 - Engenharia de Carga e Banda R-616.pdf",
-    "sub-eng-b00": "Zona S-03 (Mesa S-03)/SUB-ENG-B00 - Esquemático Ramal B-00 e Alerta Térmico.pdf",
-    "telemetria-s03": "Zona S-03 (Mesa S-03)/Terminal S-03 - Telemetria Banda R-616 e Log Krieger.pdf",
+    "toc-ops-2240": "Sala S-00 (Observatório e Armaria)/Handouts PDF/TOC-OPS-2240 - Ordem Tática da Guarnição da Toca.pdf",
+    "doc-rx-17": "Zona S-01 (Oscorp-Stacy)/Handouts PDF/DOC-RX-17 - Arquivo Oscorp-Stacy Completo.pdf",
+    "sub-15": "Zona S-01 (Oscorp-Stacy)/Handouts PDF/OSC-GEN-NO-PRV-07 - Filiação e Tutela Stacy.pdf",
+    "sub-16": "Zona S-01 (Oscorp-Stacy)/Handouts PDF/OSC-MED-STC-01 - Prontuário Clínico Stacy.pdf",
+    "osb-knd-00": "Zona S-01 (Oscorp-Stacy)/Handouts PDF/OSB-KND-00 - Registro Clandestino Norman e Kindred.pdf",
+    "carta-norman": "Zona S-01 (Oscorp-Stacy)/Handouts PDF/Carta Manuscrita de Norman Osborn.pdf",
+    "terminal-s01": "Zona S-01 (Oscorp-Stacy)/Handouts PDF/Terminal S-01 - Arquivo Mestre Oscorp-Stacy.pdf",
+    "doc-rx-18": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/DOC-RX-18 - Prontuário Biométrico de Brie (NX-01).pdf",
+    "nx-01-black": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/NX-01-BLACK - Dossiê Black-Site Brie.pdf",
+    "monitor-s02": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/Monitor S-02 - Biotelemetria de Brie.pdf",
+    "post-it": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/Post-it do Monitor (Ordem dos Selos e Queijo).pdf",
+    "s02a": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/S02-A - Ordem de Convocação Noturna.pdf",
+    "s02b": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/S02-B - Folha de Plantão do Interfone.pdf",
+    "s02c": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/S02-C - Laudo Neurológico da Mãe (UTI-404).pdf",
+    "bilhete-nailao": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/S02-D - Bilhete da Geladeira (Nǎilào).pdf",
+    "s02e": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/S02-E - Cartão de Krieger e Declaração.pdf",
+    "s02f": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/S02-F - Caderno de Cheese.pdf",
+    "s02g": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/S02-G - Carta a Nǎilào.pdf",
+    "s02h": "Zona S-02 (Biotelemetria Brie)/Handouts PDF/S02-H - Carta para Brie.pdf",
+    "doc-rx-19": "Zona S-03 (Engenharia Ramal B-00)/Handouts PDF/DOC-RX-19 - Engenharia de Carga e Banda R-616.pdf",
+    "sub-eng-b00": "Zona S-03 (Engenharia Ramal B-00)/Handouts PDF/SUB-ENG-B00 - Esquemático Ramal B-00 e Alerta Térmico.pdf",
+    "telemetria-s03": "Zona S-03 (Engenharia Ramal B-00)/Handouts PDF/Terminal S-03 - Telemetria Banda R-616 e Log Krieger.pdf",
 }
+
+
+def pasta_png(nota: str) -> Path:
+    if nota.startswith(T):
+        return SAIDA / "1º Andar"
+    if nota.startswith(A2):
+        return SAIDA / "2º Andar"
+    return SAIDA / "3º Andar"
 
 
 def gerar(chave):
@@ -470,7 +479,9 @@ def gerar(chave):
     altura = re.search(r'data-h="(\d+)"', dom)
     if not altura:
         raise RuntimeError("não consegui medir a página")
-    png = SAIDA / f"h_{chave}.png"
+    png_dir = pasta_png(nota)
+    png_dir.mkdir(parents=True, exist_ok=True)
+    png = png_dir / f"h_{chave}.png"
     png.unlink(missing_ok=True)
     subprocess.run(base + [f"--window-size={largura},{altura.group(1)}", "--virtual-time-budget=3000", f"--screenshot={png}", arquivo.as_uri()],
                    capture_output=True, timeout=120)
