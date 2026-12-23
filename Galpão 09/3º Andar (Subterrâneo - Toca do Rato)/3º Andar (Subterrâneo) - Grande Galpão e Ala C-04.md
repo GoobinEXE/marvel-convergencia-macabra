@@ -26,6 +26,21 @@ atos_no_local:
 
 ---
 
+## Visão Panorâmica do 3º Andar (Para Ler aos Jogadores no Observatório `S-00`)
+
+> [!quote] Narração pronta ao olhar pelo vidro fumê da `Sala S-00`
+> "Do alto deste observatório, através da parede inteira de vidro balístico fumê, vocês enxergam o 3º Andar inteiro como um grande galpão subterrâneo moderno, muito mais limpo e iluminado que os andares de cima. Não há paredes fechando os setores: tudo funciona em planta aberta, separado apenas por faixas largas pintadas no concreto polido e vigiado de cima por passarelas metálicas a seis metros do chão, onde três guardas fazem ronda com rifles de pulso.
+>
+> Bem no meio do salão repousa um contêiner blindado do tamanho de uma casa — a Câmara C-04 — ligada a cabos azulados grossos e tubulações verdes que correm pelo piso até um painel central de três selos.
+>
+> Olhando daqui de cima para baixo:
+> * **À esquerda (descendo pela porta lateral esquerda):** uma faixa amarela no chão delimita a **Zona S-01**, com uma bancada em U, um terminal de brilho azulado, um painel de cortiça cheio de fotos e um carrinho com caixas lacradas; uma analista civil trabalha ali perto de tambores industriais amarelos.
+> * **À direita (descendo pela porta lateral direita):** uma faixa ciano delimita a **Zona S-02**, com uma mesa médica vazia de três monitores onde um traçado cardíaco oscila sem parar, uma cadeira afastada com um jaleco pendurado e um copo de café ainda morno. Uma dupla de guardas cruza entre esses dois setores a cada poucos minutos.
+> * **À frente, além do contêiner:** uma faixa laranja de alta tensão cerca a **Zona S-03**, uma ilha de consoles industriais e bancos de baterias zumbindo pesado, onde um operador técnico de jaleco cinza monitora barras vermelhas com uma pulseira acesa no pulso.
+> * **Lá no fundo, atrás das grades metálicas:** o concreto claro dá lugar a vigas escuras, vapor quente e um ronco grave de turbinas — é a **Zona S-04**, onde dois guardas patrulham as comportas vermelhas de exaustão e os trilhos da câmara mergulham para dentro de um fosso escuro."
+
+---
+
 ## Trajeto de Acesso e Planta Completa do 3º Andar (Toca do Rato)
 
 ```text
