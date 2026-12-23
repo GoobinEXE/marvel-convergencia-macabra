@@ -38,7 +38,7 @@ proxima_estacao: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-616
 
 **Quem é a Brie.** Seis anos, filha de Cheese e de Nǎilào Fromage. É confiante, não entende maldade, gosta de queijo e não larga um dinossauro verde chamado **Gorgonzola**. Quando o barulho é demais, fecha os olhos e conta queijos, brincadeira que a mãe inventou. É um **Ser Nexus**: emite o tempo todo a assinatura que o Evento Ponte emitiu por `0,42 s`. Não abre portais nem controla o que sai dela.
 
-**Por que fazem isso com ela.** A emissão vira carga. Com medo, ela produz `+640%` de excedente, e o `G-IX` eleva isso em `210%`. A carga enche células de armamento para três contratos de `US$ 1,22 bilhão`, sob a fachada *"Energia Limpa"*. A Roxxon precisa dela viva, assustada o bastante para produzir e calma o bastante para não explodir. Às `23h59` o contêiner fecha em regime permanente.
+**Por que fazem isso com ela.** A emissão vira carga. Com medo, ela produz `+640%` de excedente, e o `G-IX` eleva isso em `210%`. A carga enche células de armamento para três contratos de `US$ 1,22 bilhão`, sob a fachada *"Energia Limpa"*. A Roxxon precisa dela viva, assustada o bastante para produzir e calma o bastante para não explodir. Às `02h30` (janela reprogramada) o contêiner fecha em regime permanente.
 
 **A mãe.** Nǎilào teve um aneurisma roto em casa, há 41 dias, e está em coma na UTI-404. A Brie **não causou** a lesão. A Roxxon paga o leito (`US$ 184.500,00/mês`) e usa o pagamento como coleira. Hoje, às `22h33`, ela apertou a mão da enfermeira pela primeira vez.
 

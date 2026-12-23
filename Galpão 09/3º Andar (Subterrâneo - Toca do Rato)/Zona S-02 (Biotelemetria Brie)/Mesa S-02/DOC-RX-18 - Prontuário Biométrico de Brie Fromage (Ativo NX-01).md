@@ -39,7 +39,7 @@ classificacao: ULTRASSECRETO — PRONTUÁRIO BIOMÉDICO SEM CENSURA (ESTAÇÃO S
 >
 > **Selo 2 da câmara (biometria):** liberável até **`105 bpm`**.
 >
-> **Prazo:** selagem definitiva às **`23h59`**, em regime permanente.
+> **Prazo:** selagem definitiva reprogramada para as **`02h30`**, em regime permanente.
 >
 > `PRONTUÁRIO INTEGRAL | SEM CENSURA | ESTAÇÃO S-02 — ALA C-04 | PROTOCOLO RX-SEC-23`
 
@@ -167,10 +167,10 @@ A companhia precisa da criança **viva e produzindo**. O contrato CHARLIE (recar
 | `22h44` | Pesquisador assume a mesa |
 | `22h52` | Malha energizada. Primeira microdose. `105 bpm` ultrapassados, **Selo 2** travado |
 | `23h03` | *"Perguntou se o pai sabe onde ela está. Não respondi."* |
-| `23h59` | Selagem definitiva programada |
+| `02h30` | Selagem definitiva reprogramada |
 
 ---
 
 ### 12. O que acontece na selagem definitiva
 
-Às `23h59` o contêiner é fechado em regime permanente. O interfone é desligado, o visor é coberto e o prontuário passa a registrar apenas a produção de energia. Não há data prevista para reabertura.
+Às `02h30` o contêiner é fechado em regime permanente. O interfone é desligado, o visor é coberto e o prontuário passa a registrar apenas a produção de energia. Não há data prevista para reabertura.

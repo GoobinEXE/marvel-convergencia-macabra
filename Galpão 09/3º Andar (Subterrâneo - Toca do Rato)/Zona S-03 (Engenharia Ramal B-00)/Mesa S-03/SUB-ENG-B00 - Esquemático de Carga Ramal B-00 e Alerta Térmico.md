@@ -21,7 +21,7 @@ handout_img: "[[h_sub-eng-b00.png]]"
 > * **Trava de Homem-Morto:** Pulseira biométrica do Operador `A. Pendelton` aciona selagem de emergência em caso de queda de pulso ou disparo manual.
 > 
 > **DISSIPAÇÃO TÉRMICA E ESTABILIZADOR (`SETOR S-04`):**
-> * **Comporta Galeria B (Astoria):** Despejando `46,8 °C` nos dutos externos (projeção `52 °C` às `23h59`). Válvula de desvio disponível para o **Poço Seco Interno**.
+> * **Comporta Galeria B (Astoria):** Despejando `46,8 °C` nos dutos externos (projeção `52 °C` na janela reprogramada das **`02h30`**). Válvula de desvio disponível para o **Poço Seco Interno**.
 > * **Núcleo de Estabilidade (`R. Mason`):** Bobina removida por ordem de S. Krieger (`-34%` carga), armazenada em engradado no setor `S-04`. Reinstalação restaura regulação sônico-elétrica do circuito.
 
 ## Documento integral
