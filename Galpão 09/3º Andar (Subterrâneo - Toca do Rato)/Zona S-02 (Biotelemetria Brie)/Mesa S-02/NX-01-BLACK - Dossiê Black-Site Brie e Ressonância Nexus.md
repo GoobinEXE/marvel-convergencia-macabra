@@ -23,6 +23,7 @@ handout_img: "[[h_nx-01-black.png]]"
 > * **Repouso (`≤ 105 bpm`):** Emissão passiva estável; condição segura para abertura da trava biométrica.
 > * **Estresse controlado (`106–140 bpm`):** Rendimento `+640%` (elevado em `210%` sob infusão adrenérgica).
 > * **Pânico agudo (acima de `140 bpm` ou abertura sem sequência):** Descarga não linear na `Banda R-616` com risco de ruptura estrutural localizada.
+> * **Malha de Supressão Elétrica:** Envoltório de eletrodos no casco da `C-04` que segura esses picos acima de `140 bpm` e drena a energia para o `Ramal B-00`; deve ser desenergizada antes da trava biométrica para não devolver choque sobre o sujeito.
 
 ## Documento integral
 Prancheta biométrica de laboratório confidencial presa ao lado dos monitores da `Zona S-02`. Explica a engenharia psicológica por trás do contraste da `Câmara C-04`: um contêiner militar de alta tecnologia por fora, mas mobiliado por dentro como um quarto infantil simples e acolhedor para manter Brie estável até o momento da extração.

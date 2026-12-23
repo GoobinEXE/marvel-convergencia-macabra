@@ -25,7 +25,7 @@ handout_img: "[[h_toc-ops-2240.png]]"
 > * **Setor S-03:** Operador Sênior `Arthur Pendelton` (pulseira biométrica de homem-morto acoplada à trava da `C-04`).
 > * **Setor S-04 (Subestação/Fosso):** Guardas `H. Nolan` e `B. Silva` nas comportas superiores. Guardas `E. Morales` e `G. Pike` destacados às `22h50` para inspeção no fosso inferior (**SEM RETORNO DE RÁDIO**).
 > 
-> **3. CONTINGÊNCIA:** Sem credencial Nível 3, acionar trava pelo homem-morto e aguardar extração às **`02h45`**. Colete `EXO-KIN` (Krow) restrito a exposição abaixo de `420 °C`.
+> **3. CONTINGÊNCIA:** Sem credencial Nível 3, acionar trava pelo homem-morto e aguardar extração às **`02h45`**. Colete `EXO-KIN` (Krow) restrito a exposição abaixo de `420 °C`. Os computadores de `S-00` operam somente as portas laterais do observatório; a manobra pneumática dos `4` pinos da `C-04` depende exclusivamente do painel lateral no piso do salão (`S-03`/`C-04`).
 
 ## Documento integral
 Prancheta tática presa ao lado do console da porta dupla da `Sala S-00`. Explica por que o pelotão noturno foi recolhido para o subsolo às `22h40`, detalha exatamente quantos guardas operam em cada zona do grande salão aberto e registra o desaparecimento dos dois guardas no fosso da `Zona S-04` minutos antes da chegada dos heróis.

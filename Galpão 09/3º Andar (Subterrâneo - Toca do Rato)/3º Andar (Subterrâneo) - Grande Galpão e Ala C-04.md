@@ -21,6 +21,8 @@ atos_no_local:
 > **Regra de descensura total:** Aqui no subsolo **nada é censurado**. Todos os arquivos das estações exibem os nomes por extenso (**Norman Osborn**, **Gwen Stacy**, **Gabriel Stacy**, **Sarah Stacy**, **Brie Fromage**, **Cheese Fromage**, **Nǎilào Fromage**, **Rick Mason**, **Simon Krieger** e **Dario Agger**).
 >
 > **Regra de comunicação:** Toda comunicação externa (rádios da S.W.O.R.D. e celulares) permanece cortada desde a entrada no Galpão 09. O sinal só retorna por um segundo na Rodada 1 do [[Epílogo - A Incursão do Doutor Destino|Epílogo]], quando o teto desaba.
+>
+> **Guia rápido do Mestre (não mostrar aos jogadores):** [[Guia do Mestre — Travas, Válvulas e Manobras (Não Mostrar)]] reúne todas as manobras, testes, falas prontas e checklist ao vivo das travas, válvulas e pinos pneumáticos.
 
 ---
 
