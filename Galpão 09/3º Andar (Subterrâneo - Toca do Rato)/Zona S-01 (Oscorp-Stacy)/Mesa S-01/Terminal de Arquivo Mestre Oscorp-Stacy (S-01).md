@@ -27,11 +27,11 @@ estacao: "[[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)]]"
 
 > [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — ARQUIVO MESTRE DO SUBSOLO (`RX-SUB-S01-0001-FULL`)**
-> *Acesso autenticado: `OSCSTC` | Status: `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`*
+> *Acesso autenticado: `OSCSTC` | Origem: `EXTRAÇÃO CLANDESTINA (INTRUSÃO / VIGILÂNCIA PRIVADA — PROIBIDA DIGITALIZAÇÃO EM REDE)`*
 >
-> * **Pasta `REF_BIO_STC` (Vídeos Digitalizados):** Registros antigos em um jardim europeu mostrando duas crianças pequenas (menino de cabelo escuro e menina loira). Um homem de terno fora de foco segura a mão da menina e diz: *"Muito bem, minha pequena."*
-> * **Log de Auditoria Recente:** Última leitura realizada há **3 dias** pelo usuário externo **`GUEST-OSB`** (acesso autorizado pela Diretoria Regional para consulta ao arquivo Stacy e aos dados do `Ativo NX-01`).
-> * **Índice Cruzado (`Lote OSC-STC`):** Vincula os prontuários das gavetas `G1`–`G4` (versão original sem tarjas do `DOC-RX-01B`), certidões francesas (`G5`), cronologia e fundo `ANX-03` (`G6`), cofre físico de mesa (`OSC-GEN-NO-PRV-07`) e correspondência de aquisição (`G7`–`G8`).
+> * **Pasta `REF_BIO_STC` (Capturas de Vigilância Interceptadas):** Registros antigos obtidos por intrusão de sistemas e vigilância externa em um jardim europeu, mostrando duas crianças pequenas (menino de cabelo escuro e menina loira). Um homem de terno fora de foco segura a mão da menina e diz: *"Muito bem, minha pequena."*
+> * **Log de Auditoria Recente:** Pacotes originais extraídos fora de protocolo (contornando o bloqueio `NÃO DIGITALIZAR`). Última leitura realizada há **3 dias** pelo usuário externo **`GUEST-OSB`** (acesso autorizado pela Diretoria Regional para consulta ao arquivo Stacy e aos dados do `Ativo NX-01`).
+> * **Índice Cruzado (`Lote OSC-STC`):** Vincula os prontuários físicos apreendidos das gavetas `G1`–`G4` (`DOC-RX-01B`), certidões francesas (`G5`), cronologia e fundo `ANX-03` (`G6`), cofre físico de mesa (`OSC-GEN-NO-PRV-07`) e correspondência de aquisição (`G7`–`G8`).
 
 ---
 

@@ -17,7 +17,7 @@ classificacao: OSCORP — PESSOAL E CONFIDENCIAL (N.O.) / ROXXON — LOTE OSC-ST
 **Documento Original:** `OSC-GEN-NO-PRV-07` (Oscorp Industries — Laboratório de Genética, arquivo pessoal de N. Osborn)  
 **Registro de Entrada Roxxon:** Lote `OSC-STC`, cofre de mesa (`4936` = G-W-E-N), [[Estação S-01 - Arquivo Oscorp-Stacy Completo (Sem Censura)|Estação S-01]]  
 **Sujeitos:** `Gabriel Stacy` e `Sarah Stacy` (gêmeos)  
-**Conteúdo:** Laudo de paternidade (`99,98%`), termo de tutela e carta manuscrita anexada em tinta verde  
+**Conteúdo:** Laudo de paternidade (`99,98%`) e termo de tutela *(carta manuscrita mantida em anexo separado: `Carta Manuscrita de Norman Osborn`)*  
 **Status:** Original físico sem censura. Não digitalizado.
 
 > [!info]- Nota do Mestre (não entregar aos jogadores)
@@ -47,14 +47,6 @@ classificacao: OSCORP — PESSOAL E CONFIDENCIAL (N.O.) / ROXXON — LOTE OSC-ST
 >
 > **2. TERMO DE TUTELA**  
 > Guarda única e integral dos menores **Gabriel Stacy** e **Sarah Stacy** concedida a **Norman V. Osborn**. Residência: propriedade particular na Europa. Custeio: fundo fiduciário da Oscorp. **Cláusula de sigilo:** a filiação paterna **não consta** das certidões civis e **não deve ser revelada aos menores**.
->
-> **3. CARTA MANUSCRITA ANEXADA** *(tinta verde, papel timbrado da Oscorp)*
->
-> *Arnaud,*  
-> *Eles nunca vão me chamar de pai. Não quero isso no papel e não quero isso na boca deles.*  
-> *Digam que o Parker matou a mãe deles. Repitam até virar verdade.*  
-> *O ódio estabiliza melhor que qualquer soro, e quando o corpo deles não aguentar mais, o soro estará lá. Eu cuido disso.*  
-> *— N.O.*
 
 ---
 
