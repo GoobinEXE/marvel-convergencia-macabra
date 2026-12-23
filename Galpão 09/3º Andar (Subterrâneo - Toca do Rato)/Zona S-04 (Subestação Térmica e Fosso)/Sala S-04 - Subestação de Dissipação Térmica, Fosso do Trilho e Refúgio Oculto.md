@@ -26,8 +26,8 @@ estacao_anterior: "[[Estação S-03 - Engenharia de Carga, Telemetria Banda R-61
 - [ ] **Fosso do Trilho (Presságio Macabro):** Corpos frios dos `2× Guardas Táticos` desaparecidos às `22h50`, sufocados por bandagens secas e centopeias.
 - [ ] **Refúgio de Cheese ("Onze metros"):** Crachá provisório `TEMP-C04` e marcas de mãos junto à fresta voltada para a `Câmara C-04` (Cheese escondido no duto superior; encontro opcional apenas com `Vigilance TN 18`, visão térmica ou telepatia).
 
-> [!quote] Para ler aos jogadores (entrando na câmara de engenharia atrás da Estação S-03)
-> "O LED branco polido do grande salão dá lugar aqui a vigas de aço escuras, vapor quente e um ronco grave de turbinas. À esquerda, uma comporta enorme de exaustão vibra em vermelho vivo sobre um painel marcando 'GALERIA B — ASTORIA: 46,8 °C (SUBINDO)'. No centro, um engradado de madeira aberto guarda uma bobina de cobre intacta com o carimbo 'REMOVIDO POR ORDEM DE S. KRIEGER'. À direita, os trilhos da Câmara C-04 mergulham sob um portão blindado semicerrado — e ali no fosso escuro, longe da luz, há duas botas táticas imóveis sob um tapete de centopeias esmagadas."
+> [!quote] Para ler aos jogadores (entrando na Zona S-04 atrás da Estação S-03)
+> "Ao cruzar o gradeado metálico, o ar fica pesado, carregado de ozônio, vapor quente e um ronco grave de turbinas que abafa os passos. O LED branco do salão principal dá lugar a vigas escuras e colunas metálicas enormes com aletas de resfriamento e tubulações grossas — alguns trocadores de calor desligados formam frestas estreitas na sombra. Na plataforma superior, dois guardas táticos patrulham diante de uma comporta de exaustão que vibra em vermelho vivo sobre um painel marcando 'GALERIA B — ASTORIA: 46,8 °C (SUBINDO)'. No centro, um engradado de madeira aberto guarda uma bobina de cobre intacta com o carimbo 'REMOVIDO POR ORDEM DE S. KRIEGER'. À direita, os trilhos da Câmara C-04 mergulham para um fosso escuro e gelado, e ali embaixo, longe da luz, jazem dois guardas imóveis envolvidos por bandagens secas e centopeias, com arranhões no concreto apontando para o contêiner no meio do salão."
 
 ---
 
