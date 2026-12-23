@@ -16,8 +16,8 @@ classificacao: ULTRASSECRETO — ARQUIVO INTEGRAL SEM CENSURA (ESTAÇÃO S-01)
 **Documento Interno:** `RX-SUB-S01-0001-FULL`  
 **Unidade Emissora:** Roxxon Energy Corporation — Arquivo Mestre do Subsolo (Estação S-01, Ala C-04)  
 **Responsável:** Simon Krieger, *Diretor Regional*  
-**Assunto:** **Norman Osborn**, **Gwendolyne "Gwen" Stacy**, **Gabriel Stacy** e **Sarah Stacy**  
-**Revisão:** Original desclassificado | **Status:** `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`
+**Assunto:** **Norman Osborn**, **Gwendolyne Stacy**, **Gabriel Stacy** e **Sarah Stacy**  
+**Revisão:** Original desclassificado *(nota de atualização: remoção de referência cruzada explícita no Tópico 1 e remoção de apelido informal em registro oficial)* | **Status:** `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`
 
 > [!info] Regra Modular para o Mestre
 > Se o grupo entrou pelo **Telhado (`Sala E-01`)**, a [[Caixa Selada - Espólio Stacy (E-04)]] (removida da `Sala E-04` naquela rota) está fisicamente sobre esta bancada junto ao terminal da **Estação S-01**.
@@ -31,13 +31,13 @@ classificacao: ULTRASSECRETO — ARQUIVO INTEGRAL SEM CENSURA (ESTAÇÃO S-01)
 > [!abstract]- Texto do resumo (fonte da imagem)
 > **ROXXON ENERGY CORPORATION — ARQUIVO INTEGRAL DE CORRELAÇÃO HISTÓRICA (ALA C-04)**  
 > **Protocolo:** `RX-SUB-S01-0001-FULL` | **Status:** `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`  
-> **Assunto:** Consolidação Nominal: **Norman Osborn**, **Gwendolyne "Gwen" Stacy**, **Gabriel Stacy** e **Sarah Stacy**
+> **Assunto:** Consolidação Nominal: **Norman Osborn**, **Gwendolyne Stacy**, **Gabriel Stacy** e **Sarah Stacy**
 >
-> **1. Identificação do contato externo (Encerrando o sigilo de `DOC-RX-13`):**  
-> O intermediário ocultado sob o rótulo `████████ Osborn` nos memorandos do 2º andar é **Norman Osborn** (ex-CEO da Oscorp Industries — não seu filho Harry). Foi **Norman Osborn** quem negociou pessoalmente com **Simon Krieger** a entrega dos dados legados da Oscorp sobre o **Evento Ponte** em troca de acesso irrestrito ao laboratório biológico do 1º andar (`Sala T-03`).
+> **1. Identificação do contato externo:**  
+> **Norman Osborn** (ex-CEO da Oscorp Industries) negociou pessoalmente com **Simon Krieger** a entrega dos dados legados da Oscorp sobre o **Evento Ponte** em troca de acesso irrestrito ao laboratório biológico do 1º andar (`Sala T-03`).
 >
 > **2. Reconstrução integral do núcleo familiar Stacy (Laudo `OSC-GEN-NO-PRV-07`):**  
-> * **Gwendolyne "Gwen" Maxine Stacy (Mãe biológica):** Óbito registrado na ponte de Nova York durante confronto entre **Norman Osborn** (Duende Verde) e o Homem-Aranha original. O evento disparou o **Ponto Nexus transitório** (`0,42 s`, `Banda R-616`) que serviu de molde para localizar o `Ativo NX-01`.
+> * **Gwendolyne Maxine Stacy (Mãe biológica):** Óbito registrado na ponte de Nova York durante confronto entre **Norman Osborn** (Duende Verde) e o Homem-Aranha original. O evento disparou o **Ponto Nexus transitório** (`0,42 s`, `Banda R-616`) que serviu de molde para localizar o `Ativo NX-01`.
 > * **Norman Virgil Osborn (Pai biológico — `99,98%`):** Laudo genético da Oscorp confirma paternidade biológica de ambos os gêmeos e presença de marcadores do **composto experimental `OZ`** herdados exclusivamente do pai (causa do envelhecimento acelerado e da instabilidade telomérica). O termo de tutela concedeu guarda única a Norman na Europa (Clínica Dr. Lucien Arnaud, custeada por holding suíça ligada ao fundo `ANX-03`) sob **cláusula expressa de sigilo paterno**.
 > * **Gabriel Stacy e Sarah Stacy (Filhos gêmeos):** Condicionados desde a infância por ordem escrita de Norman contra Peter Parker / Homem-Aranha. **Gabriel Stacy** injetou dose integral do Soro do Duende proveniente da reserva pessoal de Norman (`OSC — GF-01`), atuou como **Duende Cinza** e sofreu colapso psiquiátrico e amnésia (`DOC-RX-01B`). **Sarah Stacy** não tem registro de exposição ao soro e desapareceu junto ao irmão.
 >
