@@ -21,21 +21,23 @@ formato: cartão manuscrito (imagem) e declaração assinada
 ![[h_s02e.png]]
 
 > [!abstract]- Texto do resumo (fonte da imagem)
-> **DECLARAÇÃO — CORREDOR DA UTI, ST. JUDE**
+> **CORREDOR DA UTI — ST. JUDE (SÉTIMO DIA)**
 >
-> *"Declaro o que ouvi no corredor da UTI do St. Jude, no sétimo dia da internação da minha mulher. Escrevi na mesma noite.*
+> *"Estou escrevendo isto ainda hoje à noite, enquanto lembro de cada palavra que ouvi no corredor da UTI.*
 >
-> *Ele disse que o convênio cobria sete dias e que aquele era o sétimo. Eu disse que pagava, que vendia o apartamento.*
+> *Ele esperou o sétimo dia para me avisar que o convênio tinha acabado. Quando falei que dava um jeito, que vendia o apartamento, ele perguntou se eu conseguia vender em dez dias.*
 >
-> *Perguntei o que ele queria. 'A menina vem conosco para avaliação. O senhor trabalha de dia, no térreo, e não faz perguntas. Enquanto for assim, sua mulher continua naquele leito.'*
+> *Quando perguntei o que ele queria de verdade, foi direto: 'A menina vem com a gente para avaliação. Você trabalha de dia, no térreo, de boca fechada. Enquanto for assim, sua mulher continua viva naquele leito.'*
 >
-> *Eu disse que ela tinha seis anos. Ele disse: 'Ela é o maior registro que esta companhia fez desde uma ponte.'*
+> *Eu repeti que a Brie só tinha seis anos. Ele nem piscou: 'Ela é o maior registro que esta companhia já fez desde uma ponte.'*
 >
-> *Perguntei se ele ia me deixar chamar a polícia. Ele disse que eu chamasse: a polícia ia procurar uma menina que não consta em lugar nenhum, e a clínica ia receber o aviso dele antes de eu terminar a ligação.*
+> *Falei em chamar a polícia. Ele disse que eu podia ligar na hora: a polícia ia procurar uma criança sem registro nenhum, e a clínica receberia a ordem de desligar os aparelhos antes de eu terminar a ligação.*
 >
-> *Eu concordei. Quero que fique escrito que eu concordei."*
+> *Pedi só que deixassem ela levar o dinossauro. Ele deixou, dizendo que ajudava a manter a calma.*
 >
-> Cheese Fromage
+> *Eu concordei. Preciso que fique escrito aqui que eu concordei porque não tive escolha."*
+>
+> *Cheese Fromage*
 
 ---
 
@@ -49,18 +51,18 @@ formato: cartão manuscrito (imagem) e declaração assinada
 
 ## Declaração (folha de caderno, datada e assinada)
 
-> *"Declaro o que ouvi no corredor da UTI do St. Jude, no sétimo dia da internação da minha mulher. Escrevi na mesma noite.*
+> *"Estou escrevendo isto ainda hoje à noite, enquanto lembro de cada palavra que ouvi no corredor da UTI.*
 >
-> *Ele disse que o convênio cobria sete dias e que aquele era o sétimo. Eu disse que pagava, que vendia o apartamento. Ele perguntou se eu vendia o apartamento em dez dias.*
+> *Ele esperou o sétimo dia para me avisar que o convênio tinha acabado. Quando falei que dava um jeito, que vendia o apartamento, ele perguntou se eu conseguia vender em dez dias.*
 >
-> *Perguntei o que ele queria. 'A menina vem conosco para avaliação. O senhor trabalha de dia, no térreo, e não faz perguntas. Enquanto for assim, sua mulher continua naquele leito.'*
+> *Quando perguntei o que ele queria de verdade, foi direto: 'A menina vem com a gente para avaliação. Você trabalha de dia, no térreo, de boca fechada. Enquanto for assim, sua mulher continua viva naquele leito.'*
 >
-> *Eu disse que ela tinha seis anos. Ele disse: 'Ela é o maior registro que esta companhia fez desde uma ponte.'*
+> *Eu repeti que a Brie só tinha seis anos. Ele nem piscou: 'Ela é o maior registro que esta companhia já fez desde uma ponte.'*
 >
-> *Perguntei se ele ia me deixar chamar a polícia. Ele disse que eu chamasse: a polícia ia procurar uma menina que não consta em lugar nenhum, e a clínica ia receber o aviso dele antes de eu terminar a ligação.*
+> *Falei em chamar a polícia. Ele disse que eu podia ligar na hora: a polícia ia procurar uma criança sem registro nenhum, e a clínica receberia a ordem de desligar os aparelhos antes de eu terminar a ligação.*
 >
-> *Pedi para ela levar o dinossauro. Ele deixou. Disse que ajudava na calma.*
+> *Pedi só que deixassem ela levar o dinossauro. Ele deixou, dizendo que ajudava a manter a calma.*
 >
-> *Eu concordei. Quero que fique escrito que eu concordei.*
+> *Eu concordei. Preciso que fique escrito aqui que eu concordei porque não tive escolha.*
 >
 > *Cheese Fromage"*

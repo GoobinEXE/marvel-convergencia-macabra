@@ -18,23 +18,21 @@ formato: caderno manuscrito
 ![[h_s02f.png]]
 
 > [!abstract]- Texto do resumo (fonte da imagem)
-> **CADERNO MANUSCRITO — CHEESE**
+> *Ela tinha três anos e meio quando chorou porque o balão estourou, e na mesma hora o relógio do micro-ondas atrasou quatro minutos. Só o da cozinha.*
 >
-> *"Três anos e meio. Chorou porque o balão estourou. O relógio do micro-ondas atrasou quatro minutos. Só o da cozinha."*
+> **Dia 0.** *Eu mesmo levei a Nǎi para a clínica parceira porque o convênio cobria tudo. Achei que estava protegendo a gente, mas os sensores já eram deles.*
 >
-> **Dia 0.** *"Levei pra clínica parceira porque o convênio cobria. A escolha foi minha. Os sensores eram deles."*
+> **Dia 12.** *Me passaram os dados do rapaz de traje preto. Se eu conseguir extrair energia de outra fonte, talvez eles não precisem mais da minha filha.*
 >
-> **Dia 12.** *"Me deram o rapaz do traje preto. Se eu achar outra fonte, eles não precisam dela."*
+> **Dia 23.** *Deu zero por cento. A bioeletricidade dele fica presa no próprio corpo, não vai para a rede. Se eu forçar mais, vão mandar caçar o garoto para abrir e estudar. Parei por aqui, porque não vou trocar uma criança por outra.*
 >
-> **Dia 23.** *"Zero por cento. A eletricidade dele vive dentro do corpo, não passa pra rede. Se eu insistir, vão caçar o menino pra abrir e olhar. Parei. Não troco uma criança por outra."*
+> **Dia 27.** *A chefia pediu para comparar os harmônicos com as leituras lá de baixo. Coloquei o alerta direto na questão 13, mas logo depois mandaram arquivar tudo.*
 >
-> **Dia 27.** *"A chefia pediu comparação de harmônicos com o subsolo. Escrevi como questão 13. Depois mandaram arquivar."*
+> **Dia 30.** *O pessoal da T-02 acha que o G-IX vai para alguma pesquisa minha, sem fazer ideia de quem recebe a dose. Fiz a conta da carga térmica num corpo de vinte quilos e mandei contraindicação formal. Voltou carimbado com prazo contratual mantido.*
 >
-> **Dia 30.** *"A T-02 acha que o G-IX é pra minha pesquisa. Eles não sabem quem recebe. Calculei a carga térmica num corpo de vinte quilos e mandei contraindicação. Voltou: prazo contratual mantido."*
+> **Dia 39.** *Me deram vinte e quatro horas para recolher ou censurar o estudo. Apaguei o resto, mas deixei a questão 13 de pé — vai que alguém de fora ainda leia isso um dia.*
 >
-> **Dia 39.** *"Vinte e quatro horas pra recolher ou censurar. Censurei o resto. A 13 ficou. Um dia alguém de fora vai ler."*
->
-> **Dia 40.** *"O plano é um só. Tirar a Nǎi do alcance deles: ambulância de UTI, leito fora, outro nome. Sem ela na mão, eles não têm nada contra mim. Aí eu desço e busco a minha filha. Falta a ambulância. Falta alguém que acredite."*
+> **Dia 40.** *Só existe uma saída: tirar a Nǎi do alcance deles numa ambulância de UTI, com outro leito e outro nome. Sem ela de refém, eles perdem o que têm contra mim, e aí eu desço para buscar a Brie. Só me falta conseguir essa ambulância e alguém que acredite em mim.*
 
 ---
 
@@ -43,28 +41,28 @@ formato: caderno manuscrito
 
 ## Antes
 
-> *"Três anos e meio. Chorou porque o balão estourou. O relógio do micro-ondas atrasou quatro minutos. Só o da cozinha."*
+> *"Ela tinha três anos e meio quando chorou porque o balão estourou, e na mesma hora o relógio do micro-ondas atrasou quatro minutos. Só o da cozinha."*
 >
-> *"Quatro anos. Lâmpada do quarto oscilando. Medi: nada em espectro que eu conheça. Nǎi diz que é a fiação. Deixei ela achar."*
+> *"Com quatro anos, a lâmpada do quarto começou a piscar sozinha. Medi tudo e não deu nada em nenhum espectro conhecido. A Nǎi acha que é problema na fiação, e eu deixei ela pensar isso."*
 >
-> *"Cinco anos. Não conto pra ninguém no trabalho. Principalmente no trabalho."*
+> *"Cinco anos agora. Não conto para ninguém no trabalho, principalmente lá dentro."*
 
 ## Depois
 
-> **Dia 0.** *"Levei pra clínica parceira porque o convênio cobria. A escolha foi minha. Os sensores eram deles."*
+> **Dia 0.** *"Eu mesmo levei a Nǎi para a clínica parceira porque o convênio cobria tudo. Achei que estava protegendo a gente, mas os sensores já eram deles."*
 >
-> **Dia 9.** *"A casa fez silêncio. O copo dela ainda está na pia."*
+> **Dia 9.** *"A casa ficou em silêncio desde que levaram ela. O copo da Brie ainda está lá na pia."*
 >
-> **Dia 12.** *"Me deram o rapaz do traje preto. Se eu achar outra fonte, eles não precisam dela."*
+> **Dia 12.** *"Me passaram os dados do rapaz de traje preto. Se eu conseguir extrair energia de outra fonte, talvez eles não precisem mais da minha filha."*
 >
-> **Dia 23.** *"Zero por cento. A eletricidade dele vive dentro do corpo, não passa pra rede. Se eu insistir, vão caçar o menino pra abrir e olhar. Parei. Não troco uma criança por outra."*
+> **Dia 23.** *"Deu zero por cento. A bioeletricidade dele fica presa no próprio corpo, não vai para a rede. Se eu forçar mais, vão mandar caçar o garoto para abrir e estudar. Parei por aqui, porque não vou trocar uma criança por outra."*
 >
-> **Dia 27.** *"A chefia pediu comparação de harmônicos com o subsolo. Escrevi como questão 13. Depois mandaram arquivar."*
+> **Dia 27.** *"A chefia pediu para comparar os harmônicos com as leituras lá de baixo. Coloquei o alerta direto na questão 13, mas logo depois mandaram arquivar tudo."*
 >
-> **Dia 30.** *"A T-02 acha que o G-IX é pra minha pesquisa. Eles não sabem quem recebe. Calculei a carga térmica num corpo de vinte quilos e mandei contraindicação. Voltou: prazo contratual mantido."*
+> **Dia 30.** *"O pessoal da T-02 acha que o G-IX vai para alguma pesquisa minha, sem fazer ideia de quem recebe a dose. Fiz a conta da carga térmica num corpo de vinte quilos e mandei contraindicação formal. Voltou carimbado com prazo contratual mantido."*
 >
-> **Dia 37.** *"Pedi cópia do laudo pra levar a Nǎi pra outro hospital. Negado."*
+> **Dia 37.** *"Pedi uma cópia do laudo para tentar transferir a Nǎi para outro hospital. Negaram na hora."*
 >
-> **Dia 39.** *"Vinte e quatro horas pra recolher ou censurar. Censurei o resto. A 13 ficou. Um dia alguém de fora vai ler."*
+> **Dia 39.** *"Me deram vinte e quatro horas para recolher ou censurar o estudo. Apaguei o resto, mas deixei a questão 13 de pé — vai que alguém de fora ainda leia isso um dia."*
 >
-> **Dia 40.** *"O plano é um só. Tirar a Nǎi do alcance deles: ambulância de UTI, leito fora, outro nome. Sem ela na mão, eles não têm nada contra mim. Aí eu desço e busco a minha filha. Falta a ambulância. Falta alguém que acredite."*
+> **Dia 40.** *"Só existe uma saída: tirar a Nǎi do alcance deles numa ambulância de UTI, com outro leito e outro nome. Sem ela de refém, eles perdem o que têm contra mim, e aí eu desço para buscar a Brie. Só me falta conseguir essa ambulância e alguém que acredite em mim."*

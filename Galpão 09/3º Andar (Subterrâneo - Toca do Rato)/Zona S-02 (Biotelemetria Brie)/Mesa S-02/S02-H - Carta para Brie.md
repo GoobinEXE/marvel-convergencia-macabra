@@ -18,22 +18,23 @@ formato: envelope lacrado
 ![[h_s02h.png]]
 
 > [!abstract]- Texto do resumo (fonte da imagem)
-> *Brie,*
+> *Brie, minha filha,*
 >
-> *Quando eu conheci a sua mãe, ela riu por dez minutos. Meu nome é queijo em inglês, o nome dela é queijo em chinês e o meu sobrenome é queijo em francês. Ela disse que casava só pra ver a cara do cartório. Casou. Quando você nasceu, não teve discussão.*
+> *No dia em que eu conheci a sua mãe, ela deu risada por uns dez minutos seguidos quando descobriu os nossos nomes. O meu é queijo em inglês, o dela é queijo em chinês e o sobrenome da família é queijo em francês. Ela brincou que só ia casar comigo para ver a cara do sujeito do cartório, e acabou casando mesmo. Quando você nasceu, nem houve discussão sobre o seu nome.*
 >
-> *O Gorgonzola também é queijo. Um meio verde. Você achou o nome engraçado e nunca mais deixou a gente chamar ele de outra coisa.*
+> *O Gorgonzola também tem nome de queijo, daqueles meio verdes. Você achou a palavra engraçada quando era bem pequena e nunca mais deixou ninguém chamar o dinossauro de outra coisa.*
 >
-> *Três coisas que talvez ninguém te conte direito.*
+> *Quero deixar algumas coisas bem guardadas aqui, caso ninguém te conte do jeito certo.*
 >
-> *A mamãe ficou doente porque uma veia na cabeça dela se rompeu. Começou em casa, no jantar. Não foi você.*
+> *A mamãe ficou doente porque uma veia na cabeça dela se rompeu em casa, bem na hora do jantar. Isso já tinha acontecido antes mesmo de chegarmos ao hospital, então nunca coloque na sua cabecinha que a culpa foi sua.*
 >
-> *As luzes que piscam perto de você são suas. Não são uma coisa ruim. Gente ruim quis guardar numa caixa porque vale dinheiro, e isso é problema deles.*
+> *Essas luzes que piscam perto de você são suas e fazem parte de quem você é, não têm nada de errado. Gente ruim resolveu te prender numa caixa só porque isso vale dinheiro para eles, mas a maldade é deles, nunca sua.*
 >
-> *Quando o barulho for grande demais, fecha o olho e conta queijo. Foi a sua mãe que inventou.*
+> *Sempre que o barulho do mundo ficar alto demais, fecha os olhos devagar e começa a contar queijos, do jeitinho que a sua mãe inventou.*
 >
-> *Se você está lendo isso e eu não estou aí, eu queria estar. Come direito. Confia em quem se abaixa pra falar com você.*
+> *Se você estiver lendo esta carta sozinha e eu não estiver por perto, saiba que eu tentei de tudo para ficar. Se cuida, come direito e confia em quem se abaixa na sua altura para conversar com você.*
 >
+> *Com todo o meu amor,*
 > *Papai*
 
 ---
