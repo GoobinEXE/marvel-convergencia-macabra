@@ -17,7 +17,7 @@ classificacao: ULTRASSECRETO — ARQUIVO INTEGRAL SEM CENSURA (ESTAÇÃO S-01)
 **Unidade Emissora:** Roxxon Energy Corporation — Arquivo Mestre do Subsolo (Estação S-01, Ala C-04)  
 **Responsável:** Simon Krieger, *Diretor Regional*  
 **Assunto:** **Norman Osborn**, **Gwendolyne Stacy**, **Gabriel Stacy** e **Sarah Stacy**  
-**Revisão:** Original desclassificado *(nota de atualização: remoção de referência cruzada explícita no Tópico 1 e remoção de apelido informal em registro oficial)* | **Status:** `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`
+**Revisão:** Original desclassificado *(nota de atualização: remoção de referência cruzada explícita no Tópico 1, remoção de apelido informal, proteção da identidade civil do Homem-Aranha no texto corporativo, unificação do evento do soro de Gabriel Stacy e remissão da carta manuscrita para anexo separado)* | **Status:** `DESBLOQUEADO — SEM TARJAS DE COMPLIANCE`
 
 > [!info] Regra Modular para o Mestre
 > Se o grupo entrou pelo **Telhado (`Sala E-01`)**, a [[Caixa Selada - Espólio Stacy (E-04)]] (removida da `Sala E-04` naquela rota) está fisicamente sobre esta bancada junto ao terminal da **Estação S-01**.
@@ -39,10 +39,10 @@ classificacao: ULTRASSECRETO — ARQUIVO INTEGRAL SEM CENSURA (ESTAÇÃO S-01)
 > **2. Reconstrução integral do núcleo familiar Stacy (Laudo `OSC-GEN-NO-PRV-07`):**  
 > * **Gwendolyne Maxine Stacy (Mãe biológica):** Óbito registrado na ponte de Nova York durante confronto entre **Norman Osborn** (Duende Verde) e o Homem-Aranha original. O evento disparou o **Ponto Nexus transitório** (`0,42 s`, `Banda R-616`) que serviu de molde para localizar o `Ativo NX-01`.
 > * **Norman Virgil Osborn (Pai biológico — `99,98%`):** Laudo genético da Oscorp confirma paternidade biológica de ambos os gêmeos e presença de marcadores do **composto experimental `OZ`** herdados exclusivamente do pai (causa do envelhecimento acelerado e da instabilidade telomérica). O termo de tutela concedeu guarda única a Norman na Europa (Clínica Dr. Lucien Arnaud, custeada por holding suíça ligada ao fundo `ANX-03`) sob **cláusula expressa de sigilo paterno**.
-> * **Gabriel Stacy e Sarah Stacy (Filhos gêmeos):** Condicionados desde a infância por ordem escrita de Norman contra Peter Parker / Homem-Aranha. **Gabriel Stacy** injetou dose integral do Soro do Duende proveniente da reserva pessoal de Norman (`OSC — GF-01`), atuou como **Duende Cinza** e sofreu colapso psiquiátrico e amnésia (`DOC-RX-01B`). **Sarah Stacy** não tem registro de exposição ao soro e desapareceu junto ao irmão.
+> * **Gabriel Stacy e Sarah Stacy (Filhos gêmeos):** Condicionados desde a infância por ordem escrita de Norman contra o Homem-Aranha. **Gabriel Stacy** participou como voluntário de um único ensaio com dose integral do Soro do Duende proveniente da reserva pessoal de Norman (`OSC — GF-01`), atuando brevemente como **Duende Cinza** antes de sofrer colapso psiquiátrico e amnésia (`DOC-RX-01B`). **Sarah Stacy** não tem registro de exposição ao soro e desapareceu junto ao irmão.
 >
-> **3. Carta manuscrita anexada ao cofre (`N.O.` → Dr. Lucien Arnaud, tinta verde):**  
-> *"Eles nunca vão me chamar de pai. Não quero isso no papel e não quero isso na boca deles. Digam que o Parker matou a mãe deles. Repitam até virar verdade. O ódio estabiliza melhor que qualquer soro, e quando o corpo deles não aguentar mais, o soro estará lá. Eu cuido disso. — N.O."*
+> **3. Anexo físico do cofre (`N.O.` → Dr. Lucien Arnaud):**  
+> Carta manuscrita original em tinta verde sobre papel timbrado da Oscorp mantida em anexo separado (ver handout manuscrito `h_carta-norman.png` / `carta-norman.pdf`).
 >
 > **4. Alerta de risco e correspondência recente (`Gaveta G8` — usuário `GUEST-OSB`):**  
 > Em e-mail trocado há três dias com a Diretoria Regional, o representante jurídico de **Norman Osborn** declarou: *"Meu cliente está ciente de que o fenômeno não reverte óbitos passados. Ele não tem interesse em reversão. O interesse é a escala da descarga."* Caso **Gabriel Stacy** e **Sarah Stacy** tenham sobrevivido ou obtido meios anômalos de retorno, ambos possuem motivação direta contra **Norman Osborn** e contra qualquer corporação que explore a assinatura Nexus ligada à morte de **Gwen Stacy**.
