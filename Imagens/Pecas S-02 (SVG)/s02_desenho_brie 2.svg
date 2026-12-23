@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640">
+  <defs>
+    <filter id="cera" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+    </filter>
+  </defs>
+  <rect width="900" height="640" fill="#f7f3e8"/>
+  <!-- grade de telemetria no verso da folha, aparecendo por baixo -->
+  <g stroke="#c9d3cf" stroke-width="1" opacity="0.5">
+    <path d="M0 80H900M0 160H900M0 240H900M0 320H900M0 400H900M0 480H900M0 560H900"/>
+    <path d="M100 0V640M200 0V640M300 0V640M400 0V640M500 0V640M600 0V640M700 0V640M800 0V640"/>
+  </g>
+  <g filter="url(#cera)" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="'Comic Neue','Comic Sans MS',cursive" font-weight="bold">
+    <!-- mamãe dormindo -->
+    <g stroke="#7a4fb5" stroke-width="7">
+      <rect x="40" y="130" width="220" height="70" rx="6"/>
+      <path d="M50 200v40M250 200v40"/>
+      <circle cx="80" cy="112" r="28"/>
+      <path d="M68 110q7 6 14 0M88 110q7 6 14 0M74 126q8 4 14 0"/>
+      <path d="M108 140q60-18 140 0"/>
+      <path d="M62 90q18-26 46-6"/>
+    </g>
+    <text x="40" y="285" font-size="30" fill="#7a4fb5" stroke="none">MAMÃE DORMINDO</text>
+    <!-- caixa preta com barulho -->
+    <g stroke="#1f1f1f" stroke-width="9">
+      <rect x="330" y="250" width="330" height="240"/>
+    </g>
+    <g stroke="#3a3a3a" stroke-width="5">
+      <path d="M345 275l20 22 18-22 20 22 18-22 20 22 18-22"/>
+      <path d="M520 270l16 24 18-24 16 24 18-24 16 24 18-24"/>
+      <path d="M350 320l14 18 14-18 14 18"/>
+      <path d="M590 330l14 20 14-20 14 20"/>
+    </g>
+    <text x="420" y="535" font-size="34" fill="#1f1f1f" stroke="none">BARULHO</text>
+    <!-- Brie -->
+    <g stroke="#e0662f" stroke-width="7">
+      <circle cx="440" cy="375" r="30"/>
+      <path d="M440 405v45M440 418l-32 18M440 418l34 12M440 450l-20 30M440 450l20 30"/>
+      <path d="M414 362q10-30 40-18q22 8 14 30"/>
+      <path d="M430 372v3M450 372v3M430 388q10 7 20 0"/>
+    </g>
+    <!-- Gorgonzola -->
+    <g stroke="#3c8f4f" stroke-width="7">
+      <path d="M500 460q-6-52 40-56q4-28 36-22q22 8 8 28q28 14 20 50z"/>
+      <path d="M502 450q-22 8-30-14"/>
+      <path d="M515 408l8-14 9 12 9-14 8 14"/>
+      <path d="M515 462v16M590 462v16"/>
+      <circle cx="566" cy="398" r="3"/>
+    </g>
+    <text x="345" y="605" font-size="28" fill="#3c8f4f" stroke="none">EU E O GORGONZOLA</text>
+    <!-- papai, maior que a caixa -->
+    <g stroke="#2463b0" stroke-width="8">
+      <circle cx="775" cy="140" r="52"/>
+      <path d="M752 132h16M782 132h16M768 132h14M756 164q20 14 40 0"/>
+      <path d="M730 200l-20 250h130l-20-250z"/>
+      <path d="M775 200v250"/>
+      <path d="M730 230l-60 80M820 230l52 90"/>
+      <path d="M740 450v110M810 450v110"/>
+    </g>
+    <text x="690" y="605" font-size="32" fill="#2463b0" stroke="none">PAPAI VEM</text>
+    <!-- três queijos numerados -->
+    <g stroke="#d99a00" stroke-width="6" fill="#ffe27a">
+      <path d="M330 120l80-40v60h-80z"/>
+      <path d="M440 120l80-40v60h-80z"/>
+      <path d="M550 120l80-40v60h-80z"/>
+    </g>
+    <g fill="#8a5a00" stroke="none" font-size="30">
+      <text x="372" y="180">1</text>
+      <text x="482" y="180">2</text>
+      <text x="592" y="180">3</text>
+    </g>
+  </g>
+</svg>
